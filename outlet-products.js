@@ -80568,67 +80568,57 @@ var ZAPATOS = [
  },
  {
   "codigo": "DOM-21259",
-  "marca": "Nike",
-  "nombre": "Nike Tiempo Maestro Elite FG Cleats",
+  "marca": "Puma",
+  "nombre": "Puma Future 8 Ultimate Low Firm Ground Soccer Cleats - Audacity Pack",
   "genero": "Hombre",
-  "precio": 256.29,
-  "precio_c": 9425,
+  "precio": 91.02,
+  "precio_c": 3347,
   "fotos": [
-   "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/nike-tiempo-maestro-elite-fg_3839d3b0-ed14-4552-8a4a-e14d7f9249f3.png?v=1780555930",
-   "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/nike-tiempo-maestro-elite-fg_1_1ffb907e-1657-4245-8833-3a144408ad1f.png?v=1780555885",
-   "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/nike-tiempo-maestro-elite-fg_2_aff1ffcb-e056-41cf-a86e-5ca13ca52162.png?v=1780555885",
-   "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/nike-tiempo-maestro-elite-fg_3_a3e2645f-4517-428a-a741-ed52cc043a11.png?v=1780555885"
+   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/puma-future-8-ultimate-low-firm-ground-soccer-cleats-audacity-pack-sp25-9487965.webp?v=1767644351",
+   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/puma-future-8-ultimate-low-firm-ground-soccer-cleats-audacity-pack-sp25-6090592.webp?v=1767644351",
+   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/puma-future-8-ultimate-low-firm-ground-soccer-cleats-audacity-pack-sp25-4439014.webp?v=1767644352",
+   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/puma-future-8-ultimate-low-firm-ground-soccer-cleats-audacity-pack-sp25-9301300.webp?v=1767644352"
   ],
-  "descripcion": "Taco de fútbol de gama Élite para canchas de pasto natural: material Techleather con ajuste tipo guante y placa Maestro360 flexible para un control total del balón.",
+  "descripcion": "Taco de fútbol de gama Ultimate para canchas de pasto natural, con ajuste adaptativo y tracción explosiva. Construcción ligera pensada para competir al máximo nivel.",
   "detalles": [
    "Placa de tracción para pasto natural (FG)",
-   "Capellada Techleather de ajuste preciso",
-   "Construcción de gama Élite para competencia",
-   "Diseñado para control y dominio del balón"
+   "Capellada ligera de ajuste preciso",
+   "Construcción de gama Ultimate para competencia",
+   "Diseñado para velocidad y control del balón"
   ],
   "tallas": [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
-   "11",
-   "11.5",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Tacos para fútbol"
  },
  {
   "codigo": "DOM-21260",
-  "marca": "New Balance",
-  "nombre": "New Balance 327 (Little Kid) — Shell Pink",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star 2V Sweet Scoops Ox (Infant/Toddler) — Pink Foam/Prime Pink",
   "genero": "Niños",
-  "precio": 69.84,
-  "precio_c": 2568,
+  "precio": 45.0,
+  "precio_c": 1655,
   "fotos": [
-   "https://m.media-amazon.com/images/I/71J+O1sjvfL._AC_SX1024_.jpg",
-   "https://m.media-amazon.com/images/I/71JFfkCjFQL._AC_SX1024_.jpg",
-   "https://m.media-amazon.com/images/I/71cy0iIsz6L._AC_SX1024_.jpg",
-   "https://m.media-amazon.com/images/I/71rZfKHLnFL._AC_SX1024_.jpg"
+   "https://m.media-amazon.com/images/I/61IBrEX1utL._AC_SX1024_.jpg"
   ],
-  "descripcion": "Sneaker casual para niña de New Balance: silueta retro 327 en rosa, cómoda para todos los días y fácil de combinar con cualquier outfit.",
+  "descripcion": "Sneaker casual para niña de Converse: la clásica Chuck Taylor de lona rosa con doble tira de velcro, fácil de poner y quitar, ideal para todos los días.",
   "detalles": [
-   "Parte superior resistente de uso diario",
-   "Cierre seguro y ajuste cómodo para pies en crecimiento",
+   "Capellada de lona ligera y fresca",
+   "Doble tira de velcro para un ajuste seguro",
    "Suela de goma con buen agarre",
-   "Construcción ligera y flexible"
+   "Pensada para el pie de las niñas"
   ],
   "tallas": [
-   "10.5 Little Kid",
-   "11 Little Kid",
-   "11.5 Little Kid",
-   "12.5 Little Kid",
-   "2.5 Little Kid",
-   "3 Little Kid"
+   "4 Toddler",
+   "5 Toddler",
+   "6 Toddler",
+   "9 Toddler"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
