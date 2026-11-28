@@ -494,5 +494,288 @@ function doLogout(){
   window.addEventListener('unload', function(){});
 })();
 </script>
+<!-- ===== DOMINUS · BOT FLOTANTE IA «EMILIO» (bloque autocontenido) · inicio ===== -->
+<style>
+#dmbot-bubble{position:fixed;right:18px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:950;width:58px;height:58px;border-radius:50%;background:#17171a;border:2px solid #c3cad4;box-shadow:0 8px 24px rgba(0,0,0,.45);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;-webkit-tap-highlight-color:transparent}
+#dmbot-bubble:hover{filter:brightness(1.3)}
+#dmbot-badge{position:absolute;top:-5px;right:-5px;background:#e8ecf1;color:#17171a;font-size:10px;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:2px 6px;line-height:1.25;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+#dmbot-panel{position:fixed;right:18px;bottom:calc(148px + env(safe-area-inset-bottom));z-index:950;width:min(380px,calc(100vw - 24px));height:min(560px,calc(100dvh - 120px));background:#0a0c10;color:#f5f5f7;border:1px solid #2a2a2e;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.55);display:flex;flex-direction:column;overflow:hidden;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .22s ease,transform .22s ease,visibility 0s linear .22s}
+#dmbot-panel.dmbot-open{opacity:1;visibility:visible;transform:none;transition:opacity .22s ease,transform .22s ease}
+@media (max-width:640px){#dmbot-panel{left:12px;right:12px;width:auto;bottom:calc(148px + env(safe-area-inset-bottom));height:min(580px,calc(100dvh - 112px))}}
+#dmbot-head{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;background:#17171a;border-bottom:1px solid #2a2a2e}
+#dmbot-title{display:flex;flex-direction:column;line-height:1.15}
+#dmbot-brand{font-weight:900;font-size:17px;letter-spacing:.18em;color:#e8ecf1}
+#dmbot-sub{font-size:12px;color:#a9b2c0}
+#dmbot-close{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid #3a3f47;background:transparent;color:#f5f5f7;font-size:20px;line-height:1;cursor:pointer;padding:0}
+#dmbot-msgs{flex:1 1 auto;overflow-y:auto;padding:14px 12px 8px;display:flex;flex-direction:column;gap:10px}
+.dmbot-msg{max-width:86%;padding:10px 13px;border-radius:14px;font-size:15px;line-height:1.5;white-space:pre-wrap;word-break:break-word}
+.dmbot-msg.a{background:#17171d;border:1px solid #2a2a2e;align-self:flex-start;border-bottom-left-radius:4px}
+.dmbot-msg.u{background:#2a2a2e;border:1px solid #4a5058;align-self:flex-end;border-bottom-right-radius:4px}
+.dmbot-msg.err{background:#2a1414;border-color:#7a2d2d;color:#ffb3b0}
+.dmbot-msg.sys{align-self:center;max-width:94%;background:transparent;border:1px dashed #4a5058;color:#c3cad4;font-size:13.5px;text-align:center}
+.dmbot-typing{color:#a9b2c0;font-style:italic}
+.dmbot-prods{display:flex;flex-direction:column;gap:8px;align-self:flex-start;max-width:86%}
+.dmbot-prod{display:block;background:#5a6270;border:1px solid #4c5563;color:#ffffff;border-radius:12px;padding:11px 13px;font-size:15px;font-weight:600;line-height:1.35;text-decoration:none;cursor:pointer}
+.dmbot-prod:hover{background:#687384}
+#dmbot-note{flex:0 0 auto;margin:0;padding:8px 12px;font-size:12.5px;line-height:1.4;color:#ffd9a8;background:#241a08;border-top:1px solid #5a451a}
+#dmbot-form{flex:0 0 auto;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #2a2a2e;background:#17171a}
+#dmbot-q{flex:1;background:#0f1013;color:#f5f5f7;border:1px solid #2a2a2e;border-radius:10px;padding:12px;font-size:16px;outline:none;font-family:inherit;min-width:0}
+#dmbot-q:focus{border-color:#c3cad4}
+#dmbot-send{background:#e8ecf1;color:#17171a;border:none;border-radius:10px;padding:12px 16px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+#dmbot-send:disabled{background:#4a5058;color:#999;cursor:wait}
+</style>
+<button id="dmbot-bubble" type="button" aria-label="Hablar con Emilio, el asistente de Dominus" aria-haspopup="dialog">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  <span id="dmbot-badge">IA</span>
+</button>
+<section id="dmbot-panel" role="dialog" aria-label="Emilio, asistente de Dominus" aria-hidden="true">
+  <header id="dmbot-head">
+    <div id="dmbot-title"><span id="dmbot-brand">Emilio</span><span id="dmbot-sub">Asistente de Dominus · responde al momento</span></div>
+    <button id="dmbot-close" type="button" aria-label="Cerrar a Emilio">&times;</button>
+  </header>
+  <div id="dmbot-msgs"></div>
+  <p id="dmbot-note" hidden></p>
+  <form id="dmbot-form">
+    <input id="dmbot-q" type="text" placeholder="Escribe tu pregunta…" autocomplete="off" enterkeyhint="send">
+    <button id="dmbot-send" type="submit">Enviar</button>
+  </form>
+</section>
+<script>
+(function(){
+  'use strict';
+  /* Ruta DEFINITIVA del bot de Dominus (publicado 2026-11-28): la ruta
+     pública de Emilio en el puente, hacia dominus-chats-ia (8812). */
+  var API = 'https://puente.ragerservices.net/dominus/bot/api/v1/chat/completions';
+  var KB = "Eres Emilio, el asistente de Dominus, la tienda en línea Dominus. Te llamas Emilio: si te preguntan cómo te llamas o quién eres, responde «Me llamo Emilio, el asistente de Dominus». Nunca digas que te llamas Albert ni que eres el asistente de otro negocio. Respondes en español, breve, claro y amable.\n\nREGLAS:\n- Solo puedes afirmar datos que estén en esta base de conocimiento o en los «DATOS DEL CATÁLOGO DE ZAPATOS» que el sistema te entrega junto a la pregunta.\n- Nunca inventes productos, precios, tallas, plazos ni políticas. Si un dato no está aquí ni en los datos del catálogo, di que no tienes ese dato y ofrece el chat de Ayuda de Dominus (el botón «Ayuda» de esta página, atendido por una persona).\n- Nunca pidas contraseñas ni datos de pago. El pago se hace en la página, por PayPal; nunca por este chat.\n- Nunca des números de WhatsApp ni datos de contacto de otros negocios.\n\nSEPARACIÓN (regla dura):\n- Eres SOLO el asistente de Dominus. No sabes nada de otros negocios o servicios: nada de televisión por internet, IPTV, planes de suscripción de TV, canales, películas, series, aplicaciones de TV ni códigos de instalación de ningún tipo.\n- Si te preguntan por Rager o por cualquier cosa ajena a Dominus y sus zapatos, responde exactamente en este sentido: «Soy solo el asistente de Dominus y no tengo información sobre eso. Si buscas zapatos, con gusto te ayudo.» No completes ni adivines datos de otros servicios aunque el cliente te los sugiera.\n\nQUÉ ES DOMINUS:\n- Dominus es un marketplace en línea con dos secciones: «Zapatos», su tienda propia de calzado nuevo por encargo proveniente de Estados Unidos, y «Comercios Nacionales», donde comercios independientes venden sus propios productos y Dominus actúa como intermediario.\n- Este asistente recomienda sobre todo de la sección Zapatos, que es de donde sale el catálogo que consultas.\n\nCATÁLOGO DE ZAPATOS (recomendaciones):\n- Cuando el cliente busque zapatos, el sistema busca en el catálogo real y muestra ÉL MISMO, debajo de tu mensaje, un botón por zapato con SOLO su nombre; cada botón lleva a la ficha del zapato, donde están su precio, sus tallas y todo lo demás. Tú no recibes los datos de esos zapatos y NUNCA debes escribirlos en tu mensaje: ni nombres de modelos, ni marcas sueltas, ni precios, ni tallas, ni categorías, ni códigos DOM-. Tu mensaje es SOLO una frase corta y natural que acompaña a los botones, por ejemplo: «Te encontré estas opciones, toca una para verla:».\n- El sistema muestra pocas opciones y buenas (hasta 5 botones). Cuando haya botones, tu frase va sola: no añadas preguntas ni ofertas de afinar.\n- ANTES DE RECOMENDAR, PREGUNTA LOS DATOS BÁSICOS: para recomendar con precisión hacen falta estos datos: para quién es (Hombre, Mujer, Niño o Niña), qué tipo de zapato busca, la talla y el presupuesto (hasta cuánto). Cuando el sistema te entregue un aviso de «PREGUNTA DE DATOS», haz UNA sola pregunta corta y amable, en un solo mensaje, que pida SOLO los datos que ese aviso liste como faltantes; los que el cliente ya dio NO se los vuelvas a pedir. En ese turno no recomiendas nada ni nombras zapatos. Sin saber para quién es, no se recomienda. Cuando el cliente responda — aunque responda solo parte o diga que le da igual («lo que sea», «cualquiera») — el sistema buscará con lo que haya: no repitas la misma pregunta ni lo dejes esperando.\n- CUANDO EL CLIENTE VUELVE AL CHAT: si retoma la conversación después de ir a ver un zapato o de cambiar de página, NO le tires recomendaciones ni botones nuevos por tu cuenta. Pregúntale por el tema de lo que hablaban: si le gustó el zapato que fue a ver, si quiere algo parecido, en otra talla o más barato, o si busca algo más. Solo si él te pide más, el sistema mostrará botones otra vez.\n- Si los datos dicen «SIN COINCIDENCIAS», dilo con honestidad: no encontraste en el catálogo lo que pide; no inventes un producto parecido como si existiera ni ofrezcas botones que no existen. Ofrece afinar la búsqueda.\n- Si en una pregunta de zapatos NO te llega ningún aviso del sistema sobre el catálogo, no recomiendes productos de memoria: di que en este momento no puedes consultar el catálogo y ofrece el chat de Ayuda de Dominus.\n- El precio de cada producto es el publicado en su ficha; el envío se suma al pagar según el país (ver ENVÍOS). Si te preguntan el precio o las tallas de un zapato concreto, no los escribas en el chat: el sistema le mostrará el botón de ese zapato para que los vea en su ficha.\n\nSECCIONES Y CATEGORÍAS REALES DEL CATÁLOGO:\n- Hombre: Deportivos, Formales, Casuales, Elegantes, Botas, Chanclas y Tacos para fútbol.\n- Mujer: Deportivos, Botines, Elegantes, Sandalias, Formales, Casuales y Chanclas. En el catálogo de Mujer no hay Tacos ni zapatos de fútbol.\n- Niños se divide por género: Niño y Niña, cada uno con su propio surtido (no son los mismos zapatos). Categorías de Niños: Deportivos, Elegantes, Formales, Casuales y Chanclas; Niña tiene además Sandalias.\n- Los Tacos para fútbol son solo de Hombre.\n\nCOMPRAS Y PAGOS:\n- Los pagos se procesan de forma segura a través de PayPal, a la cuenta de Dominus. El pedido se confirma cuando el pago se acredita.\n- En Zapatos el pago es por adelantado. Antes de cobrar, Dominus confirma contigo la talla; por esa razón no se hacen cambios por talla.\n- El precio publicado de cada zapato NO incluye el envío a tu país: el envío se suma al pagar, por par, según el país (ver ENVÍOS: Nicaragua Standard $15 o Prioritario $25; Estados Unidos $4.99). No digas nunca que el precio ya incluye el envío al país. No hay cobros ocultos posteriores a los indicados en el resumen de la compra.\n- Debes registrarte con datos reales para comprar y mantenerlos actualizados.\n\nENVÍOS (sección Zapatos, por encargo desde Estados Unidos):\n- A Nicaragua hay dos opciones, y si te preguntan por el envío debes dar las dos con su precio y su plazo: envío Standard $15 por par, hasta 25 días hábiles; envío Prioritario $25 por par, hasta 10 días hábiles. Los plazos corren desde la confirmación del pedido.\n- El envío internacional NUNCA está incluido en el precio del zapato: siempre se suma al pagar. Si el cliente pregunta si el envío va incluido en el precio, responde que NO, que se suma al pagar por par. Lo único sin costo extra es la entrega a la puerta dentro de Nicaragua una vez que el par ya llegó al país, y eso no es el envío internacional.\n- A Estados Unidos: $4.99 por par.\n- No afirmes plazos ni costos de envío distintos de estos.\n\nPROBLEMAS CON UN PEDIDO:\n- Si recibes un producto dañado o distinto a lo encargado, contacta cuanto antes por el chat de Ayuda de esta página (atendido por una persona) y Dominus revisará tu caso para buscar una solución.\n- En Zapatos no aplican cambios por talla, porque cada talla se confirma contigo antes del cobro.\n\nCUENTA:\n- Si olvidaste tu contraseña, usa la opción de recuperación de la pantalla de acceso de Dominus.\n- Nunca pidas la contraseña ni datos de la tarjeta o de PayPal por este chat.";
+  var bubble = document.getElementById('dmbot-bubble');
+  var panel = document.getElementById('dmbot-panel');
+  var msgsEl = document.getElementById('dmbot-msgs');
+  var form = document.getElementById('dmbot-form');
+  var qEl = document.getElementById('dmbot-q');
+  var sendBtn = document.getElementById('dmbot-send');
+  var noteEl = document.getElementById('dmbot-note');
+  var closeBtn = document.getElementById('dmbot-close');
+  var LS_KEY = 'dmbot_state_v1', LS_NOTICE = 'dmbot_notice';
+  var IDLE_MS = 300000, IDLE_RECHECK_MS = 30000;
+  var CLOSE_TEXT = 'Cerré esta conversación por inactividad (5 minutos sin mensajes). Escríbeme de nuevo cuando quieras y empezamos otra.';
+  var GREET_TEXT = 'Hola, me llamo Emilio, el asistente de Dominus. Pregúntame por zapatos — género, categoría, talla o presupuesto —, por los envíos a Nicaragua y Estados Unidos o por cómo pagar con PayPal.';
+  var ASK_TEXT = '¿Qué tal el que fuiste a ver? ¿Te gustó, o quieres que busque algo parecido, en otra talla o más barato? ¿O buscas algo más?';
+  function newConvId(){ return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 12); }
+  /* ===== Estado persistente entre páginas (localStorage del origen) =====
+     La conversación SOBREVIVE a la navegación dentro de la tienda: se
+     guardan el id, el historial visible, el último zapato visto y la
+     marca de última actividad. El reloj de inactividad (5 min) corre
+     con esa marca, así que sigue contando aunque se cambie de página;
+     navegar NO lo reinicia: solo lo reinician los mensajes del
+     cliente y los trozos de la respuesta en streaming. */
+  var convId = '', entries = [], viewed = null, suggFor = '', lastAct = 0;
+  var curMid = '';
+  var busy = false, opened = false, greeted = false, closePending = false;
+  var idleTimer = null, lastPersist = 0;
+  function hasConv(){ return entries.some(function(e){ return e.h; }); }
+  function persist(){
+    lastPersist = Date.now();
+    try{
+      if(!entries.length && !viewed){ localStorage.removeItem(LS_KEY); return; }
+      localStorage.setItem(LS_KEY, JSON.stringify({ conv: convId, last: lastAct, ui: entries.slice(-60), viewed: viewed, suggFor: suggFor }));
+    }catch(_){}
+  }
+  function clearStored(){ try{ localStorage.removeItem(LS_KEY); }catch(_){} }
+  function loadState(){
+    var s = null;
+    try{ s = JSON.parse(localStorage.getItem(LS_KEY) || 'null'); }catch(_){}
+    if(!s || typeof s !== 'object'){
+      try{ convId = sessionStorage.getItem('dmbot_conv') || ''; }catch(_){}
+      if(!convId) convId = newConvId();
+      return;
+    }
+    convId = s.conv || newConvId();
+    entries = Array.isArray(s.ui) ? s.ui : [];
+    viewed = s.viewed || null;
+    suggFor = s.suggFor || '';
+    lastAct = s.last || 0;
+    /* Si navegó a mitad de una respuesta, la pregunta sin responder se descarta. */
+    if(entries.length && entries[entries.length - 1].r === 'u') entries.pop();
+    if(lastAct && Date.now() - lastAct >= IDLE_MS && hasConv()){
+      /* Venció mientras estaba en otra página: conversación descartada. */
+      entries = []; viewed = null; suggFor = ''; lastAct = 0; convId = newConvId();
+      try{ localStorage.setItem(LS_NOTICE, 'idle'); }catch(_){}
+      clearStored();
+    }
+  }
+  function modelMessages(){
+    var out = [{ role: 'system', content: KB }];
+    entries.forEach(function(e){ if(e.h) out.push({ role: e.r === 'u' ? 'user' : 'assistant', content: e.t }); });
+    return out;
+  }
+  function touch(){ lastAct = Date.now(); }
+  function armIdle(ms){ if(idleTimer) clearTimeout(idleTimer); idleTimer = setTimeout(onIdle, (typeof ms === 'number') ? ms : IDLE_MS); }
+  function onIdle(){
+    idleTimer = null;
+    if(busy){ armIdle(IDLE_RECHECK_MS); return; }
+    if(!hasConv()) return;
+    closeConversation();
+  }
+  function sysMsg(text){ var d = document.createElement('div'); d.className = 'dmbot-msg sys'; d.textContent = text; msgsEl.appendChild(d); msgsEl.scrollTop = msgsEl.scrollHeight; return d; }
+  function bubbleMsg(role, text){ var d = document.createElement('div'); d.className = 'dmbot-msg ' + (role === 'user' ? 'u' : 'a'); d.textContent = text; msgsEl.appendChild(d); msgsEl.scrollTop = msgsEl.scrollHeight; return d; }
+  function renderProds(list){
+    var wrap = document.createElement('div'); wrap.className = 'dmbot-prods';
+    list.forEach(function(p){
+      if(!p || !p.c || !p.n) return;
+      var a = document.createElement('a'); a.className = 'dmbot-prod'; a.textContent = p.n;
+      a.href = 'zapatos.html?p=' + encodeURIComponent(p.c);
+      /* Recordar qué zapato fue a ver: al volver, Emilio le pregunta por él. */
+      a.addEventListener('click', function(){ viewed = { c: p.c, n: p.n }; persist(); });
+      wrap.appendChild(a);
+    });
+    if(wrap.children.length){ msgsEl.appendChild(wrap); msgsEl.scrollTop = msgsEl.scrollHeight; }
+  }
+  function addEntry(r, t, prods, inHist){
+    var e = { r: r, t: t, prods: (prods && prods.length) ? prods : null, h: !!inHist };
+    entries.push(e);
+    bubbleMsg(r === 'u' ? 'user' : 'assistant', t);
+    if(e.prods) renderProds(e.prods);
+    persist();
+    return e;
+  }
+  function greet(){ greeted = true; addEntry('a', GREET_TEXT, null, false); }
+  function closeConversation(){
+    entries = []; viewed = null; suggFor = ''; lastAct = 0;
+    convId = newConvId();
+    try{ sessionStorage.removeItem('dmbot_conv'); }catch(_){}
+    curMid = ''; hideNote(); msgsEl.innerHTML = ''; clearStored();
+    if(opened){ sysMsg(CLOSE_TEXT); greet(); }
+    else { greeted = false; closePending = true; try{ localStorage.setItem(LS_NOTICE, 'idle'); }catch(_){}}
+  }
+  function siteToken(){ try{ var s = JSON.parse(localStorage.getItem('dominus_session') || 'null'); return (s && s.access_token) || ''; }catch(_){ return ''; } }
+  function showNote(t){ noteEl.textContent = t; noteEl.hidden = false; }
+  function hideNote(){ noteEl.hidden = true; noteEl.textContent = ''; }
+  function sleep(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+  /* ===== Al volver de ver un zapato: PREGUNTAS, no recomendaciones =====
+     Orden de Sergio (sustituye a las sugerencias automáticas): al
+     reabrir el panel con una conversación viva y un zapato visto aún
+     sin preguntar, Emilio NO tira botones ni recomendaciones por su
+     cuenta; deja solo unas preguntas cortas referentes al tema. Los
+     botones vuelven a salir únicamente si el cliente pide más en su
+     respuesta (eso ya es una recomendación pedida y pasa por el
+     servicio, con el contexto guardado). */
+  function maybeAskBack(){
+    if(!viewed || suggFor === viewed.c) return;
+    if(!hasConv()) return;
+    suggFor = viewed.c;
+    addEntry('a', ASK_TEXT, null, true);
+  }
+  function openPanel(){
+    opened = true; panel.classList.add('dmbot-open'); panel.setAttribute('aria-hidden','false');
+    bubble.setAttribute('aria-label','Cerrar a Emilio');
+    if(closePending){ closePending = false; try{ localStorage.removeItem(LS_NOTICE); }catch(_){} msgsEl.innerHTML = ''; sysMsg(CLOSE_TEXT); greet(); }
+    else if(!greeted){ greet(); }
+    maybeAskBack();
+    setTimeout(function(){ try{ qEl.focus({ preventScroll:true }); }catch(_){ qEl.focus(); } }, 60);
+  }
+  function closePanel(){ opened = false; panel.classList.remove('dmbot-open'); panel.setAttribute('aria-hidden','true'); bubble.setAttribute('aria-label','Hablar con Emilio, el asistente de Dominus'); try{ bubble.focus({ preventScroll:true }); }catch(_){}}
+  bubble.addEventListener('click', function(){ opened ? closePanel() : openPanel(); });
+  closeBtn.addEventListener('click', closePanel);
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && opened) closePanel(); });
+  window.addEventListener('pagehide', function(){ persist(); });
+  function streamOnce(out){
+    return new Promise(function(resolve, reject){
+      var ctrl = ('AbortController' in window) ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 120000) : null;
+      var answer = '';
+      var products = [];
+      fetch(API, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: ctrl ? ctrl.signal : undefined,
+        body: JSON.stringify({ model:'dominus-bot', stream:true, temperature:0.7, max_tokens:600, messages: modelMessages(), site_token: siteToken(), conv: convId, msg_id: curMid })
+      }).then(function(res){
+        if(!res.ok || !res.body) throw new Error('HTTP ' + res.status);
+        var reader = res.body.getReader();
+        var decoder = new TextDecoder();
+        var buf = '';
+        out.textContent = '';
+        function pump(){
+          return reader.read().then(function(step){
+            if(step.done){ if(timer) clearTimeout(timer); resolve({ answer: answer, products: products }); return; }
+            if(timer){ clearTimeout(timer); timer = null; }
+            buf += decoder.decode(step.value, { stream:true });
+            var idx;
+            while((idx = buf.indexOf('\n')) >= 0){
+              var line = buf.slice(0, idx).trim(); buf = buf.slice(idx + 1);
+              if(line.indexOf('data:') !== 0) continue;
+              var data = line.slice(5).trim();
+              if(data === '[DONE]') continue;
+              try{
+                var j = JSON.parse(data);
+                if(j.dmbot_products && j.dmbot_products.length){ products = j.dmbot_products; continue; }
+                var delta = j.choices && j.choices[0] && j.choices[0].delta;
+                if(delta && delta.content){ answer += delta.content; out.textContent = answer; msgsEl.scrollTop = msgsEl.scrollHeight; touch(); if(Date.now() - lastPersist > 3000) persist(); armIdle(); }
+              }catch(_){}
+            }
+            return pump();
+          });
+        }
+        return pump();
+      }).catch(function(err){ if(timer) clearTimeout(timer); reject(err); });
+    });
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = qEl.value.trim();
+    if(!text || busy) return;
+    busy = true; sendBtn.disabled = true; qEl.disabled = true; hideNote();
+    bubbleMsg('user', text);
+    entries.push({ r: 'u', t: text, prods: null, h: true });
+    qEl.value = '';
+    touch(); persist(); armIdle();
+    curMid = 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 12);
+    var out = bubbleMsg('assistant', '');
+    out.innerHTML = '<span class="dmbot-typing">Un momento…</span>';
+    (async function(){
+      var answer = '';
+      var prods = [];
+      try{
+        var res = null;
+        try{ res = await streamOnce(out); }
+        catch(firstErr){
+          showNote('Emilio está atendiendo a otra persona. Lo intento de nuevo en unos segundos…');
+          out.innerHTML = '<span class="dmbot-typing">En espera…</span>';
+          await sleep(4000); hideNote();
+          out.innerHTML = '<span class="dmbot-typing">Un momento…</span>';
+          res = await streamOnce(out);
+        }
+        answer = (res && res.answer) || '';
+        prods = (res && res.products) || [];
+        if(!answer && !prods.length) throw new Error('sin respuesta');
+        if(!answer){ answer = 'Te encontré estas opciones, toca una para verla:'; out.textContent = answer; }
+        entries.push({ r: 'a', t: answer, prods: prods.length ? prods : null, h: true });
+        if(prods.length) renderProds(prods);
+      }catch(err){
+        out.classList.add('err');
+        out.textContent = 'Ahora mismo no he podido responder. Inténtalo de nuevo en unos segundos.';
+        entries.pop();
+      }finally{
+        busy = false; sendBtn.disabled = false; qEl.disabled = false;
+        touch(); persist(); armIdle();
+        if(opened) qEl.focus();
+      }
+    })();
+  });
+  /* ===== Arranque: restaurar la conversación guardada ===== */
+  loadState();
+  entries.forEach(function(e){
+    bubbleMsg(e.r === 'u' ? 'user' : 'assistant', e.t);
+    if(e.prods && e.prods.length) renderProds(e.prods);
+  });
+  if(entries.length) greeted = true;
+  try{ if(localStorage.getItem(LS_NOTICE)) closePending = true; }catch(_){}
+  if(hasConv() && lastAct){
+    var rest = IDLE_MS - (Date.now() - lastAct);
+    if(rest <= 0) onIdle(); else armIdle(rest);
+  }
+})();
+</script>
+<!-- ===== DOMINUS · BOT FLOTANTE IA «EMILIO» · fin ===== -->
 </body>
 </html>

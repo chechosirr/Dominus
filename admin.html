@@ -147,6 +147,7 @@ body.is-admin .tabs{display:none}
       <a href="admin.html?tab=hzapatos" class="only-admin">Historial zapatos</a>
       <a href="admin.html?tab=pedidos" class="only-admin">Pedidos de hoy</a>
       <a href="https://puente.ragerservices.net/dominus/chat/admin" id="menu-chat" class="only-admin" target="_blank" rel="noopener">Chat</a>
+      <a href="https://puente.ragerservices.net/dominus/chats-ia/admin" id="menu-chats-ia" class="only-admin" target="_blank" rel="noopener">Chats IA</a>
       <a href="index.html" class="only-nonadmin">Inicio</a>
       <a href="zapatos.html" class="only-nonadmin">Zapatos</a>
       <a href="#" id="menu-pass" class="only-nonadmin">Ajustes de cuenta</a>
@@ -628,7 +629,9 @@ Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function
    de la sesión de administrador (sin contraseña del panel). */
 (function(){ var tok = ''; try{ var ss = JSON.parse(localStorage.getItem('dominus_session') || 'null'); tok = (ss && ss.access_token) || ''; }catch(e){}
  if(!tok) return; var url = 'https://puente.ragerservices.net/dominus/chat/admin#t=' + encodeURIComponent(tok);
- Array.prototype.forEach.call(document.querySelectorAll('a[href="https://puente.ragerservices.net/dominus/chat/admin"]'), function(a){ a.href = url; }); })();
+ Array.prototype.forEach.call(document.querySelectorAll('a[href="https://puente.ragerservices.net/dominus/chat/admin"]'), function(a){ a.href = url; });
+ var urlIa = 'https://puente.ragerservices.net/dominus/chats-ia/admin#t=' + encodeURIComponent(tok);
+ Array.prototype.forEach.call(document.querySelectorAll('a[href="https://puente.ragerservices.net/dominus/chats-ia/admin"]'), function(a){ a.href = urlIa; }); })();
 
 /* ===== Zapatos: catálogo de la tienda con ajustes del administrador ===== */
 function zapEfectivo(z){
