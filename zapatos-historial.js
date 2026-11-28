@@ -39821,6 +39821,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Adidas Samba Rhinestone Pre-School"
  },
  {
+  "codigo": "DOM-19419",
+  "nombre": "Nike Tiempo Legend 9 Elite FG Cleats"
+ },
+ {
   "codigo": "DOM-1942",
   "nombre": "Care Bears Superstar Quickon Infant Toddler Lifestyle Shoes (Light Purple/Cloud White/Core Black)"
  },
@@ -40523,6 +40527,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2096",
   "nombre": "SOREL Flurry Boots (Big Kid) — Negro/Sea Salt"
+ },
+ {
+  "codigo": "DOM-20961",
+  "nombre": "New Balance 530 Bungee Toddler"
  },
  {
   "codigo": "DOM-2097",
