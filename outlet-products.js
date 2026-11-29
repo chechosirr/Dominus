@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "28 de noviembre de 2026";
+var ZAP_VERIFICADO = "26 de octubre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -7905,34 +7905,6 @@ var ZAPATOS = [
    "11",
    "12",
    "13"
-  ],
-  "categoria": "Formales"
- },
- {
-  "codigo": "DOM-19009",
-  "marca": "VANS",
-  "nombre": "VANS Premium Loafer Zebra Black / White VN000VASZBR",
-  "genero": "Hombre",
-  "precio": 100.0,
-  "precio_c": 3677,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0880/5608/files/vanszebra.png?v=1775265567",
-   "https://cdn.shopify.com/s/files/1/0880/5608/files/Premium-Loafer-VANS-ALT1.avif?v=1775265567",
-   "https://cdn.shopify.com/s/files/1/0880/5608/files/Premium-Loafer-VANS-ALT6.avif?v=1775265567",
-   "https://cdn.shopify.com/s/files/1/0880/5608/files/Premium-Loafer-VANS-ALT5.avif?v=1775265567"
-  ],
-  "descripcion": "Un clásico de vestir con líneas limpias y acabado cuidado, ideal para la oficina y ocasiones formales. Combina con traje y con pantalón de vestir.",
-  "detalles": [
-   "Capellada de cuero o material de aspecto clásico",
-   "Plantilla acolchada para mayor comodidad",
-   "Suela de perfil bajo y elegante",
-   "Construcción duradera de uso diario"
-  ],
-  "tallas": [
-   "7.5",
-   "8",
-   "8.5",
-   "11.5"
   ],
   "categoria": "Formales"
  },
@@ -31054,31 +31026,6 @@ var ZAPATOS = [
   "categoria": "Botines"
  },
  {
-  "codigo": "DOM-19719",
-  "marca": "Public Desire UK",
-  "nombre": "Public Desire UK Manhattan Metallic Pink Pointed Toe Knee High Narrow Block Heel Boots",
-  "genero": "Mujer",
-  "precio": 29.95,
-  "precio_c": 1101,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/Manhattan9.jpg?v=1695816046",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/Manhattan8.jpg?v=1695816046",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/Manhattan11.jpg?v=1695816046",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/Manhattan10.jpg?v=1695816043"
-  ],
-  "descripcion": "Botín de mujer con metalizado, de silueta femenina y pisada estable. Botín de mujer con silueta femenina y buen soporte, ideal para el frío y para salir con estilo.",
-  "detalles": [
-   "Material sintético de buen acabado",
-   "Tacón de bloque estable",
-   "Caña con buen soporte y pisada estable",
-   "Diseño versátil para combinar con jeans, vestidos y faldas"
-  ],
-  "tallas": [
-   "UK 7 / EU 40 / US 9"
-  ],
-  "categoria": "Botines"
- },
- {
   "codigo": "DOM-19720",
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Frostbite Black Nylon Quilted Chunky Sole Ankle Boots",
@@ -33254,30 +33201,6 @@ var ZAPATOS = [
   "categoria": "Elegantes"
  },
  {
-  "codigo": "DOM-19794",
-  "marca": "Public Desire UK",
-  "nombre": "Public Desire UK Elvis Red Patent Diamante Heart Brooch Slingback Pointed Toe Court High Heels",
-  "genero": "Mujer",
-  "precio": 24.95,
-  "precio_c": 918,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ELVIS-3.jpg?v=1746023126",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/17_04_25-KAIIA0465.jpg?v=1746023126",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ELVIS-9.jpg?v=1746023126",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ELVIS-14.jpg?v=1746023126"
-  ],
-  "descripcion": "Tacón de fiesta con charol, de acabado llamativo para ocasiones especiales. Tacón de fiesta con acabado llamativo, pensado para ocasiones especiales y noches de gala.",
-  "detalles": [
-   "Acabado de charol con brillo",
-   "Plantilla acolchada para comodidad todo el día",
-   "Diseño versátil para combinar con jeans, vestidos y faldas"
-  ],
-  "tallas": [
-   "UK 3 / EU 36 / US 5"
-  ],
-  "categoria": "Elegantes"
- },
- {
   "codigo": "DOM-19795",
   "marca": "Windsor",
   "nombre": "Windsor Plans Got Hotter Snake Print Stiletto Heels",
@@ -33598,32 +33521,6 @@ var ZAPATOS = [
    "10",
    "11",
    "12"
-  ],
-  "categoria": "Elegantes"
- },
- {
-  "codigo": "DOM-19806",
-  "marca": "Public Desire UK",
-  "nombre": "Public Desire UK Velvetine White Double Pearl Strap Barely There Stiletto Heels",
-  "genero": "Mujer",
-  "precio": 24.95,
-  "precio_c": 918,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/VELVETINE_1.jpg?v=1718291156",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/VELVETINE_2.jpg?v=1718291157",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/VELVETINE_3.jpg?v=1718291156",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/VELVETINE_4.jpg?v=1718291157"
-  ],
-  "descripcion": "Tacón de fiesta con tacón de aguja, de acabado llamativo para ocasiones especiales. Tacón elegante de silueta femenina, ideal para eventos, fiestas y looks de noche.",
-  "detalles": [
-   "Material sintético de buen acabado",
-   "Tacón de aguja estilizado",
-   "Plantilla acolchada para comodidad todo el día",
-   "Diseño versátil para combinar con jeans, vestidos y faldas"
-  ],
-  "tallas": [
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
   ],
   "categoria": "Elegantes"
  },
@@ -38553,30 +38450,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-19973",
-  "marca": "CELIA",
-  "nombre": "CELIA Boulder Footbed Slide - Womens",
-  "genero": "Mujer",
-  "precio": 32.94,
-  "precio_c": 1211,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/BOULDERBLACK_1.jpg?v=1756486210",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/BOULDERBLACK_2.jpg?v=1756486210",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/BOULDERBLACK_3.jpg?v=1756486211",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/BOULDERBLACK_4.jpg?v=1756486210"
-  ],
-  "descripcion": "Chancla cómoda y ligera, fácil de poner y perfecta para el calor y el descanso.",
-  "detalles": [
-   "Material sintético de buen acabado",
-   "Suela ligera y plantilla acolchada",
-   "Diseño versátil para combinar con jeans, vestidos y faldas"
-  ],
-  "tallas": [
-   "07.0"
   ],
   "categoria": "Chanclas"
  },
@@ -65947,8 +65820,8 @@ var ZAPATOS = [
   "marca": "Naturino",
   "nombre": "Naturino Darling (Toddler/Little Kid) — Silver",
   "genero": "Niños",
-  "precio": 86.79,
-  "precio_c": 3192,
+  "precio": 91.95,
+  "precio_c": 3381,
   "fotos": [
    "https://m.media-amazon.com/images/I/81ZHA4TgXOL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81ZHA4TgXOL._AC_SX1024_.jpg",
@@ -73519,8 +73392,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Cozzzy Slippers (Little Kid/Big Kid) — Khaki",
   "genero": "Niños",
-  "precio": 36.41,
-  "precio_c": 1339,
+  "precio": 36.38,
+  "precio_c": 1338,
   "fotos": [
    "https://m.media-amazon.com/images/I/61hQZ6RMumL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61hQZ6RMumL._AC_SX1024_.jpg",
@@ -78206,8 +78079,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Patent (Big Kid) — Negro charol",
   "genero": "Niños",
-  "precio": 69.38,
-  "precio_c": 2551,
+  "precio": 69.34,
+  "precio_c": 2550,
   "fotos": [
    "https://m.media-amazon.com/images/I/718hQFxrtwL._AC_SX700_.jpg"
   ],
@@ -80622,5 +80495,140 @@ var ZAPATOS = [
   ],
   "categoria": "Casuales",
   "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-21261",
+  "marca": "Reebok",
+  "nombre": "Reebok NFX Trainer 2 Training Shoes (Men) — White/Black/Silver",
+  "genero": "Hombre",
+  "precio": 49.94,
+  "precio_c": 1836,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272098_SLC_eCom.jpg?v=1784116480",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272098_TPP_eCom.jpg?v=1784116480",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272098_BLT_eCom.jpg?v=1784116480",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272098_FLT_eCom.jpg?v=1784116480"
+  ],
+  "descripcion": "Tenis de entrenamiento para hombre, ligeros y con buen soporte para el gimnasio y el día a día.",
+  "detalles": [
+   "Material sintético de buen acabado",
+   "Suela con buena tracción",
+   "Diseño versátil para entrenar y para uso diario"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-21262",
+  "marca": "Public Desire UK",
+  "nombre": "Public Desire UK Pose Black PU Zip Up Knee High Slim Block Heeled Boots",
+  "genero": "Mujer",
+  "precio": 39.95,
+  "precio_c": 1469,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/POSEBLACK-1.jpg?v=1758031885",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/POSEBLACK-2.jpg?v=1758031885",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/POSEBLACK-3.jpg?v=1758031885",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/POSEBLACK-4.jpg?v=1758031885"
+  ],
+  "descripcion": "Bota alta hasta la rodilla con cierre lateral y tacón de bloque delgado, elegante y con pisada estable.",
+  "detalles": [
+   "Material sintético de buen acabado",
+   "Tacón de bloque estable",
+   "Cierre lateral para poner y quitar fácil",
+   "Diseño versátil para combinar con jeans, vestidos y faldas"
+  ],
+  "tallas": [
+   "UK 3 / EU 36 / US 5",
+   "UK 7 / EU 40 / US 9"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-21263",
+  "marca": "Public Desire UK",
+  "nombre": "Public Desire UK Dream Silver Mirror Strappy Diamante Heel Detail Pointed Toe Stiletto",
+  "genero": "Mujer",
+  "precio": 31.95,
+  "precio_c": 1175,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DREAM1.jpg?v=1706700986",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/AboutLastNight03488.jpg?v=1706700986",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DREAM.jpg?v=1699016278",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DREAM3.jpg?v=1699016278"
+  ],
+  "descripcion": "Stiletto de punta en acabado espejo plateado con tiras y detalle de diamantes en el tacón, ideal para fiesta.",
+  "detalles": [
+   "Material sintético de buen acabado",
+   "Tacón de aguja elegante",
+   "Tiras con detalle de diamantes",
+   "Diseño versátil para combinar con vestidos y faldas"
+  ],
+  "tallas": [
+   "UK 4 / US 6",
+   "UK 7 / US 9",
+   "UK 9 / US 11"
+  ],
+  "categoria": "Elegantes"
+ },
+ {
+  "codigo": "DOM-21264",
+  "marca": "Public Desire UK",
+  "nombre": "Public Desire UK Oceania Silver Strappy Side Knot Lace Up Mid Heels",
+  "genero": "Mujer",
+  "precio": 39.94,
+  "precio_c": 1469,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/OCEANIASILVER_1.jpg?v=1716461520",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/OCEANIASILVER_2.jpg?v=1716461520",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/OCEANIASILVER_3.jpg?v=1716461521",
+   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/OCEANIASILVER_4.jpg?v=1716461521"
+  ],
+  "descripcion": "Sandalia de tacón medio plateada con tiras, nudo lateral y amarre lace-up, fresca y elegante.",
+  "detalles": [
+   "Material sintético de buen acabado",
+   "Tacón medio estable",
+   "Amarre lace-up ajustable",
+   "Diseño versátil para combinar con vestidos y faldas"
+  ],
+  "tallas": [
+   "UK 3 / US 5",
+   "UK 4 / US 6",
+   "UK 8 / US 10"
+  ],
+  "categoria": "Elegantes"
+ },
+ {
+  "codigo": "DOM-21265",
+  "marca": "PUMA",
+  "nombre": "PUMA Pacer Future Wn's Metallic Pop Lace Up Sneakers — Metallic",
+  "genero": "Mujer",
+  "precio": 42.95,
+  "precio_c": 1579,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/382344-01_1l.jpg?v=1794355464",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/382344-01_3l.jpg?v=1794355464",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/382344-01_4l.jpg?v=1794355464",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/382344-01_5l.jpg?v=1794355464"
+  ],
+  "descripcion": "Tenis deportivos para mujer con acabado metálico, ligeros y cómodos para el día a día.",
+  "detalles": [
+   "Material sintético de buen acabado",
+   "Suela ligera y cómoda",
+   "Diseño versátil para combinar con jeans y ropa deportiva"
+  ],
+  "tallas": [
+   "6 Wide",
+   "6.5",
+   "7",
+   "7.5"
+  ],
+  "categoria": "Deportivos"
  }
 ];

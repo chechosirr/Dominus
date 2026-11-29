@@ -39637,6 +39637,10 @@ var ZAP_HISTORIAL = [
   "nombre": "X_PLR PATH - Toddler"
  },
  {
+  "codigo": "DOM-19009",
+  "nombre": "VANS Premium Loafer Zebra Black / White VN000VASZBR"
+ },
+ {
   "codigo": "DOM-1901",
   "nombre": "Black Cross High Top Infant Toddler Lifestyle Shoes (Black/White)"
  },
@@ -39957,6 +39961,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Jordan 6 Rings Pre-School"
  },
  {
+  "codigo": "DOM-19719",
+  "nombre": "Public Desire UK Manhattan Metallic Pink Pointed Toe Knee High Narrow Block Heel Boots"
+ },
+ {
   "codigo": "DOM-1972",
   "nombre": "Gazelle Indoor Preschool Lifestyle Shoes (Black/Cloud White/Gum)"
  },
@@ -39993,12 +40001,20 @@ var ZAP_HISTORIAL = [
   "nombre": "Gel 1130 Preschool Running Shoes (Lavender Glow/Pure Silver)"
  },
  {
+  "codigo": "DOM-19794",
+  "nombre": "Public Desire UK Elvis Red Patent Diamante Heart Brooch Slingback Pointed Toe Court High Heels"
+ },
+ {
   "codigo": "DOM-198",
   "nombre": "adidas Grand Court Core Black / Core Black / Cloud White"
  },
  {
   "codigo": "DOM-1980",
   "nombre": "Retro 13 - Toddler"
+ },
+ {
+  "codigo": "DOM-19806",
+  "nombre": "Public Desire UK Velvetine White Double Pearl Strap Barely There Stiletto Heels"
  },
  {
   "codigo": "DOM-1981",
@@ -40071,6 +40087,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-1997",
   "nombre": "Air Jordan 1 Retro High OG Rare Air Deep Royal Blue Preschool Lifestyle Shoes (White/Black/Neutral Grey/Deep Royal Blue)"
+ },
+ {
+  "codigo": "DOM-19973",
+  "nombre": "CELIA Boulder Footbed Slide - Womens"
  },
  {
   "codigo": "DOM-1998",
