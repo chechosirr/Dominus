@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "1 de diciembre de 2026";
+var ZAP_VERIFICADO = "26 de octubre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -3128,181 +3128,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-21302",
-  "marca": "Malbon Golf",
-  "nombre": "Malbon Golf Foreman Snapback - Black",
-  "genero": "Hombre",
-  "precio": 47.7,
-  "precio_c": 1754,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10186-BDM.jpg?v=1787844411",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10186-BDM-4.jpg?v=1787844411",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10186-BDM-3.jpg?v=1787844410",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10186-BDM-2.jpg?v=1787844410"
-  ],
-  "descripcion": "Diseñado para entrenar y correr con amortiguación sensible y una capellada ligera que se adapta al pie. Pensado para rendir a diario sin perder comodidad.",
-  "detalles": [
-   "Amortiguación que absorbe el impacto en cada zancada",
-   "Capellada transpirable y ligera",
-   "Suela con tracción para asfalto y gimnasio",
-   "Ajuste seguro con cordones"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-21303",
-  "marca": "Malbon Golf",
-  "nombre": "Malbon Golf Station Snapback - Carafe",
-  "genero": "Hombre",
-  "precio": 56.0,
-  "precio_c": 2059,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-MALBON-STATIONSNAPBACK-CARAFE-M-10205-CFE-WB-1.jpg?v=1788462183",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-MALBON-STATIONSNAPBACK-CARAFE-M-10205-CFE-WB-3.jpg?v=1788462182",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-MALBON-STATIONSNAPBACK-CARAFE-M-10205-CFE-WB-4.jpg?v=1788462183",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-MALBON-STATIONSNAPBACK-CARAFE-M-10205-CFE-WB-6.jpg?v=1788462182"
-  ],
-  "descripcion": "Diseñado para entrenar y correr con amortiguación sensible y una capellada ligera que se adapta al pie. Pensado para rendir a diario sin perder comodidad.",
-  "detalles": [
-   "Amortiguación que absorbe el impacto en cada zancada",
-   "Capellada transpirable y ligera",
-   "Suela con tracción para asfalto y gimnasio",
-   "Ajuste seguro con cordones"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-21304",
-  "marca": "Malbon Golf",
-  "nombre": "Malbon Golf And Tackle Snapback - Steel Ripple",
-  "genero": "Hombre",
-  "precio": 47.7,
-  "precio_c": 1754,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10318-STE.jpg?v=1787588954",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10318-STE-2.jpg?v=1787588954",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10318-STE-3.jpg?v=1787588954",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10318-STE-4.jpg?v=1787588954"
-  ],
-  "descripcion": "Diseñado para entrenar y correr con amortiguación sensible y una capellada ligera que se adapta al pie. Pensado para rendir a diario sin perder comodidad.",
-  "detalles": [
-   "Amortiguación que absorbe el impacto en cada zancada",
-   "Capellada transpirable y ligera",
-   "Suela con tracción para asfalto y gimnasio",
-   "Ajuste seguro con cordones"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-21305",
-  "marca": "Malbon Golf",
-  "nombre": "Malbon Golf Benchmark Snapback - Military Green",
-  "genero": "Hombre",
-  "precio": 41.2,
-  "precio_c": 1515,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10187-MIL.jpg?v=1787844544",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10187-MIL-4.jpg?v=1787844544",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10187-MIL-3.jpg?v=1787844544",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10187-MIL-2.jpg?v=1787844544"
-  ],
-  "descripcion": "Diseñado para entrenar y correr con amortiguación sensible y una capellada ligera que se adapta al pie. Pensado para rendir a diario sin perder comodidad.",
-  "detalles": [
-   "Amortiguación que absorbe el impacto en cada zancada",
-   "Capellada transpirable y ligera",
-   "Suela con tracción para asfalto y gimnasio",
-   "Ajuste seguro con cordones"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-21306",
-  "marca": "Malbon Golf",
-  "nombre": "Malbon Golf Benchmark Snapback - Blueberry",
-  "genero": "Hombre",
-  "precio": 41.2,
-  "precio_c": 1515,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10187-BLB.jpg?v=1787844461",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10187-BLB-4.jpg?v=1787844461",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10187-BLB-3.jpg?v=1787844461",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/MALBON-AUG26-M-10187-BLB-2.jpg?v=1787844461"
-  ],
-  "descripcion": "Diseñado para entrenar y correr con amortiguación sensible y una capellada ligera que se adapta al pie. Pensado para rendir a diario sin perder comodidad.",
-  "detalles": [
-   "Amortiguación que absorbe el impacto en cada zancada",
-   "Capellada transpirable y ligera",
-   "Suela con tracción para asfalto y gimnasio",
-   "Ajuste seguro con cordones"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-21307",
   "marca": "ANTA",
   "nombre": "ANTA C202-6 RUNNING SNEAKERS",
@@ -4418,31 +4243,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-21341",
-  "marca": "Nike",
-  "nombre": "Nike Dri-FIT Basketball Jacket",
-  "genero": "Hombre",
-  "precio": 92.95,
-  "precio_c": 3418,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IM5887-084_M-012.jpg?v=1794943027",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IM5887-084_M-013.jpg?v=1794943035",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IM5887-084_M-014.jpg?v=1794943043",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IM5887-084_M-011.jpg?v=1794943052"
-  ],
-  "descripcion": "Diseñado para entrenar y correr con amortiguación sensible y una capellada ligera que se adapta al pie. Pensado para rendir a diario sin perder comodidad.",
-  "detalles": [
-   "Amortiguación que absorbe el impacto en cada zancada",
-   "Capellada transpirable y ligera",
-   "Suela con tracción para asfalto y gimnasio",
-   "Ajuste seguro con cordones"
-  ],
-  "tallas": [
-   "2XLG"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-21342",
   "marca": "NIKE",
   "nombre": "Nike Shox BB4 'Black Silver Lapis' Men's Basketball Shoes",
@@ -5348,38 +5148,6 @@ var ZAPATOS = [
    "https://m.media-amazon.com/images/I/61H4S7IEEiL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/712MyuoVknL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61uAxqU+WCL._AC_SX1024_.jpg"
-  ],
-  "descripcion": "Un clásico de vestir con líneas limpias y acabado cuidado, ideal para la oficina y ocasiones formales. Combina con traje y con pantalón de vestir.",
-  "detalles": [
-   "Capellada de cuero o material de aspecto clásico",
-   "Plantilla acolchada para mayor comodidad",
-   "Suela de perfil bajo y elegante",
-   "Construcción duradera de uso diario"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Formales"
- },
- {
-  "codigo": "DOM-21370",
-  "marca": "Johnston & Murphy",
-  "nombre": "Johnston & Murphy 175th Anniversary Brogue Leather Belt — Black",
-  "genero": "Hombre",
-  "precio": 76.5,
-  "precio_c": 2813,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/61ZWMhfZAxL._AC_SX1024_.jpg"
   ],
   "descripcion": "Un clásico de vestir con líneas limpias y acabado cuidado, ideal para la oficina y ocasiones formales. Combina con traje y con pantalón de vestir.",
   "detalles": [
@@ -8717,178 +8485,6 @@ var ZAPATOS = [
   "categoria": "Formales"
  },
  {
-  "codigo": "DOM-21466",
-  "marca": "E40 X SP",
-  "nombre": "E40 X SP SP x E-40 Major Way Mens Sweatpants (Black/Yellow)",
-  "genero": "Hombre",
-  "precio": 47.93,
-  "precio_c": 1763,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/0a65de19e32848595948ffd39e215944.jpg?v=1773429622",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/E40SP01.jpg?v=1774025792",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/394f28cd13f60c59eed53c6f91af08f9.jpg?v=1774025792",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/fe1ce815a1256aa76752757214cdafad.jpg?v=1774025792"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "2XL",
-   "3XL"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21467",
-  "marca": "BOYZNTHEHOOD X SP",
-  "nombre": "BOYZNTHEHOOD X SP SP x  Boyz N The Hood Fleece Mens Sweatpants (Grey/Blue)",
-  "genero": "Hombre",
-  "precio": 42.93,
-  "precio_c": 1579,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/373ec0040491638ce03998f60cee9a74.jpg?v=1771890791",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/BNTH_SP2631_8227cee2-6170-4628-a558-06aad6539e70.jpg?v=1771895445",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/1fc1af4041b75a48bf553fec432c7f71.jpg?v=1771895445",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/936049a90d57d365d90497578ddf25b2.jpg?v=1771895445"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "3XL"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21468",
-  "marca": "BOYZNTHEHOOD X SP",
-  "nombre": "BOYZNTHEHOOD X SP SP x Boyz N The Hood 91 Fleece Mens Sweatpants (Black/Red)",
-  "genero": "Hombre",
-  "precio": 47.93,
-  "precio_c": 1763,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/06c8920ef7964dddf4ac1f5388fd2064.jpg?v=1771889737",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/BNTH_SP2628_7775b14c-71a7-4df2-ab73-4146783ddc4d.jpg?v=1771895684",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/d2d752882ab88149d471b70d85c10790.jpg?v=1771895684",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/0d9b2b0add16c575ea967cdf3edbeb9a.jpg?v=1771895684"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "3XL"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21469",
-  "marca": "NEW ERA",
-  "nombre": "NEW ERA Shoe Palace Exclusive Houston Texans Black Red 9Fifty AF Snapback Mens Hat (Black/Red)",
-  "genero": "Hombre",
-  "precio": 42.93,
-  "precio_c": 1579,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/b0d93043f68a1c77121ce1a34dfee644.jpg?v=1780091167",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/ec5b08e79a36d7d9ac0c3dc9ebe57ab7.jpg?v=1780091167",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/423cfb6881a68380fca9bb1ba5edaae4_7176894e-c6aa-4d8a-9df6-2b031b82fb37.jpg?v=1780091167",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/a6bf514179454bb8c63e47ae2e7c092e.jpg?v=1780091167"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21470",
-  "marca": "BOB MARLEY X SP",
-  "nombre": "BOB MARLEY X SP SP x Bob Marley One Love Mens Sweatpants (Brown/Multi Color)",
-  "genero": "Hombre",
-  "precio": 42.93,
-  "precio_c": 1579,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/b57e131d3ae72ae56fd19032846a3eb5.jpg?v=1775086349",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/BMSP305_dad9e4cf-2a06-48be-8567-f41f4eb8cb18.jpg?v=1776099637",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/5274f42160a0faef426528f5b79d3e5d.jpg?v=1776099637",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/78e78806e4260817dae9d521f08b127f.jpg?v=1776099637"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "2XL",
-   "3XL"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21471",
-  "marca": "NEW ERA",
-  "nombre": "NEW ERA Shoe Palace Exclusive San Diego Padres Black Red 9Fifty AF Snapback Mens Hat (Black/Red)",
-  "genero": "Hombre",
-  "precio": 42.93,
-  "precio_c": 1579,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/8d15699fc2bdb8cbede9530ac3a60cb8.jpg?v=1780091957",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/e3da389f65956a98da440eafceb7d8cf.jpg?v=1780091957",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/423cfb6881a68380fca9bb1ba5edaae4_59480582-54b2-4bcd-b53d-26f6df2b0bec.jpg?v=1780091957",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/d7b520f2763c2b8ea59e9cf114f15135.jpg?v=1780091957"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21472",
   "marca": "LEE",
   "nombre": "LEE Specter Lux - Mens — Black Mono/Gum / 06.5",
@@ -8920,57 +8516,6 @@ var ZAPATOS = [
    "11",
    "12",
    "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21473",
-  "marca": "Politics",
-  "nombre": "Politics x New Era Mardi Gras 59FIFTY Fitted - Black",
-  "genero": "Hombre",
-  "precio": 35.0,
-  "precio_c": 1287,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/PoliticsxNewEraMardiGras59FIFTYBlack_806-006263Whites1.jpg?v=1740692908",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/PoliticsxNewEraMardiGras59FIFTYBlack_806-006263Whites2.jpg?v=1740692908",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/PoliticsxNewEraMardiGras59FIFTYBlack_806-006263Whites3.jpg?v=1740692908",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/PoliticsxNewEraMardiGras59FIFTYBlack_806-006263Whites4.jpg?v=1740692908"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7 1/8"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21474",
-  "marca": "Politics",
-  "nombre": "Politics x New Era Mardi Gras 59FIFTY Fitted - Purple — 7 1/4",
-  "genero": "Hombre",
-  "precio": 35.0,
-  "precio_c": 1287,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/PoliticsxNewEraMardiGras59FIFTYPurple_806-006262Whites1.jpg?v=1740692980",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/PoliticsxNewEraMardiGras59FIFTYPurple_806-006262Whites2.jpg?v=1740692980",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/PoliticsxNewEraMardiGras59FIFTYPurple_806-006262Whites3.jpg?v=1740692980",
-   "https://cdn.shopify.com/s/files/1/0214/7974/files/PoliticsxNewEraMardiGras59FIFTYPurple_806-006262Whites4.jpg?v=1740692980"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7 1/4"
   ],
   "categoria": "Casuales"
  },
@@ -9176,38 +8721,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-21481",
-  "marca": "Feetures",
-  "nombre": "Feetures Merino 10 Cushion No Show Tab — White 1",
-  "genero": "Hombre",
-  "precio": 25.75,
-  "precio_c": 947,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41iEfnUoKWL._AC_SX1024_.jpg"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21482",
   "marca": "Calvin Klein",
   "nombre": "Calvin Klein Espar — Medium Brown",
@@ -9313,38 +8826,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-21485",
-  "marca": "Feetures",
-  "nombre": "Feetures Graduated Compression — Black 1",
-  "genero": "Hombre",
-  "precio": 40.75,
-  "precio_c": 1499,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/71g4FsB5bzL._AC_SX1024_.jpg"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21486",
   "marca": "FitFlop",
   "nombre": "FitFlop The Dash T-toe Leather Sneakers — Urban White/Pomegranate Red",
@@ -9380,135 +8861,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-21487",
-  "marca": "Hurley",
-  "nombre": "Hurley Phntm Naturals Tailgate 18 — Tropical Mist 3",
-  "genero": "Hombre",
-  "precio": 27.97,
-  "precio_c": 1029,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/71xoMeXBi6L._AC_SX1024_.jpg"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21488",
-  "marca": "Smartwool",
-  "nombre": "Smartwool Cozy Cabin Hat — Mocha",
-  "genero": "Hombre",
-  "precio": 50.0,
-  "precio_c": 1839,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/81IslsYeu2L._AC_SX1024_.jpg",
-   "https://m.media-amazon.com/images/I/914VF3GR5OL._AC_SX1024_.jpg"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21489",
-  "marca": "Feetures",
-  "nombre": "Feetures Elite Ultra Light Mini Crew — Day Track",
-  "genero": "Hombre",
-  "precio": 25.75,
-  "precio_c": 947,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/61Ea59-3fOL._AC_SX1024_.jpg"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21490",
-  "marca": "TC",
-  "nombre": "TC Microfiber Briefs — Warm Beige",
-  "genero": "Hombre",
-  "precio": 24.63,
-  "precio_c": 906,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/71IEaEV9XNL._AC_SX1024_.jpg"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21491",
   "marca": "Calvin Klein",
   "nombre": "Calvin Klein Roon — Dark Brown",
@@ -9520,38 +8872,6 @@ var ZAPATOS = [
    "https://m.media-amazon.com/images/I/710G051+YtL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/814vubDM9wL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Xmry1cDcL._AC_SX1024_.jpg"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21492",
-  "marca": "Feetures",
-  "nombre": "Feetures Elite Max Cushion Quarter — White 1",
-  "genero": "Hombre",
-  "precio": 24.25,
-  "precio_c": 892,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/61M4Z0yOesL._AC_SX1024_.jpg"
   ],
   "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
   "detalles": [
@@ -10173,39 +9493,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-21511",
-  "marca": "JORDAN",
-  "nombre": "Jordan Brooklyn Men's Velour Track Jacket",
-  "genero": "Hombre",
-  "precio": 86.19,
-  "precio_c": 3170,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_HV1870-011_PHSFM001-2000.jpg?v=1763655321",
-   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_HV1870-011_PHSBM001-2000.jpg?v=1763655321"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21512",
   "marca": "NIKE",
   "nombre": "Nike ReactX Rejuven8 'Spicy Red' Men's Shoes",
@@ -10227,39 +9514,6 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "9"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21513",
-  "marca": "JORDAN",
-  "nombre": "Jordan Brooklyn Men's Goalie Top",
-  "genero": "Hombre",
-  "precio": 76.44,
-  "precio_c": 2811,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IM8211-370_PHSFM001-2000.jpg?v=1759415497",
-   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IM8211-370_PHSBM001-2000.jpg?v=1759415497"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
   ],
   "categoria": "Casuales"
  },
@@ -10345,58 +9599,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-21517",
-  "marca": "NEW ERA",
-  "nombre": "NEW ERA PACKER X NEW ERA ATLANTA BRAVES 59FIFTY FITTED \"PATCHWORK\" — 6 7/8 / Navy/Red",
-  "genero": "Hombre",
-  "precio": 55.0,
-  "precio_c": 2023,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAATLANTABRAVES59FIFTYFITTED_PATCHWORK_-60231591-NAVY-SIDE1.jpg?v=1665548470",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAATLANTABRAVES59FIFTYFITTED_PATCHWORK_-60231591-NAVY-FRONT.jpg?v=1665548470",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAATLANTABRAVES59FIFTYFITTED_PATCHWORK_-60231591-NAVY-SIDE2.jpg?v=1665548470",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAATLANTABRAVES59FIFTYFITTED_PATCHWORK_-60231591-NAVY-TOP.jpg?v=1665548470"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "6 7/8",
-   "7"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21518",
-  "marca": "NEW ERA",
-  "nombre": "NEW ERA PACKER X NEW ERA OAKLAND ATHLETICS  59FIFTY FITTED \"PATCHWORK\" — 6 7/8 / Green",
-  "genero": "Hombre",
-  "precio": 55.0,
-  "precio_c": 2023,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAOAKLANDATHLETICS59FIFTYFITTED_PATCHWORK_-60231594-GREEN-SIDE1.jpg?v=1665548927",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAOAKLANDATHLETICS59FIFTYFITTED_PATCHWORK_-60231594-GREEN-FRONT.jpg?v=1665548927",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAOAKLANDATHLETICS59FIFTYFITTED_PATCHWORK_-60231594-GREEN-SIDE2.jpg?v=1665548927",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAOAKLANDATHLETICS59FIFTYFITTED_PATCHWORK_-60231594-GREEN-TOP.jpg?v=1665548927"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "6 7/8",
-   "7"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21519",
   "marca": "S.W.C",
   "nombre": "S.W.C PEARL S-STRIKE — 36 / White/Red",
@@ -10476,31 +9678,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-21522",
-  "marca": "NEW ERA",
-  "nombre": "NEW ERA PACKER X NEW ERA PHILADELPHIA PHILLIES 59FIFTY FITTED \"PATCHWORK\" — 7 / Burgundy",
-  "genero": "Hombre",
-  "precio": 55.0,
-  "precio_c": 2023,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAPHILADELPHIAPHILLIES59FIFTYFITTED_PATCHWORK_-60231592-BURGUNDY-SIDE1.jpg?v=1665549079",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAPHILADELPHIAPHILLIES59FIFTYFITTED_PATCHWORK_-60231592-BURGUNDY-FRONT.jpg?v=1665549079",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAPHILADELPHIAPHILLIES59FIFTYFITTED_PATCHWORK_-60231592-BURGUNDY-SIDE2.jpg?v=1665549079",
-   "https://cdn.shopify.com/s/files/1/0208/5268/products/NEWERA-PACKERXNEWERAPHILADELPHIAPHILLIES59FIFTYFITTED_PATCHWORK_-60231592-BURGUNDY-TOP.jpg?v=1665549079"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21523",
   "marca": "S.W.C",
   "nombre": "S.W.C DELLOW S-STRIKE — 39 / Black/Black",
@@ -10522,41 +9699,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "39"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21524",
-  "marca": "HAYATO TODAY",
-  "nombre": "HAYATO TODAY CESCA TOTE BAG X PACKER — OS / Tan/Brown",
-  "genero": "Hombre",
-  "precio": 100.0,
-  "precio_c": 3677,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/HAYATOTODAY-CESCATOTEBAG-HSS0031-Tan_Brown-FRONT.jpg?v=1685632086",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/HAYATOTODAY-CESCATOTEBAG-HSS0031-Tan_Brown-DETAIL6.jpg?v=1685632086",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/HAYATOTODAY-CESCATOTEBAG-HSS0031-Tan_Brown-DETAIL1.jpg?v=1685632086",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/HAYATOTODAY-CESCATOTEBAG-HSS0031-Tan_Brown-DETAIL2.jpg?v=1685632086"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
   ],
   "categoria": "Casuales"
  },
@@ -10587,31 +9729,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-21526",
-  "marca": "NEW ERA",
-  "nombre": "NEW ERA PACKER X NEW ERA NEW YORK METS 59FIFTY FITTED \"SUEDE\" — 7 / Royal",
-  "genero": "Hombre",
-  "precio": 50.0,
-  "precio_c": 1839,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/2_5bec5263-2f82-4615-a627-9f6d0b106ff2.jpg?v=1706724447",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/1_58afa73f-1f4d-4a80-83f9-b38c3b41ae64.jpg?v=1706724447",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/3_acd7bf9d-0fc9-4fe1-8ddb-8ca545b72f58.jpg?v=1706724447",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/1W8A6601copy.jpg?v=1706724447"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21527",
   "marca": "Athletics FTWR",
   "nombre": "Athletics FTWR ONE.2 MID \"WATERSTOP\" — 39 / Forrest Fog",
@@ -10633,32 +9750,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "39"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21528",
-  "marca": "NEW ERA",
-  "nombre": "NEW ERA PACKER X NEW ERA NEW YORK METS 59FIFTY FITTED \"CORD\" — 7 / Royal",
-  "genero": "Hombre",
-  "precio": 50.0,
-  "precio_c": 1839,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/2_95e46d22-ffce-497c-ab45-6cb3ded753d0.jpg?v=1706724370",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/1_00883e1a-7624-4946-9f56-5bb388c40375.jpg?v=1706724370",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/3_910bca8e-0fb4-4637-b1ba-2ac2b5e04668.jpg?v=1706724370",
-   "https://cdn.shopify.com/s/files/1/0208/5268/files/1W8A6602copy.jpg?v=1706724370"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7 1/8"
   ],
   "categoria": "Casuales"
  },
@@ -16814,41 +15905,6 @@ var ZAPATOS = [
    "10.0",
    "11.0",
    "12.0"
-  ],
-  "categoria": "Botas"
- },
- {
-  "codigo": "DOM-21711",
-  "marca": "Nike",
-  "nombre": "Nike 2026-27 Chelsea Men's Dri-Fit Strike Drill Top",
-  "genero": "Hombre",
-  "precio": 107.94,
-  "precio_c": 3969,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/Nike2026-27ChelseaMen_sDri-FitStrikeDrillTop_Model-Front.jpg?v=1785521079",
-   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/Nike2026-27ChelseaMen_sDri-FitStrikeDrillTop_Model-Back.jpg?v=1785521110",
-   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/Nike2026-27ChelseaMen_sDri-FitStrikeDrillTop_Model-Side.jpg?v=1785520817",
-   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/Nike2026-27ChelseaMen_sDri-FitStrikeDrillTop_Front.jpg?v=1785520816"
-  ],
-  "descripcion": "Bota resistente con buen soporte y materiales duraderos, lista para el trabajo y el uso diario. Comodidad y agarre durante todo el día.",
-  "detalles": [
-   "Capellada resistente al uso rudo",
-   "Suela con buen agarre en distintos terrenos",
-   "Soporte de tobillo y ajuste con cordones",
-   "Plantilla acolchada"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
   ],
   "categoria": "Botas"
  },
@@ -24532,42 +23588,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-21944",
-  "marca": "Nike",
-  "nombre": "Nike A'ja Wilson A'symmetric Reversible Dri-FIT Basketball Top — Pink",
-  "genero": "Mujer",
-  "precio": 47.93,
-  "precio_c": 1763,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_II4238-645_W-070.jpg?v=1778087931",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_II4238-645_W-071.jpg?v=1778087940",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_II4238-645_W-072.jpg?v=1778087947",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_II4238-645_W-0692.jpg?v=1778095034"
-  ],
-  "descripcion": "Tenis deportivo de mujer pensado para entrenar y moverte con comodidad todo el día. Amortiguación responsiva y un ajuste seguro para tus rutinas.",
-  "detalles": [
-   "Parte superior ligera y transpirable",
-   "Cierre con cordones para un ajuste seguro",
-   "Amortiguación cómoda que absorbe el impacto",
-   "Suela de goma con buena tracción"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-21945",
   "marca": "adidas",
   "nombre": "adidas Court Flight Shoes — Pink",
@@ -27041,77 +26061,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-22014",
-  "marca": "Jordan",
-  "nombre": "Jordan Brooklyn Romper Bodysuit — Pink",
-  "genero": "Mujer",
-  "precio": 47.93,
-  "precio_c": 1763,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/IF1395-676.jpg?v=1776258991",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/IF1395-676-A.jpg?v=1776258997",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/IF1395-676-B.jpg?v=1776259005"
-  ],
-  "descripcion": "Tenis casual de mujer con estilo versátil para el día a día, fácil de combinar con jeans, joggers o vestidos casuales. Comodidad para caminar todo el día.",
-  "detalles": [
-   "Parte superior resistente de uso diario",
-   "Cierre con cordones para un ajuste seguro",
-   "Plantilla acolchada para mayor comodidad",
-   "Suela de goma con buena tracción"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-22015",
-  "marca": "Jordan",
-  "nombre": "Jordan Brooklyn Short-Sleeve Top — Black",
-  "genero": "Mujer",
-  "precio": 47.93,
-  "precio_c": 1763,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IM7377-010_W-063.jpg?v=1784222117",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IM7377-010_W-064.jpg?v=1784222124",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IM7377-010_W-065.jpg?v=1784222130",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IM7377-010_W-062.jpg?v=1784222135"
-  ],
-  "descripcion": "Sneaker de mujer de inspiración retro, cómodo y combinable, perfecto para un look urbano relajado.",
-  "detalles": [
-   "Parte superior resistente de uso diario",
-   "Cierre con cordones para un ajuste seguro",
-   "Plantilla acolchada para mayor comodidad",
-   "Suela de goma con buena tracción"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-22016",
   "marca": "PUMA",
   "nombre": "PUMA Bella Donna Suede Lace Up Sneakers — Green",
@@ -29362,42 +28311,6 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-22081",
-  "marca": "Jordan",
-  "nombre": "Jordan Flight Space Jam Long-Sleeve Jersey — Multi",
-  "genero": "Mujer",
-  "precio": 97.95,
-  "precio_c": 3602,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IX3058-649_W-172.jpg?v=1795548160",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IX3058-649_W-174.jpg?v=1795548167",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IX3058-649_W-173.jpg?v=1795548176",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IX3058-649_W-171.jpg?v=1795548180"
-  ],
-  "descripcion": "Sneaker de mujer de inspiración retro, cómodo y combinable, perfecto para un look urbano relajado.",
-  "detalles": [
-   "Parte superior resistente de uso diario",
-   "Cierre con cordones para un ajuste seguro",
-   "Plantilla acolchada para mayor comodidad",
-   "Suela de goma con buena tracción"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
   ],
   "categoria": "Casuales"
  },
@@ -45687,42 +44600,6 @@ var ZAPATOS = [
   "categoria": "Chanclas"
  },
  {
-  "codigo": "DOM-22580",
-  "marca": "WSS ATHLETIC",
-  "nombre": "WSS ATHLETIC Woven Running Short — Sea Spray",
-  "genero": "Mujer",
-  "precio": 29.98,
-  "precio_c": 1102,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/WSS4022SSP_1.jpg?v=1757438354",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/WSS4022SSP_2.jpg?v=1757438354",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/WSS4022SSP_3.jpg?v=1757438354",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/WSS4022SSP_4.jpg?v=1757438354"
-  ],
-  "descripcion": "Tenis deportivo de mujer pensado para entrenar y moverte con comodidad todo el día, con amortiguación responsiva y ajuste seguro.",
-  "detalles": [
-   "Parte superior ligera y transpirable",
-   "Cierre con cordones para un ajuste seguro",
-   "Amortiguación cómoda que absorbe el impacto",
-   "Suela de goma con buena tracción"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-22581",
   "marca": "STARTER",
   "nombre": "STARTER Star Light X — White/Pink/Silver",
@@ -46074,42 +44951,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-22591",
-  "marca": "Jordan",
-  "nombre": "Jordan Flight Jersey — Black",
-  "genero": "Mujer",
-  "precio": 57.93,
-  "precio_c": 2130,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IF1157-010_W-041.jpg?v=1781802941",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IF1157-010_W-043.jpg?v=1781802947",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IF1157-010_W-042.jpg?v=1781802956",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IF1157-010_W-040.jpg?v=1781802958"
-  ],
-  "descripcion": "Tenis casual de mujer con estilo versátil para el día a día, fácil de combinar y cómodo para caminar todo el día.",
-  "detalles": [
-   "Parte superior resistente de uso diario",
-   "Cierre con cordones para un ajuste seguro",
-   "Plantilla acolchada para mayor comodidad",
-   "Suela de goma con buena tracción"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-22592",
   "marca": "NIKE",
   "nombre": "NIKE Air Force 1 '07 — Hazelnut/Fauna Brown/White",
@@ -46143,42 +44984,6 @@ var ZAPATOS = [
    "10.0",
    "10.5",
    "11.0"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-22593",
-  "marca": "Jordan",
-  "nombre": "Jordan Flight Jersey — White",
-  "genero": "Mujer",
-  "precio": 57.93,
-  "precio_c": 2130,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IF1157-100_W-052.jpg?v=1779902252",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IF1157-100_W-054.jpg?v=1779902260",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IF1157-100_W-051.jpg?v=1779981353",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IF1157-100_W-053.jpg?v=1779902271"
-  ],
-  "descripcion": "Tenis casual de mujer con estilo versátil para el día a día, fácil de combinar y cómodo para caminar todo el día.",
-  "detalles": [
-   "Parte superior resistente de uso diario",
-   "Cierre con cordones para un ajuste seguro",
-   "Plantilla acolchada para mayor comodidad",
-   "Suela de goma con buena tracción"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
   ],
   "categoria": "Casuales"
  },
@@ -56715,35 +55520,6 @@ var ZAPATOS = [
   "subcat": "niño"
  },
  {
-  "codigo": "DOM-22885",
-  "marca": "JORDAN",
-  "nombre": "Raceway Short Preschool Set (Black)",
-  "genero": "Niños",
-  "precio": 45.96,
-  "precio_c": 1690,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/dcda7913fa882e31a1b3d396253c6fda_baa9b081-935a-411c-b473-83c41d152e7d.jpg?v=1783358818",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/af1a06d37bca2e455db7a7cf0cb6dfd8_5c0a099c-2607-48c6-9e05-a383fda8ad57.jpg?v=1783358818",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/f222864edf601dd45f45f8cce94b5e87_4d78896b-6de1-4cdb-8f2f-8659652f766d.jpg?v=1783358818",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/9a7e8f235d502f528aa0aef9b37fff1f_36150485-0edc-4ceb-8879-2cb1f2a28bc6.jpg?v=1783358818"
-  ],
-  "descripcion": "Raceway Short Preschool Set (Black): tenis casual para niño, cómodo y versátil para la escuela, el juego y el uso diario.",
-  "detalles": [
-   "Material resistente pensado para el uso diario infantil",
-   "Cierre seguro y ajuste cómodo para pies en crecimiento",
-   "Suela con buen agarre para jugar y caminar",
-   "Construcción ligera y flexible"
-  ],
-  "tallas": [
-   "4",
-   "5",
-   "6",
-   "7"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
   "codigo": "DOM-22886",
   "marca": "CONVERSE",
   "nombre": "Chuck Taylor All Star Ox Core - Toddler",
@@ -56903,35 +55679,6 @@ var ZAPATOS = [
   "subcat": "niño"
  },
  {
-  "codigo": "DOM-22891",
-  "marca": "JORDAN",
-  "nombre": "Festival Cargo Short - Youth",
-  "genero": "Niños",
-  "precio": 32.98,
-  "precio_c": 1213,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95F789023_1.jpg?v=1783464709",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95F789023_2.jpg?v=1783464709",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95F789023_3.jpg?v=1783464709",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95F789023_4.jpg?v=1783464709"
-  ],
-  "descripcion": "Festival Cargo Short - Youth: tenis casual para niño, cómodo y versátil para la escuela, el juego y el uso diario.",
-  "detalles": [
-   "Material resistente pensado para el uso diario infantil",
-   "Cierre seguro y ajuste cómodo para pies en crecimiento",
-   "Suela con buen agarre para jugar y caminar",
-   "Construcción ligera y flexible"
-  ],
-  "tallas": [
-   "Black / S",
-   "Black / M",
-   "Black / L",
-   "Black / XL"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
   "codigo": "DOM-22892",
   "marca": "VANS",
   "nombre": "Classic Slip-On - Toddler",
@@ -57054,34 +55801,6 @@ var ZAPATOS = [
   "subcat": "niño"
  },
  {
-  "codigo": "DOM-22896",
-  "marca": "NIKE",
-  "nombre": "Mesh PE Short - Youth",
-  "genero": "Niños",
-  "precio": 30.96,
-  "precio_c": 1139,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95D153B9F_1.jpg?v=1746549219",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95D153B9F_2.jpg?v=1746549219",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95D153B9F_3.jpg?v=1746549219",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95D153B9F_4.jpg?v=1746549219"
-  ],
-  "descripcion": "Mesh PE Short - Youth: tenis casual para niño, cómodo y versátil para la escuela, el juego y el uso diario.",
-  "detalles": [
-   "Material resistente pensado para el uso diario infantil",
-   "Cierre seguro y ajuste cómodo para pies en crecimiento",
-   "Suela con buen agarre para jugar y caminar",
-   "Construcción ligera y flexible"
-  ],
-  "tallas": [
-   "University Blue / S",
-   "University Blue / L",
-   "University Blue / XL"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
   "codigo": "DOM-22897",
   "marca": "REEBOK",
   "nombre": "Zig Dynamica - Kids",
@@ -57140,34 +55859,6 @@ var ZAPATOS = [
    "Black/Pink / 05.5",
    "Black/Pink / 06.0",
    "Black/Pink / 07.0"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
-  "codigo": "DOM-22899",
-  "marca": "NIKE",
-  "nombre": "Wordmark Embroidered Crew - Youth",
-  "genero": "Niños",
-  "precio": 34.98,
-  "precio_c": 1286,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95D634023_1.jpg?v=1740597834",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95D634023_2.jpg?v=1740597834",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95D634023_3.jpg?v=1740597834",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/95D634023_4.jpg?v=1740597834"
-  ],
-  "descripcion": "Wordmark Embroidered Crew - Youth: tenis casual para niño, cómodo y versátil para la escuela, el juego y el uso diario.",
-  "detalles": [
-   "Material resistente pensado para el uso diario infantil",
-   "Cierre seguro y ajuste cómodo para pies en crecimiento",
-   "Suela con buen agarre para jugar y caminar",
-   "Construcción ligera y flexible"
-  ],
-  "tallas": [
-   "Black / S",
-   "Black / M",
-   "Black / L"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
