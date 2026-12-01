@@ -50485,6 +50485,10 @@ var ZAP_HISTORIAL = [
   "nombre": "SKECHERS Garza - Palma — Charcoal"
  },
  {
+  "codigo": "DOM-21532",
+  "nombre": "NIKE PEGASUS PREMIUM SP — BLK/SLVR/WHT / 7.5"
+ },
+ {
   "codigo": "DOM-2154",
   "nombre": "SKECHERS Rumblers - Queen B — Black"
  },
