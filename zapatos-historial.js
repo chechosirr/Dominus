@@ -50385,6 +50385,26 @@ var ZAP_HISTORIAL = [
   "nombre": "SOREL Yoot Pac Nylon Waterproof (Big Kid) — Dove/Gum"
  },
  {
+  "codigo": "DOM-21302",
+  "nombre": "Malbon Golf Foreman Snapback - Black"
+ },
+ {
+  "codigo": "DOM-21303",
+  "nombre": "Malbon Golf Station Snapback - Carafe"
+ },
+ {
+  "codigo": "DOM-21304",
+  "nombre": "Malbon Golf And Tackle Snapback - Steel Ripple"
+ },
+ {
+  "codigo": "DOM-21305",
+  "nombre": "Malbon Golf Benchmark Snapback - Military Green"
+ },
+ {
+  "codigo": "DOM-21306",
+  "nombre": "Malbon Golf Benchmark Snapback - Blueberry"
+ },
+ {
   "codigo": "DOM-2131",
   "nombre": "Timberland 6\" Classic Boot (Big Kid) — Wheat/Nubuck"
  },
@@ -50401,6 +50421,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Handball Spezial (Big Kid) — Azul marino/Celeste/Gum"
  },
  {
+  "codigo": "DOM-21341",
+  "nombre": "Nike Dri-FIT Basketball Jacket"
+ },
+ {
   "codigo": "DOM-2135",
   "nombre": "adidas Handball Spezial (Big Kid) — Negro/Blanco"
  },
@@ -50411,6 +50435,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2137",
   "nombre": "Reebok Royal Prime 2.0 Blanco/Blanco (Niños)"
+ },
+ {
+  "codigo": "DOM-21370",
+  "nombre": "Johnston & Murphy 175th Anniversary Brogue Leather Belt — Black"
  },
  {
   "codigo": "DOM-2138",
@@ -50441,8 +50469,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Star Runner 5 NN Negro/Negro/Antracita (Niños)"
  },
  {
+  "codigo": "DOM-21433",
+  "nombre": "VANS Premium Loafer Zebra Black / White VN000VASZBR"
+ },
+ {
   "codigo": "DOM-2144",
   "nombre": "Reebok Classic Nylon Negro/Blanco (Niños)"
+ },
+ {
+  "codigo": "DOM-21444",
+  "nombre": "Sacai U-Tip Derby Shoes - Brown — Brown / 44"
  },
  {
   "codigo": "DOM-2145",
@@ -50453,16 +50489,76 @@ var ZAP_HISTORIAL = [
   "nombre": "PUMA Speedcat OG Café/Marfil (Niños)"
  },
  {
+  "codigo": "DOM-21466",
+  "nombre": "E40 X SP SP x E-40 Major Way Mens Sweatpants (Black/Yellow)"
+ },
+ {
+  "codigo": "DOM-21467",
+  "nombre": "BOYZNTHEHOOD X SP SP x  Boyz N The Hood Fleece Mens Sweatpants (Grey/Blue)"
+ },
+ {
+  "codigo": "DOM-21468",
+  "nombre": "BOYZNTHEHOOD X SP SP x Boyz N The Hood 91 Fleece Mens Sweatpants (Black/Red)"
+ },
+ {
+  "codigo": "DOM-21469",
+  "nombre": "NEW ERA Shoe Palace Exclusive Houston Texans Black Red 9Fifty AF Snapback Mens Hat (Black/Red)"
+ },
+ {
   "codigo": "DOM-2147",
   "nombre": "Emerica OG-1 — Brown/Black/Gum"
+ },
+ {
+  "codigo": "DOM-21470",
+  "nombre": "BOB MARLEY X SP SP x Bob Marley One Love Mens Sweatpants (Brown/Multi Color)"
+ },
+ {
+  "codigo": "DOM-21471",
+  "nombre": "NEW ERA Shoe Palace Exclusive San Diego Padres Black Red 9Fifty AF Snapback Mens Hat (Black/Red)"
+ },
+ {
+  "codigo": "DOM-21473",
+  "nombre": "Politics x New Era Mardi Gras 59FIFTY Fitted - Black"
+ },
+ {
+  "codigo": "DOM-21474",
+  "nombre": "Politics x New Era Mardi Gras 59FIFTY Fitted - Purple — 7 1/4"
  },
  {
   "codigo": "DOM-2148",
   "nombre": "Under Armour Locker V — Gray Dawn"
  },
  {
+  "codigo": "DOM-21481",
+  "nombre": "Feetures Merino 10 Cushion No Show Tab — White 1"
+ },
+ {
+  "codigo": "DOM-21485",
+  "nombre": "Feetures Graduated Compression — Black 1"
+ },
+ {
+  "codigo": "DOM-21487",
+  "nombre": "Hurley Phntm Naturals Tailgate 18 — Tropical Mist 3"
+ },
+ {
+  "codigo": "DOM-21488",
+  "nombre": "Smartwool Cozy Cabin Hat — Mocha"
+ },
+ {
+  "codigo": "DOM-21489",
+  "nombre": "Feetures Elite Ultra Light Mini Crew — Day Track"
+ },
+ {
   "codigo": "DOM-2149",
   "nombre": "DC Anvil — Black/Black"
+ },
+ {
+  "codigo": "DOM-21490",
+  "nombre": "TC Microfiber Briefs — Warm Beige"
+ },
+ {
+  "codigo": "DOM-21492",
+  "nombre": "Feetures Elite Max Cushion Quarter — White 1"
  },
  {
   "codigo": "DOM-215",
@@ -50477,8 +50573,40 @@ var ZAP_HISTORIAL = [
   "nombre": "SKECHERS Hotshot — Gray/Navy"
  },
  {
+  "codigo": "DOM-21511",
+  "nombre": "Jordan Brooklyn Men's Velour Track Jacket"
+ },
+ {
+  "codigo": "DOM-21513",
+  "nombre": "Jordan Brooklyn Men's Goalie Top"
+ },
+ {
+  "codigo": "DOM-21517",
+  "nombre": "NEW ERA PACKER X NEW ERA ATLANTA BRAVES 59FIFTY FITTED \"PATCHWORK\" — 6 7/8 / Navy/Red"
+ },
+ {
+  "codigo": "DOM-21518",
+  "nombre": "NEW ERA PACKER X NEW ERA OAKLAND ATHLETICS  59FIFTY FITTED \"PATCHWORK\" — 6 7/8 / Green"
+ },
+ {
   "codigo": "DOM-2152",
   "nombre": "PUMA Rebound Slam Lo — Persian Blue/Puma Black/Puma White"
+ },
+ {
+  "codigo": "DOM-21522",
+  "nombre": "NEW ERA PACKER X NEW ERA PHILADELPHIA PHILLIES 59FIFTY FITTED \"PATCHWORK\" — 7 / Burgundy"
+ },
+ {
+  "codigo": "DOM-21524",
+  "nombre": "HAYATO TODAY CESCA TOTE BAG X PACKER — OS / Tan/Brown"
+ },
+ {
+  "codigo": "DOM-21526",
+  "nombre": "NEW ERA PACKER X NEW ERA NEW YORK METS 59FIFTY FITTED \"SUEDE\" — 7 / Royal"
+ },
+ {
+  "codigo": "DOM-21528",
+  "nombre": "NEW ERA PACKER X NEW ERA NEW YORK METS 59FIFTY FITTED \"CORD\" — 7 / Royal"
  },
  {
   "codigo": "DOM-2153",
@@ -50567,6 +50695,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2171",
   "nombre": "Propet B10 Unite Índigo"
+ },
+ {
+  "codigo": "DOM-21711",
+  "nombre": "Nike 2026-27 Chelsea Men's Dri-Fit Strike Drill Top"
  },
  {
   "codigo": "DOM-2172",
@@ -50673,6 +50805,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Vans Old Skool Two-Tone Sneaker (Women) - 2-Tone Lilac Mist"
  },
  {
+  "codigo": "DOM-21944",
+  "nombre": "Nike A'ja Wilson A'symmetric Reversible Dri-FIT Basketball Top — Pink"
+ },
+ {
   "codigo": "DOM-2195",
   "nombre": "Jellypop Kara Flats (Women) — Negro"
  },
@@ -50705,6 +50841,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Court Shot (Men) - Dark Hazel/Phantom/Velvet Brown"
  },
  {
+  "codigo": "DOM-22014",
+  "nombre": "Jordan Brooklyn Romper Bodysuit — Pink"
+ },
+ {
+  "codigo": "DOM-22015",
+  "nombre": "Jordan Brooklyn Short-Sleeve Top — Black"
+ },
+ {
   "codigo": "DOM-2202",
   "nombre": "etnies Jameson 2 Eco (Men) - (Vegan) Navy/Gum/Gold"
  },
@@ -50731,6 +50875,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2208",
   "nombre": "Lugz Echo Lace Up Boots"
+ },
+ {
+  "codigo": "DOM-22081",
+  "nombre": "Jordan Flight Space Jam Long-Sleeve Jersey — Multi"
  },
  {
   "codigo": "DOM-2209",
@@ -50953,8 +51101,24 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Gazelle ADV Shoes"
  },
  {
+  "codigo": "DOM-22580",
+  "nombre": "WSS ATHLETIC Woven Running Short — Sea Spray"
+ },
+ {
+  "codigo": "DOM-22583",
+  "nombre": "REEBOK Lite 5 — Black/White/Washed Black"
+ },
+ {
   "codigo": "DOM-2259",
   "nombre": "Birkenstock Arizona Oiled Leather Sandals"
+ },
+ {
+  "codigo": "DOM-22591",
+  "nombre": "Jordan Flight Jersey — Black"
+ },
+ {
+  "codigo": "DOM-22593",
+  "nombre": "Jordan Flight Jersey — White"
  },
  {
   "codigo": "DOM-226",
@@ -50975,6 +51139,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2263",
   "nombre": "Puma Voltra Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22630",
+  "nombre": "Cure - Youth"
  },
  {
   "codigo": "DOM-2264",
@@ -51025,12 +51193,20 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Palermo Leather Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22748",
+  "nombre": "New Balance 9060 Lace (GS) - Vintage Indigo/Apollo Gold"
+ },
+ {
   "codigo": "DOM-2275",
   "nombre": "Johnston & Murphy Conard 2.0 Oxford Plain Toe Dress Shoes"
  },
  {
   "codigo": "DOM-2276",
   "nombre": "Oboz Bozeman II Low Hiking Shoes"
+ },
+ {
+  "codigo": "DOM-22768",
+  "nombre": "Jordan Brand Jordan 1 Mid SE (PS) - White/Field Silver"
  },
  {
   "codigo": "DOM-2277",
@@ -51085,8 +51261,24 @@ var ZAP_HISTORIAL = [
   "nombre": "Georgia Boots Durablend Edge 6 Inch Waterproof Alloy Toe Work Boots"
  },
  {
+  "codigo": "DOM-22885",
+  "nombre": "Raceway Short Preschool Set (Black)"
+ },
+ {
   "codigo": "DOM-2289",
   "nombre": "Ariat Harrison Moccasin Slippers"
+ },
+ {
+  "codigo": "DOM-22891",
+  "nombre": "Festival Cargo Short - Youth"
+ },
+ {
+  "codigo": "DOM-22896",
+  "nombre": "Mesh PE Short - Youth"
+ },
+ {
+  "codigo": "DOM-22899",
+  "nombre": "Wordmark Embroidered Crew - Youth"
  },
  {
   "codigo": "DOM-229",
