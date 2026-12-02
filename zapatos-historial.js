@@ -50725,6 +50725,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Jordan Air Jordan 6 Retro 'Oreo' Grade-School"
  },
  {
+  "codigo": "DOM-21761",
+  "nombre": "Crocs LEGO x Crocs 4LW System Clog - White"
+ },
+ {
+  "codigo": "DOM-21763",
+  "nombre": "Birkenstock Boston EVA - Eggshell"
+ },
+ {
   "codigo": "DOM-2177",
   "nombre": "Kamik Crab Navy/Red (Niños)"
  },
@@ -50735,6 +50743,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2179",
   "nombre": "Crocs Classic Marbled Tie-Dye Clogs Varsity Red/Multi (Niños)"
+ },
+ {
+  "codigo": "DOM-21799",
+  "nombre": "Godspeed New York OG Logo Slides V2 - Red"
  },
  {
   "codigo": "DOM-218",
@@ -50775,6 +50787,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2187",
   "nombre": "SKECHERS Swifters T-Rex Brights Red (Niños)"
+ },
+ {
+  "codigo": "DOM-21871",
+  "nombre": "Nike Tiempo Legend 9 Elite FG Cleats"
  },
  {
   "codigo": "DOM-2188",
@@ -50883,6 +50899,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-22081",
   "nombre": "Jordan Flight Space Jam Long-Sleeve Jersey — Multi"
+ },
+ {
+  "codigo": "DOM-22089",
+  "nombre": "Public Desire UK Showoff Black Pu Block Heel Over the Knee Boot"
  },
  {
   "codigo": "DOM-2209",
@@ -51091,6 +51111,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2255",
   "nombre": "Diadora Equipe Nucleo Running Shoes"
+ },
+ {
+  "codigo": "DOM-22551",
+  "nombre": "Public Desire UK Volta Bronze Metallic Triple Strap Barely There Heels"
  },
  {
   "codigo": "DOM-2256",
