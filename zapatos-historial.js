@@ -50377,6 +50377,10 @@ var ZAP_HISTORIAL = [
   "nombre": "SOREL Yoot Pac TP Waterproof (Big Kid) — Mesquite/Negro"
  },
  {
+  "codigo": "DOM-21292",
+  "nombre": "ADIDAS Samoa - Mens — 12.0 / White/White/Black"
+ },
+ {
   "codigo": "DOM-213",
   "nombre": "Keds BlissWalk Skimmer Tejido Azul Marino"
  },

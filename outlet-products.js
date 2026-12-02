@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "1 de diciembre de 2026";
+var ZAP_VERIFICADO = "26 de octubre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -1226,39 +1226,6 @@ var ZAPATOS = [
    "Perfil bajo tipo fútbol sala"
   ],
   "tallas": [
-   "6",
-   "6.5",
-   "7"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niña"
- },
- {
-  "codigo": "DOM-536",
-  "marca": "adidas",
-  "nombre": "adidas Gazelle Indoor (Big Kid) — Verde Colegial/Blanco/Goma",
-  "genero": "Niños",
-  "precio": 117.98,
-  "precio_c": 4339,
-  "fotos": [
-   "https://images.journeys.com/images/products/1_899244_ZM.jpg",
-   "https://images.journeys.com/images/products/1_899244_ZM_ALT1.jpg",
-   "https://images.journeys.com/images/products/1_899244_ZM_ALT2.jpg",
-   "https://images.journeys.com/images/products/1_899244_ZM_ALT3.jpg"
-  ],
-  "descripcion": "Gazelle Indoor juvenil en verde colegial con blanco y suela de goma: gamuza suave y el look retro que domina la moda actual.",
-  "detalles": [
-   "Parte superior de gamuza suave",
-   "Suela de goma estilo indoor",
-   "Las 3 franjas en contraste blanco",
-   "Forro textil cómodo"
-  ],
-  "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7"
@@ -2788,31 +2755,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-21292",
-  "marca": "ADIDAS",
-  "nombre": "ADIDAS Samoa - Mens — 12.0 / White/White/Black",
-  "genero": "Hombre",
-  "precio": 65.96,
-  "precio_c": 2426,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/675033_1.jpg?v=1777572919",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/675033_2.jpg?v=1777572919",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/675033_3.jpg?v=1777572919",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/675033_4.jpg?v=1777572919"
-  ],
-  "descripcion": "Diseñado para entrenar y correr con amortiguación sensible y una capellada ligera que se adapta al pie. Pensado para rendir a diario sin perder comodidad.",
-  "detalles": [
-   "Amortiguación que absorbe el impacto en cada zancada",
-   "Capellada transpirable y ligera",
-   "Suela con tracción para asfalto y gimnasio",
-   "Ajuste seguro con cordones"
-  ],
-  "tallas": [
-   "12.0"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-21293",
   "marca": "SKECHERS",
   "nombre": "SKECHERS Go Run Now Lightdrive - Mens — Red/Black / 07.0",
@@ -4102,8 +4044,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Waffle Racer (Wheat Gold/Picante Red-Beach)",
   "genero": "Hombre",
-  "precio": 115.0,
-  "precio_c": 4229,
+  "precio": 85.0,
+  "precio_c": 3126,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0208/4764/files/NikeWaffleRacer_WheatGold_PicanteRed-Beach_IM8658-7011.jpg?v=1782877992",
    "https://cdn.shopify.com/s/files/1/0208/4764/files/NikeWaffleRacer_WheatGold_PicanteRed-Beach_IM8658-7012.jpg?v=1782877992",
@@ -8081,8 +8023,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Sorrento Cap Toe Oxford — Black Smooth",
   "genero": "Hombre",
-  "precio": 124.2,
-  "precio_c": 4567,
+  "precio": 120.47,
+  "precio_c": 4430,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Y6667fq2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61N-NGzA-XL._AC_SX1024_.jpg",
@@ -15719,8 +15661,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Drake Boots — Other Brown",
   "genero": "Hombre",
-  "precio": 132.88,
-  "precio_c": 4887,
+  "precio": 140.0,
+  "precio_c": 5148,
   "fotos": [
    "https://m.media-amazon.com/images/I/712p67aPN5L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81WHj2gknIL._AC_SX1024_.jpg",
@@ -18617,8 +18559,8 @@ var ZAPATOS = [
   "marca": "Fleks",
   "nombre": "Fleks West Beach Flip-Flops — Oatmeal",
   "genero": "Hombre",
-  "precio": 80.29,
-  "precio_c": 2953,
+  "precio": 80.26,
+  "precio_c": 2951,
   "fotos": [
    "https://m.media-amazon.com/images/I/61o0DBablNL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71zsmGeMZWL._AC_SX1024_.jpg",
@@ -47223,8 +47165,8 @@ var ZAPATOS = [
   "marca": "NIKE",
   "nombre": "Court Borough Low Recraft - Kids",
   "genero": "Niños",
-  "precio": 64.98,
-  "precio_c": 2390,
+  "precio": 49.99,
+  "precio_c": 1838,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/DV5457131_1.jpg?v=1787010007",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/DV5457131_2.jpg?v=1787010008",
@@ -58214,8 +58156,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Sunray Protect 4 Sandals (Infant/Toddler) — Blue",
   "genero": "Niños",
-  "precio": 36.97,
-  "precio_c": 1360,
+  "precio": 38.96,
+  "precio_c": 1433,
   "fotos": [
    "https://m.media-amazon.com/images/I/71JiycN6N6L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71JiycN6N6L._SX700_.jpg",
@@ -65193,8 +65135,8 @@ var ZAPATOS = [
   "marca": "Michael Kors",
   "nombre": "Michael Kors Jem Cameron (Little Kid/Big Kid) — Gold",
   "genero": "Niños",
-  "precio": 49.0,
-  "precio_c": 1802,
+  "precio": 56.8,
+  "precio_c": 2089,
   "fotos": [
    "https://m.media-amazon.com/images/I/71CGu3ZCVmL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71CGu3ZCVmL._SX700_.jpg",
@@ -67132,8 +67074,8 @@ var ZAPATOS = [
   "marca": "Sam Edelman",
   "nombre": "Sam Edelman Maeve Michaela (Little Kid/Big Kid) — Gold",
   "genero": "Niños",
-  "precio": 58.0,
-  "precio_c": 2133,
+  "precio": 55.59,
+  "precio_c": 2044,
   "fotos": [
    "https://m.media-amazon.com/images/I/81m7BOGnzDL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81m7BOGnzDL._SX700_.jpg",
@@ -76478,8 +76420,8 @@ var ZAPATOS = [
   "marca": "Hunter",
   "nombre": "Hunter Cuddles (Little Kids/Big Kids) — Black",
   "genero": "Niños",
-  "precio": 94.0,
-  "precio_c": 3457,
+  "precio": 113.79,
+  "precio_c": 4185,
   "fotos": [
    "https://m.media-amazon.com/images/I/61W8cNs4Y7L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61W8cNs4Y7L._SX700_.jpg",
@@ -84627,5 +84569,64 @@ var ZAPATOS = [
   ],
   "categoria": "Formales",
   "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-23656",
+  "marca": "adidas",
+  "nombre": "adidas Gazelle Bold (Big Kid) — Alumina/Rosa",
+  "genero": "Niños",
+  "precio": 47.97,
+  "precio_c": 1764,
+  "fotos": [
+   "https://images.journeys.com/images/products/1_848139_ZM.JPG",
+   "https://images.journeys.com/images/products/1_848139_ZM_ALT1.JPG",
+   "https://images.journeys.com/images/products/1_848139_ZM_ALT2.JPG",
+   "https://images.journeys.com/images/products/1_848139_ZM_ALT3.JPG"
+  ],
+  "descripcion": "La clásica Gazelle en versión Bold para niña, en gamuza alumina con detalles rosas y plataforma alta: el tenis casual de diario para la escuela y el fin de semana.",
+  "detalles": [
+   "Capellada de gamuza resistente con forro sintético suave",
+   "Lengüeta y cuello acolchados, cierre de agujetas para ajuste seguro",
+   "Las 3 franjas dentadas y plantilla acolchada",
+   "Suela de goma apilada con tracción, plataforma de aprox. 1.5\""
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-23657",
+  "marca": "adidas",
+  "nombre": "adidas Runfalcon 5 Running Shoes — Off White / Core Black / Lime Burst",
+  "genero": "Hombre",
+  "precio": 35.95,
+  "precio_c": 1322,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e4c32971cde14893bec1fc8ef21d9c9a.jpg?v=1794879432",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cfa49386664a457c8526f9c2a8d3b99a.jpg?v=1794879432",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/546cb413f063444c9dfb0848e5a1fcdc.jpg?v=1794879432",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/47f58abf43d04e789ed910dfc1113333.jpg?v=1794879432"
+  ],
+  "descripcion": "Tenis de running para hombre en blanco hueso con detalles negros y lima, con amortiguación suave para entrenar y usar todo el día.",
+  "detalles": [
+   "Entresuela Cloudfoam acolchada, suave y con soporte desde la primera puesta",
+   "Capellada de malla transpirable",
+   "Suela Adiwear duradera",
+   "Horma regular de running diario"
+  ],
+  "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "14"
+  ],
+  "categoria": "Deportivos"
  }
 ];
