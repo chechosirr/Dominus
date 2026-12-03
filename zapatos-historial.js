@@ -50909,12 +50909,56 @@ var ZAP_HISTORIAL = [
   "nombre": "Justin Boots Austin Square Toe Pull On Cowboy Boots"
  },
  {
+  "codigo": "DOM-22096",
+  "nombre": "Journee Collection WINNY KNEE HIGH BOOTS IN WIDE CALF"
+ },
+ {
+  "codigo": "DOM-22097",
+  "nombre": "Journee Collection ELANIE ZIP UP BOOTIE IN FAUX CROCO"
+ },
+ {
+  "codigo": "DOM-22098",
+  "nombre": "Journee Collection KALINDI LACE-UP BOOTIES IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22099",
+  "nombre": "Journee Collection ALONDRA KNEE HIGH BOOTS IN WIDE CALF"
+ },
+ {
   "codigo": "DOM-221",
   "nombre": "Vintage Havana Close Gamuza Castaño"
  },
  {
   "codigo": "DOM-2210",
   "nombre": "Diadora B.Elite H Italia Sport Perforated Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22100",
+  "nombre": "Journee Collection ROMER BLOCK HEEL BOOTIES IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22101",
+  "nombre": "Journee Collection KALINDI LACE-UP BOOTIES IN WIDE"
+ },
+ {
+  "codigo": "DOM-22102",
+  "nombre": "Journee Collection ROMER BLOCK HEEL BOOTIES IN WIDE"
+ },
+ {
+  "codigo": "DOM-22103",
+  "nombre": "Journee Collection ALARA CHELSEA BOOTIES IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22104",
+  "nombre": "Journee Collection ALARA CHELSEA BOOTIES IN WIDE"
+ },
+ {
+  "codigo": "DOM-22105",
+  "nombre": "Journee Collection NORALINN SOCK BOOTIES IN WIDE"
+ },
+ {
+  "codigo": "DOM-22106",
+  "nombre": "Journee Collection SETHIE PUFFY SNOW BOOTIES"
  },
  {
   "codigo": "DOM-2211",
