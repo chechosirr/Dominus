@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "3 de diciembre de 2026";
+var ZAP_VERIFICADO = "4 de diciembre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -7988,8 +7988,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Sorrento Cap Toe Oxford — Black Smooth",
   "genero": "Hombre",
-  "precio": 115.54,
-  "precio_c": 4249,
+  "precio": 129.99,
+  "precio_c": 4780,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Y6667fq2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61N-NGzA-XL._AC_SX1024_.jpg",
@@ -15626,8 +15626,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Drake Boots — Other Brown",
   "genero": "Hombre",
-  "precio": 123.74,
-  "precio_c": 4550,
+  "precio": 125.36,
+  "precio_c": 4610,
   "fotos": [
    "https://m.media-amazon.com/images/I/712p67aPN5L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81WHj2gknIL._AC_SX1024_.jpg",
@@ -16856,8 +16856,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Miami Flip — Guava",
   "genero": "Hombre",
-  "precio": 39.98,
-  "precio_c": 1470,
+  "precio": 47.5,
+  "precio_c": 1747,
   "fotos": [
    "https://m.media-amazon.com/images/I/517UZ2+0ngL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61VxSibW9TL._AC_SX1024_.jpg",
@@ -57981,8 +57981,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Fisherman Sandals (Toddler) — Navy",
   "genero": "Niños",
-  "precio": 34.95,
-  "precio_c": 1285,
+  "precio": 32.45,
+  "precio_c": 1193,
   "fotos": [
    "https://m.media-amazon.com/images/I/71n+XgSI94L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71n+XgSI94L._SX700_.jpg",
@@ -72092,8 +72092,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Faux Suede (Big Kid) — Black",
   "genero": "Niños",
-  "precio": 78.86,
-  "precio_c": 2900,
+  "precio": 78.82,
+  "precio_c": 2899,
   "fotos": [
    "https://m.media-amazon.com/images/I/51nPhbKVwjL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/51nPhbKVwjL._SX700_.jpg",
@@ -83902,8 +83902,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Patent (Big Kid) — Black Patent/Black",
   "genero": "Niños",
-  "precio": 69.04,
-  "precio_c": 2539,
+  "precio": 69.01,
+  "precio_c": 2538,
   "fotos": [
    "https://m.media-amazon.com/images/I/718hQFxrtwL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/716OYhLlcHL._SX700_.jpg",
