@@ -63,13 +63,6 @@ var ZAPATOS = [
    "Suela de goma con círculos de pivote clásicos"
   ],
   "tallas": [
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
    "10.5",
    "11",
@@ -77,7 +70,14 @@ var ZAPATOS = [
    "12",
    "13",
    "14",
-   "15"
+   "15",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5"
   ],
   "categoria": "Casuales"
  },
@@ -99,18 +99,14 @@ var ZAPATOS = [
    "Suela de goma con dibujo en espiga para tracción"
   ],
   "tallas": [
-   "5.5",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "7",
    "10.5",
    "11",
    "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "14"
   ],
   "categoria": "Casuales"
  },
@@ -135,10 +131,6 @@ var ZAPATOS = [
    "Detalles dorados de la marca"
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
    "7",
    "7.5",
    "8",
@@ -150,9 +142,7 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "13",
-   "14",
-   "15"
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -215,18 +205,15 @@ var ZAPATOS = [
    "Suela N-ergy con tecnología Stability Web"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7.5",
+   "7",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12"
+   "11.5",
+   "14.5"
   ],
   "categoria": "Casuales"
  },
@@ -283,14 +270,9 @@ var ZAPATOS = [
    "Suela de goma para tracción flexible"
   ],
   "tallas": [
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
    "6.5",
-   "9",
-   "11"
+   "7",
+   "7.5"
   ],
   "categoria": "Casuales"
  },
@@ -345,19 +327,18 @@ var ZAPATOS = [
    "Suela de goma para tracción flexible"
   ],
   "tallas": [
-   "5",
-   "5.5",
    "6",
    "6.5",
-   "7",
+   "5",
+   "5.5",
+   "11",
+   "10.5",
    "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -383,7 +364,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -394,7 +374,8 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10"
+   "10",
+   "4.5"
   ],
   "categoria": "Casuales"
  },
@@ -495,7 +476,6 @@ var ZAPATOS = [
    "Suela de goma con buen agarre"
   ],
   "tallas": [
-   "6.5",
    "7"
   ],
   "categoria": "Casuales",
@@ -522,6 +502,12 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -532,8 +518,7 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -542,8 +527,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Gazelle Indoor — Blue Bird / Cloud White / Gum",
   "genero": "Hombre",
-  "precio": 85.95,
-  "precio_c": 3161,
+  "precio": 82.95,
+  "precio_c": 3050,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/71701e02da3f482e8c9588fdacdd37f7.jpg?v=1792622532"
   ],
@@ -555,20 +540,25 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
+   "5.5",
+   "6.5",
+   "12.5",
    "11",
+   "4.5",
+   "10",
+   "13",
    "11.5",
    "12",
-   "12.5",
-   "13",
-   "14"
+   "4",
+   "8",
+   "9",
+   "6",
+   "9.5",
+   "8.5",
+   "7.5",
+   "5",
+   "10.5",
+   "7"
   ],
   "categoria": "Casuales"
  },
@@ -661,16 +651,14 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "12.5"
   ],
   "categoria": "Casuales"
  },
@@ -736,13 +724,8 @@ var ZAPATOS = [
    "Tallas listadas en numeración de hombre de EE. UU. con stock en bodega al momento de la verificación"
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "13"
+   "8",
+   "8.5"
   ],
   "categoria": "Casuales"
  },
@@ -771,9 +754,7 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -825,15 +806,10 @@ var ZAPATOS = [
    "Suela de goma con dibujo en panal y detalle Trefoil"
   ],
   "tallas": [
-   "6",
-   "6.5",
-   "7",
    "7.5",
-   "8",
    "8.5",
    "9",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -1127,12 +1103,9 @@ var ZAPATOS = [
    "Cierre con cordones"
   ],
   "tallas": [
-   "4",
-   "4.5",
    "5",
    "5.5",
-   "6",
-   "7"
+   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -1220,13 +1193,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
-   "4.5",
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -1236,8 +1206,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 530 (Big Kid) — Light Arctic Grey/NB 103 White",
   "genero": "Niños",
-  "precio": 67.99,
-  "precio_c": 2500,
+  "precio": 60.99,
+  "precio_c": 2243,
   "fotos": [
    "https://m.media-amazon.com/images/I/71gim57JkUL.jpg",
    "https://m.media-amazon.com/images/I/71+BZUYoU6L.jpg",
@@ -1284,7 +1254,6 @@ var ZAPATOS = [
   "tallas": [
    "3.5",
    "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -1332,8 +1301,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "PUMA Suede XL (Big Kid) — Negro/Blanco",
   "genero": "Niños",
-  "precio": 62.09,
-  "precio_c": 2283,
+  "precio": 58.75,
+  "precio_c": 2160,
   "fotos": [
    "https://m.media-amazon.com/images/I/61tgVT4T03L.jpg",
    "https://m.media-amazon.com/images/I/61EwFoD7kIL.jpg",
@@ -1348,11 +1317,9 @@ var ZAPATOS = [
    "Suela de goma con tracción"
   ],
   "tallas": [
-   "4",
    "4.5",
    "5",
-   "5.5",
-   "6"
+   "5.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -1378,9 +1345,11 @@ var ZAPATOS = [
    "Perforaciones para ventilación y charms Jibbitz"
   ],
   "tallas": [
-   "3",
-   "4",
-   "5"
+   "11",
+   "12",
+   "13",
+   "2",
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -1470,10 +1439,12 @@ var ZAPATOS = [
    "Suela flexible muy ligera"
   ],
   "tallas": [
-   "3",
-   "4",
-   "5",
-   "6"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -1499,10 +1470,10 @@ var ZAPATOS = [
    "Suela ligera para interior y exterior"
   ],
   "tallas": [
-   "3",
-   "4",
-   "5",
-   "6"
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -1582,7 +1553,6 @@ var ZAPATOS = [
    "Plantilla acolchada para comodidad durante todo el día"
   ],
   "tallas": [
-   "5.5",
    "6",
    "6.5",
    "7"
@@ -1636,8 +1606,10 @@ var ZAPATOS = [
    "Suela de goma durable con tracción flexible"
   ],
   "tallas": [
-   "5",
    "6",
+   "6.5",
+   "7",
+   "7.5",
    "8",
    "8.5",
    "9",
@@ -1647,7 +1619,10 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "13.5",
+   "14.5"
   ],
   "categoria": "Casuales"
  },
@@ -1758,8 +1733,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Barreda Mary Jane (Women) — Collegiate Green / Cream White / Gum",
   "genero": "Mujer",
-  "precio": 79.04,
-  "precio_c": 2907,
+  "precio": 79.38,
+  "precio_c": 2919,
   "fotos": [
    "https://m.media-amazon.com/images/I/61eEOlC9IkL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71hrW1hiH3L._SX700_.jpg",
@@ -1839,6 +1814,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
+   "12",
    "1",
    "3"
   ],
@@ -1866,8 +1842,6 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -1910,6 +1884,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -1977,7 +1952,6 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "12",
    "13",
    "14"
   ],
@@ -2004,7 +1978,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "11"
+   "8"
   ],
   "categoria": "Deportivos"
  },
@@ -2091,8 +2065,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "08.0",
-   "13.0"
+   "8"
   ],
   "categoria": "Deportivos"
  },
@@ -2117,12 +2090,12 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "06.5"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "6.5"
   ],
   "categoria": "Deportivos"
  },
@@ -2182,17 +2155,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -2217,20 +2180,20 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0",
-   "06.0",
-   "06.5"
+   "12",
+   "13",
+   "6",
+   "6.5"
   ],
   "categoria": "Deportivos"
  },
@@ -2334,6 +2297,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -2360,17 +2324,15 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
-   "10.5",
-   "11.0",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
    "11.5",
-   "12.0"
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -2465,6 +2427,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -2474,8 +2437,8 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -2509,6 +2472,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -2536,16 +2500,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9.5"
   ],
   "categoria": "Deportivos"
  },
@@ -2579,8 +2535,8 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -2640,13 +2596,10 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.5",
-   "10.5",
-   "13.0"
+   "7.5",
+   "8.5",
+   "9",
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -2671,16 +2624,14 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.5",
-   "09.0",
-   "10.0",
+   "7",
+   "7.5",
+   "8.5",
+   "9",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -2714,6 +2665,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -2749,8 +2701,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "14"
   ],
   "categoria": "Deportivos"
  },
@@ -2779,13 +2734,11 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -2845,17 +2798,13 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Deportivos"
  },
@@ -2889,6 +2838,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -2915,6 +2865,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -2924,6 +2875,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -2959,6 +2911,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -3020,17 +2973,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9"
   ],
   "categoria": "Deportivos"
  },
@@ -3071,8 +3014,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Gamecourt 3 All Court Tennis Shoes — White/Black/Black",
   "genero": "Hombre",
-  "precio": 77.81,
-  "precio_c": 2861,
+  "precio": 78.23,
+  "precio_c": 2877,
   "fotos": [
    "https://m.media-amazon.com/images/I/617sP+ed7HL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71cwElEUtVL._AC_SX1024_.jpg",
@@ -3087,17 +3030,20 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
+   "6.5",
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "14"
   ],
   "categoria": "Deportivos"
  },
@@ -3207,8 +3153,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Air Force 1 Low QS 'Team Red'",
   "genero": "Hombre",
-  "precio": 150.0,
-  "precio_c": 5516,
+  "precio": 119.98,
+  "precio_c": 4412,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IR1940600_M120.jpg?v=1792595660",
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IR1940600_M122.jpg?v=1792595667",
@@ -3267,8 +3213,7 @@ var ZAPATOS = [
    "11.5",
    "12",
    "13",
-   "14",
-   "15"
+   "14"
   ],
   "categoria": "Deportivos"
  },
@@ -3277,8 +3222,8 @@ var ZAPATOS = [
   "marca": "Jordan",
   "nombre": "Jordan Air Jordan 1 Mid SE",
   "genero": "Hombre",
-  "precio": 150.0,
-  "precio_c": 5516,
+  "precio": 129.98,
+  "precio_c": 4780,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IZ9293_20001_M085.jpg?v=1793022233",
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IZ9293_20001_M087.jpg?v=1793022233",
@@ -3362,18 +3307,13 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "11.5",
-   "12",
-   "13",
-   "14"
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -4264,17 +4204,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "7"
   ],
   "categoria": "Deportivos"
  },
@@ -4335,7 +4265,6 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -4344,7 +4273,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
+   "11.5",
    "13"
   ],
   "categoria": "Deportivos"
@@ -4464,8 +4393,6 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -4473,6 +4400,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -4499,17 +4427,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "6"
   ],
   "categoria": "Deportivos"
  },
@@ -4518,8 +4436,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas adiZero Evo SL Running Shoes — Clear Sky/Carbon/Silver Metallic",
   "genero": "Hombre",
-  "precio": 145.0,
-  "precio_c": 5332,
+  "precio": 123.0,
+  "precio_c": 4523,
   "fotos": [
    "https://m.media-amazon.com/images/I/61f266wK4CL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71aL87N9FbL._AC_SX1024_.jpg",
@@ -4534,17 +4452,17 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
+   "6.5",
    "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Deportivos"
  },
@@ -4662,14 +4580,8 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Deportivos"
  },
@@ -4703,8 +4615,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Deportivos"
  },
@@ -4761,17 +4675,8 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "5.5",
+   "7.5"
   ],
   "categoria": "Deportivos"
  },
@@ -4924,17 +4829,14 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -4943,8 +4845,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Nelson Wing Tip Dress Casual Oxford — Black",
   "genero": "Hombre",
-  "precio": 77.76,
-  "precio_c": 2860,
+  "precio": 77.84,
+  "precio_c": 2862,
   "fotos": [
    "https://m.media-amazon.com/images/I/71iL2L9yBqL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61mPx46P-OL._AC_SX1024_.jpg",
@@ -4968,8 +4870,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -4994,7 +4899,6 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -5003,6 +4907,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -5032,12 +4937,7 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -5073,8 +4973,8 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -5099,17 +4999,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "7"
   ],
   "categoria": "Formales"
  },
@@ -5135,7 +5025,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -5143,8 +5032,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -5169,17 +5060,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8.5"
   ],
   "categoria": "Formales"
  },
@@ -5188,8 +5069,8 @@ var ZAPATOS = [
   "marca": "Dr. Scholl's",
   "nombre": "Dr. Scholl's City Cloud Oxford — Brown",
   "genero": "Hombre",
-  "precio": 64.34,
-  "precio_c": 2366,
+  "precio": 64.38,
+  "precio_c": 2368,
   "fotos": [
    "https://m.media-amazon.com/images/I/714I2++cRBL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71rhKMPYWCL._AC_SX1024_.jpg",
@@ -5204,17 +5085,10 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -5241,15 +5115,12 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
    "8.5",
-   "9",
    "9.5",
    "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -5283,8 +5154,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -5293,8 +5167,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Luca Moccasin Toe Penny Loafer Lightweight Comfortable Slip-On — Cognac",
   "genero": "Hombre",
-  "precio": 68.48,
-  "precio_c": 2518,
+  "precio": 68.5,
+  "precio_c": 2519,
   "fotos": [
    "https://m.media-amazon.com/images/I/61nLtUjkIZL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61QmIbIsUML._AC_SX1024_.jpg",
@@ -5311,15 +5185,12 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -5348,13 +5219,9 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -5388,8 +5255,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -5423,8 +5292,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -5449,17 +5320,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -5484,16 +5345,10 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
+   "12.5",
    "13"
   ],
   "categoria": "Formales"
@@ -5519,17 +5374,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -5554,17 +5399,13 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -5589,15 +5430,10 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
-   "8",
    "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
    "12",
    "13"
   ],
@@ -5624,17 +5460,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8.5"
   ],
   "categoria": "Formales"
  },
@@ -5659,8 +5485,6 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -5668,8 +5492,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -5696,15 +5523,10 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10.5"
   ],
   "categoria": "Formales"
  },
@@ -5713,8 +5535,8 @@ var ZAPATOS = [
   "marca": "Kenneth Cole",
   "nombre": "Kenneth Cole Nio Wing Lace Up Oxford — Black Leather",
   "genero": "Hombre",
-  "precio": 76.85,
-  "precio_c": 2826,
+  "precio": 77.16,
+  "precio_c": 2837,
   "fotos": [
    "https://m.media-amazon.com/images/I/616nJ8mAtAL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61RQOUKZDAL._AC_SX1024_.jpg",
@@ -5737,9 +5559,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -5748,8 +5568,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Aspire Knit Moccasin Toe Sneaker Oxford Comfortable Lightweight Fabric Lace Up — Navy",
   "genero": "Hombre",
-  "precio": 60.71,
-  "precio_c": 2233,
+  "precio": 60.74,
+  "precio_c": 2234,
   "fotos": [
    "https://m.media-amazon.com/images/I/71CIeU5yE+L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61su6tNSNIL._AC_SX1024_.jpg",
@@ -5764,17 +5584,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8.5"
   ],
   "categoria": "Formales"
  },
@@ -5799,17 +5609,9 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -5838,13 +5640,8 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -5878,8 +5675,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -5906,15 +5705,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8"
   ],
   "categoria": "Formales"
  },
@@ -5939,17 +5730,13 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -5974,17 +5761,8 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -6009,17 +5787,11 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
-   "11",
+   "11.5",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -6051,10 +5823,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -6080,16 +5849,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -6114,7 +5876,6 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -6123,8 +5884,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Formales"
  },
@@ -6149,6 +5909,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -6158,6 +5919,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -6194,7 +5956,9 @@ var ZAPATOS = [
    "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -6228,8 +5992,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -6238,7 +6005,7 @@ var ZAPATOS = [
   "marca": "Dr. Scholl's",
   "nombre": "Dr. Scholl's Stuart Slip-On Derby Shoes — Black",
   "genero": "Hombre",
-  "precio": 75.92,
+  "precio": 75.93,
   "precio_c": 2792,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Xiih24VeL._AC_SX1024_.jpg",
@@ -6254,16 +6021,10 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
    "13"
   ],
   "categoria": "Formales"
@@ -6289,13 +6050,9 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
-   "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
    "11",
    "12",
@@ -6308,8 +6065,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Tarango Modified Cap Toe Oxford — Black/White",
   "genero": "Hombre",
-  "precio": 114.33,
-  "precio_c": 4204,
+  "precio": 114.97,
+  "precio_c": 4228,
   "fotos": [
    "https://m.media-amazon.com/images/I/71G9LElH3QL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71kCCfURafL._AC_SX1024_.jpg",
@@ -6333,8 +6090,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -6360,14 +6119,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -6378,8 +6136,8 @@ var ZAPATOS = [
   "marca": "Anthony Veer",
   "nombre": "Anthony Veer Como Penny Loafers — Black White Leather",
   "genero": "Hombre",
-  "precio": 232.99,
-  "precio_c": 8568,
+  "precio": 289.0,
+  "precio_c": 10628,
   "fotos": [
    "https://m.media-amazon.com/images/I/61rVrFDvHgL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61CSoFlBD8L._AC_SX1024_.jpg",
@@ -6394,17 +6152,13 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -6413,8 +6167,8 @@ var ZAPATOS = [
   "marca": "Anthony Veer",
   "nombre": "Anthony Veer Windsor Brogue Cap-Toe — Obsidian Black Leather",
   "genero": "Hombre",
-  "precio": 358.99,
-  "precio_c": 13201,
+  "precio": 329.2,
+  "precio_c": 12106,
   "fotos": [
    "https://m.media-amazon.com/images/I/71RNSFNRuWL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61mUEBOlIWL._AC_SX1024_.jpg",
@@ -6429,17 +6183,11 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -6473,8 +6221,12 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15",
+   "16"
   ],
   "categoria": "Formales"
  },
@@ -6499,17 +6251,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8.5"
   ],
   "categoria": "Formales"
  },
@@ -6535,7 +6277,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -6543,7 +6284,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
+   "11.5",
    "13"
   ],
   "categoria": "Formales"
@@ -6570,16 +6311,15 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -6613,6 +6353,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -6623,8 +6364,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Newmark Grand Plain Toe Oxfords — Dark Chocolate/Black",
   "genero": "Hombre",
-  "precio": 103.13,
-  "precio_c": 3793,
+  "precio": 103.78,
+  "precio_c": 3816,
   "fotos": [
    "https://m.media-amazon.com/images/I/71PQmbEXntL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71nVMJisJ5L._AC_SX1024_.jpg",
@@ -6639,16 +6380,9 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
    "13"
   ],
   "categoria": "Formales"
@@ -6658,8 +6392,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Grand Neoclassic Flexcraft Wingtip Oxford — Black/Black",
   "genero": "Hombre",
-  "precio": 171.5,
-  "precio_c": 6307,
+  "precio": 173.59,
+  "precio_c": 6384,
   "fotos": [
    "https://m.media-amazon.com/images/I/71rq+Zt9IcL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71zJzLcMoBL._AC_SX1024_.jpg",
@@ -6683,6 +6417,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -6709,17 +6444,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -6744,17 +6469,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "7"
   ],
   "categoria": "Formales"
  },
@@ -6780,15 +6495,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
    "13"
   ],
   "categoria": "Formales"
@@ -6814,6 +6520,10 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -6822,9 +6532,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -6851,15 +6559,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9.5"
   ],
   "categoria": "Formales"
  },
@@ -6888,9 +6588,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
    "10.5",
    "11",
    "12",
@@ -6919,8 +6617,6 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -6958,13 +6654,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -6998,6 +6688,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -7024,17 +6715,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8"
   ],
   "categoria": "Formales"
  },
@@ -7068,6 +6749,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -7130,7 +6812,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -7138,6 +6819,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -7164,17 +6846,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Formales"
  },
@@ -7199,8 +6871,6 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -7208,8 +6878,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -7234,17 +6906,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "6.5"
   ],
   "categoria": "Formales"
  },
@@ -7269,15 +6931,13 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -7288,8 +6948,8 @@ var ZAPATOS = [
   "marca": "Peter Millar",
   "nombre": "Peter Millar Madison Penny Loafer — Chocolate",
   "genero": "Hombre",
-  "precio": 360.0,
-  "precio_c": 13239,
+  "precio": 290.0,
+  "precio_c": 10664,
   "fotos": [
    "https://m.media-amazon.com/images/I/71fOGZ6fyXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81CDgyYe6WL._AC_SX1024_.jpg",
@@ -7304,8 +6964,6 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -7313,6 +6971,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -7340,7 +6999,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -7348,7 +7006,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
+   "11.5",
    "13"
   ],
   "categoria": "Formales"
@@ -7375,16 +7033,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -7409,6 +7059,8 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
+   "6",
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -7418,8 +7070,14 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "13.5",
+   "14",
+   "14.5",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -7444,8 +7102,6 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -7453,8 +7109,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -7479,17 +7137,16 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -7515,16 +7172,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "14",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -7549,17 +7203,16 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -7584,16 +7237,9 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
+   "11.5",
    "13"
   ],
   "categoria": "Formales"
@@ -7628,8 +7274,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -7654,15 +7302,12 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -7689,17 +7334,10 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9.5"
   ],
   "categoria": "Formales"
  },
@@ -7724,15 +7362,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
    "12",
    "13"
   ],
@@ -7762,12 +7392,12 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -7794,17 +7424,11 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10.5"
   ],
   "categoria": "Formales"
  },
@@ -7836,10 +7460,8 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -7865,7 +7487,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -7873,8 +7494,9 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -7899,17 +7521,14 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -7934,17 +7553,7 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "7"
   ],
   "categoria": "Formales"
  },
@@ -7969,15 +7578,14 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -7988,8 +7596,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Sorrento Cap Toe Oxford — Black Smooth",
   "genero": "Hombre",
-  "precio": 129.99,
-  "precio_c": 4780,
+  "precio": 127.61,
+  "precio_c": 4693,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Y6667fq2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61N-NGzA-XL._AC_SX1024_.jpg",
@@ -8006,15 +7614,14 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -8055,8 +7662,8 @@ var ZAPATOS = [
   "marca": "Kenneth Cole",
   "nombre": "Kenneth Cole Tully Cap Toe Oxford — Dark Grey Leather",
   "genero": "Hombre",
-  "precio": 116.33,
-  "precio_c": 4278,
+  "precio": 117.84,
+  "precio_c": 4333,
   "fotos": [
    "https://m.media-amazon.com/images/I/61CnRGGtQDL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61fjlHXp66L._AC_SX1024_.jpg",
@@ -8079,7 +7686,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -8106,17 +7713,12 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -8142,16 +7744,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
    "10.5",
-   "11",
+   "11.5",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -8160,8 +7756,8 @@ var ZAPATOS = [
   "marca": "Marc Joseph New York",
   "nombre": "Marc Joseph New York Steven Road Venetian Loafers (Hands-Free Technology) — Cognac Napa Leather",
   "genero": "Hombre",
-  "precio": 109.95,
-  "precio_c": 4043,
+  "precio": 84.95,
+  "precio_c": 3124,
   "fotos": [
    "https://m.media-amazon.com/images/I/71tXYSo6ATL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71atj1tv8YL._AC_SX1024_.jpg",
@@ -8176,6 +7772,8 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
+   "6",
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -8185,8 +7783,12 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "13.5",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -8221,7 +7823,9 @@ var ZAPATOS = [
    "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -8281,15 +7885,10 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -8500,8 +8099,8 @@ var ZAPATOS = [
   "marca": "Tommy Hilfiger",
   "nombre": "Tommy Hilfiger Momil — Navy Multi",
   "genero": "Hombre",
-  "precio": 48.42,
-  "precio_c": 1781,
+  "precio": 48.81,
+  "precio_c": 1795,
   "fotos": [
    "https://m.media-amazon.com/images/I/61NV9YTeeJL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71GQo2j0qlL._AC_SX1024_.jpg",
@@ -8516,17 +8115,7 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -8550,17 +8139,13 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Casuales"
  },
@@ -8620,15 +8205,9 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
    "12",
    "13"
   ],
@@ -8655,17 +8234,11 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -8690,16 +8263,10 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
    "12",
+   "12.5",
    "13"
   ],
   "categoria": "Casuales"
@@ -8726,13 +8293,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -8796,15 +8359,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
-   "12",
    "13"
   ],
   "categoria": "Casuales"
@@ -8830,17 +8387,7 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "7"
   ],
   "categoria": "Casuales"
  },
@@ -8865,13 +8412,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -10143,15 +9685,14 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -10186,7 +9727,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -10197,8 +9738,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Renegade Moc Toe Penny Loafer — Gray Multi",
   "genero": "Hombre",
-  "precio": 100.26,
-  "precio_c": 3687,
+  "precio": 100.2,
+  "precio_c": 3685,
   "fotos": [
    "https://m.media-amazon.com/images/I/71y2bZBJ8uL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71vXnrgXvYL._AC_SX1024_.jpg",
@@ -10222,8 +9763,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Elegantes"
  },
@@ -10232,8 +9772,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Ridgely Moc Toe Slip-On Loafer — Charcoal",
   "genero": "Hombre",
-  "precio": 72.51,
-  "precio_c": 2666,
+  "precio": 74.99,
+  "precio_c": 2758,
   "fotos": [
    "https://m.media-amazon.com/images/I/71dIsAM28sL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81BBY9APd1L._AC_SX1024_.jpg",
@@ -10257,8 +9797,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10284,7 +9826,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -10292,8 +9833,9 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10302,8 +9844,8 @@ var ZAPATOS = [
   "marca": "Deer Stags",
   "nombre": "Deer Stags Herman Tassel Loafer — Cognac Simulated Leather",
   "genero": "Hombre",
-  "precio": 55.0,
-  "precio_c": 2023,
+  "precio": 51.25,
+  "precio_c": 1885,
   "fotos": [
    "https://m.media-amazon.com/images/I/81-ueepaXtL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71XAbsa3R8L._AC_SX1024_.jpg",
@@ -10318,8 +9860,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -10327,6 +9867,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -10354,16 +9895,14 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10388,7 +9927,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -10397,8 +9935,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10424,7 +9964,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -10432,8 +9971,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10458,17 +9999,13 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -10494,16 +10031,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -10528,7 +10058,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -10537,8 +10066,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10567,13 +10098,13 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "15"
   ],
   "categoria": "Elegantes"
  },
@@ -10607,8 +10138,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10636,14 +10169,11 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10677,6 +10207,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -10709,8 +10240,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "15"
   ],
   "categoria": "Elegantes"
  },
@@ -10719,8 +10252,8 @@ var ZAPATOS = [
   "marca": "Kenneth Cole",
   "nombre": "Kenneth Cole Cheer Single Monk Strap — Light Natural Leather",
   "genero": "Hombre",
-  "precio": 70.31,
-  "precio_c": 2586,
+  "precio": 70.49,
+  "precio_c": 2592,
   "fotos": [
    "https://m.media-amazon.com/images/I/61BipEuSe-L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61mMMo2NrYL._AC_SX1024_.jpg",
@@ -10740,12 +10273,7 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9.5"
   ],
   "categoria": "Elegantes"
  },
@@ -10770,17 +10298,15 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10805,16 +10331,8 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
+   "11.5",
    "13"
   ],
   "categoria": "Elegantes"
@@ -10840,15 +10358,13 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -10875,17 +10391,8 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Elegantes"
  },
@@ -10911,14 +10418,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
    "12",
    "13"
   ],
@@ -10954,8 +10453,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10964,8 +10465,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Broome Grand Lug Sole Bit Loaferss — Burgundy Box Brush Off/Black",
   "genero": "Hombre",
-  "precio": 172.0,
-  "precio_c": 6325,
+  "precio": 155.77,
+  "precio_c": 5728,
   "fotos": [
    "https://m.media-amazon.com/images/I/71qh-rd7+lL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71iKzfDkULL._AC_SX1024_.jpg",
@@ -10989,6 +10490,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11023,7 +10525,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11034,8 +10536,8 @@ var ZAPATOS = [
   "marca": "Taft",
   "nombre": "Taft Russell Bit Loafers — Brown",
   "genero": "Hombre",
-  "precio": 284.99,
-  "precio_c": 10480,
+  "precio": 216.5,
+  "precio_c": 7962,
   "fotos": [
    "https://m.media-amazon.com/images/I/61qJtjmKbdL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61eIgSpYmDL._AC_SX1024_.jpg",
@@ -11050,16 +10552,9 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
    "13"
   ],
   "categoria": "Elegantes"
@@ -11085,17 +10580,9 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Elegantes"
  },
@@ -11129,6 +10616,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11190,17 +10678,14 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
    "10",
    "10.5",
    "11",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -11260,15 +10745,8 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11296,7 +10774,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -11304,8 +10781,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -11333,13 +10809,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
    "13"
   ],
   "categoria": "Elegantes"
@@ -11366,15 +10835,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
    "13"
   ],
   "categoria": "Elegantes"
@@ -11409,6 +10871,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11437,15 +10900,11 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -11454,8 +10913,8 @@ var ZAPATOS = [
   "marca": "Anthony Veer",
   "nombre": "Anthony Veer Beaumont Double Monk Loafers — Obsidian Black Leather",
   "genero": "Hombre",
-  "precio": 306.1,
-  "precio_c": 11257,
+  "precio": 309.0,
+  "precio_c": 11363,
   "fotos": [
    "https://m.media-amazon.com/images/I/71XLCAqAB+L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Knfr7MInL._AC_SX1024_.jpg",
@@ -11470,15 +10929,12 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11505,15 +10961,12 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11541,16 +10994,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Elegantes"
  },
@@ -11575,17 +11021,7 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Elegantes"
  },
@@ -11610,15 +11046,13 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11645,17 +11079,8 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9"
   ],
   "categoria": "Elegantes"
  },
@@ -11680,8 +11105,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -11689,6 +11112,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11715,17 +11139,10 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
+   "6.5",
    "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "12.5"
   ],
   "categoria": "Elegantes"
  },
@@ -11750,17 +11167,12 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Elegantes"
  },
@@ -11785,7 +11197,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -11794,6 +11205,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11820,17 +11232,12 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Elegantes"
  },
@@ -11855,8 +11262,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -11864,6 +11269,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -11899,8 +11305,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -11925,17 +11333,15 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -11960,17 +11366,12 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
+   "6.5",
    "7.5",
-   "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12.5"
   ],
   "categoria": "Elegantes"
  },
@@ -12030,17 +11431,11 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -12065,8 +11460,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -12074,6 +11467,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -12100,17 +11494,16 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12135,17 +11528,15 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12170,15 +11561,13 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -12214,8 +11603,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12240,11 +11631,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -12311,7 +11697,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -12319,8 +11704,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12350,12 +11737,8 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -12380,17 +11763,11 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Elegantes"
  },
@@ -12416,16 +11793,12 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -12451,7 +11824,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -12459,8 +11831,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12485,17 +11859,12 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10.5"
   ],
   "categoria": "Elegantes"
  },
@@ -12555,17 +11924,15 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12590,16 +11957,10 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
    "13"
   ],
   "categoria": "Elegantes"
@@ -12625,17 +11986,8 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "5.5",
+   "7.5"
   ],
   "categoria": "Elegantes"
  },
@@ -12669,8 +12021,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12696,7 +12050,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -12704,8 +12057,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12749,8 +12104,8 @@ var ZAPATOS = [
   "marca": "ECCO",
   "nombre": "ECCO London Oxford — Cocoa Brown Suede",
   "genero": "Hombre",
-  "precio": 169.99,
-  "precio_c": 6251,
+  "precio": 146.5,
+  "precio_c": 5387,
   "fotos": [
    "https://m.media-amazon.com/images/I/81Rd4-DT1DL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81aKRoQJjBL._AC_SX1024_.jpg",
@@ -12765,17 +12120,7 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "6.5"
   ],
   "categoria": "Elegantes"
  },
@@ -12809,8 +12154,8 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Elegantes"
  },
@@ -12835,17 +12180,15 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12879,8 +12222,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12905,16 +12250,9 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
    "13"
   ],
   "categoria": "Elegantes"
@@ -12949,8 +12287,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -12975,17 +12315,8 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10.5"
   ],
   "categoria": "Elegantes"
  },
@@ -13019,6 +12350,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -13045,8 +12377,6 @@ var ZAPATOS = [
    "Detalles clásicos de vestir"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -13054,8 +12384,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -13089,8 +12421,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -13646,8 +12980,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Circuit DC Plain Toe Chukka — Black",
   "genero": "Hombre",
-  "precio": 59.99,
-  "precio_c": 2206,
+  "precio": 69.95,
+  "precio_c": 2572,
   "fotos": [
    "https://m.media-amazon.com/images/I/61gP-+0afhL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/710jUD98w-L._AC_SX1024_.jpg",
@@ -13671,7 +13005,8 @@ var ZAPATOS = [
    "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Botas"
  },
@@ -13696,17 +13031,14 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Botas"
  },
@@ -13731,17 +13063,8 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10.5"
   ],
   "categoria": "Botas"
  },
@@ -13767,7 +13090,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -13775,6 +13097,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -13810,6 +13133,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -13845,8 +13169,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Botas"
  },
@@ -13872,16 +13198,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Botas"
  },
@@ -13906,14 +13229,8 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -13941,17 +13258,12 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Botas"
  },
@@ -13976,17 +13288,8 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Botas"
  },
@@ -14011,17 +13314,12 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
+   "6",
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Botas"
  },
@@ -14046,14 +13344,9 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -14117,16 +13410,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Botas"
  },
@@ -14839,8 +14129,6 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -14848,8 +14136,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Botas"
  },
@@ -14927,8 +14218,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Hightrail Waterproof Hiking Boots — Magnet/Burnt Brick",
   "genero": "Hombre",
-  "precio": 123.63,
-  "precio_c": 4546,
+  "precio": 124.22,
+  "precio_c": 4568,
   "fotos": [
    "https://m.media-amazon.com/images/I/71t3TEUxbpL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61Iuy6RpMgL._AC_SX1024_.jpg",
@@ -14944,16 +14235,11 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10.5"
   ],
   "categoria": "Botas"
  },
@@ -14992,8 +14278,8 @@ var ZAPATOS = [
   "marca": "To Boot New York",
   "nombre": "To Boot New York Jenner — Chocolate",
   "genero": "Hombre",
-  "precio": 435.0,
-  "precio_c": 15997,
+  "precio": 307.5,
+  "precio_c": 11308,
   "fotos": [
    "https://m.media-amazon.com/images/I/71AIXi0lzoL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81eYq9w8CsL._AC_SX1024_.jpg",
@@ -15008,13 +14294,7 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
    "10.5",
    "11",
    "12",
@@ -15043,17 +14323,9 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
    "12",
-   "13"
+   "14",
+   "15"
   ],
   "categoria": "Botas"
  },
@@ -15078,15 +14350,13 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -15113,17 +14383,18 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Botas"
  },
@@ -15183,17 +14454,7 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Botas"
  },
@@ -15218,17 +14479,9 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
    "7.5",
-   "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Botas"
  },
@@ -15346,16 +14599,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Botas"
  },
@@ -15408,17 +14654,7 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "5.5"
   ],
   "categoria": "Botas"
  },
@@ -15487,8 +14723,10 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Botas"
  },
@@ -15522,8 +14760,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Botas"
  },
@@ -15557,8 +14798,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Botas"
  },
@@ -15583,17 +14827,7 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "7"
   ],
   "categoria": "Botas"
  },
@@ -15626,8 +14860,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Drake Boots — Other Brown",
   "genero": "Hombre",
-  "precio": 125.36,
-  "precio_c": 4610,
+  "precio": 123.74,
+  "precio_c": 4550,
   "fotos": [
    "https://m.media-amazon.com/images/I/712p67aPN5L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81WHj2gknIL._AC_SX1024_.jpg",
@@ -15651,6 +14885,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -15677,16 +14912,13 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
    "13"
   ],
   "categoria": "Botas"
@@ -15773,17 +15005,12 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
+   "6.5",
    "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "13.5",
+   "15.5"
   ],
   "categoria": "Botas"
  },
@@ -15817,6 +15044,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -15840,6 +15068,7 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -15849,8 +15078,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Botas"
  },
@@ -15875,17 +15107,7 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9"
   ],
   "categoria": "Botas"
  },
@@ -15894,8 +15116,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Midtown Plain Toe Zipper Boots — Brown Smooth",
   "genero": "Hombre",
-  "precio": 159.95,
-  "precio_c": 5882,
+  "precio": 129.99,
+  "precio_c": 4780,
   "fotos": [
    "https://m.media-amazon.com/images/I/61g08Q5D57L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71ufNuBP9kL._AC_SX1024_.jpg",
@@ -15914,12 +15136,15 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15",
+   "16"
   ],
   "categoria": "Botas"
  },
@@ -16011,16 +15236,10 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
+   "11.5",
    "13"
   ],
   "categoria": "Botas"
@@ -16079,16 +15298,13 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
+   "11.5",
    "13"
   ],
   "categoria": "Botas"
@@ -16175,17 +15391,13 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
+   "6.5",
    "7.5",
-   "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "12.5",
+   "13.5"
   ],
   "categoria": "Botas"
  },
@@ -16194,8 +15406,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Targhee IV Waterproof Hiking Boots — Triple Black",
   "genero": "Hombre",
-  "precio": 199.95,
-  "precio_c": 7353,
+  "precio": 152.49,
+  "precio_c": 5608,
   "fotos": [
    "https://m.media-amazon.com/images/I/71+UZkxw6HL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Z8TrwfwzL._AC_SX1024_.jpg",
@@ -16219,8 +15431,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Botas"
  },
@@ -16245,17 +15460,13 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Botas"
  },
@@ -16313,15 +15524,11 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
-   "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -16348,15 +15555,10 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -16383,17 +15585,14 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
+   "5.5",
+   "6.5",
    "7.5",
-   "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12.5",
+   "13.5",
+   "14.5"
   ],
   "categoria": "Chanclas"
  },
@@ -16452,17 +15651,15 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5",
+   "6",
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "13",
+   "14",
+   "15",
+   "18"
   ],
   "categoria": "Chanclas"
  },
@@ -16487,16 +15684,11 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
+   "12.5",
    "13"
   ],
   "categoria": "Chanclas"
@@ -16523,16 +15715,14 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Chanclas"
  },
@@ -16541,8 +15731,8 @@ var ZAPATOS = [
   "marca": "Dockers",
   "nombre": "Dockers Laguna Thong Sandal — Briar",
   "genero": "Hombre",
-  "precio": 47.93,
-  "precio_c": 1763,
+  "precio": 47.79,
+  "precio_c": 1757,
   "fotos": [
    "https://m.media-amazon.com/images/I/71BIzfVbiYL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71clu1M3HiL._AC_SX1024_.jpg",
@@ -16557,17 +15747,9 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -16662,17 +15844,13 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -16698,16 +15876,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -16768,13 +15939,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -16786,8 +15953,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Ignite Pro 8 Flip Flops — Black/Black/Black",
   "genero": "Hombre",
-  "precio": 46.67,
-  "precio_c": 1716,
+  "precio": 47.56,
+  "precio_c": 1749,
   "fotos": [
    "https://m.media-amazon.com/images/I/619Q7sBB2pL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/716oVAFNfVL._AC_SX1024_.jpg",
@@ -16803,13 +15970,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -16837,17 +16000,14 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "6",
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Chanclas"
  },
@@ -16872,17 +16032,7 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "5"
   ],
   "categoria": "Chanclas"
  },
@@ -16907,14 +16057,9 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -16943,16 +16088,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -16961,8 +16103,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Fuzz Scuff — Dark Cocoa",
   "genero": "Hombre",
-  "precio": 47.49,
-  "precio_c": 1746,
+  "precio": 39.99,
+  "precio_c": 1471,
   "fotos": [
    "https://m.media-amazon.com/images/I/81BKI2gYwkL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71greDrd7SL._AC_SX1024_.jpg",
@@ -16977,17 +16119,17 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5",
+   "6",
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Chanclas"
  },
@@ -17097,17 +16239,7 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8"
   ],
   "categoria": "Chanclas"
  },
@@ -17167,16 +16299,7 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
    "13"
   ],
   "categoria": "Chanclas"
@@ -17202,17 +16325,10 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
+   "4",
+   "6",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -17236,17 +16352,7 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8"
   ],
   "categoria": "Chanclas"
  },
@@ -17271,17 +16377,16 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "6",
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Chanclas"
  },
@@ -17305,16 +16410,6 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
    "13"
   ],
   "categoria": "Chanclas"
@@ -17340,16 +16435,10 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
+   "12.5",
    "13"
   ],
   "categoria": "Chanclas"
@@ -17779,8 +16868,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Rio Bravo 3-Strap River Sandal — Brown",
   "genero": "Hombre",
-  "precio": 54.55,
-  "precio_c": 2006,
+  "precio": 54.57,
+  "precio_c": 2007,
   "fotos": [
    "https://m.media-amazon.com/images/I/718ox+QTy+L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71GvKFW2HYL._AC_SX1024_.jpg",
@@ -17795,16 +16884,12 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -17830,16 +16915,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -17865,16 +16947,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -17899,14 +16975,9 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -17934,17 +17005,12 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5",
+   "6",
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -17970,16 +17036,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -17988,8 +17051,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Waimea Leather Flip-Flops — Brindle/Birch",
   "genero": "Hombre",
-  "precio": 80.71,
-  "precio_c": 2968,
+  "precio": 80.36,
+  "precio_c": 2955,
   "fotos": [
    "https://m.media-amazon.com/images/I/71oBCy9j8OL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61LzjEM+NCL._AC_SX1024_.jpg",
@@ -18003,17 +17066,9 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "14",
+   "15"
   ],
   "categoria": "Chanclas"
  },
@@ -18038,14 +17093,8 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -18073,17 +17122,10 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
+   "6",
    "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -18127,7 +17169,7 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Laguna Slide Sandal Lightweight and Comfortable — Brown",
   "genero": "Hombre",
-  "precio": 69.95,
+  "precio": 69.93,
   "precio_c": 2572,
   "fotos": [
    "https://m.media-amazon.com/images/I/61TdLUI3jGL._AC_SX1024_.jpg",
@@ -18144,16 +17186,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -18177,17 +17216,7 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "7"
   ],
   "categoria": "Chanclas"
  },
@@ -18196,8 +17225,8 @@ var ZAPATOS = [
   "marca": "SOREL",
   "nombre": "SOREL Byways Mule — Velvet Tan/Tobacco",
   "genero": "Hombre",
-  "precio": 88.49,
-  "precio_c": 3254,
+  "precio": 87.96,
+  "precio_c": 3235,
   "fotos": [
    "https://m.media-amazon.com/images/I/71iOrVoijfL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71yMX2k7C9L._AC_SX1024_.jpg",
@@ -18213,16 +17242,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
    "12",
-   "13"
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -18247,17 +17270,13 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5",
+   "6",
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -18282,17 +17301,11 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5",
+   "6",
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -18316,16 +17329,6 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
    "13"
   ],
   "categoria": "Chanclas"
@@ -18351,17 +17354,16 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5",
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14",
+   "15",
+   "16"
   ],
   "categoria": "Chanclas"
  },
@@ -18386,17 +17388,9 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -18423,14 +17417,8 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -18456,16 +17444,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -18490,17 +17471,7 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "6"
   ],
   "categoria": "Chanclas"
  },
@@ -18525,14 +17496,8 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -18544,8 +17509,8 @@ var ZAPATOS = [
   "marca": "Columbia",
   "nombre": "Columbia Peakfreak Roam Sandal — Alpine Tundra/Kettle",
   "genero": "Hombre",
-  "precio": 67.15,
-  "precio_c": 2469,
+  "precio": 55.5,
+  "precio_c": 2041,
   "fotos": [
    "https://m.media-amazon.com/images/I/71CfssyhOrL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71hlidxiJXL._AC_SX1024_.jpg",
@@ -18560,17 +17525,9 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -18579,8 +17536,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans FU Super Lowpro Mules — Taupe",
   "genero": "Hombre",
-  "precio": 82.0,
-  "precio_c": 3015,
+  "precio": 71.53,
+  "precio_c": 2630,
   "fotos": [
    "https://m.media-amazon.com/images/I/816Yvki+7xL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/713zkKKjM2L._AC_SX1024_.jpg",
@@ -18595,17 +17552,13 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5.5",
+   "6",
+   "6.5",
    "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8.5"
   ],
   "categoria": "Chanclas"
  },
@@ -18630,14 +17583,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -18648,8 +17596,8 @@ var ZAPATOS = [
   "marca": "Dr. Martens",
   "nombre": "Dr. Martens Gryphon Sandals — Black",
   "genero": "Hombre",
-  "precio": 121.77,
-  "precio_c": 4478,
+  "precio": 123.22,
+  "precio_c": 4531,
   "fotos": [
    "https://m.media-amazon.com/images/I/71TacFRFeeL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71vW9sRSkJL._AC_SX1024_.jpg",
@@ -18664,17 +17612,13 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5",
+   "6",
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -18708,6 +17652,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
    "13"
   ],
@@ -18718,8 +17663,8 @@ var ZAPATOS = [
   "marca": "Danner",
   "nombre": "Danner Fullbore Id Sandal — Olive",
   "genero": "Hombre",
-  "precio": 144.96,
-  "precio_c": 5331,
+  "precio": 117.97,
+  "precio_c": 4338,
   "fotos": [
    "https://m.media-amazon.com/images/I/71yBJrECLaL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71poUZWEamL._AC_SX1024_.jpg",
@@ -18735,16 +17680,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -18770,13 +17709,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -18804,17 +17739,13 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
    "7.5",
-   "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12.5",
+   "13.5"
   ],
   "categoria": "Chanclas"
  },
@@ -18840,16 +17771,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -18874,6 +17798,10 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -18882,9 +17810,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -18893,8 +17819,8 @@ var ZAPATOS = [
   "marca": "Allen Edmonds",
   "nombre": "Allen Edmonds Davenport Fisherman Sandals — Dark Brown",
   "genero": "Hombre",
-  "precio": 194.29,
-  "precio_c": 7145,
+  "precio": 194.55,
+  "precio_c": 7154,
   "fotos": [
    "https://m.media-amazon.com/images/I/61c8eE0UQ4L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61-h+rFKqAL._AC_SX1024_.jpg",
@@ -18909,17 +17835,10 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -18979,17 +17898,10 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -19360,16 +18272,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -19490,16 +18399,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -19584,16 +18490,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -19622,13 +18525,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -19653,6 +18550,8 @@ var ZAPATOS = [
    "Diseñado para velocidad y control del balón"
   ],
   "tallas": [
+   "6",
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -19662,8 +18561,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
+   "11.5",
+   "12.5",
+   "13",
+   "14",
+   "15"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -19722,8 +18624,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "14"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -19785,8 +18690,11 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
+   "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "14"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -19811,17 +18719,11 @@ var ZAPATOS = [
    "Diseñado para velocidad y control del balón"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
    "11",
    "12",
-   "13"
+   "12.5",
+   "13.5"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -41305,7 +40207,9 @@ var ZAPATOS = [
   "tallas": [
    "6.5",
    "7",
-   "8.5"
+   "7.5",
+   "8",
+   "9"
   ],
   "categoria": "Elegantes"
  },
@@ -41385,8 +40289,8 @@ var ZAPATOS = [
   "marca": "Marc Joseph New York",
   "nombre": "Marc Joseph New York Court Sling Pumps — Metallic",
   "genero": "Mujer",
-  "precio": 171.95,
-  "precio_c": 6323,
+  "precio": 144.96,
+  "precio_c": 5331,
   "fotos": [
    "https://m.media-amazon.com/images/I/71xxRwSoPpL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71gImxRsyVL._SX700_.jpg",
@@ -41408,6 +40312,7 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
+   "9.5",
    "10"
   ],
   "categoria": "Elegantes"
@@ -44720,8 +43625,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance Fresh Foam Arishi v4 Bungee Lace with Hook-and-Loop Top Strap (Little Kid) — Multi",
   "genero": "Niños",
-  "precio": 48.49,
-  "precio_c": 1783,
+  "precio": 59.49,
+  "precio_c": 2188,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Bx5wZv7kL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71Bx5wZv7kL._SX700_.jpg",
@@ -44747,8 +43652,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -44774,23 +43678,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -44854,20 +43743,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -44893,23 +43780,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -44919,8 +43791,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Cosmic Runner Light (Infant/Toddler) — White",
   "genero": "Niños",
-  "precio": 55.0,
-  "precio_c": 2023,
+  "precio": 49.38,
+  "precio_c": 1816,
   "fotos": [
    "https://m.media-amazon.com/images/I/61MtP+3EC9L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61MtP+3EC9L._SX700_.jpg",
@@ -44935,23 +43807,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -45019,23 +43875,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -45061,23 +43905,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -45103,7 +43931,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -45114,8 +43941,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -45125,8 +43951,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "SKECHERS Hands Free Slip-Ins: Bounder-Brisk-Burst 403822N (Toddler) — Gray",
   "genero": "Niños",
-  "precio": 43.08,
-  "precio_c": 1584,
+  "precio": 43.01,
+  "precio_c": 1582,
   "fotos": [
    "https://m.media-amazon.com/images/I/71GhM+zDAtL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71GhM+zDAtL._SX700_.jpg",
@@ -45141,23 +43967,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "9",
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -45167,8 +43981,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Flex Runner 4 SE (Infant/Toddler) — Black",
   "genero": "Niños",
-  "precio": 44.99,
-  "precio_c": 1654,
+  "precio": 44.95,
+  "precio_c": 1653,
   "fotos": [
    "https://m.media-amazon.com/images/I/71-m5-bZQgL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71-m5-bZQgL._SX700_.jpg",
@@ -45183,23 +43997,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -45225,23 +44023,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -45267,19 +44055,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "10.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -45305,19 +44081,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
    "11",
-   "11.5",
-   "12",
-   "12.5",
    "13",
-   "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -47434,23 +46204,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "5",
+   "6",
+   "7",
+   "8"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47476,14 +46233,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47551,23 +46301,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47593,14 +46328,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47626,20 +46355,14 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "13",
    "1",
    "1.5",
    "2",
    "2.5",
    "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47707,14 +46430,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47740,23 +46456,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47782,23 +46485,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47824,14 +46517,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47857,23 +46543,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47899,23 +46579,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -47983,23 +46652,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48025,23 +46688,18 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48067,23 +46725,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48109,23 +46751,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "4.5",
+   "5.5",
+   "7"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48162,8 +46791,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48173,8 +46801,8 @@ var ZAPATOS = [
   "marca": "Reebok",
   "nombre": "Reebok Classic Leather (Little Kid) — White",
   "genero": "Niños",
-  "precio": 64.99,
-  "precio_c": 2390,
+  "precio": 55.27,
+  "precio_c": 2032,
   "fotos": [
    "https://m.media-amazon.com/images/I/61B+bbV8+lL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61B+bbV8+lL._SX700_.jpg",
@@ -48200,8 +46828,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48260,14 +46887,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
-   "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48293,23 +46917,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48335,23 +46943,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48377,20 +46972,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48416,7 +47003,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
@@ -48515,23 +47101,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48557,23 +47129,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48599,20 +47155,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48638,23 +47184,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48762,13 +47292,7 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "1.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48794,7 +47318,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
@@ -48827,23 +47350,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48869,23 +47382,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48911,23 +47413,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48992,20 +47478,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49031,14 +47509,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
    "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49066,17 +47539,9 @@ var ZAPATOS = [
   "tallas": [
    "10.5",
    "11",
-   "11.5",
    "12",
-   "12.5",
    "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "1"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49104,12 +47569,7 @@ var ZAPATOS = [
   "tallas": [
    "3.5",
    "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49135,20 +47595,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "1.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49158,8 +47605,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Hoops Mid Classic Basketball Shoes (Big Kid) — White",
   "genero": "Niños",
-  "precio": 58.09,
-  "precio_c": 2136,
+  "precio": 58.13,
+  "precio_c": 2138,
   "fotos": [
    "https://m.media-amazon.com/images/I/71h+c-K82VL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71h+c-K82VL._SX700_.jpg",
@@ -49191,8 +47638,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Giannis Immortality 5 (Little Kid) — Pink",
   "genero": "Niños",
-  "precio": 72.1,
-  "precio_c": 2651,
+  "precio": 65.77,
+  "precio_c": 2419,
   "fotos": [
    "https://m.media-amazon.com/images/I/81HRUqhzD6L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81HRUqhzD6L._SX700_.jpg",
@@ -49218,8 +47665,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49245,23 +47691,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "8",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49326,20 +47759,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49398,23 +47823,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "8.5",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49440,20 +47854,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49512,19 +47915,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
    "11",
-   "11.5",
    "12",
-   "12.5",
    "13",
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49550,20 +47946,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49589,19 +47973,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "13"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49636,10 +48008,7 @@ var ZAPATOS = [
    "13.5",
    "1",
    "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49665,23 +48034,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49707,23 +48063,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49753,10 +48093,7 @@ var ZAPATOS = [
    "4",
    "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49783,18 +48120,11 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
-   "11",
    "11.5",
    "12",
    "12.5",
-   "13",
-   "13.5",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "1.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49820,20 +48150,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49859,36 +48177,7 @@ var ZAPATOS = [
    "Suela de goma flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C",
-   "1Y",
-   "1.5Y",
-   "2Y",
-   "2.5Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "4.5Y",
-   "5Y",
-   "5.5Y",
-   "6Y",
-   "6.5Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49914,36 +48203,7 @@ var ZAPATOS = [
    "Suela de goma flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C",
-   "1Y",
-   "1.5Y",
-   "2Y",
-   "2.5Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "4.5Y",
-   "5Y",
-   "5.5Y",
-   "6Y",
-   "6.5Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -49969,36 +48229,7 @@ var ZAPATOS = [
    "Suela de goma flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C",
-   "1Y",
-   "1.5Y",
-   "2Y",
-   "2.5Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "4.5Y",
-   "5Y",
-   "5.5Y",
-   "6Y",
-   "6.5Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -50113,18 +48344,18 @@ var ZAPATOS = [
    "Para eventos, escuela y ocasiones especiales"
   ],
   "tallas": [
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
    "10.5",
    "11",
    "11.5",
    "12",
    "12.5",
    "13",
-   "13.5"
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -50150,10 +48381,8 @@ var ZAPATOS = [
    "Suela AirWair con amortiguación"
   ],
   "tallas": [
-   "1",
    "2",
-   "3",
-   "11"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -50192,8 +48421,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor All Star Malden Street Easy-On (Little Kid) — Black",
   "genero": "Niños",
-  "precio": 46.09,
-  "precio_c": 1695,
+  "precio": 46.3,
+  "precio_c": 1703,
   "fotos": [
    "https://m.media-amazon.com/images/I/716t4Wy6tjL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/716t4Wy6tjL._SX700_.jpg",
@@ -50208,19 +48437,15 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
-   "12.5",
    "13",
    "13.5",
    "1",
-   "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50246,23 +48471,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3.5",
+   "4",
+   "7.5",
+   "8"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50288,23 +48500,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50330,23 +48526,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50372,23 +48554,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50456,20 +48627,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50568,23 +48726,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50633,8 +48775,8 @@ var ZAPATOS = [
   "marca": "Hey Dude",
   "nombre": "Hey Dude Wally Stretch (Toddler) — Black",
   "genero": "Niños",
-  "precio": 44.99,
-  "precio_c": 1654,
+  "precio": 43.95,
+  "precio_c": 1616,
   "fotos": [
    "https://m.media-amazon.com/images/I/71zWVMfLQmL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71zWVMfLQmL._SX700_.jpg",
@@ -50649,23 +48791,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50691,20 +48821,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50769,23 +48888,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50814,16 +48917,13 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
-   "12.5",
    "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50933,23 +49033,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -50959,8 +49045,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Disney Run 70s 2.0 Elastic Lace & Strap Shoes (Toddler/Little Kid/Big Kid) — Purple",
   "genero": "Niños",
-  "precio": 49.72,
-  "precio_c": 1828,
+  "precio": 49.2,
+  "precio_c": 1809,
   "fotos": [
    "https://m.media-amazon.com/images/I/61LUMl0LTvL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61LUMl0LTvL._SX700_.jpg",
@@ -51040,7 +49126,7 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor All Star One Strap Mystical Rainbows (Infant/Toddler) — Pink",
   "genero": "Niños",
-  "precio": 41.65,
+  "precio": 41.66,
   "precio_c": 1532,
   "fotos": [
    "https://m.media-amazon.com/images/I/71oJkX+swcL._SX700_.jpg",
@@ -51056,23 +49142,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51179,23 +49250,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "8",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51221,23 +49280,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "5.5",
+   "6",
+   "6.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51247,8 +49293,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas X_PLR Path Elastic Lace & Strap (Infant/Toddler) — Black",
   "genero": "Niños",
-  "precio": 43.21,
-  "precio_c": 1589,
+  "precio": 49.99,
+  "precio_c": 1838,
   "fotos": [
    "https://m.media-amazon.com/images/I/716o8lw8jgL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/716o8lw8jgL._SX700_.jpg",
@@ -51263,23 +49309,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51305,19 +49336,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "1.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51327,8 +49346,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Marvel RunFalcon 6 Elastic Lace & Strap (Little Kid) — Blue",
   "genero": "Niños",
-  "precio": 49.87,
-  "precio_c": 1834,
+  "precio": 56.8,
+  "precio_c": 2089,
   "fotos": [
    "https://m.media-amazon.com/images/I/71h8KVcMo5L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71h8KVcMo5L._SX700_.jpg",
@@ -51343,19 +49362,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51365,7 +49372,7 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas VL Court 3.0 Elastic Lace & Strap (Little Kid) — White",
   "genero": "Niños",
-  "precio": 50.45,
+  "precio": 50.44,
   "precio_c": 1855,
   "fotos": [
    "https://m.media-amazon.com/images/I/613rsqSt2gL._SX700_.jpg",
@@ -51381,19 +49388,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
    "13",
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "2.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51461,23 +49459,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "3",
+   "4"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51647,20 +49631,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51686,23 +49662,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51712,8 +49672,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Rolan Cap Toe Oxford (Toddler/Little Kid) — Black",
   "genero": "Niños",
-  "precio": 57.89,
-  "precio_c": 2129,
+  "precio": 57.94,
+  "precio_c": 2131,
   "fotos": [
    "https://m.media-amazon.com/images/I/71fEWnzCJTL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71fEWnzCJTL._SX700_.jpg",
@@ -51728,23 +49688,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51754,8 +49698,8 @@ var ZAPATOS = [
   "marca": "Johnston & Murphy",
   "nombre": "Johnston & Murphy Upton Knit Plain Toe (Little Kid/Big Kid) — Navy",
   "genero": "Niños",
-  "precio": 67.82,
-  "precio_c": 2494,
+  "precio": 68.12,
+  "precio_c": 2505,
   "fotos": [
    "https://m.media-amazon.com/images/I/71hKM0t--qL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71hKM0t--qL._SX700_.jpg",
@@ -51770,20 +49714,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51809,23 +49743,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51835,8 +49755,8 @@ var ZAPATOS = [
   "marca": "Kenneth Cole Reaction",
   "nombre": "Kenneth Cole Reaction Klay Flex Slip (Toddler) — Tan",
   "genero": "Niños",
-  "precio": 60.0,
-  "precio_c": 2206,
+  "precio": 46.1,
+  "precio_c": 1695,
   "fotos": [
    "https://m.media-amazon.com/images/I/81udjB+e5zL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81udjB+e5zL._SX700_.jpg",
@@ -51851,23 +49771,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51893,23 +49802,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51940,9 +49833,7 @@ var ZAPATOS = [
    "4.5",
    "5",
    "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -51968,20 +49859,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52007,13 +49885,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
-   "4.5",
    "5",
-   "5.5",
    "6",
-   "6.5",
    "7"
   ],
   "categoria": "Formales",
@@ -52040,23 +49914,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52082,23 +49945,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52124,23 +49981,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52150,8 +49992,8 @@ var ZAPATOS = [
   "marca": "Stride Rite",
   "nombre": "Stride Rite SR Lighted Bow (Toddler/Little Kid) — White",
   "genero": "Niños",
-  "precio": 72.0,
-  "precio_c": 2648,
+  "precio": 64.95,
+  "precio_c": 2388,
   "fotos": [
    "https://m.media-amazon.com/images/I/61nUCOhzUKL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61nUCOhzUKL._SX700_.jpg",
@@ -52166,23 +50008,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52208,23 +50039,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52250,7 +50065,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -52260,9 +50074,7 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "2.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52288,23 +50100,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7.5",
+   "8",
+   "9",
+   "9.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52330,20 +50129,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52369,19 +50165,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
    "11",
-   "11.5",
    "12",
-   "12.5",
    "13",
-   "13.5",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52407,23 +50195,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52449,23 +50224,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52491,23 +50252,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52533,23 +50280,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52575,23 +50306,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52701,23 +50416,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52743,23 +50444,15 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52785,20 +50478,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52808,8 +50493,8 @@ var ZAPATOS = [
   "marca": "Bearpaw",
   "nombre": "Bearpaw Saige (Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 65.24,
-  "precio_c": 2399,
+  "precio": 68.49,
+  "precio_c": 2519,
   "fotos": [
    "https://m.media-amazon.com/images/I/81N4w3hv5jL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81N4w3hv5jL._SX700_.jpg",
@@ -52824,20 +50509,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52863,23 +50538,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52906,7 +50568,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
    "4.5",
    "5",
    "5.5",
@@ -52938,23 +50599,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -52980,20 +50625,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53019,23 +50656,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11.5",
+   "12",
+   "13"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53061,20 +50684,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53142,23 +50755,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53184,23 +50781,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "8",
+   "8.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53226,23 +50809,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53268,23 +50835,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11",
+   "11.5",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53352,14 +50909,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11.5",
+   "12.5",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53385,19 +50940,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "6",
+   "7",
+   "8",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53423,19 +50971,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "6",
+   "7",
+   "8",
+   "8.5",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53461,23 +51003,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53545,14 +51071,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53580,17 +51099,13 @@ var ZAPATOS = [
   "tallas": [
    "10.5",
    "11",
-   "11.5",
-   "12",
    "12.5",
    "13",
    "13.5",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "2.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53616,23 +51131,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53656,23 +51158,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53698,23 +51184,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53740,20 +51210,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53779,9 +51240,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -53796,7 +51254,7 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 574 (Little Kid) — Blue",
   "genero": "Niños",
-  "precio": 62.34,
+  "precio": 62.32,
   "precio_c": 2292,
   "fotos": [
    "https://m.media-amazon.com/images/I/81xMN9WvI8L._SX700_.jpg",
@@ -53812,7 +51270,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -53823,8 +51280,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53883,7 +51339,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -53893,9 +51348,7 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53921,23 +51374,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "3",
+   "4"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -53969,13 +51408,10 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "13.5",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -54001,23 +51437,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -54027,8 +51447,8 @@ var ZAPATOS = [
   "marca": "Hey Dude",
   "nombre": "Hey Dude Wally Stretch Jersey (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 54.8,
-  "precio_c": 2015,
+  "precio": 46.03,
+  "precio_c": 1693,
   "fotos": [
    "https://m.media-amazon.com/images/I/712-E62rlKL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/712-E62rlKL._SX700_.jpg",
@@ -54043,20 +51463,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "1"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -54081,23 +51490,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -54123,20 +51522,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -56922,20 +54313,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -56961,20 +54339,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57000,20 +54370,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57039,20 +54397,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57078,23 +54423,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57120,23 +54455,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57246,23 +54566,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57288,23 +54596,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57330,23 +54623,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57356,8 +54636,8 @@ var ZAPATOS = [
   "marca": "Stride Rite",
   "nombre": "Stride Rite Ms. Rachel Light Up Bow Sandals (Infant/Toddler) — White",
   "genero": "Niños",
-  "precio": 39.95,
-  "precio_c": 1469,
+  "precio": 44.95,
+  "precio_c": 1653,
   "fotos": [
    "https://m.media-amazon.com/images/I/7156IkMvPjL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/7156IkMvPjL._SX700_.jpg",
@@ -57372,23 +54652,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57453,23 +54720,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57495,19 +54750,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "10.5",
    "11",
-   "11.5",
    "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "12.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57533,20 +54778,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57572,23 +54805,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57613,14 +54833,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "3.5",
+   "13",
+   "1",
+   "3",
    "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57646,19 +54863,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
    "7"
   ],
   "categoria": "Chanclas",
@@ -57711,8 +54916,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Calm Slide 2.0 Premium (Big Kid) — Pink",
   "genero": "Niños",
-  "precio": 43.54,
-  "precio_c": 1601,
+  "precio": 43.57,
+  "precio_c": 1602,
   "fotos": [
    "https://m.media-amazon.com/images/I/7155oQD9imL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/7155oQD9imL._SX700_.jpg",
@@ -57727,13 +54932,6 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
    "7"
   ],
   "categoria": "Chanclas",
@@ -57760,13 +54958,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "3.5",
    "4",
-   "4.5",
    "5",
-   "5.5",
    "6",
-   "6.5",
    "7"
   ],
   "categoria": "Chanclas",
@@ -57793,20 +54987,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57832,23 +55018,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57874,23 +55044,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8.5",
+   "9.5",
+   "10.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57958,20 +55114,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -57981,8 +55127,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Fisherman Sandals (Toddler) — Navy",
   "genero": "Niños",
-  "precio": 32.45,
-  "precio_c": 1193,
+  "precio": 32.49,
+  "precio_c": 1195,
   "fotos": [
    "https://m.media-amazon.com/images/I/71n+XgSI94L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71n+XgSI94L._SX700_.jpg",
@@ -57997,23 +55143,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58039,23 +55169,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "8",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58081,20 +55197,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58120,23 +55225,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "6.5",
+   "7.5",
+   "8.5",
+   "9.5",
+   "10.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58162,23 +55255,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8.5",
+   "9.5",
+   "10.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58246,19 +55325,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "12"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58284,20 +55351,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "13",
+   "1"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58323,23 +55380,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58365,20 +55410,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58840,20 +55877,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58879,23 +55908,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "9"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58921,20 +55934,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58960,23 +55965,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59002,23 +55996,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59028,8 +56008,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport H2 (Toddler/Little Kid/Big Kid) — Navy",
   "genero": "Niños",
-  "precio": 69.95,
-  "precio_c": 2572,
+  "precio": 55.0,
+  "precio_c": 2023,
   "fotos": [
    "https://m.media-amazon.com/images/I/71wemVYvIGL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71wemVYvIGL._SX700_.jpg",
@@ -59044,23 +56024,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59086,23 +56050,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59128,23 +56076,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9",
+   "10",
+   "12",
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59170,20 +56106,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59209,23 +56132,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59251,19 +56161,18 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "4",
+   "4.5",
+   "5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59289,23 +56198,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59330,23 +56228,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59372,20 +56259,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
+   "11",
+   "12",
+   "12.5",
    "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59453,23 +56332,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8.5",
+   "9.5",
+   "10.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59495,23 +56360,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "9"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59521,8 +56370,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Hyperport H2 (Toddler/Little Kid/Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 63.39,
-  "precio_c": 2331,
+  "precio": 63.28,
+  "precio_c": 2327,
   "fotos": [
    "https://m.media-amazon.com/images/I/71d03m+zkSL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71d03m+zkSL._SX700_.jpg",
@@ -59537,23 +56386,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9",
+   "13",
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59578,23 +56414,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "4",
+   "5",
+   "6",
+   "7"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59620,23 +56443,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59662,23 +56472,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59704,20 +56502,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59727,7 +56517,7 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport H2 (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 56.44,
+  "precio": 56.46,
   "precio_c": 2076,
   "fotos": [
    "https://m.media-amazon.com/images/I/71K0L1mdcSL._SX700_.jpg",
@@ -59766,8 +56556,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Hyperport H2 Sandals (Toddler) — Pink",
   "genero": "Niños",
-  "precio": 52.75,
-  "precio_c": 1940,
+  "precio": 52.69,
+  "precio_c": 1938,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Fb9LFR7pL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71Fb9LFR7pL._SX700_.jpg",
@@ -59782,23 +56572,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59824,23 +56601,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -59866,23 +56630,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -60083,23 +56832,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "13.5",
+   "1.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -60345,23 +57079,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "8.5",
+   "9.5",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -60387,23 +57109,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -60429,23 +57135,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -60471,20 +57164,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -60510,23 +57195,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "3.5Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -60552,20 +57221,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -60591,20 +57252,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -60630,14 +57283,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -60705,23 +57352,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -60747,23 +57380,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -60789,19 +57406,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
    "13.5",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "2.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -60811,8 +57420,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Flash (Little Kid) — Pink",
   "genero": "Niños",
-  "precio": 49.67,
-  "precio_c": 1827,
+  "precio": 49.7,
+  "precio_c": 1828,
   "fotos": [
    "https://m.media-amazon.com/images/I/71IZNIQEuKL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71IZNIQEuKL._SX700_.jpg",
@@ -60827,19 +57436,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -60849,8 +57450,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance Rave Run v2 Bungee Lace with Top Strap (Infant/Toddler) — Pink",
   "genero": "Niños",
-  "precio": 47.74,
-  "precio_c": 1756,
+  "precio": 47.7,
+  "precio_c": 1754,
   "fotos": [
    "https://m.media-amazon.com/images/I/717Pen1XkZL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/717Pen1XkZL._SX700_.jpg",
@@ -60865,23 +57466,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "3",
+   "4"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -60957,8 +57544,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61026,23 +57612,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61110,23 +57681,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61152,23 +57713,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "5.5",
+   "6",
+   "6.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61211,8 +57760,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Grand Court Low (Little Kid/Big Kid) — White",
   "genero": "Niños",
-  "precio": 46.13,
-  "precio_c": 1696,
+  "precio": 46.09,
+  "precio_c": 1695,
   "fotos": [
    "https://m.media-amazon.com/images/I/717m6tKZ3NL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/717m6tKZ3NL._SX700_.jpg",
@@ -61227,20 +57776,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "12",
+   "12.5",
+   "1"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61266,23 +57804,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61308,23 +57831,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61350,23 +57862,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61392,20 +57893,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61415,8 +57908,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Marvel Grand Court Elastic Lace & Strap (Little Kid/Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 62.0,
-  "precio_c": 2280,
+  "precio": 52.01,
+  "precio_c": 1913,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Rbuy-EI-L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61Rbuy-EI-L._SX700_.jpg",
@@ -61431,20 +57924,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "12.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61454,8 +57937,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Run Falcon 6 (Little Kid/Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 49.0,
-  "precio_c": 1802,
+  "precio": 51.97,
+  "precio_c": 1911,
   "fotos": [
    "https://m.media-amazon.com/images/I/71+xnKZVV9L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71+xnKZVV9L._SX700_.jpg",
@@ -61470,17 +57953,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7"
@@ -61509,20 +57981,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61548,20 +58011,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61590,16 +58051,9 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61625,19 +58079,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61680,7 +58126,7 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Stratos Shift 2000 (Big Kid) — White",
   "genero": "Niños",
-  "precio": 57.73,
+  "precio": 57.74,
   "precio_c": 2123,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Z5zeV3qiL._SX700_.jpg",
@@ -61752,8 +58198,8 @@ var ZAPATOS = [
   "marca": "Reebok",
   "nombre": "Reebok Futura Dash (Little Kid/Big Kid) — Purple",
   "genero": "Niños",
-  "precio": 56.7,
-  "precio_c": 2085,
+  "precio": 59.95,
+  "precio_c": 2205,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Vq1XeCHbL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71Vq1XeCHbL._SX700_.jpg",
@@ -61768,20 +58214,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61791,8 +58228,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "PUMA Softride One4All Slip-On Shoes (Big Kid) — Black",
   "genero": "Niños",
-  "precio": 64.0,
-  "precio_c": 2354,
+  "precio": 61.0,
+  "precio_c": 2243,
   "fotos": [
    "https://m.media-amazon.com/images/I/71QUIB7vNcL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71QUIB7vNcL._SX700_.jpg",
@@ -61807,14 +58244,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61840,20 +58275,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61879,20 +58306,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61918,20 +58332,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "11",
+   "11.5",
+   "12.5",
    "13.5",
    "1",
    "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61957,20 +58364,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "10.5",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -61996,20 +58393,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62068,19 +58457,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62106,20 +58483,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "2"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62145,20 +58511,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62184,20 +58541,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62223,14 +58570,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62278,8 +58623,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance Rave Run Lace (Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 68.8,
-  "precio_c": 2530,
+  "precio": 69.99,
+  "precio_c": 2574,
   "fotos": [
    "https://m.media-amazon.com/images/I/71yb12jXVML._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71yb12jXVML._SX700_.jpg",
@@ -62330,16 +58675,9 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
    "12.5",
    "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "13.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62365,20 +58703,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "10.5",
+   "11",
+   "11.5",
+   "13",
+   "13.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62408,10 +58737,7 @@ var ZAPATOS = [
    "4",
    "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "5.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62547,12 +58873,7 @@ var ZAPATOS = [
   "tallas": [
    "3.5",
    "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62562,8 +58883,8 @@ var ZAPATOS = [
   "marca": "ASICS",
   "nombre": "ASICS Upcourt 6 GS (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 69.92,
-  "precio_c": 2571,
+  "precio": 69.95,
+  "precio_c": 2572,
   "fotos": [
    "https://m.media-amazon.com/images/I/8198ALaDvqL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/8198ALaDvqL._SX700_.jpg",
@@ -62578,20 +58899,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62617,20 +58926,14 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "10.5",
+   "11",
+   "12",
+   "13",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62673,8 +58976,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Saucony Wind 3.0 Alternative Closure (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 65.95,
-  "precio_c": 2425,
+  "precio": 52.45,
+  "precio_c": 1929,
   "fotos": [
    "https://m.media-amazon.com/images/I/71grH3hgpsL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71grH3hgpsL._SX700_.jpg",
@@ -62689,20 +58992,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62728,22 +59029,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62771,12 +59057,7 @@ var ZAPATOS = [
   "tallas": [
    "3.5",
    "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62786,8 +59067,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Star Runner 5 (Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 72.0,
-  "precio_c": 2648,
+  "precio": 64.83,
+  "precio_c": 2384,
   "fotos": [
    "https://m.media-amazon.com/images/I/71oaM0WL6+L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71oaM0WL6+L._SX700_.jpg",
@@ -62803,13 +59084,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
-   "4.5",
    "5",
    "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62819,8 +59096,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Assert 10 (Big Kid) — Black",
   "genero": "Niños",
-  "precio": 50.56,
-  "precio_c": 1859,
+  "precio": 50.53,
+  "precio_c": 1858,
   "fotos": [
    "https://m.media-amazon.com/images/I/71vOCt1TUtL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71vOCt1TUtL._SX700_.jpg",
@@ -62836,13 +59113,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
-   "4.5",
    "5",
    "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62868,12 +59141,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
    "3.5",
    "4",
    "4.5",
@@ -62907,14 +59174,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -62963,8 +59225,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Pegasus 41 (Little Kid/Big Kid) — Gray",
   "genero": "Niños",
-  "precio": 82.97,
-  "precio_c": 3051,
+  "precio": 90.25,
+  "precio_c": 3319,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Z0kRuM9CL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71Z0kRuM9CL._SX700_.jpg",
@@ -63018,12 +59280,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
    "3.5",
    "4",
    "4.5",
@@ -63041,8 +59297,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Pegasus 42 (Little Kid/Big Kid) — White",
   "genero": "Niños",
-  "precio": 110.8,
-  "precio_c": 4075,
+  "precio": 87.24,
+  "precio_c": 3208,
   "fotos": [
    "https://m.media-amazon.com/images/I/713MWGe5jkL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/713MWGe5jkL._SX700_.jpg",
@@ -63057,20 +59313,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63107,8 +59354,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63266,19 +59512,14 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
    "12",
-   "12.5",
    "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63304,20 +59545,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63343,20 +59573,14 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "10.5",
+   "11",
+   "12",
+   "13",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63382,22 +59606,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63423,22 +59632,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63448,8 +59646,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Saucony Cohesion TR14 LTT (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 58.49,
-  "precio_c": 2151,
+  "precio": 58.52,
+  "precio_c": 2152,
   "fotos": [
    "https://m.media-amazon.com/images/I/71v9f91eRkL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71v9f91eRkL._SX700_.jpg",
@@ -63464,20 +59662,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63505,12 +59701,7 @@ var ZAPATOS = [
   "tallas": [
    "3.5",
    "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63542,7 +59733,6 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "13.5",
    "1",
    "1.5",
    "2",
@@ -63574,20 +59764,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "1.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63597,8 +59774,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Cosmic Runner SE 2 (Big Kid) — White",
   "genero": "Niños",
-  "precio": 59.35,
-  "precio_c": 2183,
+  "precio": 59.38,
+  "precio_c": 2184,
   "fotos": [
    "https://m.media-amazon.com/images/I/71ltDTRlkyL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71ltDTRlkyL._SX700_.jpg",
@@ -63614,8 +59791,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -63630,8 +59805,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Cosmic Runner Swoosh (Big Kid) — Red",
   "genero": "Niños",
-  "precio": 61.3,
-  "precio_c": 2254,
+  "precio": 59.8,
+  "precio_c": 2199,
   "fotos": [
    "https://m.media-amazon.com/images/I/71w7xl9jaYL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71w7xl9jaYL._SX700_.jpg",
@@ -63712,9 +59887,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -63745,14 +59917,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
    "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63762,8 +59928,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Cosmic Runner Light (Big Kid) — White",
   "genero": "Niños",
-  "precio": 61.3,
-  "precio_c": 2254,
+  "precio": 56.25,
+  "precio_c": 2069,
   "fotos": [
    "https://m.media-amazon.com/images/I/71tHOV2xMAL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71tHOV2xMAL._SX700_.jpg",
@@ -63822,8 +59988,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63849,20 +60014,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63872,8 +60027,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Saucony Wind 3.0 (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 54.22,
-  "precio_c": 1994,
+  "precio": 54.27,
+  "precio_c": 1996,
   "fotos": [
    "https://m.media-amazon.com/images/I/71P8aHCIDmL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71P8aHCIDmL._SX700_.jpg",
@@ -63888,20 +60043,16 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "12",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63931,15 +60082,7 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "13.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -63966,7 +60109,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
    "4.5",
    "5",
    "5.5",
@@ -64064,11 +60206,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
    "6",
    "6.5",
    "7"
@@ -64097,17 +60235,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7"
@@ -64120,8 +60247,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 530 (Big Kid) — Silver",
   "genero": "Niños",
-  "precio": 94.99,
-  "precio_c": 3493,
+  "precio": 79.0,
+  "precio_c": 2905,
   "fotos": [
    "https://m.media-amazon.com/images/I/71weWCUHpsL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71weWCUHpsL._SX700_.jpg",
@@ -64180,8 +60307,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -64207,19 +60333,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
-   "12",
    "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "2"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -64256,8 +60373,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -64267,7 +60383,7 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance Fresh Foam Arishi Lux Bungee Lace (Little Kid) — Beige",
   "genero": "Niños",
-  "precio": 55.78,
+  "precio": 55.76,
   "precio_c": 2051,
   "fotos": [
    "https://m.media-amazon.com/images/I/7146Kn0umHL._SX700_.jpg",
@@ -64293,9 +60409,7 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -64305,8 +60419,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas FortaRun 2.0 Sportswear Shoes (Big Kid) — Black",
   "genero": "Niños",
-  "precio": 57.82,
-  "precio_c": 2126,
+  "precio": 58.47,
+  "precio_c": 2150,
   "fotos": [
    "https://m.media-amazon.com/images/I/61jNbjajdZL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61jNbjajdZL._SX700_.jpg",
@@ -64321,12 +60435,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
    "5.5",
-   "6",
    "6.5",
    "7"
   ],
@@ -64387,20 +60496,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64468,22 +60567,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "9"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64493,8 +60577,8 @@ var ZAPATOS = [
   "marca": "Ground Up",
   "nombre": "Ground Up Disney Minnie Mouse Ballet Flats (Toddler/Little Kid) — Pink",
   "genero": "Niños",
-  "precio": 34.15,
-  "precio_c": 1256,
+  "precio": 30.99,
+  "precio_c": 1140,
   "fotos": [
    "https://m.media-amazon.com/images/I/716bQuaSfKL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/716bQuaSfKL._SX700_.jpg",
@@ -64509,23 +60593,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64551,20 +60621,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64590,23 +60652,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64632,23 +60682,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64674,23 +60713,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64716,22 +60741,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "4",
+   "5",
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64757,23 +60772,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64799,20 +60798,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64838,23 +60827,19 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64880,23 +60865,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64964,23 +60933,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65129,23 +61085,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65171,20 +61111,16 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
    "13.5",
-   "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65210,19 +61146,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "1.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65232,8 +61156,8 @@ var ZAPATOS = [
   "marca": "Ground Up",
   "nombre": "Ground Up Frozen Elsa and Anna Play Heels (Toddler/Little Kid) — Purple",
   "genero": "Niños",
-  "precio": 49.99,
-  "precio_c": 1838,
+  "precio": 43.99,
+  "precio_c": 1618,
   "fotos": [
    "https://m.media-amazon.com/images/I/71wAUgRX1qL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71wAUgRX1qL._SX700_.jpg",
@@ -65248,23 +61172,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65289,20 +61201,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65339,8 +61241,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65366,23 +61267,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65441,23 +61327,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "5.5",
+   "6"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65483,23 +61356,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "8",
+   "8.5",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65525,20 +61392,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "12",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65564,23 +61420,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65648,20 +61491,15 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65687,20 +61525,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65726,20 +61553,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "12",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65749,8 +61566,8 @@ var ZAPATOS = [
   "marca": "ASICS",
   "nombre": "ASICS Gel-Resolution X Grade School (Little Kid/Big Kid) — White",
   "genero": "Niños",
-  "precio": 100.0,
-  "precio_c": 3677,
+  "precio": 89.94,
+  "precio_c": 3307,
   "fotos": [
    "https://m.media-amazon.com/images/I/71FxTkgN8vL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71FxTkgN8vL._SX700_.jpg",
@@ -65765,20 +61582,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "1.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65804,20 +61608,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65843,23 +61636,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65885,20 +61665,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65924,23 +61694,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -65966,23 +61726,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66008,20 +61758,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66047,20 +61786,15 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66086,20 +61820,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66125,22 +61851,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "7",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66166,22 +61879,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "7"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66246,22 +61944,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "7.5",
+   "8",
+   "9.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66287,23 +61972,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66329,20 +62008,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66368,20 +62035,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "13",
+   "1"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66407,22 +62064,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "9"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66448,23 +62090,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66474,8 +62106,8 @@ var ZAPATOS = [
   "marca": "Sam Edelman",
   "nombre": "Sam Edelman Maeve Michaela (Little Kid/Big Kid) — Gold",
   "genero": "Niños",
-  "precio": 57.75,
-  "precio_c": 2124,
+  "precio": 57.69,
+  "precio_c": 2121,
   "fotos": [
    "https://m.media-amazon.com/images/I/81m7BOGnzDL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81m7BOGnzDL._SX700_.jpg",
@@ -66490,20 +62122,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66529,22 +62150,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "13",
+   "1.5",
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66570,23 +62178,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66612,20 +62209,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66651,20 +62238,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66690,23 +62269,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66732,23 +62300,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66774,23 +62329,15 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8.5",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66816,23 +62363,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "9.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66858,23 +62394,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -66900,22 +62425,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67021,20 +62533,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "10.5",
+   "11",
+   "12",
+   "12.5",
+   "13",
+   "1.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67060,22 +62564,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "2",
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67101,23 +62591,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67143,23 +62627,14 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67185,23 +62660,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7.5",
+   "8",
+   "9.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67227,23 +62688,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67272,11 +62722,7 @@ var ZAPATOS = [
    "3.5",
    "4",
    "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67302,14 +62748,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
    "4.5",
-   "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67341,8 +62783,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67374,8 +62815,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67407,8 +62847,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67438,15 +62877,13 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "12.5",
    "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67483,8 +62920,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67510,22 +62946,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67551,22 +62972,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67592,19 +62998,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "6.5",
+   "8",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67630,23 +63026,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6.5",
+   "7.5",
+   "8",
+   "9.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67656,8 +63039,8 @@ var ZAPATOS = [
   "marca": "Ariat",
   "nombre": "Ariat Hybrid Rancher (Little Kid/Big Kid) — Tan",
   "genero": "Niños",
-  "precio": 125.83,
-  "precio_c": 4627,
+  "precio": 125.64,
+  "precio_c": 4620,
   "fotos": [
    "https://m.media-amazon.com/images/I/710FuN6hexL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/710FuN6hexL._SX700_.jpg",
@@ -67672,20 +63055,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "13",
    "1",
    "1.5",
-   "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67711,23 +63086,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67753,23 +63112,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "9.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67795,23 +63142,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "8.5",
+   "9"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67837,23 +63170,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67879,23 +63199,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67921,20 +63228,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -67960,22 +63259,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68043,19 +63329,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
    "13",
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68081,23 +63358,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68123,20 +63390,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68162,22 +63420,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68203,22 +63446,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "7.5",
+   "8",
+   "9.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68286,19 +63516,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
    "13",
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68324,23 +63545,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68366,23 +63571,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -68392,8 +63583,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Carolina Lace-Up (Little Kid/Big Kid) — Multi",
   "genero": "Niños",
-  "precio": 45.7,
-  "precio_c": 1681,
+  "precio": 46.0,
+  "precio_c": 1692,
   "fotos": [
    "https://m.media-amazon.com/images/I/713HdXdyVrL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/713HdXdyVrL._SX700_.jpg",
@@ -68408,20 +63599,15 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68447,20 +63633,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68527,23 +63700,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68569,23 +63730,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68595,8 +63745,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Anaya (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 46.49,
-  "precio_c": 1710,
+  "precio": 46.56,
+  "precio_c": 1712,
   "fotos": [
    "https://m.media-amazon.com/images/I/61dUKuB6TJL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61dUKuB6TJL._SX700_.jpg",
@@ -68611,20 +63761,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68692,20 +63832,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68731,20 +63862,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68809,20 +63928,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68848,23 +63956,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68890,23 +63985,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68932,20 +64013,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -68971,20 +64041,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69052,20 +64111,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69091,20 +64137,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69130,20 +64163,14 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69169,19 +64196,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69207,20 +64222,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69246,19 +64258,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69284,23 +64284,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69326,12 +64310,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
    "3.5",
    "4",
    "4.5",
@@ -69404,20 +64382,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "13",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69565,23 +64532,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69607,23 +64563,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69649,23 +64594,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7.5",
+   "8",
+   "9",
+   "9.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69716,8 +64648,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Saucony Velocer A/C Sneaker (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 50.19,
-  "precio_c": 1846,
+  "precio": 50.15,
+  "precio_c": 1844,
   "fotos": [
    "https://m.media-amazon.com/images/I/71oi9ThetmL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71oi9ThetmL._SX700_.jpg",
@@ -69732,20 +64664,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69771,19 +64695,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69815,8 +64731,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69826,8 +64741,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor 2V Ox (Infant/Toddler) — Black",
   "genero": "Niños",
-  "precio": 42.26,
-  "precio_c": 1554,
+  "precio": 42.23,
+  "precio_c": 1553,
   "fotos": [
    "https://m.media-amazon.com/images/I/71mVvAik6XL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71mVvAik6XL._SX700_.jpg",
@@ -69884,22 +64799,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69926,18 +64826,11 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
    "13",
-   "13.5",
    "1",
-   "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -69963,12 +64856,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
    "5.5",
-   "6",
    "6.5",
    "7"
   ],
@@ -69996,20 +64887,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70035,20 +64916,14 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "12.5",
+   "13",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70074,20 +64949,18 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70113,20 +64986,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70190,20 +65052,18 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70229,18 +65089,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
    "6.5",
    "7"
   ],
@@ -70270,11 +65118,9 @@ var ZAPATOS = [
   "tallas": [
    "3.5",
    "4",
-   "4.5",
    "5",
    "5.5",
    "6",
-   "6.5",
    "7"
   ],
   "categoria": "Formales",
@@ -70301,23 +65147,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "1",
+   "1.5",
+   "2",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70327,8 +65160,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Grade School Surge 5 Running Shoes (Big Kid) — Black",
   "genero": "Niños",
-  "precio": 49.78,
-  "precio_c": 1831,
+  "precio": 49.23,
+  "precio_c": 1810,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Oa2XcpJJL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71Oa2XcpJJL._SX700_.jpg",
@@ -70360,8 +65193,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Pre School Size Lockdown 8 Basketball Shoes (Little Kid) — Black",
   "genero": "Niños",
-  "precio": 47.5,
-  "precio_c": 1747,
+  "precio": 51.17,
+  "precio_c": 1882,
   "fotos": [
    "https://m.media-amazon.com/images/I/819KmxxY3mL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/819KmxxY3mL._SX700_.jpg",
@@ -70376,19 +65209,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70414,22 +65238,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "13",
+   "1",
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70455,23 +65266,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70497,22 +65297,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70538,14 +65326,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70571,23 +65353,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70613,22 +65380,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70654,23 +65408,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70696,23 +65438,17 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70738,20 +65474,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70777,23 +65503,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70819,22 +65534,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "1",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70860,23 +65561,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70902,20 +65590,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -70941,23 +65619,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71025,23 +65690,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71067,20 +65721,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71106,22 +65752,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "6.5",
+   "7.5",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71186,20 +65821,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71225,20 +65847,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71264,23 +65878,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71306,23 +65910,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71348,23 +65938,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71390,20 +65965,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71481,8 +66046,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71508,7 +66072,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
@@ -71541,20 +66104,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71580,20 +66135,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71619,20 +66164,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71658,20 +66192,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71730,23 +66256,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71772,23 +66283,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71814,20 +66309,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71853,14 +66340,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
    "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "5.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71886,23 +66367,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "4.5",
+   "5.5",
+   "6",
+   "6.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71928,20 +66397,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -71967,23 +66428,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72042,14 +66493,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72075,14 +66521,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72092,8 +66533,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Faux Suede (Big Kid) — Black",
   "genero": "Niños",
-  "precio": 78.82,
-  "precio_c": 2899,
+  "precio": 78.78,
+  "precio_c": 2897,
   "fotos": [
    "https://m.media-amazon.com/images/I/51nPhbKVwjL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/51nPhbKVwjL._SX700_.jpg",
@@ -72107,14 +66548,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72140,23 +66574,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72182,23 +66606,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72224,14 +66636,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72257,23 +66663,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72299,14 +66695,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -72332,20 +66722,14 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72371,20 +66755,15 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72410,20 +66789,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72449,20 +66816,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72530,20 +66895,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "12",
+   "13",
    "13.5",
-   "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72569,20 +66927,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72608,20 +66958,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72647,23 +66995,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72673,7 +67005,7 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor All Star Easy-On Glitter & Sequins (Little Kid) — Gray",
   "genero": "Niños",
-  "precio": 48.36,
+  "precio": 48.34,
   "precio_c": 1778,
   "fotos": [
    "https://m.media-amazon.com/images/I/715RR2PaSML._SX700_.jpg",
@@ -72700,8 +67032,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72727,23 +67058,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72769,23 +67086,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72811,20 +67115,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11.5",
+   "12.5",
+   "13"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72850,23 +67143,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72892,23 +67174,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "6.5",
+   "7.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -72973,7 +67241,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
-   "11",
    "11.5",
    "12",
    "12.5",
@@ -72983,8 +67250,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73010,20 +67276,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "13",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73049,22 +67304,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73132,7 +67372,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -73143,8 +67382,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73170,14 +67408,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73203,23 +67434,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73245,23 +67464,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73326,20 +67534,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73365,20 +67565,14 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
-   "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73404,20 +67598,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73443,20 +67624,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73482,23 +67654,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73524,23 +67682,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73566,23 +67712,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73608,23 +67744,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "7",
+   "8"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73634,8 +67756,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Clare (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 50.37,
-  "precio_c": 1852,
+  "precio": 50.33,
+  "precio_c": 1851,
   "fotos": [
    "https://m.media-amazon.com/images/I/51QKpVZM97L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/51QKpVZM97L._SX700_.jpg",
@@ -73650,20 +67772,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "12",
+   "1.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73731,23 +67841,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73773,23 +67870,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73815,20 +67897,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73838,8 +67907,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Surge 4 Sneakers (Big Kid) — White",
   "genero": "Niños",
-  "precio": 64.3,
-  "precio_c": 2365,
+  "precio": 64.52,
+  "precio_c": 2373,
   "fotos": [
    "https://m.media-amazon.com/images/I/71E1CL24joL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71E1CL24joL._SX700_.jpg",
@@ -73885,20 +67954,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73924,10 +67980,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
-   "5",
    "5.5",
    "6",
    "6.5",
@@ -73957,20 +68011,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11.5",
    "1",
    "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -73996,20 +68040,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74038,16 +68073,12 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
-   "12.5",
-   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74090,8 +68121,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Saucony Eclipse 2.0 Kdz (Little Kid/Big Kid) — Green",
   "genero": "Niños",
-  "precio": 54.29,
-  "precio_c": 1996,
+  "precio": 54.41,
+  "precio_c": 2001,
   "fotos": [
    "https://m.media-amazon.com/images/I/71x3bWxdj3L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71x3bWxdj3L._SX700_.jpg",
@@ -74106,20 +68137,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "1"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74145,20 +68165,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74184,20 +68202,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74223,20 +68230,15 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "1.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74246,8 +68248,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Air Max Nova (Little Kid) — Gray",
   "genero": "Niños",
-  "precio": 61.94,
-  "precio_c": 2278,
+  "precio": 61.85,
+  "precio_c": 2274,
   "fotos": [
    "https://m.media-amazon.com/images/I/713L3JmANBL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/713L3JmANBL._SX700_.jpg",
@@ -74263,18 +68265,12 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
-   "11",
-   "11.5",
-   "12",
    "12.5",
    "13",
-   "13.5",
-   "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74300,20 +68296,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
+   "11.5",
+   "12",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74323,8 +68310,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Saucony Kinvara 14 A/C Sneakers (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 52.01,
-  "precio_c": 1913,
+  "precio": 52.13,
+  "precio_c": 1917,
   "fotos": [
    "https://m.media-amazon.com/images/I/71YrYOox8QL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71YrYOox8QL._SX700_.jpg",
@@ -74339,20 +68326,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
+   "13",
    "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74417,20 +68393,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "12.5",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74456,20 +68425,14 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74479,8 +68442,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 530 Bungee (Little Kid) — Silver",
   "genero": "Niños",
-  "precio": 73.99,
-  "precio_c": 2721,
+  "precio": 89.99,
+  "precio_c": 3309,
   "fotos": [
    "https://m.media-amazon.com/images/I/717Qw21ql7L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/717Qw21ql7L._SX700_.jpg",
@@ -74506,8 +68469,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74517,8 +68479,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 574 (Little Kid) — Blue",
   "genero": "Niños",
-  "precio": 71.56,
-  "precio_c": 2632,
+  "precio": 72.05,
+  "precio_c": 2650,
   "fotos": [
    "https://m.media-amazon.com/images/I/71zrgmByO0L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71zrgmByO0L._SX700_.jpg",
@@ -74544,8 +68506,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74571,20 +68532,14 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
    "13.5",
    "1",
    "1.5",
-   "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74610,22 +68565,15 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74651,8 +68599,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
-   "11",
    "11.5",
    "12",
    "12.5",
@@ -74662,8 +68608,7 @@ var ZAPATOS = [
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74690,8 +68635,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -74722,11 +68665,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7"
@@ -74760,14 +68698,7 @@ var ZAPATOS = [
    "11.5",
    "12",
    "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "13"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74793,20 +68724,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74832,20 +68755,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11.5",
+   "12",
+   "12.5",
+   "13.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74871,20 +68784,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74910,20 +68821,18 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74949,20 +68858,17 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -74988,20 +68894,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75060,22 +68957,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75101,20 +68983,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75140,20 +69010,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "11",
+   "12",
+   "12.5",
    "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75185,8 +69048,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75212,20 +69074,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "4.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75251,20 +69100,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75290,20 +69129,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75329,20 +69159,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75368,20 +69187,12 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75448,22 +69259,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75530,20 +69326,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "12",
+   "13",
+   "1"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75569,20 +69354,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75608,20 +69384,11 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75647,22 +69414,13 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11",
+   "11.5",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75688,22 +69446,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75729,22 +69472,10 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8.5",
+   "9.5",
+   "10.5",
+   "11.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75770,14 +69501,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75803,14 +69528,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75820,8 +69539,8 @@ var ZAPATOS = [
   "marca": "Hunter",
   "nombre": "Hunter Cuddles (Little Kids/Big Kids) — Black",
   "genero": "Niños",
-  "precio": 94.0,
-  "precio_c": 3457,
+  "precio": 115.18,
+  "precio_c": 4236,
   "fotos": [
    "https://m.media-amazon.com/images/I/61W8cNs4Y7L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61W8cNs4Y7L._SX700_.jpg",
@@ -75836,20 +69555,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -75875,20 +69581,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -75914,20 +69609,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -75953,20 +69640,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13",
+   "1"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -75992,20 +69667,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76070,20 +69735,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76109,23 +69763,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76174,8 +69812,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Glitter Clogs (Toddler) — Blue",
   "genero": "Niños",
-  "precio": 47.0,
-  "precio_c": 1728,
+  "precio": 49.95,
+  "precio_c": 1837,
   "fotos": [
    "https://m.media-amazon.com/images/I/810jubTIIYL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/810jubTIIYL._SX700_.jpg",
@@ -76190,23 +69828,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76216,8 +69841,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Glitter Clogs (Little Kid/Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 42.09,
-  "precio_c": 1548,
+  "precio": 42.08,
+  "precio_c": 1547,
   "fotos": [
    "https://m.media-amazon.com/images/I/81hnFix3XOL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81hnFix3XOL._SX700_.jpg",
@@ -76271,20 +69896,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76310,23 +69923,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76352,20 +69955,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76391,23 +69986,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76472,20 +70054,11 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76511,20 +70084,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76550,20 +70112,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76628,20 +70178,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76651,8 +70193,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Barbie Clogs (Little Kid/Big Kid) — Pink",
   "genero": "Niños",
-  "precio": 41.66,
-  "precio_c": 1532,
+  "precio": 41.63,
+  "precio_c": 1531,
   "fotos": [
    "https://m.media-amazon.com/images/I/71S-Qe-uhWL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71S-Qe-uhWL._SX700_.jpg",
@@ -76667,20 +70209,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "12",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76690,8 +70221,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Clogs with Patterns and Graphics (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 42.67,
-  "precio_c": 1569,
+  "precio": 42.63,
+  "precio_c": 1568,
   "fotos": [
    "https://m.media-amazon.com/images/I/61HC3CRsC6L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61HC3CRsC6L._SX700_.jpg",
@@ -76747,20 +70278,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76786,20 +70305,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76825,22 +70331,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76866,20 +70357,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "11",
+   "12",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76905,20 +70386,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76944,23 +70415,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -76970,8 +70431,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Crafted Canvas Clogs (Toddler) — Black",
   "genero": "Niños",
-  "precio": 45.66,
-  "precio_c": 1679,
+  "precio": 36.97,
+  "precio_c": 1360,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Mz7dO8V5L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71Mz7dO8V5L._SX700_.jpg",
@@ -76986,23 +70447,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77028,23 +70479,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77112,20 +70552,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77193,23 +70623,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77235,23 +70655,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77277,23 +70686,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77319,22 +70713,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77360,23 +70741,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77402,23 +70773,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77444,20 +70805,17 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
    "13.5",
    "1",
    "1.5",
    "2",
    "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77483,7 +70841,6 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
@@ -77516,19 +70873,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "10.5",
    "11",
-   "11.5",
    "12",
-   "12.5",
    "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77554,22 +70902,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77595,23 +70930,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77647,9 +70968,7 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77716,20 +71035,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "1"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77794,13 +71100,6 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
    "7"
   ],
   "categoria": "Chanclas",
@@ -77827,22 +71126,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "6",
+   "7"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77868,22 +71153,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8.5",
+   "9.5",
+   "10.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77950,20 +71222,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13",
+   "1"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -77989,22 +71249,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11",
+   "12",
+   "2",
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78030,22 +71278,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "12.5",
+   "13.5",
+   "1.5",
+   "3.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78071,23 +71307,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78113,20 +71334,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78152,23 +71360,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "8",
+   "9"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78194,20 +71388,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78217,8 +71403,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Purechill — Pink",
   "genero": "Niños",
-  "precio": 55.78,
-  "precio_c": 2051,
+  "precio": 56.01,
+  "precio_c": 2060,
   "fotos": [
    "https://m.media-amazon.com/images/I/71W8ORVi9kL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71W8ORVi9kL._SX700_.jpg",
@@ -78233,17 +71419,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78269,22 +71447,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78349,20 +71512,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78388,23 +71538,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78430,23 +71566,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78514,20 +71639,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78553,23 +71665,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78595,23 +71696,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78679,20 +71764,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78760,22 +71835,8 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "11",
+   "12"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78801,20 +71862,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78840,20 +71893,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "13",
+   "1"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78879,20 +71922,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78918,23 +71953,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "8",
+   "9"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78960,20 +71981,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "11",
+   "12",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -78999,23 +72012,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79041,20 +72044,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79113,22 +72106,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79154,22 +72132,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "8.5",
+   "9.5",
+   "10.5"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79195,20 +72160,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79234,20 +72189,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "12.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79273,20 +72218,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79312,22 +72247,9 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79392,20 +72314,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79431,20 +72343,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79470,20 +72372,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79509,20 +72401,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79548,20 +72430,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79587,19 +72459,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "6",
+   "7",
+   "8",
+   "8.5",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79625,19 +72491,13 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "6",
+   "7",
+   "8",
+   "8.5",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79663,20 +72523,10 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -79741,20 +72591,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13",
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -79779,23 +72617,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "9"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -79821,23 +72644,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -79863,23 +72674,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "9"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -79905,20 +72701,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "1"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -79983,20 +72766,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80022,20 +72792,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80061,23 +72818,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80103,23 +72845,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80145,23 +72873,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80187,20 +72900,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80226,20 +72929,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80265,14 +72958,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80298,20 +72985,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80337,23 +73011,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80417,20 +73076,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "12",
+   "13",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80440,8 +73089,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN KS86 Comfortable Durable Retro Style Sneakers (Toddler/Little Kid/Big Kid) — Purple",
   "genero": "Niños",
-  "precio": 63.48,
-  "precio_c": 2334,
+  "precio": 63.44,
+  "precio_c": 2333,
   "fotos": [
    "https://m.media-amazon.com/images/I/71b6eAXapIL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71b6eAXapIL._SX700_.jpg",
@@ -80497,20 +73146,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80520,8 +73156,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN KS86 Sneakers (Toddler/Little Kid) — Navy",
   "genero": "Niños",
-  "precio": 76.95,
-  "precio_c": 2830,
+  "precio": 60.19,
+  "precio_c": 2213,
   "fotos": [
    "https://m.media-amazon.com/images/I/71yLtjt5EfL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71yLtjt5EfL._SX700_.jpg",
@@ -80536,23 +73172,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80578,23 +73203,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80620,20 +73234,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80659,23 +73263,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80701,22 +73295,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80742,23 +73324,14 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "3.5",
+   "4.5",
+   "5",
+   "6",
+   "6.5",
+   "7.5",
+   "8",
+   "9.5"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80784,20 +73357,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80823,20 +73384,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "11",
+   "12",
+   "1"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80862,20 +73412,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13",
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80901,23 +73439,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7.5",
+   "8",
+   "9",
+   "9.5"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80943,23 +73468,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -80985,23 +73499,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81027,23 +73525,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81069,22 +73554,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81192,20 +73665,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "13",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81215,8 +73677,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Haze (Little Kid/Big Kid) — White",
   "genero": "Niños",
-  "precio": 75.0,
-  "precio_c": 2758,
+  "precio": 69.49,
+  "precio_c": 2555,
   "fotos": [
    "https://m.media-amazon.com/images/I/61k5vs+BgbL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/61k5vs+BgbL._SX700_.jpg",
@@ -81231,20 +73693,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81270,23 +73721,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "8",
+   "9"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81354,23 +73792,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81396,14 +73818,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "7",
+   "11"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81429,23 +73845,15 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "5.5",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9.5",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81471,20 +73879,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81510,20 +73908,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81549,23 +73935,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81591,23 +73966,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81633,23 +73996,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "6",
+   "7",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81675,20 +74026,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81714,20 +74054,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81776,8 +74104,8 @@ var ZAPATOS = [
   "marca": "Nina",
   "nombre": "Nina Marysol (Little Kid/Big Kid) — Bone",
   "genero": "Niños",
-  "precio": 64.0,
-  "precio_c": 2354,
+  "precio": 58.75,
+  "precio_c": 2160,
   "fotos": [
    "https://m.media-amazon.com/images/I/71k4HuTB4qL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71k4HuTB4qL._SX700_.jpg",
@@ -81792,20 +74120,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81831,20 +74148,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81870,20 +74174,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13",
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81908,20 +74200,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13",
+   "1"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -81986,20 +74266,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "13",
+   "1"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82025,20 +74293,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82064,20 +74322,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82103,20 +74351,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "11",
+   "12",
+   "13",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82142,20 +74381,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82181,23 +74410,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82223,23 +74441,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "8",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82249,8 +74454,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Hightrail Waterproof Hiking Shoes (Little Kid/Big Kid) — Beige",
   "genero": "Niños",
-  "precio": 73.01,
-  "precio_c": 2685,
+  "precio": 73.62,
+  "precio_c": 2707,
   "fotos": [
    "https://m.media-amazon.com/images/I/81Hbr7WBv0L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81Hbr7WBv0L._SX700_.jpg",
@@ -82265,20 +74470,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82304,20 +74496,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82343,23 +74522,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82385,23 +74553,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7.5",
+   "8",
+   "9.5"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82427,23 +74581,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4.5",
+   "5",
+   "7.5",
+   "8",
+   "9.5"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82469,23 +74611,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4.5"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82511,23 +74637,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82553,23 +74665,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7",
+   "8"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82595,23 +74692,13 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82637,23 +74724,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82679,23 +74750,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "7"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82763,23 +74818,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82805,23 +74849,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "9",
+   "10",
+   "12",
+   "13"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82847,23 +74879,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "11",
+   "13"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82889,19 +74907,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "8",
+   "9",
+   "12"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82927,23 +74935,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "8",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -82969,22 +74965,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83010,23 +74991,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83052,20 +75022,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
+   "13",
    "1",
-   "1.5",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83091,20 +75051,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "11",
+   "13",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83169,23 +75119,12 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83211,23 +75150,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "5",
+   "6",
+   "7",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83253,20 +75180,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
+   "13",
    "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83292,22 +75208,9 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "7",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83333,23 +75236,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "11"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83375,22 +75263,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83500,23 +75376,16 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "4",
+   "5",
+   "5.5",
+   "6",
+   "7",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83542,23 +75411,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83584,14 +75438,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83617,19 +75465,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5"
+   "5"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83655,22 +75491,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "7",
+   "9"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83696,23 +75518,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83738,22 +75545,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "12",
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -83886,13 +75679,13 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "3.5 Big Kid",
-   "4 Big Kid",
-   "4.5 Big Kid",
-   "5 Big Kid",
-   "6 Big Kid",
-   "6.5 Big Kid",
-   "7 Big Kid"
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "6",
+   "6.5",
+   "7"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -83902,8 +75695,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Patent (Big Kid) — Black Patent/Black",
   "genero": "Niños",
-  "precio": 69.01,
-  "precio_c": 2538,
+  "precio": 68.93,
+  "precio_c": 2535,
   "fotos": [
    "https://m.media-amazon.com/images/I/718hQFxrtwL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/716OYhLlcHL._SX700_.jpg",
@@ -83918,9 +75711,9 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "4 Big Kid",
-   "5 Big Kid",
-   "6 Big Kid"
+   "4",
+   "5",
+   "6"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -83946,26 +75739,7 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "10 Toddler",
-   "10.5 Little Kid",
-   "11 Little Kid",
-   "11.5 Little Kid",
-   "12 Little Kid",
-   "12.5 Little Kid",
-   "13 Little Kid",
-   "1 Little Kid",
-   "1.5 Little Kid",
-   "2 Little Kid",
-   "2.5 Little Kid",
-   "3 Little Kid",
-   "3.5 Big Kid",
-   "4 Big Kid",
-   "4.5 Big Kid",
-   "5 Big Kid",
-   "5.5 Big Kid",
-   "6 Big Kid",
-   "6.5 Big Kid",
-   "7 Big Kid"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -84318,7 +76092,6 @@ var ZAPATOS = [
    "6",
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5"
@@ -84345,8 +76118,7 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "6.5",
-   "7",
-   "8"
+   "7"
   ],
   "categoria": "Casuales"
  },
