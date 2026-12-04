@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "4 de diciembre de 2026";
+var ZAP_VERIFICADO = "26 de octubre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -75777,8 +75777,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Runfalcon 5 Running Shoes — Off White / Core Black / Lime Burst",
   "genero": "Hombre",
-  "precio": 35.95,
-  "precio_c": 1322,
+  "precio": 51.95,
+  "precio_c": 1910,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e4c32971cde14893bec1fc8ef21d9c9a.jpg?v=1794879432",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cfa49386664a457c8526f9c2a8d3b99a.jpg?v=1794879432",
@@ -75793,7 +75793,6 @@ var ZAPATOS = [
    "Horma regular de running diario"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
