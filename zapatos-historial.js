@@ -50965,8 +50965,44 @@ var ZAP_HISTORIAL = [
   "nombre": "Georgia Boots Giant Romeo Oil Resistant Soft Toe Work Shoes"
  },
  {
+  "codigo": "DOM-22116",
+  "nombre": "Journee Collection DARIA COWGIRL BOOTS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22118",
+  "nombre": "Journee Collection RHIANAH KNEE HIGH BOOTS IN VEGAN LEATHER"
+ },
+ {
   "codigo": "DOM-2212",
   "nombre": "Skechers Relaxed Fit Respected Boswell - Mens"
+ },
+ {
+  "codigo": "DOM-22121",
+  "nombre": "Journee Collection LENNIE BLOCK HEELED BOOTIES IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22122",
+  "nombre": "Journee Collection SANORA KNEE HIGH BOOTS IN WIDE CALF"
+ },
+ {
+  "codigo": "DOM-22123",
+  "nombre": "Journee Collection HARLEY RIDING BOOTS IN X-WIDE CALF"
+ },
+ {
+  "codigo": "DOM-22124",
+  "nombre": "Journee Collection KYLLIE KNEE-HIGH BOOTS IN X-WIDE CALF"
+ },
+ {
+  "codigo": "DOM-22125",
+  "nombre": "Journee Collection KARIMA TALL BOOT IN X-WIDE CALF"
+ },
+ {
+  "codigo": "DOM-22126",
+  "nombre": "Journee Collection KYLLIE KNEE-HIGH BOOTS IN WIDE CALF"
+ },
+ {
+  "codigo": "DOM-22127",
+  "nombre": "Journee Collection TESSA CUTOUT BOOTIE IN VEGAN LEATHER"
  },
  {
   "codigo": "DOM-2213",
@@ -50977,16 +51013,112 @@ var ZAP_HISTORIAL = [
   "nombre": "Jordan AJ 1 Low Palomino - Mens"
  },
  {
+  "codigo": "DOM-22144",
+  "nombre": "Journee Collection ROSLYNN PLATFORM HEELS IN FAUX SUEDE"
+ },
+ {
+  "codigo": "DOM-22145",
+  "nombre": "Journee Collection HERA STRAPPY HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22146",
+  "nombre": "Journee Collection VALENNCIA STRAPPY HEELS IN WARM SHADES"
+ },
+ {
+  "codigo": "DOM-22147",
+  "nombre": "Journee Collection VALENNCIA WARM SHADE STRAPPY HEELS IN NARROW"
+ },
+ {
+  "codigo": "DOM-22148",
+  "nombre": "Journee Collection YVON STILETTO PUMP HEELS IN WARM SHADES"
+ },
+ {
+  "codigo": "DOM-22149",
+  "nombre": "Journee Collection GABRIELLA WARM SHADE STILETTO HEELS IN NARROW"
+ },
+ {
   "codigo": "DOM-2215",
   "nombre": "Danner N45 Low Hiking Shoe"
+ },
+ {
+  "codigo": "DOM-22150",
+  "nombre": "Journee Collection GABRIELLA STILETTO PUMP HEELS IN WARM SHADES"
+ },
+ {
+  "codigo": "DOM-22151",
+  "nombre": "Journee Collection SIDNEY STILETTO PUMP HEELS IN NARROW"
+ },
+ {
+  "codigo": "DOM-22152",
+  "nombre": "Journee Collection AMAREE STRAPPY HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22153",
+  "nombre": "Journee Collection MAEVALI STILETTO HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22154",
+  "nombre": "Journee Collection JAZLYNN T-STRAP KITTEN HEELS IN PATENT"
+ },
+ {
+  "codigo": "DOM-22155",
+  "nombre": "Journee Collection LORELEI STRAPPY HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22156",
+  "nombre": "Journee Collection SIDNEY STILETTO PUMP HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22157",
+  "nombre": "Journee Collection CONNOR STRAPPY WEDGE HEELS IN SATIN"
+ },
+ {
+  "codigo": "DOM-22158",
+  "nombre": "Journee Collection TANZI STILETTO HEELS IN SATIN"
+ },
+ {
+  "codigo": "DOM-22159",
+  "nombre": "Journee Collection LOXLEY D'ORSAY STILETTO HEELS IN SATIN"
  },
  {
   "codigo": "DOM-2216",
   "nombre": "Puma Inhale Reflective Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22160",
+  "nombre": "Journee Collection ZEERA STILETTO HEELS IN FAUX SUEDE"
+ },
+ {
+  "codigo": "DOM-22161",
+  "nombre": "Journee Collection HESSTER D'ORSAY PUMP HEELS IN PATENT"
+ },
+ {
+  "codigo": "DOM-22162",
+  "nombre": "Journee Collection LENONN STRAPPY BLOCK HEELS IN LEATHER"
+ },
+ {
+  "codigo": "DOM-22164",
+  "nombre": "Journee Collection HETHER STRAPPY BLOCK HEELS IN SUEDE"
+ },
+ {
+  "codigo": "DOM-22165",
+  "nombre": "Journee Collection AKEELY STRAPPY HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22166",
+  "nombre": "Journee Collection LIZAA PLATFORM D'ORSAY IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22169",
+  "nombre": "Journee Collection RUMI POINTED TOE KITTEN HEELS IN PATENT"
+ },
+ {
   "codigo": "DOM-2217",
   "nombre": "Puma Milenio Tech 2000 Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22171",
+  "nombre": "Journee Collection JULIETTE STILETTO HEEL MULES IN LEATHER"
  },
  {
   "codigo": "DOM-2218",
@@ -51013,24 +51145,116 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Barreda Decode Shoes"
  },
  {
+  "codigo": "DOM-22223",
+  "nombre": "Journee Collection SABICA MULE BLOCK HEELS IN FAUX SUEDE"
+ },
+ {
+  "codigo": "DOM-22224",
+  "nombre": "Journee Collection ADELAIDE MULE BLOCK HEELS IN FAUX SUEDE"
+ },
+ {
+  "codigo": "DOM-22225",
+  "nombre": "Journee Collection ALISIA MULED BLOCK HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22229",
+  "nombre": "Journee Collection CAIT BALLET FLATS IN FAUX LIZARD"
+ },
+ {
   "codigo": "DOM-2223",
   "nombre": "Vans Classic Slip-On - Mens"
+ },
+ {
+  "codigo": "DOM-22230",
+  "nombre": "Journee Collection BERTIE SLINGBACK FLATS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22231",
+  "nombre": "Journee Collection DALLA LOW BLOCK HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22232",
+  "nombre": "Journee Collection MARGEENE SLINGBLACK HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22233",
+  "nombre": "Journee Collection DORISA MULE HEELS IN FAUX SUEDE"
+ },
+ {
+  "codigo": "DOM-22234",
+  "nombre": "Journee Collection REIGNN BLOCK HEEL PUMPS IN WIDE"
+ },
+ {
+  "codigo": "DOM-22235",
+  "nombre": "Journee Collection ALIAH OXFORD FLATS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22236",
+  "nombre": "Journee Collection SIMONNE WARM SHADE PUMP HEELS IN WIDE"
+ },
+ {
+  "codigo": "DOM-22237",
+  "nombre": "Journee Collection SIMONNE PUMP HEELS IN COOL SHADES"
+ },
+ {
+  "codigo": "DOM-22238",
+  "nombre": "Journee Collection LESLEE MULE HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22239",
+  "nombre": "Journee Collection ANYAH D'ORSAY FLATS IN VEGAN LEATHER"
  },
  {
   "codigo": "DOM-2224",
   "nombre": "Puma Slipstream Forever Diamond Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22240",
+  "nombre": "Journee Collection SIMONNE PUMP HEELS IN WARM SHADES"
+ },
+ {
+  "codigo": "DOM-22241",
+  "nombre": "Journee Collection SIMONNE COOL SHADE PUMP HEELS IN NARROW"
+ },
+ {
+  "codigo": "DOM-22242",
+  "nombre": "Journee Collection SIMONNE WARM SHADE PUMP HEELS IN NARROW"
+ },
+ {
+  "codigo": "DOM-22248",
+  "nombre": "Journee Collection LOUISSE MULTI STRAP HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22249",
+  "nombre": "Journee Collection ALLANA POINTED TOE KITTEN HEELS IN MESH"
+ },
+ {
   "codigo": "DOM-2225",
   "nombre": "adidas Runfalcon 5 Running Shoes"
+ },
+ {
+  "codigo": "DOM-22250",
+  "nombre": "Journee Collection GRAYSN WEDGE HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22253",
+  "nombre": "Journee Collection SAYDEE LOAFER FLATS IN VEGAN LEATHER"
  },
  {
   "codigo": "DOM-2226",
   "nombre": "Timberland Pro Boondock Ultralight 6 Inch Waterproof Soft Toe Work Boots"
  },
  {
+  "codigo": "DOM-22268",
+  "nombre": "Journee Collection LUU LOW PUMP HEELS IN VEGAN LEATHER"
+ },
+ {
   "codigo": "DOM-2227",
   "nombre": "Diadora Mythos Blushield Volo 4 Running Shoes"
+ },
+ {
+  "codigo": "DOM-22273",
+  "nombre": "Journee Collection WENDY MARY JANE PUMP HEELS IN STATEMENT"
  },
  {
   "codigo": "DOM-2228",
@@ -51053,16 +51277,56 @@ var ZAP_HISTORIAL = [
   "nombre": "Justin Boots Three Bars Smooth Ostrich Square Toe Cowboy Boots"
  },
  {
+  "codigo": "DOM-22314",
+  "nombre": "Journee Collection JOANNAH FISHERMAN SANDALS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22315",
+  "nombre": "Journee Collection ADALEE HEELED SANDALS"
+ },
+ {
+  "codigo": "DOM-22316",
+  "nombre": "Journee Collection SIERRA WEDGE SANDALS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22317",
+  "nombre": "Journee Collection RAYNA WEDGE HEELED SANDAL IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22318",
+  "nombre": "Journee Collection MCKELL WEDGE HEEL SANDALS IN VEGAN LEATHER"
+ },
+ {
   "codigo": "DOM-2232",
   "nombre": "Georgia Boots Eagle Superlyte Chukka Booties"
+ },
+ {
+  "codigo": "DOM-22322",
+  "nombre": "Journee Collection EVVIE HEELED SANDALS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22323",
+  "nombre": "Journee Collection JANIA BLOCK HEELED SANDALS IN PATENT"
+ },
+ {
+  "codigo": "DOM-22324",
+  "nombre": "Journee Collection SIENNE HEELED SANDALS IN ROPE"
  },
  {
   "codigo": "DOM-2233",
   "nombre": "Puma Trinity 2 Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22330",
+  "nombre": "Journee Collection FREEDA STRAPPY HEELED SANDALS IN LEATHER"
+ },
+ {
   "codigo": "DOM-2234",
   "nombre": "adidas Alphaboost V2 Shoes"
+ },
+ {
+  "codigo": "DOM-22347",
+  "nombre": "Journee Collection RAILEE STRAPPY HEELED SANDALS IN SUEDE"
  },
  {
   "codigo": "DOM-2235",
