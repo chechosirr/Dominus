@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "26 de octubre de 2026";
+var ZAP_VERIFICADO = "5 de diciembre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -650,7 +650,7 @@ var ZAPATOS = [
    "Color White/Natural Indigo (color 916651 en Zappos)"
   ],
   "tallas": [
-   "7",
+   "8",
    "9",
    "9.5",
    "10",
@@ -724,8 +724,7 @@ var ZAPATOS = [
    "Tallas listadas en numeración de hombre de EE. UU. con stock en bodega al momento de la verificación"
   ],
   "tallas": [
-   "8",
-   "8.5"
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -1192,7 +1191,6 @@ var ZAPATOS = [
    "Las 3 franjas dentadas clásicas"
   ],
   "tallas": [
-   "3.5",
    "5",
    "5.5",
    "6",
@@ -1318,8 +1316,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4.5",
-   "5",
-   "5.5"
+   "5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -1612,7 +1609,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -3033,7 +3029,6 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
    "9",
    "9.5",
    "10",
@@ -4937,6 +4932,7 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
+   "10.5",
    "11.5",
    "12",
    "13"
@@ -4968,7 +4964,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -5525,7 +5520,6 @@ var ZAPATOS = [
    "7.5",
    "8.5",
    "9",
-   "9.5",
    "10.5"
   ],
   "categoria": "Formales"
@@ -5879,7 +5873,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -7221,8 +7214,8 @@ var ZAPATOS = [
   "marca": "Allen Edmonds",
   "nombre": "Allen Edmonds Carson Derby Shoes — Black Leather",
   "genero": "Hombre",
-  "precio": 277.05,
-  "precio_c": 10188,
+  "precio": 412.19,
+  "precio_c": 15158,
   "fotos": [
    "https://m.media-amazon.com/images/I/61JQu8f+AML._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/610rmTfVPfL._AC_SX1024_.jpg",
@@ -7237,10 +7230,19 @@ var ZAPATOS = [
    "Construcción duradera de uso diario"
   ],
   "tallas": [
+   "7",
+   "7.5",
    "8",
+   "8.5",
    "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
    "11.5",
-   "13"
+   "12",
+   "13",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -7458,7 +7460,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "11.5",
    "12"
@@ -7596,8 +7597,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Sorrento Cap Toe Oxford — Black Smooth",
   "genero": "Hombre",
-  "precio": 136.14,
-  "precio_c": 5006,
+  "precio": 132.15,
+  "precio_c": 4860,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Y6667fq2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61N-NGzA-XL._AC_SX1024_.jpg",
@@ -8263,7 +8264,6 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "9",
    "10",
    "12",
    "12.5",
@@ -8276,8 +8276,8 @@ var ZAPATOS = [
   "marca": "Calvin Klein",
   "nombre": "Calvin Klein Roon — Dark Brown",
   "genero": "Hombre",
-  "precio": 52.89,
-  "precio_c": 1945,
+  "precio": 47.53,
+  "precio_c": 1748,
   "fotos": [
    "https://m.media-amazon.com/images/I/81y7xR9rP2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/710G051+YtL._AC_SX1024_.jpg",
@@ -10066,7 +10066,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "11.5",
    "12",
    "13",
    "14"
@@ -10994,7 +10993,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "9.5",
    "10.5",
    "12"
   ],
@@ -11496,6 +11494,7 @@ var ZAPATOS = [
   "tallas": [
    "8",
    "8.5",
+   "9",
    "9.5",
    "10",
    "10.5",
@@ -11807,8 +11806,8 @@ var ZAPATOS = [
   "marca": "Marc Joseph New York",
   "nombre": "Marc Joseph New York Central Park Buckle Loafers — Cognac Grainy Leather",
   "genero": "Hombre",
-  "precio": 219.14,
-  "precio_c": 8059,
+  "precio": 204.21,
+  "precio_c": 7510,
   "fotos": [
    "https://m.media-amazon.com/images/I/71s4D8kDTSL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/718CldfbmwL._AC_SX1024_.jpg",
@@ -11929,7 +11928,6 @@ var ZAPATOS = [
    "9",
    "10",
    "10.5",
-   "11",
    "12",
    "13",
    "14"
@@ -13063,8 +13061,7 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
-   "8",
-   "10.5"
+   "8"
   ],
   "categoria": "Botas"
  },
@@ -14599,9 +14596,18 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
    "9.5",
+   "10",
    "10.5",
-   "11"
+   "11",
+   "11.5",
+   "12",
+   "13",
+   "14"
   ],
   "categoria": "Botas"
  },
@@ -14860,8 +14866,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Drake Boots — Other Brown",
   "genero": "Hombre",
-  "precio": 131.99,
-  "precio_c": 4854,
+  "precio": 133.72,
+  "precio_c": 4917,
   "fotos": [
    "https://m.media-amazon.com/images/I/712p67aPN5L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81WHj2gknIL._AC_SX1024_.jpg",
@@ -14896,8 +14902,8 @@ var ZAPATOS = [
   "marca": "To Boot New York",
   "nombre": "To Boot New York Bernard — Cuoio",
   "genero": "Hombre",
-  "precio": 347.84,
-  "precio_c": 12791,
+  "precio": 275.44,
+  "precio_c": 10129,
   "fotos": [
    "https://m.media-amazon.com/images/I/71lPf0U-cRL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71mjM25cCvL._AC_SX1024_.jpg",
@@ -15005,11 +15011,15 @@ var ZAPATOS = [
    "Plantilla acolchada"
   ],
   "tallas": [
+   "5.5",
    "6.5",
    "7.5",
+   "8.5",
    "9.5",
+   "10.5",
    "11.5",
    "13.5",
+   "14.5",
    "15.5"
   ],
   "categoria": "Botas"
@@ -15396,6 +15406,7 @@ var ZAPATOS = [
    "8.5",
    "9.5",
    "10.5",
+   "11.5",
    "12.5",
    "13.5"
   ],
@@ -15557,6 +15568,7 @@ var ZAPATOS = [
   "tallas": [
    "7.5",
    "8",
+   "9",
    "11",
    "11.5",
    "12",
@@ -15809,14 +15821,9 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -17093,7 +17100,6 @@ var ZAPATOS = [
    "Materiales fáciles de limpiar"
   ],
   "tallas": [
-   "9",
    "10",
    "11",
    "12",
@@ -17455,8 +17461,8 @@ var ZAPATOS = [
   "marca": "Fleks",
   "nombre": "Fleks West Beach Flip-Flops — Oatmeal",
   "genero": "Hombre",
-  "precio": 85.29,
-  "precio_c": 3136,
+  "precio": 85.26,
+  "precio_c": 3135,
   "fotos": [
    "https://m.media-amazon.com/images/I/61o0DBablNL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71zsmGeMZWL._AC_SX1024_.jpg",
@@ -17713,7 +17719,6 @@ var ZAPATOS = [
    "9",
    "10",
    "11",
-   "12",
    "13"
   ],
   "categoria": "Chanclas"
@@ -17819,8 +17824,8 @@ var ZAPATOS = [
   "marca": "Allen Edmonds",
   "nombre": "Allen Edmonds Davenport Fisherman Sandals — Dark Brown",
   "genero": "Hombre",
-  "precio": 207.93,
-  "precio_c": 7646,
+  "precio": 251.31,
+  "precio_c": 9242,
   "fotos": [
    "https://m.media-amazon.com/images/I/61c8eE0UQ4L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61-h+rFKqAL._AC_SX1024_.jpg",
@@ -17838,7 +17843,8 @@ var ZAPATOS = [
    "8.5",
    "9",
    "10.5",
-   "11"
+   "11",
+   "13"
   ],
   "categoria": "Chanclas"
  },
@@ -22106,18 +22112,12 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6",
-   "6.5",
    "7",
    "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5"
+   "9.5"
   ],
   "categoria": "Deportivos"
  },
@@ -22126,8 +22126,8 @@ var ZAPATOS = [
   "marca": "diadora",
   "nombre": "diadora Trofeo 2 All Ground Pickleball Shoe — Purple",
   "genero": "Mujer",
-  "precio": 36.76,
-  "precio_c": 1352,
+  "precio": 42.12,
+  "precio_c": 1549,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/179105-D0258_1l.jpg?v=1792743547",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/179105-D0258_2l.jpg?v=1792743547",
@@ -22151,9 +22151,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "11.5"
+   "10.5"
   ],
   "categoria": "Deportivos"
  },
@@ -22162,8 +22160,8 @@ var ZAPATOS = [
   "marca": "diadora",
   "nombre": "diadora Trofeo 2 All Ground Pickleball Shoe — Grey/Purple",
   "genero": "Mujer",
-  "precio": 36.76,
-  "precio_c": 1352,
+  "precio": 42.12,
+  "precio_c": 1549,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/179105-D0947_1l.jpg?v=1792680516",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/179105-D0947_2l.jpg?v=1792680515",
@@ -22178,18 +22176,13 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6",
-   "6.5",
    "7",
    "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -22247,19 +22240,11 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
    "6",
-   "6.5",
-   "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
    "11",
    "11.5",
    "12",
-   "12.5",
    "13"
   ],
   "categoria": "Deportivos"
@@ -22285,11 +22270,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6.5",
-   "8.5",
-   "10",
    "11.5"
   ],
   "categoria": "Deportivos"
@@ -22333,8 +22313,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Adizero Adios 9 Lightstrike Pro Running Shoes — Pink",
   "genero": "Mujer",
-  "precio": 106.47,
-  "precio_c": 3915,
+  "precio": 111.83,
+  "precio_c": 4112,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI5697_1l.jpg?v=1794831118",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI5697_2l.jpg?v=1794831118",
@@ -22351,16 +22331,11 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "6",
-   "6.5",
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
-   "10.5",
    "11"
   ],
   "categoria": "Deportivos"
@@ -22397,10 +22372,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12"
+   "10.5"
   ],
   "categoria": "Deportivos"
  },
@@ -22427,8 +22399,6 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "6.5",
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -22459,21 +22429,11 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12"
+   "8"
   ],
   "categoria": "Deportivos"
  },
@@ -22499,18 +22459,17 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
+   "9",
    "9.5",
-   "10.0",
-   "10.5",
-   "11.0",
-   "12.0"
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -22519,8 +22478,8 @@ var ZAPATOS = [
   "marca": "ADIDAS",
   "nombre": "ADIDAS Adizero Pacer — White/Core Black/Crystal White",
   "genero": "Mujer",
-  "precio": 73.6,
-  "precio_c": 2707,
+  "precio": 95.79,
+  "precio_c": 3523,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/KZ8978_1.jpg?v=1784757148",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/KZ8978_2.jpg?v=1784757148",
@@ -22536,18 +22495,17 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
+   "9",
    "9.5",
-   "10.0",
-   "10.5",
-   "11.0",
-   "12.0"
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -22556,8 +22514,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Adizero SL2 Shoes — White",
   "genero": "Mujer",
-  "precio": 90.38,
-  "precio_c": 3324,
+  "precio": 95.75,
+  "precio_c": 3521,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI2993_1l.jpg?v=1792910968",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI2993_2l.jpg?v=1792910968",
@@ -22573,7 +22531,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -22584,9 +22541,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
-   "11.5",
-   "12"
+   "11"
   ],
   "categoria": "Deportivos"
  },
@@ -22611,8 +22566,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -22634,8 +22587,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Adizero Ubersonic 5 Tennis Shoes — White",
   "genero": "Mujer",
-  "precio": 101.11,
-  "precio_c": 3718,
+  "precio": 106.47,
+  "precio_c": 3915,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR1757_1l.jpg?v=1788375191",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR1757_2l.jpg?v=1788375190",
@@ -22650,7 +22603,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
    "6.5",
@@ -22671,8 +22623,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Dropset Control Training Shoes — White",
   "genero": "Mujer",
-  "precio": 79.66,
-  "precio_c": 2929,
+  "precio": 85.02,
+  "precio_c": 3127,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JS3121_1l.jpg?v=1793072537",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JS3121_2l.jpg?v=1793072537",
@@ -22687,16 +22639,8 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
    "8.5",
-   "9",
    "9.5",
-   "10",
    "10.5",
    "11"
   ],
@@ -22707,8 +22651,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Dropset Control Training Shoes — Black",
   "genero": "Mujer",
-  "precio": 85.02,
-  "precio_c": 3127,
+  "precio": 90.38,
+  "precio_c": 3324,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JQ1448_1l.jpg?v=1789724861",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JQ1448_2l.jpg?v=1789724861",
@@ -22725,10 +22669,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "6",
    "6.5",
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -22761,7 +22702,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -22799,13 +22739,8 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "11"
@@ -22833,17 +22768,8 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6",
    "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
    "11"
   ],
@@ -22854,8 +22780,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Duramo SL Running Shoes — Pink",
   "genero": "Mujer",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 79.66,
+  "precio_c": 2929,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IF7877_1l.jpg?v=1788506666",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IF7877_2l.jpg?v=1788506666",
@@ -22870,21 +22796,11 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -22909,19 +22825,13 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
    "5.5",
-   "6.0",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0",
-   "10.5",
-   "11.0"
+   "9"
   ],
   "categoria": "Deportivos"
  },
@@ -22946,17 +22856,15 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0"
+   "9",
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -22984,9 +22892,7 @@ var ZAPATOS = [
    "6",
    "7",
    "8",
-   "9",
-   "9.5",
-   "10"
+   "9"
   ],
   "categoria": "Deportivos"
  },
@@ -23017,7 +22923,6 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
@@ -23048,16 +22953,9 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6.5",
-   "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
+   "8.5"
   ],
   "categoria": "Deportivos"
  },
@@ -23082,19 +22980,15 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
+   "5",
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0",
-   "10.5",
-   "11.0"
+   "9.5"
   ],
   "categoria": "Deportivos"
  },
@@ -23119,19 +23013,15 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
+   "5",
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0",
-   "10.5",
-   "11.0"
+   "9.5"
   ],
   "categoria": "Deportivos"
  },
@@ -23140,8 +23030,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Rapidmove Go Training Shoes — Purple",
   "genero": "Mujer",
-  "precio": 68.93,
-  "precio_c": 2535,
+  "precio": 74.3,
+  "precio_c": 2732,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-LA3899_1l.jpg?v=1792580757",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-LA3899_2l.jpg?v=1792580757",
@@ -23156,9 +23046,7 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
-   "6",
    "6.5",
    "7",
    "7.5",
@@ -23177,8 +23065,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Rapidmove Go Training Shoes — Grey",
   "genero": "Mujer",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 79.66,
+  "precio_c": 2929,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-LA3898_1l.jpg?v=1792579218",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-LA3898_2l.jpg?v=1792579218",
@@ -23194,17 +23082,11 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
-   "10.5",
-   "11"
+   "10.5"
   ],
   "categoria": "Deportivos"
  },
@@ -23231,15 +23113,10 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "6",
-   "6.5",
-   "7",
    "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
    "11",
    "12"
   ],
@@ -23302,11 +23179,9 @@ var ZAPATOS = [
    "6",
    "6.5",
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11"
@@ -23318,8 +23193,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Runfalcon 6 Running Shoes — Blue",
   "genero": "Mujer",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 79.66,
+  "precio_c": 2929,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KH5572_1l.jpg?v=1795349268",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KH5572_2l.jpg?v=1795349268",
@@ -23338,7 +23213,6 @@ var ZAPATOS = [
    "5.5",
    "6.5",
    "7.5",
-   "8",
    "8.5"
   ],
   "categoria": "Deportivos"
@@ -23364,19 +23238,14 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0",
-   "5.5",
-   "10.5",
-   "11.0",
-   "12.0"
+   "9",
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -23402,18 +23271,15 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
+   "9",
    "9.5",
-   "10.0",
-   "10.5",
-   "11.0",
-   "12.0"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -23439,18 +23305,15 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
+   "9",
    "9.5",
-   "10.0",
-   "10.5",
-   "11.0",
-   "12.0"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -23478,18 +23341,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12"
+   "10.5"
   ],
   "categoria": "Deportivos"
  },
@@ -23515,18 +23367,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6",
-   "6.5",
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "11.5",
    "12"
   ],
   "categoria": "Deportivos"
@@ -23552,21 +23396,9 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12"
+   "9.5"
   ],
   "categoria": "Deportivos"
  },
@@ -23575,8 +23407,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Supernova Rise 2 Running Shoes — Blue",
   "genero": "Mujer",
-  "precio": 90.38,
-  "precio_c": 3324,
+  "precio": 95.75,
+  "precio_c": 3521,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR7688_1l.jpg?v=1793376738",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR7688_2l.jpg?v=1793376738",
@@ -23591,7 +23423,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
    "6.5",
@@ -23603,9 +23434,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
-   "11.5",
-   "12"
+   "11.5"
   ],
   "categoria": "Deportivos"
  },
@@ -23614,8 +23443,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Supernova Rise 3 Running Shoes — White",
   "genero": "Mujer",
-  "precio": 90.38,
-  "precio_c": 3324,
+  "precio": 95.75,
+  "precio_c": 3521,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JQ9669_1l.jpg?v=1785338791",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JQ9669_2l.jpg?v=1785338791",
@@ -23630,7 +23459,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -23685,8 +23513,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas by Stella McCartney Adistar — Black",
   "genero": "Mujer",
-  "precio": 117.2,
-  "precio_c": 4310,
+  "precio": 122.56,
+  "precio_c": 4507,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR3290_1l.jpg?v=1792670459",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR3290_2l.jpg?v=1792670459",
@@ -23702,7 +23530,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -23738,7 +23565,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -23776,8 +23602,6 @@ var ZAPATOS = [
    "6",
    "7",
    "8",
-   "9",
-   "10",
    "12.5"
   ],
   "categoria": "Deportivos"
@@ -23840,7 +23664,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6",
    "6.5",
    "7",
    "7.5",
@@ -23875,9 +23698,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "10.5"
   ],
   "categoria": "Deportivos"
@@ -23903,17 +23723,12 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "6",
    "6.5",
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
-   "10",
    "10.5",
-   "11",
    "12"
   ],
   "categoria": "Deportivos"
@@ -23939,8 +23754,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -23950,9 +23763,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "11.5"
+   "10.5"
   ],
   "categoria": "Deportivos"
  },
@@ -23977,18 +23788,12 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6",
    "6.5",
-   "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
    "11"
   ],
   "categoria": "Deportivos"
@@ -24014,7 +23819,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
    "6.5",
@@ -24055,8 +23859,6 @@ var ZAPATOS = [
    "6",
    "7",
    "7.5",
-   "8",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -24070,8 +23872,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Adizero Ubersonic 5 Tennis Shoes — Pink",
   "genero": "Mujer",
-  "precio": 122.56,
-  "precio_c": 4507,
+  "precio": 127.92,
+  "precio_c": 4704,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KK4414_1l.jpg?v=1792578410",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KK4414_2l.jpg?v=1792578410",
@@ -24086,15 +23888,11 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6",
    "6.5",
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5"
   ],
   "categoria": "Deportivos"
@@ -24120,12 +23918,9 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6",
-   "6.5",
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5"
   ],
@@ -24136,8 +23931,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Crazyflight 7 Shoes — White",
   "genero": "Mujer",
-  "precio": 117.2,
-  "precio_c": 4310,
+  "precio": 122.56,
+  "precio_c": 4507,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ5666_1l.jpg?v=1788169838",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ5666_2l.jpg?v=1788169837",
@@ -24152,12 +23947,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "9",
-   "10",
    "10.5",
    "11",
    "12",
@@ -24170,8 +23959,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Crazyflight 7 Shoes — Blue",
   "genero": "Mujer",
-  "precio": 133.28,
-  "precio_c": 4901,
+  "precio": 138.65,
+  "precio_c": 5099,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ9532_1l.jpg?v=1795533453",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ9532_2l.jpg?v=1795533453",
@@ -24186,19 +23975,12 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "11.5",
-   "7.5",
-   "5.5",
-   "6",
    "6.5",
-   "7",
    "8",
-   "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
-   "11",
+   "11.5",
    "12",
    "12.5"
   ],
@@ -24226,15 +24008,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
    "10.5"
   ],
   "categoria": "Deportivos"
@@ -24261,20 +24035,12 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
-   "6.5",
-   "7",
    "7.5",
-   "8",
    "8.5",
-   "9",
-   "9.5",
    "10",
-   "10.5",
    "11",
-   "11.5",
-   "12"
+   "11.5"
   ],
   "categoria": "Deportivos"
  },
@@ -24337,7 +24103,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -24346,9 +24111,7 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -24401,9 +24164,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "4.5",
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -24439,28 +24199,8 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "14",
-   "14.5",
-   "15"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -24485,7 +24225,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6",
    "6.5",
    "7",
    "7.5",
@@ -24517,7 +24256,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
    "6.5",
@@ -24526,9 +24264,7 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
-   "10.5"
+   "9.5"
   ],
   "categoria": "Casuales"
  },
@@ -24553,14 +24289,9 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6",
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
-   "10"
+   "9"
   ],
   "categoria": "Casuales"
  },
@@ -24587,17 +24318,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11"
+   "6"
   ],
   "categoria": "Casuales"
  },
@@ -24622,12 +24343,7 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "11"
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -24660,8 +24376,7 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -24704,8 +24419,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "PUMA Bella Donna Suede Lace Up Sneakers — Green",
   "genero": "Mujer",
-  "precio": 52.85,
-  "precio_c": 1944,
+  "precio": 58.21,
+  "precio_c": 2141,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40267313_1l.jpg?v=1795295299",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40267313_2l.jpg?v=1795295299",
@@ -24720,7 +24435,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -24755,18 +24469,7 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11"
+   "6"
   ],
   "categoria": "Casuales"
  },
@@ -24792,16 +24495,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
+   "6"
   ],
   "categoria": "Casuales"
  },
@@ -24826,17 +24520,7 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -24863,15 +24547,12 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "6",
-   "6.5",
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -24896,18 +24577,7 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11"
+   "7"
   ],
   "categoria": "Casuales"
  },
@@ -24933,16 +24603,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
+   "6"
   ],
   "categoria": "Casuales"
  },
@@ -25002,18 +24663,7 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25038,17 +24688,11 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
    "6",
    "6.5",
-   "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
+   "9"
   ],
   "categoria": "Casuales"
  },
@@ -25073,18 +24717,10 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
    "6",
-   "6.5",
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11"
+   "9"
   ],
   "categoria": "Casuales"
  },
@@ -25093,8 +24729,8 @@ var ZAPATOS = [
   "marca": "REEBOK",
   "nombre": "REEBOK Princess Wide — White",
   "genero": "Mujer",
-  "precio": 52.15,
-  "precio_c": 1918,
+  "precio": 63.61,
+  "precio_c": 2339,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100000106_1.jpg?v=1788538830",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100000106_2.jpg?v=1788538830",
@@ -25109,20 +24745,19 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
-   "6.0",
-   "7.0",
-   "8.0",
-   "9.0",
-   "10.0",
-   "11.0",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
    "5.5",
    "6.5",
    "7.5",
    "8.5",
    "9.5",
-   "12.0",
-   "10.5"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -25131,8 +24766,8 @@ var ZAPATOS = [
   "marca": "REEBOK",
   "nombre": "REEBOK Princess Wide — Black",
   "genero": "Mujer",
-  "precio": 52.15,
-  "precio_c": 1918,
+  "precio": 63.61,
+  "precio_c": 2339,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100000107_1.jpg?v=1788538815",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100000107_2.jpg?v=1788538815",
@@ -25147,19 +24782,19 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
-   "6.0",
-   "7.0",
-   "8.0",
-   "9.0",
-   "10.0",
-   "11.0",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
    "5.5",
    "6.5",
    "7.5",
    "8.5",
    "9.5",
-   "12.0"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -25184,19 +24819,11 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
    "6.5",
    "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11",
-   "12"
+   "7.5"
   ],
   "categoria": "Casuales"
  },
@@ -25221,18 +24848,8 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.5",
    "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11",
-   "12"
+   "7"
   ],
   "categoria": "Casuales"
  },
@@ -25241,8 +24858,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Disney Princess Court Stabil Indoor Shoes — Orange",
   "genero": "Mujer",
-  "precio": 85.02,
-  "precio_c": 3127,
+  "precio": 90.38,
+  "precio_c": 3324,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ0655_1l.jpg?v=1793937173",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ0655_2l.jpg?v=1793937173",
@@ -25258,18 +24875,12 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6",
    "6.5",
-   "7",
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11.5",
-   "12"
+   "10.5"
   ],
   "categoria": "Casuales"
  },
@@ -25322,19 +24933,11 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "7.0",
-   "6.0",
+   "7",
+   "6",
    "6.5",
-   "5.0",
    "5.5",
-   "7.5",
-   "8.0",
-   "8.5",
-   "9.0",
-   "9.5",
-   "10.0",
-   "10.5",
-   "11.0"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25359,19 +24962,15 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0",
-   "10.5",
-   "11.0"
+   "9",
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25421,7 +25020,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
    "6.5",
@@ -25458,20 +25056,12 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "4.5",
-   "5",
-   "5.5",
-   "6",
    "6.5",
    "7",
    "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11"
+   "9"
   ],
   "categoria": "Casuales"
  },
@@ -25496,20 +25086,8 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25518,8 +25096,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Gazelle Indoor Shoes — Pink",
   "genero": "Mujer",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 79.66,
+  "precio_c": 2929,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IH5484_1l.jpg?v=1786120426",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IH5484_2l.jpg?v=1786120426",
@@ -25534,15 +25112,9 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
    "6",
-   "6.5",
    "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -25587,8 +25159,7 @@ var ZAPATOS = [
    "11.5",
    "12",
    "12.5",
-   "13",
-   "14"
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -25597,8 +25168,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Gazelle Lo Pro Shoes — Beige",
   "genero": "Mujer",
-  "precio": 90.38,
-  "precio_c": 3324,
+  "precio": 95.75,
+  "precio_c": 3521,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI4709_1l.jpg?v=1794025331",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI4709_2l.jpg?v=1794025331",
@@ -25617,15 +25188,11 @@ var ZAPATOS = [
    "5.5",
    "6",
    "6.5",
-   "7",
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25650,20 +25217,10 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "4.5",
-   "5",
-   "5.5",
    "6",
    "6.5",
-   "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25672,8 +25229,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Gazelle Spikeless Golf Shoes — Blue",
   "genero": "Mujer",
-  "precio": 101.11,
-  "precio_c": 3718,
+  "precio": 106.47,
+  "precio_c": 3915,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JQ7756_1l.jpg?v=1792678726",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JQ7756_2l.jpg?v=1792678727",
@@ -25688,8 +25245,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
-   "5.5",
    "6",
    "6.5",
    "7",
@@ -25725,15 +25280,12 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.0",
-   "7.0",
+   "6",
+   "7",
    "6.5",
    "7.5",
-   "8.0",
-   "8.5",
-   "9.0",
-   "9.5",
-   "10.0"
+   "8",
+   "8.5"
   ],
   "categoria": "Casuales"
  },
@@ -25758,16 +25310,15 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "7.0",
-   "6.0",
+   "7",
+   "6",
    "6.5",
    "5.5",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0"
+   "9",
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25793,15 +25344,15 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
+   "9",
    "9.5",
-   "10.0"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25827,15 +25378,15 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
+   "9",
    "9.5",
-   "10.0"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25861,8 +25412,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "7",
-   "9.5",
    "11"
   ],
   "categoria": "Casuales"
@@ -25872,8 +25421,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Grand Court LO Shoes — Green",
   "genero": "Mujer",
-  "precio": 68.93,
-  "precio_c": 2535,
+  "precio": 74.3,
+  "precio_c": 2732,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JQ7241_1l.jpg?v=1793273873",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JQ7241_2l.jpg?v=1793273873",
@@ -25888,12 +25437,10 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "6.5",
    "7",
    "7.5",
-   "8",
-   "11"
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -25919,15 +25466,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.0",
-   "7.0",
+   "6",
+   "7",
    "6.5",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -25936,8 +25481,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Grand Court Shoes — White",
   "genero": "Mujer",
-  "precio": 63.57,
-  "precio_c": 2338,
+  "precio": 68.93,
+  "precio_c": 2535,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ5233_1l.jpg?v=1793272995",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ5233_2l.jpg?v=1793272995",
@@ -25952,17 +25497,13 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
    "6.5",
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
    "10.5",
    "11"
   ],
@@ -25989,14 +25530,10 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5",
    "5.5",
    "6",
-   "6.5",
-   "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -26026,28 +25563,11 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "4.5",
-   "5",
-   "5.5",
    "6",
-   "6.5",
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "14",
-   "14.5",
-   "15"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -26056,8 +25576,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Samba Jane Shoes — White",
   "genero": "Mujer",
-  "precio": 95.75,
-  "precio_c": 3521,
+  "precio": 101.11,
+  "precio_c": 3718,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-IH6978_1l.jpg?v=1789093096",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-IH6978_2l.jpg?v=1789093096",
@@ -26072,28 +25592,13 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "4.5",
    "5",
    "5.5",
    "6",
    "6.5",
    "7",
    "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "14",
-   "14.5",
-   "15"
+   "9.5"
   ],
   "categoria": "Casuales"
  },
@@ -26118,19 +25623,15 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
+   "7",
    "7.5",
-   "8.0",
+   "8",
    "8.5",
-   "9.0",
-   "9.5",
-   "10.0",
-   "10.5",
-   "11.0"
+   "9",
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -26155,17 +25656,12 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "5.0",
+   "5",
    "5.5",
-   "6.0",
+   "6",
    "6.5",
-   "7.0",
-   "7.5",
-   "8.0",
-   "8.5",
-   "9.0",
-   "9.5",
-   "10.0"
+   "7",
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -26190,20 +25686,8 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "4.5",
-   "5",
-   "5.5",
-   "6",
    "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11"
+   "9"
   ],
   "categoria": "Casuales"
  },
@@ -26212,8 +25696,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Superstar II Shoes — Green",
   "genero": "Mujer",
-  "precio": 90.38,
-  "precio_c": 3324,
+  "precio": 95.75,
+  "precio_c": 3521,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ4653_1l.jpg?v=1795945167",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KJ4653_2l.jpg?v=1795945167",
@@ -26229,16 +25713,12 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
-   "7",
    "7.5",
    "8",
    "8.5",
    "9",
-   "9.5",
-   "10",
-   "11"
+   "9.5"
   ],
   "categoria": "Casuales"
  },
@@ -26266,10 +25746,8 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
-   "9.5",
    "10"
   ],
   "categoria": "Casuales"
@@ -26299,10 +25777,8 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
-   "9.5",
    "10"
   ],
   "categoria": "Casuales"
@@ -46976,7 +46452,6 @@ var ZAPATOS = [
    "12",
    "13",
    "1",
-   "2",
    "3"
   ],
   "categoria": "Elegantes",
@@ -47664,7 +47139,6 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
-   "2.5",
    "3"
   ],
   "categoria": "Elegantes",
@@ -48408,10 +47882,7 @@ var ZAPATOS = [
    "Suela AirWair con amortiguación"
   ],
   "tallas": [
-   "7",
-   "8",
-   "9",
-   "10"
+   "7"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -48949,23 +48420,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "2",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -49282,8 +48738,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "6",
-   "6.5"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -49388,7 +48843,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13",
+   "12.5",
    "1",
    "2",
    "2.5"
@@ -51099,6 +50554,7 @@ var ZAPATOS = [
   "tallas": [
    "10.5",
    "11",
+   "11.5",
    "12.5",
    "13",
    "13.5",
@@ -51306,7 +50762,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
    "4.5",
    "5",
@@ -51343,11 +50798,11 @@ var ZAPATOS = [
    "11.5",
    "12",
    "12.5",
-   "13",
    "13.5",
    "1",
    "1.5",
    "2",
+   "2.5",
    "3"
   ],
   "categoria": "Formales",
@@ -55127,8 +54582,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Fisherman Sandals (Toddler) — Navy",
   "genero": "Niños",
-  "precio": 34.12,
-  "precio_c": 1255,
+  "precio": 34.08,
+  "precio_c": 1253,
   "fotos": [
    "https://m.media-amazon.com/images/I/71n+XgSI94L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71n+XgSI94L._SX700_.jpg",
@@ -55143,7 +54598,12 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "8"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -58484,8 +57944,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12",
-   "2"
+   "12"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -60525,23 +59984,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C"
+   "9"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -60715,7 +60158,8 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "7"
+   "7",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -61119,8 +60563,7 @@ var ZAPATOS = [
    "13.5",
    "1.5",
    "2",
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -64825,7 +64268,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "10.5",
    "13",
    "1",
    "2",
@@ -65116,7 +64558,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "3.5",
    "4",
    "5",
    "5.5",
@@ -65193,8 +64634,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Pre School Size Lockdown 8 Basketball Shoes (Little Kid) — Black",
   "genero": "Niños",
-  "precio": 54.15,
-  "precio_c": 1991,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://m.media-amazon.com/images/I/819KmxxY3mL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/819KmxxY3mL._SX700_.jpg",
@@ -65238,7 +64679,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13",
    "1",
    "2"
   ],
@@ -65911,7 +65351,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "9",
    "10"
   ],
   "categoria": "Formales",
@@ -65978,8 +65417,8 @@ var ZAPATOS = [
   "marca": "Janie and Jack",
   "nombre": "Janie and Jack Denim Ballet Flats (Toddler/Little Kid/Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 61.8,
-  "precio_c": 2273,
+  "precio": 69.2,
+  "precio_c": 2545,
   "fotos": [
    "https://m.media-amazon.com/images/I/71d3x6Bt-JL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71d3x6Bt-JL._SX700_.jpg",
@@ -65994,22 +65433,8 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5C",
-   "6C",
-   "7C",
-   "8C",
-   "9C",
-   "10C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y",
-   "7Y"
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -66533,8 +65958,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Faux Suede (Big Kid) — Black",
   "genero": "Niños",
-  "precio": 83.77,
-  "precio_c": 3081,
+  "precio": 83.68,
+  "precio_c": 3077,
   "fotos": [
    "https://m.media-amazon.com/images/I/51nPhbKVwjL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/51nPhbKVwjL._SX700_.jpg",
@@ -66931,7 +66356,6 @@ var ZAPATOS = [
    "12",
    "13",
    "1",
-   "2",
    "3"
   ],
   "categoria": "Casuales",
@@ -67772,8 +67196,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "12",
-   "1.5"
+   "12"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -68013,8 +67436,7 @@ var ZAPATOS = [
   "tallas": [
    "11.5",
    "1",
-   "1.5",
-   "2.5"
+   "1.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -68204,7 +67626,8 @@ var ZAPATOS = [
   "tallas": [
    "11",
    "12",
-   "13"
+   "13",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -69044,7 +68467,6 @@ var ZAPATOS = [
   "tallas": [
    "3.5",
    "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -69160,8 +68582,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "1",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -69555,6 +68976,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
+   "1",
    "2"
   ],
   "categoria": "Casuales",
@@ -69896,7 +69318,6 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "2",
    "3"
   ],
   "categoria": "Chanclas",
@@ -70113,7 +69534,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12"
+   "12",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -70123,8 +69545,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Superman Clogs (Little Kid/Big Kid) — Multi",
   "genero": "Niños",
-  "precio": 47.51,
-  "precio_c": 1747,
+  "precio": 39.53,
+  "precio_c": 1454,
   "fotos": [
    "https://m.media-amazon.com/images/I/71ElTZ7CFqL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71ElTZ7CFqL._SX700_.jpg",
@@ -70139,20 +69561,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -70209,7 +69618,6 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "12",
    "2",
    "3"
   ],
@@ -71249,7 +70657,6 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "11",
    "12",
    "2",
    "3"
@@ -71836,7 +71243,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12"
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -72275,20 +71682,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -73218,8 +72612,8 @@ var ZAPATOS = [
   "marca": "Bearpaw",
   "nombre": "Bearpaw Caprice (Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 74.34,
-  "precio_c": 2734,
+  "precio": 74.27,
+  "precio_c": 2731,
   "fotos": [
    "https://m.media-amazon.com/images/I/81+dZC0Z91L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81+dZC0Z91L._SX700_.jpg",
@@ -74908,8 +74302,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "9",
-   "12"
+   "9"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -75545,8 +74938,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "12",
-   "2"
+   "12"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -75695,8 +75087,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Patent (Big Kid) — Black Patent/Black",
   "genero": "Niños",
-  "precio": 73.2,
-  "precio_c": 2692,
+  "precio": 73.16,
+  "precio_c": 2690,
   "fotos": [
    "https://m.media-amazon.com/images/I/718hQFxrtwL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/716OYhLlcHL._SX700_.jpg",
@@ -75793,11 +75185,11 @@ var ZAPATOS = [
    "Horma regular de running diario"
   ],
   "tallas": [
-   "11",
    "11.5",
-   "12",
    "12.5",
+   "12",
    "13",
+   "11",
    "14"
   ],
   "categoria": "Deportivos"
@@ -75925,8 +75317,7 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
