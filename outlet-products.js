@@ -99,7 +99,6 @@ var ZAPATOS = [
    "Suela de goma con dibujo en espiga para tracción"
   ],
   "tallas": [
-   "7",
    "10.5",
    "11",
    "11.5",
@@ -476,7 +475,12 @@ var ZAPATOS = [
    "Suela de goma con buen agarre"
   ],
   "tallas": [
-   "7"
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -650,6 +654,7 @@ var ZAPATOS = [
    "Color White/Natural Indigo (color 916651 en Zappos)"
   ],
   "tallas": [
+   "6.5",
    "9",
    "9.5",
    "10",
@@ -1190,7 +1195,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
    "4.5",
    "5",
    "5.5",
@@ -1610,7 +1614,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -1753,6 +1756,7 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
+   "8",
    "8.5",
    "9",
    "9.5",
@@ -2795,13 +2799,12 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7.5",
-   "9.5",
-   "11",
+   "09.5",
+   "11.0",
    "11.5",
-   "12",
-   "13",
-   "14"
+   "12.0",
+   "13.0",
+   "14.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2862,19 +2865,19 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2899,18 +2902,18 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3149,8 +3152,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Air Force 1 Low QS 'Team Red'",
   "genero": "Hombre",
-  "precio": 127.95,
-  "precio_c": 4705,
+  "precio": 160.15,
+  "precio_c": 5889,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IR1940600_M120.jpg?v=1792595660",
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IR1940600_M122.jpg?v=1792595667",
@@ -3218,8 +3221,8 @@ var ZAPATOS = [
   "marca": "Jordan",
   "nombre": "Jordan Air Jordan 1 Mid SE",
   "genero": "Hombre",
-  "precio": 138.68,
-  "precio_c": 5100,
+  "precio": 160.15,
+  "precio_c": 5889,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IZ9293_20001_M085.jpg?v=1793022233",
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_IZ9293_20001_M087.jpg?v=1793022233",
@@ -3308,7 +3311,6 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
    "12"
   ],
   "categoria": "Deportivos"
@@ -3544,9 +3546,7 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "12",
-   "13",
-   "14"
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -3739,17 +3739,18 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "11.5",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3833,17 +3834,19 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "11.5",
+   "12.0",
+   "13.0",
+   "14.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3868,7 +3871,8 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "8"
+   "8",
+   "8.5"
   ],
   "categoria": "Deportivos"
  },
@@ -3990,17 +3994,19 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "11.5",
+   "12.0",
+   "13.0",
+   "14.0"
   ],
   "categoria": "Deportivos"
  },
@@ -4236,7 +4242,8 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "14"
+   "14",
+   "15"
   ],
   "categoria": "Deportivos"
  },
@@ -4356,12 +4363,8 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "8",
-   "8.5",
-   "9",
    "9.5",
    "10",
-   "10.5",
    "11",
    "12",
    "13"
@@ -4508,17 +4511,22 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "11.5",
+   "12.0",
+   "13.0",
+   "14.0",
+   "15.0",
+   "06.0",
+   "06.5"
   ],
   "categoria": "Deportivos"
  },
@@ -4547,8 +4555,7 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
-   "12"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -4758,17 +4765,19 @@ var ZAPATOS = [
    "Ajuste seguro con cordones"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "11.5",
+   "12.0",
+   "13.0",
+   "14.0"
   ],
   "categoria": "Deportivos"
  },
@@ -4944,8 +4953,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Synergy Wing Tip Oxford — Cognac",
   "genero": "Hombre",
-  "precio": 106.51,
-  "precio_c": 3917,
+  "precio": 119.39,
+  "precio_c": 4390,
   "fotos": [
    "https://m.media-amazon.com/images/I/71t0aZPpIBL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61H4S7IEEiL._AC_SX1024_.jpg",
@@ -5250,7 +5259,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "11.5",
    "12",
    "13",
    "14"
@@ -5876,9 +5884,9 @@ var ZAPATOS = [
    "8.5",
    "9.5",
    "10",
-   "10.5",
    "11",
-   "11.5"
+   "11.5",
+   "14"
   ],
   "categoria": "Formales"
  },
@@ -6523,7 +6531,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11"
@@ -7172,7 +7179,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "14",
    "15"
   ],
   "categoria": "Formales"
@@ -7490,7 +7496,6 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
    "13",
    "14"
   ],
@@ -7592,8 +7597,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Sorrento Cap Toe Oxford — Black Smooth",
   "genero": "Hombre",
-  "precio": 130.4,
-  "precio_c": 4795,
+  "precio": 123.42,
+  "precio_c": 4539,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Y6667fq2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61N-NGzA-XL._AC_SX1024_.jpg",
@@ -7944,17 +7949,18 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Casuales"
  },
@@ -8449,7 +8455,10 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5"
+   "10.5",
+   "11",
+   "11.5",
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -8475,7 +8484,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "6.5",
    "7.5",
    "8",
    "8.5",
@@ -8511,7 +8519,6 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "4Y",
    "4.5Y",
    "5Y",
    "5.5Y",
@@ -8633,7 +8640,6 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "4Y",
    "4.5Y",
    "5Y",
    "5.5Y",
@@ -8700,8 +8706,6 @@ var ZAPATOS = [
    "6",
    "6.5",
    "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
@@ -8736,11 +8740,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "8.5",
-   "10",
-   "10.5",
-   "11.5",
-   "12"
+   "11.5"
   ],
   "categoria": "Casuales"
  },
@@ -8769,11 +8769,8 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10.5",
    "11",
-   "11.5",
-   "12",
-   "13"
+   "11.5"
   ],
   "categoria": "Casuales"
  },
@@ -8807,8 +8804,7 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -8834,12 +8830,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "6.5",
    "7",
    "7.5",
    "8",
-   "8.5",
-   "9.5",
    "10",
    "10.5",
    "11",
@@ -9027,7 +9020,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8.5",
-   "9",
    "11"
   ],
   "categoria": "Casuales"
@@ -9190,17 +9182,14 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
+   "4.5",
+   "5",
+   "5.5",
+   "6",
    "7",
-   "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "9"
   ],
   "categoria": "Casuales"
  },
@@ -9225,15 +9214,12 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
-   "11",
    "12",
    "13"
   ],
@@ -9295,17 +9281,7 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -9345,47 +9321,12 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-21536",
-  "marca": "Nike",
-  "nombre": "NIKE VOMERO PLUS — JADE/BLK/SAIL / 8",
-  "genero": "Hombre",
-  "precio": 135.83,
-  "precio_c": 4995,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IH3251-301_PHSRH000-2000.jpg?v=1778785735",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IH3251-301_PHCFH001-2000.jpg?v=1778785749",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IH3251-301_PHCBH000-2000.jpg?v=1778785729",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IH3251-301_PHCTH001-2000.jpg?v=1778785742"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-21537",
   "marca": "Air Jordan",
   "nombre": "AIR JORDAN 1 LOW OG \"Laser\" — BLK/VRSTY RD / 8",
   "genero": "Hombre",
-  "precio": 133.87,
-  "precio_c": 4923,
+  "precio": 116.18,
+  "precio_c": 4272,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IV6750-001_PHSRH000-2000.jpg?v=1786213103",
    "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IV6750-001_PHCFH001-2000.jpg?v=1786213104",
@@ -9400,8 +9341,6 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -9409,43 +9348,8 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21538",
-  "marca": "Nike",
-  "nombre": "NIKE PEGASUS PREMIUM — ALBSTR/BLK-VLT / 8",
-  "genero": "Hombre",
-  "precio": 161.57,
-  "precio_c": 5942,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HQ2592-701_PHSRH000-2000.jpg?v=1770672522",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HQ2592-701_PHCFH001-2000.jpg?v=1770672522",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HQ2592-701_PHCBH000-2000.jpg?v=1770672522",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HQ2592-701_PHCTH001-2000.jpg?v=1770672522"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -9470,17 +9374,11 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
    "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "10.5"
   ],
   "categoria": "Casuales"
  },
@@ -9496,41 +9394,6 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IB6396-200_PHCFH001-2000.jpg?v=1754000242",
    "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IB6396-200_PHCBH000-2000.jpg?v=1754000242",
    "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_IB6396-200_PHCTH001-2000.jpg?v=1754000242"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21541",
-  "marca": "Nike",
-  "nombre": "NIKE AIR ZOOM SPIRIDON SP — WHT/MTLC SLVR/LGHT CNCRD / 8",
-  "genero": "Hombre",
-  "precio": 122.96,
-  "precio_c": 4522,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HF9117-100_PHSRH000-2000.jpg?v=1748041954",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HF9117-100_PHCFH001-2000.jpg?v=1748041954",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HF9117-100_PHCBH000-2000.jpg?v=1748041954",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HF9117-100_PHCTH001-2000.jpg?v=1748041954"
   ],
   "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
   "detalles": [
@@ -9610,52 +9473,14 @@ var ZAPATOS = [
    "Capellada cómoda desde el primer uso"
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
    "10.5",
    "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-21544",
-  "marca": "Nike",
-  "nombre": "NIKE PEGASUS PREMIUM — CRMSN/RD / 8",
-  "genero": "Hombre",
-  "precio": 161.57,
-  "precio_c": 5942,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HQ2592-601_PHSRH000-2000.jpg?v=1772748199",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HQ2592-601_PHCFH001-2000.jpg?v=1772748199",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HQ2592-601_PHCBH000-2000.jpg?v=1772748199",
-   "https://cdn.shopify.com/s/files/1/0049/9112/files/AURORA_HQ2592-601_PHCTH001-2000.jpg?v=1772748199"
-  ],
-  "descripcion": "Modelo versátil para el día a día, con un diseño actual que combina con todo. Comodidad duradera desde la primera puesta.",
-  "detalles": [
-   "Diseño versátil para uso diario",
-   "Plantilla acolchada",
-   "Suela de goma duradera",
-   "Capellada cómoda desde el primer uso"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11.5",
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -11860,7 +11685,6 @@ var ZAPATOS = [
    "8.5",
    "9.5",
    "10",
-   "10.5",
    "12"
   ],
   "categoria": "Elegantes"
@@ -14555,8 +14379,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Redford Plain Toe Side Zip Boots — Cognac Softy Leather",
   "genero": "Hombre",
-  "precio": 130.7,
-  "precio_c": 4806,
+  "precio": 131.19,
+  "precio_c": 4824,
   "fotos": [
    "https://m.media-amazon.com/images/I/71vb28fWrkL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71dQ2n4QuUL._AC_SX1024_.jpg",
@@ -14842,8 +14666,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Drake Boots — Other Brown",
   "genero": "Hombre",
-  "precio": 131.99,
-  "precio_c": 4854,
+  "precio": 133.72,
+  "precio_c": 4917,
   "fotos": [
    "https://m.media-amazon.com/images/I/712p67aPN5L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81WHj2gknIL._AC_SX1024_.jpg",
@@ -15390,8 +15214,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Targhee IV Waterproof Hiking Boots — Triple Black",
   "genero": "Hombre",
-  "precio": 213.72,
-  "precio_c": 7859,
+  "precio": 162.82,
+  "precio_c": 5988,
   "fotos": [
    "https://m.media-amazon.com/images/I/71+UZkxw6HL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Z8TrwfwzL._AC_SX1024_.jpg",
@@ -17065,7 +16889,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "9"
+   "9",
+   "10",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -17183,9 +17009,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "8",
-   "10",
-   "12",
-   "14"
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -17243,8 +17067,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "7",
-   "9"
+   "7"
   ],
   "categoria": "Chanclas"
  },
@@ -17328,8 +17151,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -17476,8 +17298,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans FU Super Lowpro Mules — Taupe",
   "genero": "Hombre",
-  "precio": 76.19,
-  "precio_c": 2802,
+  "precio": 92.05,
+  "precio_c": 3385,
   "fotos": [
    "https://m.media-amazon.com/images/I/816Yvki+7xL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/713zkKKjM2L._AC_SX1024_.jpg",
@@ -22479,7 +22301,6 @@ var ZAPATOS = [
    "Suela de goma con buena tracción"
   ],
   "tallas": [
-   "8.5",
    "9.5",
    "10.5",
    "11"
@@ -26453,8 +26274,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Scorpion Burgundy Mid Heel Sock Knee High Boots",
   "genero": "Mujer",
-  "precio": 41.4,
-  "precio_c": 1522,
+  "precio": 42.17,
+  "precio_c": 1551,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SCORPIANBURGUNDY-1.jpg?v=1761211626",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SCORPIANBURGUNDY-2.jpg?v=1761209952",
@@ -26479,8 +26300,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Jessie Wide Fit White Pu Western Pointed Toe Block Heeled Ankle Boots",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JESSIEWHITE-1_7c7a3a61-555e-4e3e-a3a6-23689b79e32e.jpg?v=1760105641",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JESSIEWHITE-2_87487708-b583-498a-8d83-3348dfe3245e.jpg?v=1760105641",
@@ -26509,8 +26330,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Jessie White Pu Western Black Contrast Sole Block Heeled Ankle Boots",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JESSIEWHITE-1.jpg?v=1760105610",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JESSIEWHITE-2.jpg?v=1760105610",
@@ -36809,7 +36630,6 @@ var ZAPATOS = [
    "Perfecta para verano, playa y descanso"
   ],
   "tallas": [
-   "6.5",
    "7.5",
    "8",
    "8.5",
@@ -36869,7 +36689,6 @@ var ZAPATOS = [
    "5.5",
    "8",
    "8.5",
-   "9",
    "10"
   ],
   "categoria": "Chanclas"
@@ -36990,8 +36809,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "8.5",
-   "9.5",
-   "10"
+   "9.5"
   ],
   "categoria": "Chanclas"
  },
@@ -37392,17 +37210,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
-   "6.5",
    "7",
-   "7.5",
-   "8",
-   "8.5",
    "9",
-   "9.5",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Botines"
  },
@@ -37428,17 +37239,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
    "6",
-   "6.5",
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
+   "9"
   ],
   "categoria": "Botines"
  },
@@ -40888,7 +40692,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -43694,7 +43497,10 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "4"
+   "4",
+   "4.5",
+   "5.5",
+   "7"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -44946,8 +44752,7 @@ var ZAPATOS = [
    "13.5",
    "1",
    "1.5",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -45319,7 +45124,7 @@ var ZAPATOS = [
    "Suela AirWair con amortiguación"
   ],
   "tallas": [
-   "1",
+   "12",
    "2",
    "3"
   ],
@@ -46905,7 +46710,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
+   "5",
+   "6",
+   "7",
    "8",
+   "9",
    "10"
   ],
   "categoria": "Formales",
@@ -50432,7 +50241,8 @@ var ZAPATOS = [
   "tallas": [
    "11",
    "12",
-   "1"
+   "1",
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -51002,7 +50812,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "5",
    "5.5",
    "6"
   ],
@@ -51067,34 +50876,6 @@ var ZAPATOS = [
    "6",
    "6.5",
    "7"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
-  "codigo": "DOM-22957",
-  "marca": "Jordan",
-  "nombre": "Jordan Air Jordan 5 Retro 'White Metallic' Grade-School",
-  "genero": "Niños",
-  "precio": 146.67,
-  "precio_c": 5394,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_HQ7980_20103_GS054.jpg?v=1776778731",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_HQ7980_20103_GS056.jpg?v=1776778731",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_HQ7980_20103_GS057.jpg?v=1776778731",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/jordan_HQ7980_20103_GS055.jpg?v=1776778731"
-  ],
-  "descripcion": "Jordan Air Jordan 5 Retro 'White Metallic' Grade-School: tenis casual para niño, cómodo y versátil para la escuela, el juego y el uso diario.",
-  "detalles": [
-   "Material resistente pensado para el uso diario infantil",
-   "Cierre seguro y ajuste cómodo para pies en crecimiento",
-   "Suela con buen agarre para jugar y caminar",
-   "Construcción ligera y flexible"
-  ],
-  "tallas": [
-   "4",
-   "5.5",
-   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -51754,6 +51535,7 @@ var ZAPATOS = [
    "13",
    "1",
    "3",
+   "4",
    "5"
   ],
   "categoria": "Chanclas",
@@ -54328,11 +54110,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13.5",
    "1",
    "1.5",
-   "2",
-   "2.5"
+   "2"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -54973,7 +54753,9 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "2.5"
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -55403,8 +55185,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "11",
-   "12"
+   "11"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -55463,6 +55244,7 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
+   "2.5",
    "3"
   ],
   "categoria": "Deportivos",
@@ -55802,8 +55584,8 @@ var ZAPATOS = [
   "marca": "ASICS",
   "nombre": "ASICS Upcourt 6 GS (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 74.26,
+  "precio_c": 2731,
   "fotos": [
    "https://m.media-amazon.com/images/I/8198ALaDvqL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/8198ALaDvqL._SX700_.jpg",
@@ -55819,6 +55601,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "2",
+   "2.5",
    "3"
   ],
   "categoria": "Deportivos",
@@ -55878,12 +55661,9 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "3.5",
    "4",
-   "4.5",
    "5",
    "5.5",
-   "6",
    "6.5",
    "7"
   ],
@@ -55976,6 +55756,7 @@ var ZAPATOS = [
   "tallas": [
    "3.5",
    "4",
+   "4.5",
    "5"
   ],
   "categoria": "Deportivos",
@@ -56807,7 +56588,6 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "4.5",
    "5",
    "5.5",
    "6.5",
@@ -58023,8 +57803,7 @@ var ZAPATOS = [
    "12.5",
    "13.5",
    "1.5",
-   "2",
-   "2.5"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -58470,8 +58249,8 @@ var ZAPATOS = [
   "marca": "ASICS",
   "nombre": "ASICS Gel-Resolution X Grade School (Little Kid/Big Kid) — White",
   "genero": "Niños",
-  "precio": 87.7,
-  "precio_c": 3225,
+  "precio": 106.53,
+  "precio_c": 3918,
   "fotos": [
    "https://m.media-amazon.com/images/I/71FxTkgN8vL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/71FxTkgN8vL._SX700_.jpg",
@@ -58486,7 +58265,11 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "1.5"
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -59441,7 +59224,8 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "1.5"
+   "1.5",
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -59625,7 +59409,8 @@ var ZAPATOS = [
    "3.5",
    "4",
    "4.5",
-   "5"
+   "5",
+   "6"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -60019,8 +59804,7 @@ var ZAPATOS = [
    "7",
    "8",
    "9",
-   "9.5",
-   "10"
+   "9.5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -60917,7 +60701,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "13",
-   "1",
    "3"
   ],
   "categoria": "Formales",
@@ -61823,6 +61606,7 @@ var ZAPATOS = [
    "13",
    "1",
    "1.5",
+   "2",
    "3"
   ],
   "categoria": "Formales",
@@ -61989,7 +61773,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "5",
    "6.5",
    "7"
   ],
@@ -62980,7 +62763,6 @@ var ZAPATOS = [
    "12",
    "13",
    "1",
-   "2",
    "3"
   ],
   "categoria": "Formales",
@@ -63405,8 +63187,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Faux Suede (Big Kid) — Black",
   "genero": "Niños",
-  "precio": 83.62,
-  "precio_c": 3075,
+  "precio": 83.58,
+  "precio_c": 3074,
   "fotos": [
    "https://m.media-amazon.com/images/I/51nPhbKVwjL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/51nPhbKVwjL._SX700_.jpg",
@@ -63662,7 +63444,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "1",
-   "2"
+   "2",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -63850,8 +63633,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor All Star Easy-on Glitter & Sequins (infant/Toddler) — Pink",
   "genero": "Niños",
-  "precio": 45.72,
-  "precio_c": 1681,
+  "precio": 55.05,
+  "precio_c": 2024,
   "fotos": [
    "https://m.media-amazon.com/images/I/81kDwV1hLyL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81kDwV1hLyL._SX700_.jpg",
@@ -63986,8 +63769,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "12.5",
-   "13"
+   "12.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -64072,7 +63854,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "13"
+   "11"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -64727,8 +64509,7 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "6",
-   "10"
+   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -64754,7 +64535,8 @@ var ZAPATOS = [
    "Construcción ligera y flexible"
   ],
   "tallas": [
-   "11"
+   "11",
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -64933,8 +64715,7 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -66015,7 +65796,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "1",
-   "2"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -66241,8 +66022,7 @@ var ZAPATOS = [
    "12",
    "13",
    "1",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -66738,6 +66518,7 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
+   "1",
    "3"
   ],
   "categoria": "Chanclas",
@@ -67381,7 +67162,6 @@ var ZAPATOS = [
   "tallas": [
    "13",
    "1",
-   "2",
    "3"
   ],
   "categoria": "Chanclas",
@@ -67540,8 +67320,6 @@ var ZAPATOS = [
    "Comodidad para todo el día"
   ],
   "tallas": [
-   "11",
-   "12",
    "13"
   ],
   "categoria": "Chanclas",
@@ -67700,8 +67478,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -69402,8 +69179,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13",
-   "3"
+   "13"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -70029,8 +69805,8 @@ var ZAPATOS = [
   "marca": "Bearpaw",
   "nombre": "Bearpaw Caprice (Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 74.05,
-  "precio_c": 2723,
+  "precio": 67.9,
+  "precio_c": 2497,
   "fotos": [
    "https://m.media-amazon.com/images/I/81+dZC0Z91L._SX700_.jpg",
    "https://m.media-amazon.com/images/I/81+dZC0Z91L._SX700_.jpg",
@@ -70365,10 +70141,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "13",
-   "1",
-   "2",
-   "3"
+   "9"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -72223,7 +71996,6 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "7",
    "9",
    "10"
   ],
@@ -72358,8 +72130,7 @@ var ZAPATOS = [
    "Suela flexible con buen agarre"
   ],
   "tallas": [
-   "12",
-   "3"
+   "12"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -72508,8 +72279,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Patent (Big Kid) — Black Patent/Black",
   "genero": "Niños",
-  "precio": 73.12,
-  "precio_c": 2689,
+  "precio": 73.1,
+  "precio_c": 2688,
   "fotos": [
    "https://m.media-amazon.com/images/I/718hQFxrtwL._SX700_.jpg",
    "https://m.media-amazon.com/images/I/716OYhLlcHL._SX700_.jpg",
@@ -73744,16 +73515,16 @@ var ZAPATOS = [
    "Tenis slip-in de punto azul marino con blanco, sin agujetas y con plantilla cómoda para caminar todo el día."
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10"
+   "05.0",
+   "05.5",
+   "06.0",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Casuales"
  },
@@ -73775,10 +73546,10 @@ var ZAPATOS = [
    "Tenis de running gris con detalles plateados y blanco, ligeros y amortiguados para entrenar o caminar."
   ],
   "tallas": [
-   "5.5",
-   "7",
-   "7.5",
-   "10"
+   "05.5",
+   "07.0",
+   "07.5",
+   "10.0"
   ],
   "categoria": "Deportivos"
  },
@@ -73800,14 +73571,14 @@ var ZAPATOS = [
    "Tenis casuales blancos con gris y lavanda, de corte bajo y estilo retro para el uso diario."
   ],
   "tallas": [
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10"
+   "06.0",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Casuales"
  },
@@ -73829,14 +73600,14 @@ var ZAPATOS = [
    "Tenis casuales negros con acentos fucsia, de corte bajo y suela cómoda para diario."
   ],
   "tallas": [
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10"
+   "06.0",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Casuales"
  },
@@ -73858,11 +73629,11 @@ var ZAPATOS = [
    "Sandalias tipo slide blancas con detalle dorado metálico, suaves y fáciles de poner para el verano."
   ],
   "tallas": [
-   "6",
-   "7",
-   "8",
-   "9",
-   "10"
+   "07.0",
+   "06.0",
+   "08.0",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Sandalias"
  },
@@ -73884,11 +73655,11 @@ var ZAPATOS = [
    "Sandalias slide rosa con estampado y detalles dorados, con banda ancha y suela acolchada."
   ],
   "tallas": [
-   "5",
-   "6",
-   "8",
-   "9",
-   "10"
+   "05.0",
+   "06.0",
+   "08.0",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Sandalias"
  },
@@ -73910,15 +73681,15 @@ var ZAPATOS = [
    "Zapatos de vestir negros con tira trasera y tacón bajo, elegantes para oficina o eventos."
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10"
+   "05.5",
+   "06.0",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Elegantes"
  },
@@ -73940,18 +73711,18 @@ var ZAPATOS = [
    "Tenis de entrenamiento negros con acentos cereza y blanco, estables y cómodos para el gimnasio."
   ],
   "tallas": [
+   "10.5",
+   "8.5",
+   "6.5",
+   "9",
+   "10",
+   "7",
+   "11",
    "5.5",
    "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "9.5",
-   "10",
-   "10.5",
-   "11"
+   "7.5",
+   "8"
   ],
   "categoria": "Deportivos"
  },
@@ -73973,10 +73744,9 @@ var ZAPATOS = [
    "Tenis de running en tonos azules con blanco, ligeros y con buena amortiguación para correr."
   ],
   "tallas": [
-   "7",
-   "7.5",
    "8",
-   "8.5"
+   "7",
+   "7.5"
   ],
   "categoria": "Deportivos"
  },
@@ -73998,11 +73768,11 @@ var ZAPATOS = [
    "Tenis casuales negros con suela acolchada, cómodos para caminar y para el uso diario."
   ],
   "tallas": [
+   "9",
    "5",
-   "6",
    "7",
    "8",
-   "9"
+   "6"
   ],
   "categoria": "Casuales"
  },
@@ -74024,9 +73794,9 @@ var ZAPATOS = [
    "Tenis negros de inspiración deportiva con plantilla confort, pensados para estar de pie todo el día."
   ],
   "tallas": [
+   "7",
    "5",
    "6",
-   "7",
    "8",
    "9"
   ],
@@ -74487,16 +74257,9 @@ var ZAPATOS = [
    "Zapato Mary Jane en tono champagne con correa en T, hebilla y punta cuadrada de aire vintage."
   ],
   "tallas": [
-   "6",
    "6.5",
-   "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
+   "9.5"
   ],
   "categoria": "Formales"
  },
@@ -74519,11 +74282,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "6.5",
-   "7",
-   "8.5",
    "9",
-   "9.5",
    "10"
   ],
   "categoria": "Elegantes"
@@ -74645,16 +74404,10 @@ var ZAPATOS = [
    "Pump de punta fina en tono tan con tacón de bloque, sofisticado y cómodo para vestir todo el día."
   ],
   "tallas": [
-   "6",
    "6.5",
-   "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
+   "9"
   ],
   "categoria": "Elegantes"
  },
@@ -74942,15 +74695,149 @@ var ZAPATOS = [
    "Tenis retro de caña baja en rosa ballet con suela blanca, ligeros y fáciles de combinar a diario."
   ],
   "tallas": [
-   "6",
    "6.5",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10"
+   "9.5"
   ],
   "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-23742",
+  "marca": "Reebok",
+  "nombre": "Reebok Hammer Street (Blue/Pink/Gum)",
+  "genero": "Hombre",
+  "precio": 52.17,
+  "precio_c": 1918,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/ReebokHammerStreet_Blue_Pink_Gum_1002089441.jpg?v=1740515552",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/ReebokHammerStreet_Blue_Pink_Gum_1002089442.jpg?v=1740515552",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/ReebokHammerStreet_Blue_Pink_Gum_1002089443.jpg?v=1740515552",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/ReebokHammerStreet_Blue_Pink_Gum_1002089444.jpg?v=1740515552"
+  ],
+  "descripcion": "Reebok Hammer Street: tenis casual de perfil bajo con suela de goma, cómodo y versátil para el uso diario.",
+  "detalles": [
+   "Capellada ligera y transpirable",
+   "Suela con buen agarre para el uso diario",
+   "Ajuste seguro con cordones",
+   "Comodidad para todo el día"
+  ],
+  "tallas": [
+   "8.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-23743",
+  "marca": "Puma",
+  "nombre": "Puma Super Team SD (New Navy-Puma Black)",
+  "genero": "Hombre",
+  "precio": 52.17,
+  "precio_c": 1918,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/PumaSuperTeamSD_NewNavy-PumaBlack_398528-061.jpg?v=1739493183",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/PumaSuperTeamSD_NewNavy-PumaBlack_398528-062.jpg?v=1739493183",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/PumaSuperTeamSD_NewNavy-PumaBlack_398528-063.jpg?v=1739493183",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/PumaSuperTeamSD_NewNavy-PumaBlack_398528-064.jpg?v=1739493183"
+  ],
+  "descripcion": "Puma Super Team SD: tenis casual de gamuza con estilo retro de cancha, cómodo para el uso diario.",
+  "detalles": [
+   "Capellada ligera y transpirable",
+   "Suela con buen agarre para el uso diario",
+   "Ajuste seguro con cordones",
+   "Comodidad para todo el día"
+  ],
+  "tallas": [
+   "8.5",
+   "9.5",
+   "10",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-23744",
+  "marca": "Reebok",
+  "nombre": "Reebok Club C Grounds UK (Aqua/Orange/Gum)",
+  "genero": "Hombre",
+  "precio": 52.17,
+  "precio_c": 1918,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/ReebokClubCGroundsUK_Aqua_Orange_Gum_1002090371.jpg?v=1739489219"
+  ],
+  "descripcion": "Reebok Club C Grounds UK: tenis casual clásico de perfil bajo con suela de goma, para el uso diario.",
+  "detalles": [
+   "Capellada ligera y transpirable",
+   "Suela con buen agarre para el uso diario",
+   "Ajuste seguro con cordones",
+   "Comodidad para todo el día"
+  ],
+  "tallas": [
+   "10",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-23745",
+  "marca": "Puma",
+  "nombre": "Puma Blaze of Glory “ReverseClas” (White/Black)",
+  "genero": "Hombre",
+  "precio": 57.54,
+  "precio_c": 2116,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/PumaBlazeofGlory_ReverseClas_White_Black_383532-021.jpg?v=1649774072",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/PumaBlazeofGlory_ReverseClas_White_Black_383532-022.jpg?v=1649774072",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/PumaBlazeofGlory_ReverseClas_White_Black_383532-023.jpg?v=1649774073",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/PumaBlazeofGlory_ReverseClas_White_Black_383532-024.jpg?v=1649774072"
+  ],
+  "descripcion": "Puma Blaze of Glory ReverseClas: tenis casual con amortiguación Trinomic y estilo retro runner.",
+  "detalles": [
+   "Capellada ligera y transpirable",
+   "Suela con buen agarre para el uso diario",
+   "Ajuste seguro con cordones",
+   "Comodidad para todo el día"
+  ],
+  "tallas": [
+   "9",
+   "9.5",
+   "10",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-23746",
+  "marca": "Reebok",
+  "nombre": "Reebok Classic Nylon - Kids — Dark Indigo/White",
+  "genero": "Niños",
+  "precio": 41.43,
+  "precio_c": 1524,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100269452_1.jpg?v=1794944859",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100269452_2.jpg?v=1794944859",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100269452_3.jpg?v=1794944859",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100269452_4.jpg?v=1794944859"
+  ],
+  "descripcion": "Reebok Classic Nylon para niño: tenis casual ligero y cómodo, ideal para la escuela y el juego diario.",
+  "detalles": [
+   "Capellada ligera y transpirable",
+   "Suela con buen agarre para el uso diario",
+   "Ajuste seguro con cordones",
+   "Comodidad para todo el día"
+  ],
+  "tallas": [
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
  }
 ];

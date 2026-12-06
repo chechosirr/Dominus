@@ -50621,8 +50621,24 @@ var ZAP_HISTORIAL = [
   "nombre": "NIKE PEGASUS PREMIUM SP — BLK/SLVR/WHT / 7.5"
  },
  {
+  "codigo": "DOM-21536",
+  "nombre": "NIKE VOMERO PLUS — JADE/BLK/SAIL / 8"
+ },
+ {
+  "codigo": "DOM-21538",
+  "nombre": "NIKE PEGASUS PREMIUM — ALBSTR/BLK-VLT / 8"
+ },
+ {
   "codigo": "DOM-2154",
   "nombre": "SKECHERS Rumblers - Queen B — Black"
+ },
+ {
+  "codigo": "DOM-21541",
+  "nombre": "NIKE AIR ZOOM SPIRIDON SP — WHT/MTLC SLVR/LGHT CNCRD / 8"
+ },
+ {
+  "codigo": "DOM-21544",
+  "nombre": "NIKE PEGASUS PREMIUM — CRMSN/RD / 8"
  },
  {
   "codigo": "DOM-2155",
@@ -51643,6 +51659,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2295",
   "nombre": "Javi Virtue"
+ },
+ {
+  "codigo": "DOM-22957",
+  "nombre": "Jordan Air Jordan 5 Retro 'White Metallic' Grade-School"
  },
  {
   "codigo": "DOM-2296",
