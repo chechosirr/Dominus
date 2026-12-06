@@ -9225,6 +9225,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Cherry 2 Piece Printed Tempo Preschool Set (University Red)"
  },
  {
+  "codigo": "DOM-11988",
+  "nombre": "Air Jordan 4 Retro Blue Chill Infant Toddler Lifestyle Shoes (Photon Dust/Blue Chill/Flat Pewter/White)"
+ },
+ {
   "codigo": "DOM-11989",
   "nombre": "9060 Bungee Infant Toddler Lifestyle Shoes (New Balance White/Rosewood)"
  },
@@ -10899,6 +10903,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-1237",
   "nombre": "Jordan Max Aura (Toddler) — Black/Gym Red/White"
+ },
+ {
+  "codigo": "DOM-12372",
+  "nombre": "Nike Mind 001 (Women) — Palest Purple / Metallic Silver / Purple Pulse"
  },
  {
   "codigo": "DOM-12374",
@@ -50613,12 +50621,24 @@ var ZAP_HISTORIAL = [
   "nombre": "NEW ERA PACKER X NEW ERA NEW YORK METS 59FIFTY FITTED \"CORD\" — 7 / Royal"
  },
  {
+  "codigo": "DOM-21529",
+  "nombre": "NIKE AIR MAX 95 BIG BUBBLE — BLK/GRY/RED / 8"
+ },
+ {
   "codigo": "DOM-2153",
   "nombre": "SKECHERS Garza - Palma — Charcoal"
  },
  {
   "codigo": "DOM-21532",
   "nombre": "NIKE PEGASUS PREMIUM SP — BLK/SLVR/WHT / 7.5"
+ },
+ {
+  "codigo": "DOM-21533",
+  "nombre": "NIKE ACG PEGASUS TRAIL — JADE/PHTM/SLVR / 8"
+ },
+ {
+  "codigo": "DOM-21535",
+  "nombre": "Nike KOBE DUNK LOW PROTRO — BLK/MULTI-HT PNCH / 9"
  },
  {
   "codigo": "DOM-21536",
@@ -50633,8 +50653,16 @@ var ZAP_HISTORIAL = [
   "nombre": "SKECHERS Rumblers - Queen B — Black"
  },
  {
+  "codigo": "DOM-21540",
+  "nombre": "NIKE AIR MAX 95 — BRWN/GRY / 6.5"
+ },
+ {
   "codigo": "DOM-21541",
   "nombre": "NIKE AIR ZOOM SPIRIDON SP — WHT/MTLC SLVR/LGHT CNCRD / 8"
+ },
+ {
+  "codigo": "DOM-21542",
+  "nombre": "NIKE SHOX TL FADE — PRPL/LAVA/BLK / 6.5"
  },
  {
   "codigo": "DOM-21544",
@@ -51373,6 +51401,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Lugz Forager Moc Toe Chukka Boots"
  },
  {
+  "codigo": "DOM-22404",
+  "nombre": "Journee Collection AKZA MULED LOAFER FLATS"
+ },
+ {
   "codigo": "DOM-2241",
   "nombre": "adidas Fear of God Athletics II High Top Basketball Shoes"
  },
@@ -51429,8 +51461,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Propet Vestrio Hiking Shoes"
  },
  {
+  "codigo": "DOM-22534",
+  "nombre": "Journee Collection ROMILLY KNEE HIGH BOOTS IN VEGAN LEATHER"
+ },
+ {
   "codigo": "DOM-2254",
   "nombre": "Globe Sabre Hertiage Classic Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22546",
+  "nombre": "Public Desire UK Glitter Nude Wrap Around Diamante Bow Square Toe Heels"
  },
  {
   "codigo": "DOM-2255",
@@ -51603,6 +51643,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2286",
   "nombre": "Jordan Air Jordan 3 Retro Laser Phantom And Palomino Mens Lifestyle Shoes (Phantom/Palomino/Sail/University Red)"
+ },
+ {
+  "codigo": "DOM-22868",
+  "nombre": "Ed Hardy Geisha Low Grade-School"
  },
  {
   "codigo": "DOM-2287",
