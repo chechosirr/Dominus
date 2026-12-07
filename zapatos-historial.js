@@ -50373,20 +50373,152 @@ var ZAP_HISTORIAL = [
   "nombre": "PUMA Pacer Future Wn's Metallic Pop Lace Up Sneakers — Metallic"
  },
  {
+  "codigo": "DOM-21266",
+  "nombre": "STARTER Fast Break Low X - Mens — White/Olive / 08.0"
+ },
+ {
+  "codigo": "DOM-21267",
+  "nombre": "STARTER Parkside - Mens — Black/Black / 07.0"
+ },
+ {
+  "codigo": "DOM-21268",
+  "nombre": "REEBOK Court Advance - Mens — (NBK) Espresso/Elevated Beige/Black / 07.0"
+ },
+ {
+  "codigo": "DOM-21269",
+  "nombre": "CONVERSE Shai 001 Lace Up Cheetah Mens Basketball Shoes (Cheetah)"
+ },
+ {
   "codigo": "DOM-2127",
   "nombre": "Puma MB .05 (Big Kid) — Negro"
+ },
+ {
+  "codigo": "DOM-21270",
+  "nombre": "JORDAN Luka 5 Mens Basketball Shoes (Black/White/Football Grey)"
+ },
+ {
+  "codigo": "DOM-21271",
+  "nombre": "NEWBALANCE ABZORB 2000 Grey Days Mens Running Shoes (Truffle Salt/Castlerock)"
+ },
+ {
+  "codigo": "DOM-21272",
+  "nombre": "CONVERSE SHAI 001 Lace Up Berry Mens Basketball Shoes (Berry Shady/Canyon Dusk)"
+ },
+ {
+  "codigo": "DOM-21273",
+  "nombre": "NEW BALANCE 997R - Mens — 08.0 / Black/Shadow Grey"
+ },
+ {
+  "codigo": "DOM-21274",
+  "nombre": "ADIDAS Grand Court 2.0 - Mens — 07.0 / White/Black/White/Black"
+ },
+ {
+  "codigo": "DOM-21275",
+  "nombre": "SKECHERS Max Cushioning Endeavour Wide - Mens — Black/Gray / 07.0W"
+ },
+ {
+  "codigo": "DOM-21276",
+  "nombre": "PUMA Softride Carson Fresh - Mens — Black/Red / 10.0"
+ },
+ {
+  "codigo": "DOM-21277",
+  "nombre": "NIKE Air Max Alpha Trainer 6 - Mens — 07.0 / Black/Anthracite"
+ },
+ {
+  "codigo": "DOM-21278",
+  "nombre": "SKECHERS Go Run Now Lightdrive Wide - Mens — Black/White / 07.0W"
+ },
+ {
+  "codigo": "DOM-21279",
+  "nombre": "NIKE V5 RNR Wide Width- Mens — Smoke Grey/Black/Anthracite/Racer Blue / 07.0W"
  },
  {
   "codigo": "DOM-2128",
   "nombre": "SOREL Whitney III Mid Waterproof (Big Kid) — Tawny Buff/Bleached Ceramic"
  },
  {
+  "codigo": "DOM-21280",
+  "nombre": "NIKE Court Vision Low - Mens — Brown / 07.0"
+ },
+ {
+  "codigo": "DOM-21281",
+  "nombre": "ADIDAS X_PLR Path - Mens — 07.0 / Wonder Alumina/Orbit Grey/Black"
+ },
+ {
+  "codigo": "DOM-21282",
+  "nombre": "SKECHERS Go Run Now Lightdrive Wide - Mens — Navy/Charcoal / 07.0W"
+ },
+ {
+  "codigo": "DOM-21283",
+  "nombre": "SKECHERS Bobs Sport Flex Arctic Edge Wide - Mens — Dark Taupe / 07.0W"
+ },
+ {
+  "codigo": "DOM-21284",
+  "nombre": "PUMA Voltra - Mens — Black/Red / 06.5"
+ },
+ {
+  "codigo": "DOM-21285",
+  "nombre": "NIKE Court Vision Low - Mens — (Stitch) Black/White / 07.0"
+ },
+ {
+  "codigo": "DOM-21286",
+  "nombre": "NIKE City Response  - Mens — Black/White/Anthracite/Glacier Blue / 07.0"
+ },
+ {
+  "codigo": "DOM-21287",
+  "nombre": "REEBOK Zig Dynamica 6 - Mens — Black/Red / 07.0"
+ },
+ {
+  "codigo": "DOM-21288",
+  "nombre": "SKECHERS Stamina At - Afterburn Legacy Wide - Mens — Brown/Black / 07.0W"
+ },
+ {
+  "codigo": "DOM-21289",
+  "nombre": "ADIDAS Superstar II - Mens — 07.0 / Black/Team Royal/Black"
+ },
+ {
   "codigo": "DOM-2129",
   "nombre": "SOREL Yoot Pac TP Waterproof (Big Kid) — Mesquite/Negro"
  },
  {
+  "codigo": "DOM-21290",
+  "nombre": "NEW BALANCE BB480 - Mens — 07.0 / Mindful Grey/Moonbeam"
+ },
+ {
+  "codigo": "DOM-21291",
+  "nombre": "PUMA Softride Enzo 6 - Mens — All Time Red/Black / 07.0"
+ },
+ {
   "codigo": "DOM-21292",
   "nombre": "ADIDAS Samoa - Mens — 12.0 / White/White/Black"
+ },
+ {
+  "codigo": "DOM-21293",
+  "nombre": "SKECHERS Go Run Now Lightdrive - Mens — Red/Black / 07.0"
+ },
+ {
+  "codigo": "DOM-21294",
+  "nombre": "PUMA FlexFocus Lite - Mens — Olive/Desert Dust / 07.0"
+ },
+ {
+  "codigo": "DOM-21295",
+  "nombre": "ASICS Gel Contend 9 Extra Wide - Mens — Black/White / 07.0W"
+ },
+ {
+  "codigo": "DOM-21296",
+  "nombre": "PUMA Voltaic Evo- Mens — Black/Grey/Red / 07.5"
+ },
+ {
+  "codigo": "DOM-21297",
+  "nombre": "PUMA FlexFocus Lite - Mens — Royal Sapphire/Black/Lucite / 07.0"
+ },
+ {
+  "codigo": "DOM-21298",
+  "nombre": "NIKE V5 RNR - Mens — (Suede) Black/Off Noir/Iron Grey/ Dark Smoke Grey / 06.5"
+ },
+ {
+  "codigo": "DOM-21299",
+  "nombre": "NIKE Run Defy - Mens — Midnight Navy/Grey Mist/Racer Blue / 07.0"
  },
  {
   "codigo": "DOM-213",
@@ -50395,6 +50527,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2130",
   "nombre": "SOREL Yoot Pac Nylon Waterproof (Big Kid) — Dove/Gum"
+ },
+ {
+  "codigo": "DOM-21300",
+  "nombre": "ASICS Gel Contend 9 Extra Wide - Mens — Black/Black / 07.0W"
+ },
+ {
+  "codigo": "DOM-21301",
+  "nombre": "NIKE Revolution 8 Easy On - Mens — Anthracite/Black / 07.0"
  },
  {
   "codigo": "DOM-21302",
@@ -50417,32 +50557,280 @@ var ZAP_HISTORIAL = [
   "nombre": "Malbon Golf Benchmark Snapback - Blueberry"
  },
  {
+  "codigo": "DOM-21307",
+  "nombre": "ANTA C202-6 RUNNING SNEAKERS"
+ },
+ {
+  "codigo": "DOM-21308",
+  "nombre": "adidas Gamecourt 3 All Court Tennis Shoes — White/Black/Black"
+ },
+ {
+  "codigo": "DOM-21309",
+  "nombre": "Nike Zoom Skylon 11"
+ },
+ {
   "codigo": "DOM-2131",
   "nombre": "Timberland 6\" Classic Boot (Big Kid) — Wheat/Nubuck"
+ },
+ {
+  "codigo": "DOM-21310",
+  "nombre": "Nike  Foamposite Pro PRM 'Green Camo'"
+ },
+ {
+  "codigo": "DOM-21311",
+  "nombre": "Nike Air Zoom Huarache 2K4 'Sue Bird'"
+ },
+ {
+  "codigo": "DOM-21312",
+  "nombre": "Nike Air Force 1 Low QS 'Team Red'"
+ },
+ {
+  "codigo": "DOM-21313",
+  "nombre": "Converse  Shai 001 'Peek A Boo'"
+ },
+ {
+  "codigo": "DOM-21314",
+  "nombre": "Jordan Air Jordan 1 Mid SE"
+ },
+ {
+  "codigo": "DOM-21315",
+  "nombre": "Nike Kobe Air Force 1 Low 'Armory Blue'"
+ },
+ {
+  "codigo": "DOM-21316",
+  "nombre": "Jordan Air Jordan 7 Retro 'Tennis Day'"
+ },
+ {
+  "codigo": "DOM-21317",
+  "nombre": "Nike Vomero 18 'Houston Texans'"
+ },
+ {
+  "codigo": "DOM-21318",
+  "nombre": "Jordan Spizike Low"
+ },
+ {
+  "codigo": "DOM-21319",
+  "nombre": "Jordan Spizike Low"
  },
  {
   "codigo": "DOM-2132",
   "nombre": "Timberland 6\" Classic Boot (Big Kid) — Negro"
  },
  {
+  "codigo": "DOM-21320",
+  "nombre": "Jordan Air Jordan 1 Mid SE 'Oreo'"
+ },
+ {
+  "codigo": "DOM-21321",
+  "nombre": "Jordan Air Jordan 1 Mid SE"
+ },
+ {
+  "codigo": "DOM-21322",
+  "nombre": "Nike Shox BB4 'Black and Metallic Silver'"
+ },
+ {
+  "codigo": "DOM-21323",
+  "nombre": "Jordan Air Jordan 4 Retro 'Tour Yellow'"
+ },
+ {
+  "codigo": "DOM-21324",
+  "nombre": "Asics GEL-NIMBUS 10.1"
+ },
+ {
+  "codigo": "DOM-21325",
+  "nombre": "Nike KD 6 'Meteorology'"
+ },
+ {
+  "codigo": "DOM-21326",
+  "nombre": "Jordan Air Jordan 1 Low SE"
+ },
+ {
+  "codigo": "DOM-21327",
+  "nombre": "Nike S.T. Charge PE"
+ },
+ {
+  "codigo": "DOM-21328",
+  "nombre": "Nike Air Max Metro"
+ },
+ {
+  "codigo": "DOM-21329",
+  "nombre": "NEW BALANCE 740 - Mens — Pumpernickel/Sea Salt / 07.0"
+ },
+ {
   "codigo": "DOM-2133",
   "nombre": "UGG Tazz Sun Stitch (Little Kid/Big Kid) — Horizon Pink"
+ },
+ {
+  "codigo": "DOM-21330",
+  "nombre": "Nike Air Force 1 Low Retro 'Stadium Green Crimson' Men's Shoes"
+ },
+ {
+  "codigo": "DOM-21331",
+  "nombre": "NIKE Air Force 1 Low 07 LV8 - Mens — (WB) Black/Black / 07.0"
+ },
+ {
+  "codigo": "DOM-21332",
+  "nombre": "JORDAN AJ 1 Low - Mens — (Halloween) Black/Scream Green/Dark Smoke / 07.0"
+ },
+ {
+  "codigo": "DOM-21333",
+  "nombre": "Nike Air Foamposite Pro 'FSU'"
+ },
+ {
+  "codigo": "DOM-21334",
+  "nombre": "SAUCONY Shadow 5000 - Mens — Naval/Pine / 07.5"
+ },
+ {
+  "codigo": "DOM-21335",
+  "nombre": "NIKE Zoom Hyperflight Varsity Red And Black Mens Basketball Shoes (Varsity Red/White/Black)"
+ },
+ {
+  "codigo": "DOM-21336",
+  "nombre": "Nike Waffle Racer (Wheat Gold/Picante Red-Beach)"
+ },
+ {
+  "codigo": "DOM-21337",
+  "nombre": "NIKE Winflo 12 - Mens — Black/White/Dark Smoke Grey / 07.0"
+ },
+ {
+  "codigo": "DOM-21338",
+  "nombre": "On Running x Post Archive Faction (PAF) Mens Cloudsoma Shoes"
+ },
+ {
+  "codigo": "DOM-21339",
+  "nombre": "Nike Air More Uptempo '96"
  },
  {
   "codigo": "DOM-2134",
   "nombre": "adidas Handball Spezial (Big Kid) — Azul marino/Celeste/Gum"
  },
  {
+  "codigo": "DOM-21340",
+  "nombre": "ADIDAS Adizero Evo SL Lightstrikepro 'White Black' Men's Shoes"
+ },
+ {
   "codigo": "DOM-21341",
   "nombre": "Nike Dri-FIT Basketball Jacket"
+ },
+ {
+  "codigo": "DOM-21342",
+  "nombre": "Nike Shox BB4 'Black Silver Lapis' Men's Basketball Shoes"
+ },
+ {
+  "codigo": "DOM-21343",
+  "nombre": "NIKE Revolution 8 Easy On - Mens — Black/White/Anthacite/Wolf Grey / 07.0"
+ },
+ {
+  "codigo": "DOM-21344",
+  "nombre": "Nike Air Zoom Huarache 2k4 OT"
+ },
+ {
+  "codigo": "DOM-21345",
+  "nombre": "adidas S2g Vent Spikeless Golf Shoes — Dash Grey/Collegiate Navy/Footwear White"
+ },
+ {
+  "codigo": "DOM-21346",
+  "nombre": "Under Armour  Tech Runner"
+ },
+ {
+  "codigo": "DOM-21347",
+  "nombre": "GFORE G/18 Golf Shoes — Onyx/Snow"
+ },
+ {
+  "codigo": "DOM-21348",
+  "nombre": "Adidas AE 2 All-Star 'Lucid Orange' Men's Shoes"
+ },
+ {
+  "codigo": "DOM-21349",
+  "nombre": "ADIDAS Adizero Evo SL 'Black White' Men's Shoes"
  },
  {
   "codigo": "DOM-2135",
   "nombre": "adidas Handball Spezial (Big Kid) — Negro/Blanco"
  },
  {
+  "codigo": "DOM-21350",
+  "nombre": "JORDAN Luka 5 Mens Basketball Shoes (Laser Fuchsia/Fiberglass/Black)"
+ },
+ {
+  "codigo": "DOM-21351",
+  "nombre": "Callaway Pacific XT Spikeless Golf Shoes — White/Navy"
+ },
+ {
+  "codigo": "DOM-21352",
+  "nombre": "adidas Terrex Tracefinder Plus Trail Running Shoes — Olive Strata/Grey/Black"
+ },
+ {
+  "codigo": "DOM-21353",
+  "nombre": "adidas adiZero Evo SL Running Shoes — Clear Sky/Carbon/Silver Metallic"
+ },
+ {
+  "codigo": "DOM-21354",
+  "nombre": "Nike Air Force 1 Retro 'Patent Denim' Men's Shoes"
+ },
+ {
+  "codigo": "DOM-21355",
+  "nombre": "NIKE P-6000 - Mens — Flat Pewter/Light Bone/College Grey / 07.0"
+ },
+ {
+  "codigo": "DOM-21356",
+  "nombre": "Air Jordan 41 Mens Basketball Shoes"
+ },
+ {
+  "codigo": "DOM-21357",
+  "nombre": "adidas Retrocross Gripmore Spikeless Golf Shoes — Grey Four/Dash Grey/Matte Silver"
+ },
+ {
+  "codigo": "DOM-21358",
+  "nombre": "Orthofeet Birdie Golf — Gray"
+ },
+ {
+  "codigo": "DOM-21359",
+  "nombre": "NIKE Air Diamond Turf II Prime Red Mens Basketball Shoes (Prime Red/White/Black/Metallic Gold)"
+ },
+ {
   "codigo": "DOM-2136",
   "nombre": "victoria Tiempo Tira & Elastico Glitter (Little Kid/Big Kid) — Rosa"
+ },
+ {
+  "codigo": "DOM-21360",
+  "nombre": "ECCO BIOM C5 Lace-Up GORE-TEX® Waterproof Golf Shoes — White/Concrete"
+ },
+ {
+  "codigo": "DOM-21361",
+  "nombre": "Adidas Top Ten Hi OG"
+ },
+ {
+  "codigo": "DOM-21362",
+  "nombre": "NIKE Kobe 10 Protro 'Halo' Basketball Shoes"
+ },
+ {
+  "codigo": "DOM-21363",
+  "nombre": "NIKE Air Max 270 - Mens — Black/Univeristy Blue/Smoke Grey / 07.0"
+ },
+ {
+  "codigo": "DOM-21364",
+  "nombre": "ANTA Kai 3 432HZ Mens Basketball Shoes (Pink/Purple)"
+ },
+ {
+  "codigo": "DOM-21365",
+  "nombre": "New Balance 480 Spikeless Golf Shoes — Black/Grey"
+ },
+ {
+  "codigo": "DOM-21366",
+  "nombre": "Nunn Bush Nelson Wing Tip Dress Casual Oxford — Black"
+ },
+ {
+  "codigo": "DOM-21367",
+  "nombre": "Nunn Bush Noah Beef Roll Penny Loafers — Brown"
+ },
+ {
+  "codigo": "DOM-21368",
+  "nombre": "Cole Haan Grand Aerion Wingtip Oxford — Black/Black"
+ },
+ {
+  "codigo": "DOM-21369",
+  "nombre": "Stacy Adams Synergy Wing Tip Oxford — Cognac"
  },
  {
   "codigo": "DOM-2137",
@@ -50453,12 +50841,128 @@ var ZAP_HISTORIAL = [
   "nombre": "Johnston & Murphy 175th Anniversary Brogue Leather Belt — Black"
  },
  {
+  "codigo": "DOM-21371",
+  "nombre": "Cole Haan Original Grand Stitchlite Wingtip Oxford — Navy/Ivory"
+ },
+ {
+  "codigo": "DOM-21372",
+  "nombre": "Stacy Adams Marligan Wingtip Oxford — Dark Gray"
+ },
+ {
+  "codigo": "DOM-21373",
+  "nombre": "Nunn Bush Baxter Cap Toe Oxford — Cognac"
+ },
+ {
+  "codigo": "DOM-21374",
+  "nombre": "Dr. Scholl's City Cloud Oxford — Brown"
+ },
+ {
+  "codigo": "DOM-21375",
+  "nombre": "Nunn Bush Fitz Flex Plain Toe Oxford Comfortable Dress Casual Leather Lace-Up — Black / Black"
+ },
+ {
+  "codigo": "DOM-21376",
+  "nombre": "Nunn Bush Baker Street Plain Toe Oxford with KORE Slip Resistant Walking Comfort Technology — Black"
+ },
+ {
+  "codigo": "DOM-21377",
+  "nombre": "Nunn Bush Luca Moccasin Toe Penny Loafer Lightweight Comfortable Slip-On — Cognac"
+ },
+ {
+  "codigo": "DOM-21378",
+  "nombre": "Nunn Bush Conway EZ Moccasin Toe Slip-On Easy Slip-In Loafer — Brown"
+ },
+ {
+  "codigo": "DOM-21379",
+  "nombre": "Nunn Bush Fitz Flex Cap Toe Oxford Comfortable Dress Casual Leather Lace-Up — Black"
+ },
+ {
   "codigo": "DOM-2138",
   "nombre": "Converse Chuck Taylor All Star Ox Core Rojo (Niños)"
  },
  {
+  "codigo": "DOM-21380",
+  "nombre": "Nunn Bush Griff Cap Toe Oxford Lightweight and Comfortable for all Occasions — Black"
+ },
+ {
+  "codigo": "DOM-21381",
+  "nombre": "Marc Joseph New York Park Avenue Loafer — Cafe Grainy"
+ },
+ {
+  "codigo": "DOM-21382",
+  "nombre": "FitFlop Craft-Q Tumbled-leather Moc Loafers — Black"
+ },
+ {
+  "codigo": "DOM-21383",
+  "nombre": "Johnston & Murphy Cason Wingtip — Tan Full Grain"
+ },
+ {
+  "codigo": "DOM-21384",
+  "nombre": "Frye Astor Cap Toe Low Lace — White"
+ },
+ {
+  "codigo": "DOM-21385",
+  "nombre": "Dr. Scholl's Stuart Slip-On Derby Shoes — Dark Tan"
+ },
+ {
+  "codigo": "DOM-21386",
+  "nombre": "Carlos by Carlos Santana Ritchie Driver Loafers — Olive Calf Nubuck"
+ },
+ {
+  "codigo": "DOM-21387",
+  "nombre": "Florsheim Jackson Cap Toe Oxford — Black"
+ },
+ {
+  "codigo": "DOM-21388",
+  "nombre": "Nunn Bush Kore City Walk Oxford Athletic Style Sneaker Lace Up — White"
+ },
+ {
+  "codigo": "DOM-21389",
+  "nombre": "Kenneth Cole Nio Wing Lace Up Oxford — Black Leather"
+ },
+ {
   "codigo": "DOM-2139",
   "nombre": "Converse Chuck Taylor All Star Ox Core Azul Marino (Niños)"
+ },
+ {
+  "codigo": "DOM-21390",
+  "nombre": "Nunn Bush Aspire Knit Moccasin Toe Sneaker Oxford Comfortable Lightweight Fabric Lace Up — Navy"
+ },
+ {
+  "codigo": "DOM-21391",
+  "nombre": "Dr. Scholl's Ashton Derby Shoes — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21392",
+  "nombre": "Florsheim Highland Canvas Plain Toe Oxford — Blalck Canvas/White Sole"
+ },
+ {
+  "codigo": "DOM-21393",
+  "nombre": "Nunn Bush Luca Moccasin Toe Venetian Leather Slip-On Lightweight Comfortable Loafers — Tan"
+ },
+ {
+  "codigo": "DOM-21394",
+  "nombre": "Florsheim Vibe Wing Tip Oxford — Cognac 2"
+ },
+ {
+  "codigo": "DOM-21395",
+  "nombre": "Kenneth Cole Beautiful Ballad Loafer — Black"
+ },
+ {
+  "codigo": "DOM-21396",
+  "nombre": "Johnston & Murphy Landry Embossed Plain Toe — Black Full Grain"
+ },
+ {
+  "codigo": "DOM-21397",
+  "nombre": "Florsheim Montinaro Cap Toe Oxford — Black Smooth"
+ },
+ {
+  "codigo": "DOM-21398",
+  "nombre": "Nunn Bush Chase 2.0 Wingtip Oxford Casual Contemporary Lace Up — Gray"
+ },
+ {
+  "codigo": "DOM-21399",
+  "nombre": "Stacy Adams Hobson Cap Toe Oxford — Black"
  },
  {
   "codigo": "DOM-214",
@@ -50469,36 +50973,292 @@ var ZAP_HISTORIAL = [
   "nombre": "Vans Authentic Negro/Blanco (Niños)"
  },
  {
+  "codigo": "DOM-21400",
+  "nombre": "Stacy Adams Lundy Slip On Loafer — Black"
+ },
+ {
+  "codigo": "DOM-21401",
+  "nombre": "Rockport Classic Loafer Lite Penny — Black II"
+ },
+ {
+  "codigo": "DOM-21402",
+  "nombre": "Nunn Bush Kore Icon Cap Toe Oxford Easy-on Easy-off Dress Casual Shoe — Black"
+ },
+ {
+  "codigo": "DOM-21403",
+  "nombre": "Deer Stags Times Comfort Oxford — Black"
+ },
+ {
+  "codigo": "DOM-21404",
+  "nombre": "Dr. Scholl's Stuart Slip-On Derby Shoes — Black"
+ },
+ {
+  "codigo": "DOM-21405",
+  "nombre": "Nunn Bush Centro Flex Cap Toe Oxford — Black"
+ },
+ {
+  "codigo": "DOM-21406",
+  "nombre": "Stacy Adams Tarango Modified Cap Toe Oxford — Black/White"
+ },
+ {
+  "codigo": "DOM-21407",
+  "nombre": "Nunn Bush Otto Plain Toe Oxford — Gray"
+ },
+ {
+  "codigo": "DOM-21408",
+  "nombre": "Anthony Veer Como Penny Loafers — Black White Leather"
+ },
+ {
+  "codigo": "DOM-21409",
+  "nombre": "Anthony Veer Windsor Brogue Cap-Toe — Obsidian Black Leather"
+ },
+ {
   "codigo": "DOM-2141",
   "nombre": "adidas VL Court 3.0 Blanco/Gris/Goma (Niños)"
+ },
+ {
+  "codigo": "DOM-21410",
+  "nombre": "Cole Haan 2.Zerogrand Laser Wing Tip Oxford Lined — Black Leather/Black"
+ },
+ {
+  "codigo": "DOM-21411",
+  "nombre": "Johnston & Murphy Mason Cap Toe — Black Full Grain"
+ },
+ {
+  "codigo": "DOM-21412",
+  "nombre": "Cole Haan Hawthorne Penny Loafer — Habana"
+ },
+ {
+  "codigo": "DOM-21413",
+  "nombre": "Stacy Adams Shaffer Plain Toe Oxford — Cognac Multi"
+ },
+ {
+  "codigo": "DOM-21414",
+  "nombre": "Cole Haan Ledley Grand Penny Loafers — Black/Black"
+ },
+ {
+  "codigo": "DOM-21415",
+  "nombre": "Cole Haan Newmark Grand Plain Toe Oxfords — Dark Chocolate/Black"
+ },
+ {
+  "codigo": "DOM-21416",
+  "nombre": "Cole Haan Grand Neoclassic Flexcraft Wingtip Oxford — Black/Black"
+ },
+ {
+  "codigo": "DOM-21417",
+  "nombre": "Cole Haan American Classics Penny Loafers — Black/Black"
+ },
+ {
+  "codigo": "DOM-21418",
+  "nombre": "Cole Haan Originalgrand Cityspectre Stitchlite Wingtip — Black"
+ },
+ {
+  "codigo": "DOM-21419",
+  "nombre": "Cole Haan Wyeth Grand Penny Loafers — British Tan /Dark Natural"
  },
  {
   "codigo": "DOM-2142",
   "nombre": "Reebok Classic Leather Negro/Goma (Niños)"
  },
  {
+  "codigo": "DOM-21420",
+  "nombre": "Cole Haan Shibley Loafers — Madiera Brown Leather Waterproof"
+ },
+ {
+  "codigo": "DOM-21421",
+  "nombre": "Florsheim Forecast Waterproof Cap Toe Oxford — Black Smooth"
+ },
+ {
+  "codigo": "DOM-21422",
+  "nombre": "Stacy Adams Langford Plain Toe Oxford — Black"
+ },
+ {
+  "codigo": "DOM-21423",
+  "nombre": "Johnston & Murphy Xc Parker Wingtip — Gray Waterproof Nubuck"
+ },
+ {
+  "codigo": "DOM-21424",
+  "nombre": "Cole Haan Zerogrand Remastered Stitchlite Wingtip Oxford — Steel Gray/Gray Pinstripe/Navy Blazer"
+ },
+ {
+  "codigo": "DOM-21425",
+  "nombre": "Cole Haan Pinch Prep Penny Flexcraft Loafers — Navy Blazer/Dark Brown"
+ },
+ {
+  "codigo": "DOM-21426",
+  "nombre": "Allen Edmonds Vail Derby Shoes — Navy"
+ },
+ {
+  "codigo": "DOM-21427",
+  "nombre": "Allen Edmonds Rhett Oxford Shoes — Chili"
+ },
+ {
+  "codigo": "DOM-21428",
+  "nombre": "ECCO Milan Plain Toe Oxford — Cocoa Brown"
+ },
+ {
+  "codigo": "DOM-21429",
+  "nombre": "Allen Edmonds Como Loafer/Moc Shoes — Bitter Chocolate"
+ },
+ {
   "codigo": "DOM-2143",
   "nombre": "Nike Star Runner 5 NN Negro/Negro/Antracita (Niños)"
+ },
+ {
+  "codigo": "DOM-21430",
+  "nombre": "ECCO Verona Classic Penny Loafer — Black"
+ },
+ {
+  "codigo": "DOM-21431",
+  "nombre": "Johnston & Murphy Conlin Plain Toe — Black Full Grain"
+ },
+ {
+  "codigo": "DOM-21432",
+  "nombre": "ECCO Oslo Wing Tip Oxford — Dust"
  },
  {
   "codigo": "DOM-21433",
   "nombre": "VANS Premium Loafer Zebra Black / White VN000VASZBR"
  },
  {
+  "codigo": "DOM-21434",
+  "nombre": "Cole Haan Originalgrand Cityspectre Captoe Oxfords — Black/Natural/Dark Natural"
+ },
+ {
+  "codigo": "DOM-21435",
+  "nombre": "Peter Millar Madison Penny Loafer — Chocolate"
+ },
+ {
+  "codigo": "DOM-21436",
+  "nombre": "Allen Edmonds Park Avenue Oxford — Black Custom Calf"
+ },
+ {
+  "codigo": "DOM-21437",
+  "nombre": "Florsheim Vibe Plain Toe Oxford — Brown Crazy Horse"
+ },
+ {
+  "codigo": "DOM-21438",
+  "nombre": "SAS Navigator Slip-Resistant Comfort Loafer — Black"
+ },
+ {
+  "codigo": "DOM-21439",
+  "nombre": "Johnston & Murphy Conlin Cap Toe — Black Full Grain"
+ },
+ {
   "codigo": "DOM-2144",
   "nombre": "Reebok Classic Nylon Negro/Blanco (Niños)"
+ },
+ {
+  "codigo": "DOM-21440",
+  "nombre": "Allen Edmonds Rollins Loafer/Moc Shoes — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21441",
+  "nombre": "SWIMS Penny Loafers — Navy"
+ },
+ {
+  "codigo": "DOM-21442",
+  "nombre": "Allen Edmonds Rand Verse Loafer/Moc Shoes — Chili Leather"
+ },
+ {
+  "codigo": "DOM-21443",
+  "nombre": "Allen Edmonds Carson Derby Shoes — Black Leather"
  },
  {
   "codigo": "DOM-21444",
   "nombre": "Sacai U-Tip Derby Shoes - Brown — Brown / 44"
  },
  {
+  "codigo": "DOM-21445",
+  "nombre": "Florsheim Berkley Flex Penny Loafers — Brown Crazy Horse"
+ },
+ {
+  "codigo": "DOM-21446",
+  "nombre": "Frye Paul Oxford — Black"
+ },
+ {
+  "codigo": "DOM-21447",
+  "nombre": "Cole Haan 2.Zerogrand Casual Lightweight Leather Laser Wing Tip Oxfords — Light Whiskey/Truffle/Seagrass"
+ },
+ {
+  "codigo": "DOM-21448",
+  "nombre": "Johnston & Murphy Mason Plain Toe — Black Full Grain"
+ },
+ {
+  "codigo": "DOM-21449",
+  "nombre": "Cole Haan Harmon Grand Cap Toe Oxfords — Black Waterproof/Black/Black"
+ },
+ {
   "codigo": "DOM-2145",
   "nombre": "New Balance 574 Gris (Niños)"
  },
  {
+  "codigo": "DOM-21450",
+  "nombre": "Allen Edmonds Parksnkr 2.0 Oxford Shoes — Black Leather"
+ },
+ {
+  "codigo": "DOM-21451",
+  "nombre": "Stacy Adams Alexander Plain Toe Oxford — Green"
+ },
+ {
+  "codigo": "DOM-21452",
+  "nombre": "Marc Joseph New York Clark Street Loafer (Hands-Free Technology) — Black Napa Leather/Black"
+ },
+ {
+  "codigo": "DOM-21453",
+  "nombre": "A.Veer Hadley Wingtip — Black Leather"
+ },
+ {
+  "codigo": "DOM-21454",
+  "nombre": "Allen Edmonds Randolph2.0 Penny Loafers — Chili Museum Leather"
+ },
+ {
+  "codigo": "DOM-21455",
+  "nombre": "Cole Haan Ledley Grand Cap Toe Oxfords — Black/Black"
+ },
+ {
+  "codigo": "DOM-21456",
+  "nombre": "Florsheim Sorrento Cap Toe Oxford — Black Smooth"
+ },
+ {
+  "codigo": "DOM-21457",
+  "nombre": "Dr. Martens Made In England Delapre Penny Loafer in Black Classic Calf — 5US M / Black Classic Calf"
+ },
+ {
+  "codigo": "DOM-21458",
+  "nombre": "Kenneth Cole Tully Cap Toe Oxford — Dark Grey Leather"
+ },
+ {
+  "codigo": "DOM-21459",
+  "nombre": "Anthony Veer Regent Cap-Toe — Obsidian Black Leather"
+ },
+ {
   "codigo": "DOM-2146",
   "nombre": "PUMA Speedcat OG Café/Marfil (Niños)"
+ },
+ {
+  "codigo": "DOM-21460",
+  "nombre": "Stacy Adams Brayden Wingtip Lace Up — Black"
+ },
+ {
+  "codigo": "DOM-21461",
+  "nombre": "Marc Joseph New York Steven Road Venetian Loafers (Hands-Free Technology) — Cognac Napa Leather"
+ },
+ {
+  "codigo": "DOM-21462",
+  "nombre": "Stacy Adams Kallum Cap Toe Oxford — Black"
+ },
+ {
+  "codigo": "DOM-21463",
+  "nombre": "ECCO Milan Bike Toe Loafers — Black"
+ },
+ {
+  "codigo": "DOM-21464",
+  "nombre": "A.Veer Maddox Cap-Toe Oxford — Black Leather"
+ },
+ {
+  "codigo": "DOM-21465",
+  "nombre": "ADIDAS Handball Spezial Loafer Mens Lifestyle Shoes (Core Black/Core Black/Grey Three)"
  },
  {
   "codigo": "DOM-21466",
@@ -50529,6 +51289,10 @@ var ZAP_HISTORIAL = [
   "nombre": "NEW ERA Shoe Palace Exclusive San Diego Padres Black Red 9Fifty AF Snapback Mens Hat (Black/Red)"
  },
  {
+  "codigo": "DOM-21472",
+  "nombre": "LEE Specter Lux - Mens — Black Mono/Gum / 06.5"
+ },
+ {
   "codigo": "DOM-21473",
   "nombre": "Politics x New Era Mardi Gras 59FIFTY Fitted - Black"
  },
@@ -50537,16 +51301,56 @@ var ZAP_HISTORIAL = [
   "nombre": "Politics x New Era Mardi Gras 59FIFTY Fitted - Purple — 7 1/4"
  },
  {
+  "codigo": "DOM-21475",
+  "nombre": "Vans Authentic Reissue 44 LX 'Dip Dye Lemon Chrome' — M 5"
+ },
+ {
+  "codigo": "DOM-21476",
+  "nombre": "Converse Omega Trainer Ox 'Royal Flushed' — M 9 / W 10.5"
+ },
+ {
+  "codigo": "DOM-21477",
+  "nombre": "Vans LX Authentic Reissue 44 'Black Toe Madder Brown' — M 4.5 / W 6"
+ },
+ {
+  "codigo": "DOM-21478",
+  "nombre": "JASON MARKK ESSENTIAL KIT"
+ },
+ {
+  "codigo": "DOM-21479",
+  "nombre": "Tommy Hilfiger Momil — Navy Multi"
+ },
+ {
   "codigo": "DOM-2148",
   "nombre": "Under Armour Locker V — Gray Dawn"
+ },
+ {
+  "codigo": "DOM-21480",
+  "nombre": "Dockers Byrd — Dark Tan"
  },
  {
   "codigo": "DOM-21481",
   "nombre": "Feetures Merino 10 Cushion No Show Tab — White 1"
  },
  {
+  "codigo": "DOM-21482",
+  "nombre": "Calvin Klein Espar — Medium Brown"
+ },
+ {
+  "codigo": "DOM-21483",
+  "nombre": "Vance Fontana — Brown"
+ },
+ {
+  "codigo": "DOM-21484",
+  "nombre": "Tommy Hilfiger Farron — Cognac"
+ },
+ {
   "codigo": "DOM-21485",
   "nombre": "Feetures Graduated Compression — Black 1"
+ },
+ {
+  "codigo": "DOM-21486",
+  "nombre": "FitFlop The Dash T-toe Leather Sneakers — Urban White/Pomegranate Red"
  },
  {
   "codigo": "DOM-21487",
@@ -50569,8 +51373,40 @@ var ZAP_HISTORIAL = [
   "nombre": "TC Microfiber Briefs — Warm Beige"
  },
  {
+  "codigo": "DOM-21491",
+  "nombre": "Calvin Klein Roon — Dark Brown"
+ },
+ {
   "codigo": "DOM-21492",
   "nombre": "Feetures Elite Max Cushion Quarter — White 1"
+ },
+ {
+  "codigo": "DOM-21493",
+  "nombre": "Sanuk Beer Cozy IV — Dark Olive"
+ },
+ {
+  "codigo": "DOM-21494",
+  "nombre": "Sanuk Ziggy Soft Top — Black"
+ },
+ {
+  "codigo": "DOM-21495",
+  "nombre": "Tommy Hilfiger Destino — Cognac"
+ },
+ {
+  "codigo": "DOM-21496",
+  "nombre": "Dockers Banbury — Dark Tan"
+ },
+ {
+  "codigo": "DOM-21497",
+  "nombre": "Asics Mens GEL-Cumulus 16 Shoes"
+ },
+ {
+  "codigo": "DOM-21498",
+  "nombre": "ADIDAS CLOT X ADIDAS SAMBA ESPADRILLE BY EC \"BLACK\""
+ },
+ {
+  "codigo": "DOM-21499",
+  "nombre": "JORDAN AIR JORDAN 1 LOW (GS) - PALOMINO / BLACK — 4Y"
  },
  {
   "codigo": "DOM-215",
@@ -50581,16 +51417,76 @@ var ZAP_HISTORIAL = [
   "nombre": "KEEN Barbados TG — Black/Steel Grey"
  },
  {
+  "codigo": "DOM-21500",
+  "nombre": "JORDAN AIR JORDAN 1 LOW SE \"TOUR YELLOW\""
+ },
+ {
+  "codigo": "DOM-21501",
+  "nombre": "JORDAN SPIZIKE LOW (TD) - BLACK / WHITE — 5C"
+ },
+ {
+  "codigo": "DOM-21502",
+  "nombre": "ASICS LAPSTONE FOR ASICS GEL-1130 \"10 YEAR\""
+ },
+ {
+  "codigo": "DOM-21503",
+  "nombre": "JORDAN SPIZIKE LOW (GS) - BLACK / UNIVERSITY RED / PALOMINO — 4Y"
+ },
+ {
+  "codigo": "DOM-21504",
+  "nombre": "ASICS GEL-NYC (PS) - GRAPHITE GREY / BLACK — 10C"
+ },
+ {
+  "codigo": "DOM-21505",
+  "nombre": "ADIDAS CLOT X ADIDAS SAMBA ESPADRILLE BY EC \"PEARL AMETHYST\""
+ },
+ {
+  "codigo": "DOM-21506",
+  "nombre": "ASICS GEL-NIMBUS 10.1 - WHITE / IVORY"
+ },
+ {
+  "codigo": "DOM-21507",
+  "nombre": "NIKE AIR FORCE 1 `07 LX \"SUNFLOWER\""
+ },
+ {
+  "codigo": "DOM-21508",
+  "nombre": "ADIDAS PHARRELL X ADIDAS VIRGINIA WATER MOC \"YELLOW / BLACK\""
+ },
+ {
+  "codigo": "DOM-21509",
+  "nombre": "ADIDAS PHARRELL X ADIDAS VIRGINIA WATER MOC \"BLACK / IRON METALLIC\""
+ },
+ {
   "codigo": "DOM-2151",
   "nombre": "SKECHERS Hotshot — Gray/Navy"
+ },
+ {
+  "codigo": "DOM-21510",
+  "nombre": "JORDAN Air Jordan 1 Low SE 'Sail Light Bone' Men's Shoes"
  },
  {
   "codigo": "DOM-21511",
   "nombre": "Jordan Brooklyn Men's Velour Track Jacket"
  },
  {
+  "codigo": "DOM-21512",
+  "nombre": "Nike ReactX Rejuven8 'Spicy Red' Men's Shoes"
+ },
+ {
   "codigo": "DOM-21513",
   "nombre": "Jordan Brooklyn Men's Goalie Top"
+ },
+ {
+  "codigo": "DOM-21514",
+  "nombre": "Nike ReactX Rejuven8 'Green Strike' Men's Shoes"
+ },
+ {
+  "codigo": "DOM-21515",
+  "nombre": "ASICS Gel-1130 Sneaker in Cream/Pink Cloud — 5 M / Cream/Pink Cloud"
+ },
+ {
+  "codigo": "DOM-21516",
+  "nombre": "VANS OTW AUTHENTIC ZIP VIBRAM — 7.5 / Dress Blue"
  },
  {
   "codigo": "DOM-21517",
@@ -50601,20 +51497,44 @@ var ZAP_HISTORIAL = [
   "nombre": "NEW ERA PACKER X NEW ERA OAKLAND ATHLETICS  59FIFTY FITTED \"PATCHWORK\" — 6 7/8 / Green"
  },
  {
+  "codigo": "DOM-21519",
+  "nombre": "S.W.C PEARL S-STRIKE — 36 / White/Red"
+ },
+ {
   "codigo": "DOM-2152",
   "nombre": "PUMA Rebound Slam Lo — Persian Blue/Puma Black/Puma White"
+ },
+ {
+  "codigo": "DOM-21520",
+  "nombre": "CONVERSE SHAI X CHUCK 70 HI \"TRUE SKY\" — 8.5 / Sky Blue"
+ },
+ {
+  "codigo": "DOM-21521",
+  "nombre": "ATHLETICS FTWR ONE REMASTERED — 45 / White/Silver"
  },
  {
   "codigo": "DOM-21522",
   "nombre": "NEW ERA PACKER X NEW ERA PHILADELPHIA PHILLIES 59FIFTY FITTED \"PATCHWORK\" — 7 / Burgundy"
  },
  {
+  "codigo": "DOM-21523",
+  "nombre": "S.W.C DELLOW S-STRIKE — 39 / Black/Black"
+ },
+ {
   "codigo": "DOM-21524",
   "nombre": "HAYATO TODAY CESCA TOTE BAG X PACKER — OS / Tan/Brown"
  },
  {
+  "codigo": "DOM-21525",
+  "nombre": "S.W.C PEARL S-STRIKE — 37 / White/Black"
+ },
+ {
   "codigo": "DOM-21526",
   "nombre": "NEW ERA PACKER X NEW ERA NEW YORK METS 59FIFTY FITTED \"SUEDE\" — 7 / Royal"
+ },
+ {
+  "codigo": "DOM-21527",
+  "nombre": "Athletics FTWR ONE.2 MID \"WATERSTOP\" — 39 / Forrest Fog"
  },
  {
   "codigo": "DOM-21528",
@@ -50629,12 +51549,24 @@ var ZAP_HISTORIAL = [
   "nombre": "SKECHERS Garza - Palma — Charcoal"
  },
  {
+  "codigo": "DOM-21530",
+  "nombre": "ASICS W GEL-1130 — WHITE/MIDNIGHT / 4.5"
+ },
+ {
+  "codigo": "DOM-21531",
+  "nombre": "NIKE ZOOM VOMERO 5 — SAIL/SLVR-GRY / 8"
+ },
+ {
   "codigo": "DOM-21532",
   "nombre": "NIKE PEGASUS PREMIUM SP — BLK/SLVR/WHT / 7.5"
  },
  {
   "codigo": "DOM-21533",
   "nombre": "NIKE ACG PEGASUS TRAIL — JADE/PHTM/SLVR / 8"
+ },
+ {
+  "codigo": "DOM-21534",
+  "nombre": "Nike AIR FORCE 1 '07 — MLK/CPPR MN-KHKI / 8"
  },
  {
   "codigo": "DOM-21535",
@@ -50645,8 +51577,16 @@ var ZAP_HISTORIAL = [
   "nombre": "NIKE VOMERO PLUS — JADE/BLK/SAIL / 8"
  },
  {
+  "codigo": "DOM-21537",
+  "nombre": "AIR JORDAN 1 LOW OG \"Laser\" — BLK/VRSTY RD / 8"
+ },
+ {
   "codigo": "DOM-21538",
   "nombre": "NIKE PEGASUS PREMIUM — ALBSTR/BLK-VLT / 8"
+ },
+ {
+  "codigo": "DOM-21539",
+  "nombre": "NIKE ZOOM VOMERO 5 — GRY/CHRM-SLVR / 8"
  },
  {
   "codigo": "DOM-2154",
@@ -50665,28 +51605,252 @@ var ZAP_HISTORIAL = [
   "nombre": "NIKE SHOX TL FADE — PRPL/LAVA/BLK / 6.5"
  },
  {
+  "codigo": "DOM-21543",
+  "nombre": "NIKE AIR MAX 95 BIG BUBBLE \"England\" — WHT/RED/SLVR / 8"
+ },
+ {
   "codigo": "DOM-21544",
   "nombre": "NIKE PEGASUS PREMIUM — CRMSN/RD / 8"
+ },
+ {
+  "codigo": "DOM-21545",
+  "nombre": "L.L.Bean Casco Bay Boat Moc II — Light Brown"
+ },
+ {
+  "codigo": "DOM-21546",
+  "nombre": "Nunn Bush Owen II Moc Toe Venetian Loafer Lightweight and Comfortable Slip-On — Black"
+ },
+ {
+  "codigo": "DOM-21547",
+  "nombre": "Florsheim Renegade Moc Toe Penny Loafer — Gray Multi"
+ },
+ {
+  "codigo": "DOM-21548",
+  "nombre": "Stacy Adams Ridgely Moc Toe Slip-On Loafer — Charcoal"
+ },
+ {
+  "codigo": "DOM-21549",
+  "nombre": "Marc Joseph New York Oliver Street Double Monk Oxford (Hands Free Technology) — Brown Napa Leather"
  },
  {
   "codigo": "DOM-2155",
   "nombre": "SKECHERS Performance Go Walk Now Narissa — Navy/Blue"
  },
  {
+  "codigo": "DOM-21550",
+  "nombre": "Deer Stags Herman Tassel Loafer — Cognac Simulated Leather"
+ },
+ {
+  "codigo": "DOM-21551",
+  "nombre": "Nunn Bush Drexel Moc Toe Penny Loafer with KORE Walking Comfort Technology — Cognac"
+ },
+ {
+  "codigo": "DOM-21552",
+  "nombre": "Nunn Bush Strafford Woven Moc Toe Loafer — Black"
+ },
+ {
+  "codigo": "DOM-21553",
+  "nombre": "Marc Joseph New York Elliot Road Buckle Loafers (Hands Free Technology) — Brown"
+ },
+ {
+  "codigo": "DOM-21554",
+  "nombre": "Stacy Adams Colton Moc Toe Slip-On Loafer — Black"
+ },
+ {
+  "codigo": "DOM-21555",
+  "nombre": "Nunn Bush Ponte Knit Moc Toe Sneakers Hybrid Oxford Casual Lightweight Athletic Style Lace Up — Taupe"
+ },
+ {
+  "codigo": "DOM-21556",
+  "nombre": "Nunn Bush Strafford Woven Moc Toe Loafer — Cognac"
+ },
+ {
+  "codigo": "DOM-21557",
+  "nombre": "Stacy Adams Sutherland Cap Toe Monk Strap — Black"
+ },
+ {
+  "codigo": "DOM-21558",
+  "nombre": "Nunn Bush Odin II Moc Toe Penny Loafer Lightweight and Comfortable Slip-On — Black/Brown"
+ },
+ {
+  "codigo": "DOM-21559",
+  "nombre": "Florsheim Lodge Moc Toe Oxford — Brown Crazy Horse"
+ },
+ {
   "codigo": "DOM-2156",
   "nombre": "SKECHERS Summers - Salt Spray — Natural"
+ },
+ {
+  "codigo": "DOM-21560",
+  "nombre": "Cole Haan Grand Aerion Wingtip Oxford — Navy Blazer/Silver Birch Suede"
+ },
+ {
+  "codigo": "DOM-21561",
+  "nombre": "Dockers Trustee Moc Toe Oxford — Black Tumbled Leather"
+ },
+ {
+  "codigo": "DOM-21562",
+  "nombre": "Kenneth Cole Cheer Single Monk Strap — Light Natural Leather"
+ },
+ {
+  "codigo": "DOM-21563",
+  "nombre": "Stacy Adams Evan Moc Toe Oxford — Black"
+ },
+ {
+  "codigo": "DOM-21564",
+  "nombre": "Nunn Bush Ponte Knit Moc Toe Slip-On Sneakers Hybrid Casual Lightweight Athletic Style Loafer — Black"
+ },
+ {
+  "codigo": "DOM-21565",
+  "nombre": "Johnston & Murphy Richland Monk Strap — Mahogany Full Grain"
+ },
+ {
+  "codigo": "DOM-21566",
+  "nombre": "Johnston & Murphy Richland Plain Toe Bit Loafers — Burgundy Brush-Off Leather"
+ },
+ {
+  "codigo": "DOM-21567",
+  "nombre": "Barbour Harefield Derby Shoe — Toffee Suede"
+ },
+ {
+  "codigo": "DOM-21568",
+  "nombre": "Florsheim Rucci Moc Toe Penny Loafer — Cognac"
+ },
+ {
+  "codigo": "DOM-21569",
+  "nombre": "Cole Haan Broome Grand Lug Sole Bit Loaferss — Burgundy Box Brush Off/Black"
  },
  {
   "codigo": "DOM-2157",
   "nombre": "Nike OffCourt Slide — Black/Black/Summit White"
  },
  {
+  "codigo": "DOM-21570",
+  "nombre": "Cole Haan Originalgrand Neoarc Quick-on Plain Toe Oxford — Irish Coffee/Truffle/Pumice Stone Suede"
+ },
+ {
+  "codigo": "DOM-21571",
+  "nombre": "Taft Russell Bit Loafers — Brown"
+ },
+ {
+  "codigo": "DOM-21572",
+  "nombre": "Cole Haan Originalgrand 2.0 Oxfords — Oxford Tan Suede/Natural/Ivory"
+ },
+ {
+  "codigo": "DOM-21573",
+  "nombre": "Cole Haan Pinch Penny Flexcraft Loafers — Tobacco Suede/Dark Brown"
+ },
+ {
+  "codigo": "DOM-21574",
+  "nombre": "Carlos by Carlos Santana Jack Double Monk Strap — Black Leather"
+ },
+ {
+  "codigo": "DOM-21575",
+  "nombre": "Florsheim Zaffiro Moc Toe Venetian Loafer — Black"
+ },
+ {
+  "codigo": "DOM-21576",
+  "nombre": "A.Veer Ellis Wingtip — Tobacco Suede"
+ },
+ {
+  "codigo": "DOM-21577",
+  "nombre": "A.Veer Cambridge Wingtip Lace-up — Taupe Suede"
+ },
+ {
+  "codigo": "DOM-21578",
+  "nombre": "Cole Haan 2.zerogrand Lightweight Leather Laser Wingtip — Ultimate Gray Suede/Ironstone"
+ },
+ {
+  "codigo": "DOM-21579",
+  "nombre": "Florsheim Lexington Wingtip Tassel Slip-On — Black"
+ },
+ {
   "codigo": "DOM-2158",
   "nombre": "SKECHERS Summers — Luggage"
  },
  {
+  "codigo": "DOM-21580",
+  "nombre": "Cole Haan American Classics Bit Loafers — Raven Nubuck/Dark Latte"
+ },
+ {
+  "codigo": "DOM-21581",
+  "nombre": "Cole Haan Grand Aerion Plain Toe Oxford — Navy Blazer/Ivory Suede"
+ },
+ {
+  "codigo": "DOM-21582",
+  "nombre": "Polo Ralph Lauren Jett Lug-Sole Leather Penny Loafers — Brown/Dark Brown"
+ },
+ {
+  "codigo": "DOM-21583",
+  "nombre": "Anthony Veer Beaumont Double Monk Loafers — Obsidian Black Leather"
+ },
+ {
+  "codigo": "DOM-21584",
+  "nombre": "Johnston & Murphy Larson One-Piece Plain Toe — Mahogany Italian Calfskin"
+ },
+ {
+  "codigo": "DOM-21585",
+  "nombre": "Cole Haan Judson Grand Wingtip Oxfords — Raven Suede/Dark Natural"
+ },
+ {
+  "codigo": "DOM-21586",
+  "nombre": "Allen Edmonds Park Verse Oxford Shoes — Bone Suede"
+ },
+ {
+  "codigo": "DOM-21587",
+  "nombre": "Peter Millar Madison Suede Penny Loafer — Dark Jute"
+ },
+ {
+  "codigo": "DOM-21588",
+  "nombre": "Allen Edmonds Randolphbit Loafer/Moc Shoes — Pewter Suede"
+ },
+ {
+  "codigo": "DOM-21589",
+  "nombre": "Allen Edmonds Ryder Monk Strap Shoes — Black"
+ },
+ {
   "codigo": "DOM-2159",
   "nombre": "Madden Girl Brazen — Red Patent"
+ },
+ {
+  "codigo": "DOM-21590",
+  "nombre": "ECCO Seoul Plain Toe Oxford — Nutmeg Brown Suede"
+ },
+ {
+  "codigo": "DOM-21591",
+  "nombre": "Allen Edmonds Richards Monk Strap Shoes — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21592",
+  "nombre": "Cole Haan Hutchinson Grand Bit Driving Style Loafers — Spiced Brown/Java Suede"
+ },
+ {
+  "codigo": "DOM-21593",
+  "nombre": "Anthony Veer Prestige Tuxedo Derby — Black Patent/Onyx Shine Leather"
+ },
+ {
+  "codigo": "DOM-21594",
+  "nombre": "Johnston & Murphy Hartford Plain Toe — Navy Italian Suede"
+ },
+ {
+  "codigo": "DOM-21595",
+  "nombre": "Florsheim Tux Cap Toe Oxford — Black Patent"
+ },
+ {
+  "codigo": "DOM-21596",
+  "nombre": "Johnston & Murphy Higgins Bit Loafers — Tan Full Grain"
+ },
+ {
+  "codigo": "DOM-21597",
+  "nombre": "ECCO London Penny Loafer — Cocoa Brown Suede"
+ },
+ {
+  "codigo": "DOM-21598",
+  "nombre": "Allen Edmonds Randolphbit Penny Loafers — Chocolate Suede"
+ },
+ {
+  "codigo": "DOM-21599",
+  "nombre": "Allen Edmonds Richards Monk Strap Shoes — Black"
  },
  {
   "codigo": "DOM-216",
@@ -50697,40 +51861,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Madden Girl Vall — Black Mesh"
  },
  {
+  "codigo": "DOM-21600",
+  "nombre": "Johnston & Murphy Arrister Cap Toe — Mahogany Italian Full Grain"
+ },
+ {
+  "codigo": "DOM-21601",
+  "nombre": "Taft Jack Monk Strap Dress Shoes — Black Floral"
+ },
+ {
+  "codigo": "DOM-21602",
+  "nombre": "GFORE Gallivanter Tuxedo Stripe Leather Golf Shoes — Snow/Multi"
+ },
+ {
+  "codigo": "DOM-21603",
+  "nombre": "Allen Edmonds Ryder Monk Strap Shoes — Chili"
+ },
+ {
+  "codigo": "DOM-21604",
+  "nombre": "Florsheim Sorrento Plain Toe Single Monk Strap — Black Smooth"
+ },
+ {
+  "codigo": "DOM-21605",
+  "nombre": "Anthony Veer Belmont Penny Loafers — Havana Brown Suede"
+ },
+ {
+  "codigo": "DOM-21606",
+  "nombre": "BOSS Sienne Suede Loafers — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21607",
+  "nombre": "Marc Joseph New York David Road Buckle Loafers (Hands-Free Technology) — Chestnut Napa Leather"
+ },
+ {
+  "codigo": "DOM-21608",
+  "nombre": "Cole Haan Brower Moc Loafers — Farro Suede/Oat Water Resistant"
+ },
+ {
+  "codigo": "DOM-21609",
+  "nombre": "A.Veer Nero Cap-Toe Oxford — Black Patent Leather"
+ },
+ {
   "codigo": "DOM-2161",
   "nombre": "SKECHERS Summits - Outta Here — Navy"
+ },
+ {
+  "codigo": "DOM-21610",
+  "nombre": "Stacy Adams Bartram Monk Strap — Red"
+ },
+ {
+  "codigo": "DOM-21611",
+  "nombre": "Marc Joseph New York Central Park Buckle Loafers — Cognac Grainy Leather"
+ },
+ {
+  "codigo": "DOM-21612",
+  "nombre": "Cole Haan 2.Zerogrand Casual Lightweight Leather Laser Wing Tip Oxfords — Navy Blazer Suede/Milky Blue/Ultimate Grey"
+ },
+ {
+  "codigo": "DOM-21613",
+  "nombre": "Carlos by Carlos Santana Jack Double Monk Strap — Brown Leather"
+ },
+ {
+  "codigo": "DOM-21614",
+  "nombre": "Johnston & Murphy Ripley Wingtip — Snuff Waxed Suede"
+ },
+ {
+  "codigo": "DOM-21615",
+  "nombre": "A.Veer Cairo Woven Loafers — Black Leather"
+ },
+ {
+  "codigo": "DOM-21616",
+  "nombre": "ECCO Fusion Walker Moc Toe Oxfords — Cocoa Brown Nubuck"
+ },
+ {
+  "codigo": "DOM-21617",
+  "nombre": "Florsheim Sorrento Moc Toe Penny Loafers — Cognac Smooth"
+ },
+ {
+  "codigo": "DOM-21618",
+  "nombre": "Marc Joseph New York David Road Buckle Loafers (Hands-Free Technology) — Black Napa Leather"
+ },
+ {
+  "codigo": "DOM-21619",
+  "nombre": "Carlos by Carlos Santana Havens Cap-toe Derby — Saloon Brown Suede"
  },
  {
   "codigo": "DOM-2162",
   "nombre": "Tommy Hilfiger Lemii — Gold Glitter"
  },
  {
+  "codigo": "DOM-21620",
+  "nombre": "ECCO London Oxford — Cocoa Brown Suede"
+ },
+ {
+  "codigo": "DOM-21621",
+  "nombre": "Allen Edmonds Rand Verse Loafer/Moc Shoes — Navy Suede"
+ },
+ {
+  "codigo": "DOM-21622",
+  "nombre": "Johnston & Murphy Clint Plain Toe — Brown Oiled Suede"
+ },
+ {
+  "codigo": "DOM-21623",
+  "nombre": "Florsheim Hawthorne Moc Toe Penny Loafers — Black"
+ },
+ {
+  "codigo": "DOM-21624",
+  "nombre": "Polo Ralph Lauren Alston Suede Penny Loafers — Desert Tan"
+ },
+ {
+  "codigo": "DOM-21625",
+  "nombre": "Stacy Adams Rubiano Side Buckle Slip-On Loafers — Dark Blue Multi"
+ },
+ {
+  "codigo": "DOM-21626",
+  "nombre": "Johnston & Murphy Huxley Plain Toe Derby — Teak Italian Calfskin"
+ },
+ {
+  "codigo": "DOM-21627",
+  "nombre": "Cole Haan OriginalGrand NeoArc Quick-On Wingtip Oxford — Toasted Coconut/Irish Coffee Suede"
+ },
+ {
+  "codigo": "DOM-21628",
+  "nombre": "Johnston & Murphy Brady Plain Toe — Snuff Suede"
+ },
+ {
+  "codigo": "DOM-21629",
+  "nombre": "Florsheim Sorrento Plain Toe Single Monk Strap — Cognac Smooth"
+ },
+ {
   "codigo": "DOM-2163",
   "nombre": "EuroSoft Gladis — Black"
+ },
+ {
+  "codigo": "DOM-21630",
+  "nombre": "eurosport Manchester United Hanging Boots"
+ },
+ {
+  "codigo": "DOM-21631",
+  "nombre": "eurosport Arsenal Hanging Boots"
+ },
+ {
+  "codigo": "DOM-21632",
+  "nombre": "eurosport Tottenham Hanging Boots"
+ },
+ {
+  "codigo": "DOM-21633",
+  "nombre": "Eurosport Soccer Stores Celtic Hanging Boots"
+ },
+ {
+  "codigo": "DOM-21634",
+  "nombre": "eurosport Manchester City Hanging Boots"
+ },
+ {
+  "codigo": "DOM-21635",
+  "nombre": "eurosport Chelsea FC Crest Keychain"
+ },
+ {
+  "codigo": "DOM-21636",
+  "nombre": "eurosport Chelsea Mini Bar Set"
+ },
+ {
+  "codigo": "DOM-21637",
+  "nombre": "eurosport Chelsea Street Sign"
+ },
+ {
+  "codigo": "DOM-21638",
+  "nombre": "eurosport Chelsea Crest Mug"
+ },
+ {
+  "codigo": "DOM-21639",
+  "nombre": "eurosport Chelsea Hanging Boots"
  },
  {
   "codigo": "DOM-2164",
   "nombre": "Merrell Kids Hydro Moc — Black"
  },
  {
+  "codigo": "DOM-21640",
+  "nombre": "eurosport Chelsea Premium Lanyard"
+ },
+ {
+  "codigo": "DOM-21641",
+  "nombre": "eurosport Chelsea Executive Travel Mug"
+ },
+ {
+  "codigo": "DOM-21642",
+  "nombre": "eurosport Liverpool Hanging Boots"
+ },
+ {
+  "codigo": "DOM-21643",
+  "nombre": "Eurosport Soccer Stores West Ham United Hanging Boots"
+ },
+ {
+  "codigo": "DOM-21644",
+  "nombre": "Eurosport Soccer Stores Rangers Hanging Boots"
+ },
+ {
+  "codigo": "DOM-21645",
+  "nombre": "VANS Chukka Push - Mens — 06.5 / Port Royale/Black"
+ },
+ {
+  "codigo": "DOM-21646",
+  "nombre": "Crocs Echo Boots — Moonlight/ Z Shield"
+ },
+ {
+  "codigo": "DOM-21647",
+  "nombre": "Nunn Bush Circuit DC Plain Toe Chukka — Black"
+ },
+ {
+  "codigo": "DOM-21648",
+  "nombre": "Nunn Bush Sedona Moccasin Toe Chukka Boots Lightweight Hiker — Black"
+ },
+ {
+  "codigo": "DOM-21649",
+  "nombre": "Clarks Desert Boots EVO — Dark Brown Suede"
+ },
+ {
   "codigo": "DOM-2165",
   "nombre": "Crocs Kids Crocband Cruiser Sandal — Black/White"
+ },
+ {
+  "codigo": "DOM-21650",
+  "nombre": "Nunn Bush Chase Plain Toe Chukka Contemporary Fashion Boot — Cognac"
+ },
+ {
+  "codigo": "DOM-21651",
+  "nombre": "Clarks Walla Boots Lite — Maple Suede"
+ },
+ {
+  "codigo": "DOM-21652",
+  "nombre": "Nunn Bush Briggs Plain Toe Chukka Leather Boots — Black"
+ },
+ {
+  "codigo": "DOM-21653",
+  "nombre": "L.L.Bean Mountain Slippers — Bean Boot Brown"
+ },
+ {
+  "codigo": "DOM-21654",
+  "nombre": "Western Chief Element Neoprene Classic Ankle Rain Boots — Black"
+ },
+ {
+  "codigo": "DOM-21655",
+  "nombre": "Western Chief 365 Neoprene Mid Cold Weather Boots — Black"
+ },
+ {
+  "codigo": "DOM-21656",
+  "nombre": "Western Chief 365 Neoprene Mid Cold Weather Boots — Brown"
+ },
+ {
+  "codigo": "DOM-21657",
+  "nombre": "Western Chief Ditsy Dot Tall Rain Boots — Lilac"
+ },
+ {
+  "codigo": "DOM-21658",
+  "nombre": "Western Chief Element Duck Camo Neoprene Classic Ankle Rain Boots — Brown"
+ },
+ {
+  "codigo": "DOM-21659",
+  "nombre": "Western Chief 365 Neoprene Tall Cold Weather Boots — Black"
  },
  {
   "codigo": "DOM-2166",
   "nombre": "Blowfish Malibu Kids Monti-T — Terracotta/Dune/Rosegold"
  },
  {
+  "codigo": "DOM-21660",
+  "nombre": "The North Face THERMOBALL™ Traction Bootie — Dark Chestnut/TNF Black"
+ },
+ {
+  "codigo": "DOM-21661",
+  "nombre": "THE NORTH FACE GLENCLYFFE BOOT — 7 / Sycamore/TNF Black"
+ },
+ {
+  "codigo": "DOM-21662",
+  "nombre": "TIMBERLAND WATERPROOF FIELD BOOTS — 7 / Wheat Nubuck"
+ },
+ {
+  "codigo": "DOM-21663",
+  "nombre": "TIMBERLAND WATERPROOF FIELD BOOTS — 7.5 / Black/Black"
+ },
+ {
+  "codigo": "DOM-21664",
+  "nombre": "CLARKS WALLABEE \"DARK BROWN LEATHER\" — 8.5 / Dark Brown"
+ },
+ {
+  "codigo": "DOM-21665",
+  "nombre": "FRACAP M-120 BOOT \"NAVY PONY HAIR\" X PACKER — 36 / Navy Pony Hair"
+ },
+ {
+  "codigo": "DOM-21666",
+  "nombre": "CLARKS WALLABEE BOOT \"GREEN SUEDE\" — 8 / Green"
+ },
+ {
+  "codigo": "DOM-21667",
+  "nombre": "Nike Cygnal (Baroque Brown/Black-Black)"
+ },
+ {
+  "codigo": "DOM-21668",
+  "nombre": "TIMBERLAND Parker Street - Mens — (Nubuck) Medium Brown / 07.0"
+ },
+ {
+  "codigo": "DOM-21669",
+  "nombre": "SKECHERS Relaxed Fit Respected Boswell - Mens — Tan / 07.0"
+ },
+ {
   "codigo": "DOM-2167",
   "nombre": "PUMA Kids Suede Classic XXI Alternate Closure — Puma Black/Puma White"
+ },
+ {
+  "codigo": "DOM-21670",
+  "nombre": "TIMBERLAND Mid Lace Up Boot - Mens — 07.0 / (Dia De Muertos) Teal Full Grain Rebotl"
+ },
+ {
+  "codigo": "DOM-21671",
+  "nombre": "TIMBERLAND PRO Gritstone 6\" - Mens — 07.0 / Brown"
+ },
+ {
+  "codigo": "DOM-21672",
+  "nombre": "WOLVERINE Trade Wedge Romeo WP - Mens — Dark Brown / 07.0"
+ },
+ {
+  "codigo": "DOM-21673",
+  "nombre": "Timberland New Era x Timberland Houston Astros 6\" Lace Up Waterproof Boot - Wheat"
+ },
+ {
+  "codigo": "DOM-21674",
+  "nombre": "Nike Air Max Goadome Low 'Dot Pack' - Light Orewood Brown/Black"
+ },
+ {
+  "codigo": "DOM-21675",
+  "nombre": "Dr. Martens Delapre Wild Embossed Suede Penny Loafer - Teak/Black"
+ },
+ {
+  "codigo": "DOM-21676",
+  "nombre": "Nike Air Max Goadome Low 'Dot Pack' - Black/Black"
+ },
+ {
+  "codigo": "DOM-21677",
+  "nombre": "CLARKS WALLABEE \"BROWN\""
+ },
+ {
+  "codigo": "DOM-21678",
+  "nombre": "Nike Sportswear Nike Air Max Goadome 'Medium Ash' — M 8 / W 9.5"
+ },
+ {
+  "codigo": "DOM-21679",
+  "nombre": "CLARKS Post Archive Faction X Clark Wallabee Boot — BEIGE SUEDE / 10.5"
  },
  {
   "codigo": "DOM-2168",
   "nombre": "Crocs Kids Crocband Cruiser Sandal — Blue Frost/Guava"
  },
  {
+  "codigo": "DOM-21680",
+  "nombre": "PUMA RDR Boot Gore-Tex — SURF GREEN / 8"
+ },
+ {
+  "codigo": "DOM-21681",
+  "nombre": "UGG Classic Short Boot in Black — 8 M / Black"
+ },
+ {
+  "codigo": "DOM-21682",
+  "nombre": "Jordan Air Jordan 9 Retro Boot NRG (Black/Black-Gum Light Brown)"
+ },
+ {
+  "codigo": "DOM-21683",
+  "nombre": "Carhartt CMC1259 10\\\" Pac Safety Toe Boot — Brown Oil Tanned Leather"
+ },
+ {
+  "codigo": "DOM-21684",
+  "nombre": "Converse Le Fleur Bronco Ox Boot in Cocoa Brown/Rubber/Carafe — 5 M / Cocoa Brown/Rubber/Carafe"
+ },
+ {
+  "codigo": "DOM-21685",
+  "nombre": "Nike Sportswear Nike SFB Jungle 2 8\" Leather — M 8 / W 9.5"
+ },
+ {
+  "codigo": "DOM-21686",
+  "nombre": "KEEN Hightrail Waterproof Hiking Boots — Magnet/Burnt Brick"
+ },
+ {
+  "codigo": "DOM-21687",
+  "nombre": "Guidi GR06V Back Zip Big Daddy Boot in Black — 40 / Black"
+ },
+ {
+  "codigo": "DOM-21688",
+  "nombre": "To Boot New York Jenner — Chocolate"
+ },
+ {
+  "codigo": "DOM-21689",
+  "nombre": "KEEN Utility Targhee IV LTR Waterproof Work Boots (Carbon Toe) — Bison/Black"
+ },
+ {
   "codigo": "DOM-2169",
   "nombre": "PUMA Kids Suede Classic XXI Alternate Closure — Peacoat/Puma White"
+ },
+ {
+  "codigo": "DOM-21690",
+  "nombre": "Johnston & Murphy Hartford Plain Toe Boots — Dark Brown Italian Calfskin"
+ },
+ {
+  "codigo": "DOM-21691",
+  "nombre": "Cole Haan Grand CityMotion Chelsea Boots — Black/Black Faux Shearling"
+ },
+ {
+  "codigo": "DOM-21692",
+  "nombre": "BOSS Tayil Chelsea Boots — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21693",
+  "nombre": "Columbia Firecamp Boot — Collegiate Navy/Columbia Grey"
+ },
+ {
+  "codigo": "DOM-21694",
+  "nombre": "Ariat Sport My Country VentTEK Western Boot — Faithful Brown"
+ },
+ {
+  "codigo": "DOM-21695",
+  "nombre": "Carlos by Carlos Santana Zappa Cowboy Boots — Croco Brown Leather"
+ },
+ {
+  "codigo": "DOM-21696",
+  "nombre": "UGG Neumel Chelsea Boots"
+ },
+ {
+  "codigo": "DOM-21697",
+  "nombre": "NIKE AIR MAX GOADOME LOW \"VIVID SULFUR\" — 6 / Vivid Sulfur/Black-Vivid Sulfur"
+ },
+ {
+  "codigo": "DOM-21698",
+  "nombre": "Florsheim Redford Plain Toe Side Zip Boots — Cognac Softy Leather"
+ },
+ {
+  "codigo": "DOM-21699",
+  "nombre": "RICK OWENS MEGALACE MEGA TRACTOR"
  },
  {
   "codigo": "DOM-217",
@@ -50741,52 +52305,436 @@ var ZAP_HISTORIAL = [
   "nombre": "Crocs Kids Crocband Cruiser Sandal — Venetian/Blue Bolt"
  },
  {
+  "codigo": "DOM-21700",
+  "nombre": "ECCO Offroad Waterproof High Lace-Up Hiking Boots — Black Nubuck/Black Oil Nubuck"
+ },
+ {
+  "codigo": "DOM-21701",
+  "nombre": "Carhartt Force Hd 6\" Waterproof Composite Toe Work Boot — Brown"
+ },
+ {
+  "codigo": "DOM-21702",
+  "nombre": "L.L.Bean Storm Chaser Boots 5 Lace Leather — Black"
+ },
+ {
+  "codigo": "DOM-21703",
+  "nombre": "KEEN Utility Targhee IV Waterproof Work Boot (Carbon Toe) — Dark Earth/Black"
+ },
+ {
+  "codigo": "DOM-21704",
+  "nombre": "UGG Birch Chelsea — Black"
+ },
+ {
+  "codigo": "DOM-21705",
+  "nombre": "L.L.Bean 10\" Bean Boots Shearling Lined Insulated Tumbled Leather — Maple/Brown"
+ },
+ {
+  "codigo": "DOM-21706",
+  "nombre": "TIMBERLAND Men's Timberland Classic 6-Inch 'Wheat' Waterproof Boot"
+ },
+ {
+  "codigo": "DOM-21707",
+  "nombre": "Sperry Drake Boots — Other Brown"
+ },
+ {
+  "codigo": "DOM-21708",
+  "nombre": "To Boot New York Bernard — Cuoio"
+ },
+ {
+  "codigo": "DOM-21709",
+  "nombre": "Vans OTW Chukka 49 Vibram Suede Leather 'Dress Blue' — M 8 / W 9.5"
+ },
+ {
   "codigo": "DOM-2171",
   "nombre": "Propet B10 Unite Índigo"
+ },
+ {
+  "codigo": "DOM-21710",
+  "nombre": "Clarks Originals x Blanch Yu Men's Wallabee Boot Color: Brown Interest Style: 26327513 — 8.0"
  },
  {
   "codigo": "DOM-21711",
   "nombre": "Nike 2026-27 Chelsea Men's Dri-Fit Strike Drill Top"
  },
  {
+  "codigo": "DOM-21712",
+  "nombre": "ECCO Track 25 GORE-TEX® Boots — Bison Leather/Bison Nubuck"
+ },
+ {
+  "codigo": "DOM-21713",
+  "nombre": "Sperry Drake Boots — Tan"
+ },
+ {
+  "codigo": "DOM-21714",
+  "nombre": "Stacy Adams Madison Boot — Black"
+ },
+ {
+  "codigo": "DOM-21715",
+  "nombre": "To Boot New York Browne — Blue"
+ },
+ {
+  "codigo": "DOM-21716",
+  "nombre": "Florsheim Midtown Plain Toe Zipper Boots — Brown Smooth"
+ },
+ {
+  "codigo": "DOM-21717",
+  "nombre": "JORDAN AIR JORDAN 9 RETRO BOOT NRG \"BLACK GUM\""
+ },
+ {
+  "codigo": "DOM-21718",
+  "nombre": "CLARKS WALLABEE BOOT \"BLACK SUEDE\" — 7 / Black"
+ },
+ {
+  "codigo": "DOM-21719",
+  "nombre": "To Boot New York Carmel — Tortora"
+ },
+ {
   "codigo": "DOM-2172",
   "nombre": "New Balance Fresh Foam Sport Negro/Goma"
+ },
+ {
+  "codigo": "DOM-21720",
+  "nombre": "Timberland Heritage 6-Inch Waterproof Boots"
+ },
+ {
+  "codigo": "DOM-21721",
+  "nombre": "Robert Barakett Nicky Suede Chukka Boots — Tobacco"
+ },
+ {
+  "codigo": "DOM-21722",
+  "nombre": "ROA Mens Andreas Sport Boot"
+ },
+ {
+  "codigo": "DOM-21723",
+  "nombre": "The North Face Mens Nuptse Traction Chukka Boot"
+ },
+ {
+  "codigo": "DOM-21724",
+  "nombre": "ECCO London Plain Toe Chukka Boots — Black"
+ },
+ {
+  "codigo": "DOM-21725",
+  "nombre": "KEEN Targhee IV Waterproof Hiking Boots — Triple Black"
+ },
+ {
+  "codigo": "DOM-21726",
+  "nombre": "Ariat Walker Wide Square Toe Cowboy Boots — Smoked Amber"
+ },
+ {
+  "codigo": "DOM-21727",
+  "nombre": "Timberland Heritage 6-Inch Waterproof Boots"
+ },
+ {
+  "codigo": "DOM-21728",
+  "nombre": "To Boot New York Shatner — Black"
+ },
+ {
+  "codigo": "DOM-21729",
+  "nombre": "L.L.Bean Urban Storm Boots Low Waterproof Insulated — Oakwood"
  },
  {
   "codigo": "DOM-2173",
   "nombre": "Vans Old Skool - Color Theory Deep Indigo"
  },
  {
+  "codigo": "DOM-21730",
+  "nombre": "Mizuno Enerzy Slides — Snow White"
+ },
+ {
+  "codigo": "DOM-21731",
+  "nombre": "adidas Adissage Slides — Dark Blue/Footwear White/Dark Blue"
+ },
+ {
+  "codigo": "DOM-21732",
+  "nombre": "adidas Adilette Comfort Slides — Black/Black/Black 1"
+ },
+ {
+  "codigo": "DOM-21733",
+  "nombre": "FitFlop Iqushion Two-Stripe Webbing Flip-Flops — Midnight Navy/Cosmic Blue"
+ },
+ {
+  "codigo": "DOM-21734",
+  "nombre": "Crocs Classic Saturday Slide — Umber"
+ },
+ {
+  "codigo": "DOM-21735",
+  "nombre": "Dockers Laguna Thong Sandal — Briar"
+ },
+ {
+  "codigo": "DOM-21736",
+  "nombre": "Sperry Flow Slides — Navy"
+ },
+ {
+  "codigo": "DOM-21737",
+  "nombre": "PAWZ Mens Axis Slippers — Bark"
+ },
+ {
+  "codigo": "DOM-21738",
+  "nombre": "adidas Adilette Lumia Slides — Clay Brown/Clay Brown/Clay Brown"
+ },
+ {
+  "codigo": "DOM-21739",
+  "nombre": "Under Armour Ignite Pro 8 Fixed Band Slides — Black/Black/White"
+ },
+ {
   "codigo": "DOM-2174",
   "nombre": "Propet Easton Black (Men)"
+ },
+ {
+  "codigo": "DOM-21740",
+  "nombre": "Sanuk Beer Foamie Slide — Marlee"
+ },
+ {
+  "codigo": "DOM-21741",
+  "nombre": "Sperry Flow Sandals — Black"
+ },
+ {
+  "codigo": "DOM-21742",
+  "nombre": "Under Armour Ignite Pro 8 Flip Flops — Black/Black/Black"
+ },
+ {
+  "codigo": "DOM-21743",
+  "nombre": "Nike Victori One Slides — Black/Black/White"
+ },
+ {
+  "codigo": "DOM-21744",
+  "nombre": "Crocs Miami Flip — Guava"
+ },
+ {
+  "codigo": "DOM-21745",
+  "nombre": "Reef Fanning Slide H20 — Blue"
+ },
+ {
+  "codigo": "DOM-21746",
+  "nombre": "Nunn Bush Laguna 3 Strap River Sandal Lightweight Adjustable and Comfortable — Brown"
+ },
+ {
+  "codigo": "DOM-21747",
+  "nombre": "Crocs Classic Fuzz Scuff — Dark Cocoa"
+ },
+ {
+  "codigo": "DOM-21748",
+  "nombre": "Havaianas MEN'S TOP FLIP FLOPS — BLACK / 8"
+ },
+ {
+  "codigo": "DOM-21749",
+  "nombre": "Under Armour Playmaker Fix Slide"
  },
  {
   "codigo": "DOM-2175",
   "nombre": "PUMA Rebound V6 Mid Fade Easy On Sneakers (Youth)"
  },
  {
+  "codigo": "DOM-21750",
+  "nombre": "Nike Victori One Slides"
+ },
+ {
+  "codigo": "DOM-21751",
+  "nombre": "adidas Adilette Aqua Slides — Grey/Mystery Ink/Pure Ruby"
+ },
+ {
+  "codigo": "DOM-21752",
+  "nombre": "Crocs Classic Saturday Slides — Dusty Olive"
+ },
+ {
+  "codigo": "DOM-21753",
+  "nombre": "Isotoner Men's Diamond Corduroy Moccasin Slipper with Cooling Memory Foam for Indoor/Outdoor Comfort — Black"
+ },
+ {
+  "codigo": "DOM-21754",
+  "nombre": "UFC Octagon Slide — White/Red"
+ },
+ {
+  "codigo": "DOM-21755",
+  "nombre": "Isotoner Men's Microterry Slip On Slipper — Navy"
+ },
+ {
+  "codigo": "DOM-21756",
+  "nombre": "Nike Victori One Shower Slides — Game Royal/White/Game Royal"
+ },
+ {
+  "codigo": "DOM-21757",
+  "nombre": "Isotoner Men's Microterry Slip On Slipper — Black"
+ },
+ {
+  "codigo": "DOM-21758",
+  "nombre": "FitFlop Iqushion Textured-Strap Flip-Flops — Midnight Navy"
+ },
+ {
+  "codigo": "DOM-21759",
+  "nombre": "CROCS Classic Clog- Mens — (South Park Cartman) Multi / 04.0"
+ },
+ {
   "codigo": "DOM-2176",
   "nombre": "Jordan Air Jordan 6 Retro 'Oreo' Grade-School"
+ },
+ {
+  "codigo": "DOM-21760",
+  "nombre": "CROCS Classic Clog - Mens — (YGO Seto) Brown/White/Blue / 06.0"
  },
  {
   "codigo": "DOM-21761",
   "nombre": "Crocs LEGO x Crocs 4LW System Clog - White"
  },
  {
+  "codigo": "DOM-21762",
+  "nombre": "Crocs Quick Trail Racer - Black/Orange Zing"
+ },
+ {
   "codigo": "DOM-21763",
   "nombre": "Birkenstock Boston EVA - Eggshell"
+ },
+ {
+  "codigo": "DOM-21764",
+  "nombre": "Nike ReactX Rejuven8 - Volt/Black"
+ },
+ {
+  "codigo": "DOM-21765",
+  "nombre": "Crocs Brain Dead x Crocs Echo II - Astro Blue"
+ },
+ {
+  "codigo": "DOM-21766",
+  "nombre": "Nike ReactX Rejuven8 Slide - Volt Ice/Volt Ice"
+ },
+ {
+  "codigo": "DOM-21767",
+  "nombre": "CROCS GALLERY SHOE BARK"
+ },
+ {
+  "codigo": "DOM-21768",
+  "nombre": "CROCS SALEHE BEMBURY POLLEX SLIDE \"MAYO\""
+ },
+ {
+  "codigo": "DOM-21769",
+  "nombre": "CROCS CHITO CRAFTED CLOG \"WHITE\""
  },
  {
   "codigo": "DOM-2177",
   "nombre": "Kamik Crab Navy/Red (Niños)"
  },
  {
+  "codigo": "DOM-21770",
+  "nombre": "CROCS CHITO CRAFTED CLOG \"BLACK\""
+ },
+ {
+  "codigo": "DOM-21771",
+  "nombre": "CROCS RIPPLE"
+ },
+ {
+  "codigo": "DOM-21772",
+  "nombre": "CROCS ROY \"NIGHTFALL\""
+ },
+ {
+  "codigo": "DOM-21773",
+  "nombre": "VANS Premium Style 17 Mule — SUEDE EGRET / 10"
+ },
+ {
+  "codigo": "DOM-21774",
+  "nombre": "DR. MARTENS San Floral Mules — SAVANNAH TAN / 5"
+ },
+ {
+  "codigo": "DOM-21775",
+  "nombre": "Nunn Bush Rio Bravo 3-Strap River Sandal — Brown"
+ },
+ {
+  "codigo": "DOM-21776",
+  "nombre": "Nunn Bush Laguna 3 Strap River Sandal Lightweight Adjustable and Comfortable — Black"
+ },
+ {
+  "codigo": "DOM-21777",
+  "nombre": "Clarks Breeze Slide — Black Synthetic"
+ },
+ {
+  "codigo": "DOM-21778",
+  "nombre": "Clarks Genuine Suede Clog Slippers — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21779",
+  "nombre": "OOFOS OOriginal Sport Sandals — Black/Graphite"
+ },
+ {
   "codigo": "DOM-2178",
   "nombre": "PUMA Suede Classic XXI Alternate Closure High-Risk Red/Puma White (Niños)"
  },
  {
+  "codigo": "DOM-21780",
+  "nombre": "Nunn Bush Laguna Slide Sandal Lightweight and Comfortable — Black"
+ },
+ {
+  "codigo": "DOM-21781",
+  "nombre": "KEEN Waimea Leather Flip-Flops — Brindle/Birch"
+ },
+ {
+  "codigo": "DOM-21782",
+  "nombre": "Polo Ralph Lauren Klarence Scuff Slipper — Snuff/Navy 1"
+ },
+ {
+  "codigo": "DOM-21783",
+  "nombre": "Crocs Tent Moc — Black/Black 1"
+ },
+ {
+  "codigo": "DOM-21784",
+  "nombre": "BOSS Home Slippers — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21785",
+  "nombre": "Nunn Bush Laguna Slide Sandal Lightweight and Comfortable — Brown"
+ },
+ {
+  "codigo": "DOM-21786",
+  "nombre": "Cole Haan Nantucket Cross Strap Sandals — Woodbury/Java"
+ },
+ {
+  "codigo": "DOM-21787",
+  "nombre": "SOREL Byways Mule — Velvet Tan/Tobacco"
+ },
+ {
+  "codigo": "DOM-21788",
+  "nombre": "Dr. Martens Zebzag Slides — Black"
+ },
+ {
+  "codigo": "DOM-21789",
+  "nombre": "OOFOS OOahh Sport Sandal — Black Wave"
+ },
+ {
   "codigo": "DOM-2179",
   "nombre": "Crocs Classic Marbled Tie-Dye Clogs Varsity Red/Multi (Niños)"
+ },
+ {
+  "codigo": "DOM-21790",
+  "nombre": "Nunn Bush Huck Sport River Sandal — Black Multi"
+ },
+ {
+  "codigo": "DOM-21791",
+  "nombre": "OOFOS OOriginal Sport Sandals — Night Camo"
+ },
+ {
+  "codigo": "DOM-21792",
+  "nombre": "Timberland Genuine Leather or Suede Core Scuff Slippers — Dark Chocolate Suede"
+ },
+ {
+  "codigo": "DOM-21793",
+  "nombre": "KEEN Kona Leather Flip-Flops — Java/Dark Earth"
+ },
+ {
+  "codigo": "DOM-21794",
+  "nombre": "Merrell Cove Leather Slide — Coffee"
+ },
+ {
+  "codigo": "DOM-21795",
+  "nombre": "Fleks West Beach Flip-Flops — Oatmeal"
+ },
+ {
+  "codigo": "DOM-21796",
+  "nombre": "Timberland Genuine Suede Clogs with Padded Cuff Slipper — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21797",
+  "nombre": "Columbia Peakfreak Roam Sandal — Alpine Tundra/Kettle"
+ },
+ {
+  "codigo": "DOM-21798",
+  "nombre": "Vans FU Super Lowpro Mules — Taupe"
  },
  {
   "codigo": "DOM-21799",
@@ -50801,48 +52749,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Stride Rite SR Carolyn Taupe (Niños)"
  },
  {
+  "codigo": "DOM-21800",
+  "nombre": "Marc Joseph New York Boone Ave Sandal — Whiskey Grainy"
+ },
+ {
+  "codigo": "DOM-21801",
+  "nombre": "Dr. Martens Gryphon Sandals — Black"
+ },
+ {
+  "codigo": "DOM-21802",
+  "nombre": "Cole Haan GrandPro Luxe Slip-On Sneakers — Ivory/Microchip/Ivory"
+ },
+ {
+  "codigo": "DOM-21803",
+  "nombre": "Danner Fullbore Id Sandal — Olive"
+ },
+ {
+  "codigo": "DOM-21804",
+  "nombre": "Barbour Albert Slippers — Brown Suede"
+ },
+ {
+  "codigo": "DOM-21805",
+  "nombre": "ECCO Yucatan Sandal — Black/Mole/Black"
+ },
+ {
+  "codigo": "DOM-21806",
+  "nombre": "L.L.Bean Lodge Moc Vibram Slippers — Hazelnut"
+ },
+ {
+  "codigo": "DOM-21807",
+  "nombre": "Cole Haan Harlan Double Band Sandals — Black Polka Dot/Black Mesh"
+ },
+ {
+  "codigo": "DOM-21808",
+  "nombre": "Allen Edmonds Davenport Fisherman Sandals — Dark Brown"
+ },
+ {
+  "codigo": "DOM-21809",
+  "nombre": "KEEN Newport Leather Sandals — Bison"
+ },
+ {
   "codigo": "DOM-2181",
   "nombre": "Josmo Sonic The Hedgehog Lighted Sneakers Blue (Niños)"
+ },
+ {
+  "codigo": "DOM-21810",
+  "nombre": "Carlos by Carlos Santana Nocturne Penny Loafers — Navy Croco Print Leather"
+ },
+ {
+  "codigo": "DOM-21811",
+  "nombre": "PUMA X NAHMIAS SUEDE NAHMIAS CROCHET 'SB'"
+ },
+ {
+  "codigo": "DOM-21812",
+  "nombre": "PUMA X NAHMIAS SUEDE NAHMIAS CROCHET 'SB'"
+ },
+ {
+  "codigo": "DOM-21813",
+  "nombre": "KEEN UNEEK M — SAFARI/ORANGE / 7.5"
+ },
+ {
+  "codigo": "DOM-21814",
+  "nombre": "KEEN UNEEK LEATHER — TERRAIN RSTD PCN / 4"
+ },
+ {
+  "codigo": "DOM-21815",
+  "nombre": "Pas de Mer PDM X VANS AUTHENTIC CLOGS — BLUE / 8"
+ },
+ {
+  "codigo": "DOM-21816",
+  "nombre": "Puma SUEDE NAHMIAS CROCHET 'SB' — ESPRESSO BEAN / 7"
+ },
+ {
+  "codigo": "DOM-21817",
+  "nombre": "KEEN UNEEK 360 M — ATMOSPHERE BIRCH / 8"
+ },
+ {
+  "codigo": "DOM-21818",
+  "nombre": "Puma SUEDE NAHMIAS CROCHET 'SB' — BLUE/YELLOW / 7.5"
+ },
+ {
+  "codigo": "DOM-21819",
+  "nombre": "SOREL AMBLER LUX WP CLOG - TOBACCO / VELVET TAN"
  },
  {
   "codigo": "DOM-2182",
   "nombre": "Janie and Jack Flyknit Sneakers White (Niños)"
  },
  {
+  "codigo": "DOM-21820",
+  "nombre": "CROCS Disney Minnie Mouse And Friends Classic Clog Mens Sandals (White/Red)"
+ },
+ {
+  "codigo": "DOM-21821",
+  "nombre": "L.L.Bean Hand Sewn Slippers Flannel-Lined — Acorn"
+ },
+ {
+  "codigo": "DOM-21822",
+  "nombre": "CROCS Lego Midnight Garden Creativity Clog Mens Sandals (Black/Red)"
+ },
+ {
+  "codigo": "DOM-21823",
+  "nombre": "ASICS GEL-1130 MULE - BLACK / GRAPHITE GREY"
+ },
+ {
+  "codigo": "DOM-21824",
+  "nombre": "Crocs RealTree Classic EXP - Multi/Camo"
+ },
+ {
+  "codigo": "DOM-21825",
+  "nombre": "L.L.Bean Wicked Good Slipper Venetian — Chocolate Brown"
+ },
+ {
+  "codigo": "DOM-21826",
+  "nombre": "Nike Calm 2.0 - University Red/University Red"
+ },
+ {
+  "codigo": "DOM-21827",
+  "nombre": "Under Armour Ignite VIII Pro Slides"
+ },
+ {
+  "codigo": "DOM-21828",
+  "nombre": "Chaco Camino Suede Clogs — Tobacco"
+ },
+ {
+  "codigo": "DOM-21829",
+  "nombre": "PUMA Ultra 5 Pro Firm/Artificial Ground Soccer Cleats — Puma Black-Puma Silver-Bright Aqua"
+ },
+ {
   "codigo": "DOM-2183",
   "nombre": "MIA Stefanni White (Niños)"
+ },
+ {
+  "codigo": "DOM-21830",
+  "nombre": "Nike Vapor Pro 3 — Black/White"
+ },
+ {
+  "codigo": "DOM-21831",
+  "nombre": "Nke SB Nike SB Zoom Blazer Low Pro GT (Concord/Phantom-Concord)"
+ },
+ {
+  "codigo": "DOM-21832",
+  "nombre": "Salomon XA Pro 3D V9 GORE-TEX® — Black/Phantom/Pewter"
+ },
+ {
+  "codigo": "DOM-21833",
+  "nombre": "Nike Ja'Marr Chase Zoom Air Vapor Pro Football Cleats 'Skeleton'"
+ },
+ {
+  "codigo": "DOM-21834",
+  "nombre": "Salomon XA Pro 3D V9 — Black/Phantom/Pewter"
+ },
+ {
+  "codigo": "DOM-21835",
+  "nombre": "New Balance Furon Pro FG V8 Soccer Cleats — Black/Metallic Silver/White"
  },
  {
   "codigo": "DOM-21836",
   "nombre": "Nike Brasilia Shoe Bag — Black/Black/Black"
  },
  {
+  "codigo": "DOM-21837",
+  "nombre": "Nike Tiempo Ligera Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21838",
+  "nombre": "Nike Tiempo Legend 10 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21839",
+  "nombre": "adidas F50 Pro FG Cleats"
+ },
+ {
   "codigo": "DOM-2184",
   "nombre": "adidas Break Start Shoes White/Violet Tone/Hazy Orange (Niños)"
+ },
+ {
+  "codigo": "DOM-21840",
+  "nombre": "New Balance 442 V2 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21841",
+  "nombre": "Nike Mercurial Vapor 16 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21842",
+  "nombre": "Nike Mercurial Vapor 16 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21843",
+  "nombre": "Nike Mercurial Vapor 16 Pro Turf Shoes"
+ },
+ {
+  "codigo": "DOM-21844",
+  "nombre": "Nike Phantom GX 2 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21845",
+  "nombre": "Nike Phantom GX 2 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21846",
+  "nombre": "Nike Phantom 6 Low Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21847",
+  "nombre": "Nike Mercurial Vapor 16 Pro Mbappe FG Cleats"
+ },
+ {
+  "codigo": "DOM-21848",
+  "nombre": "Nike Mercurial Superfly 10 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21849",
+  "nombre": "Nike Mercurial Vapor 16 Pro Mbappe FG Cleats"
  },
  {
   "codigo": "DOM-2185",
   "nombre": "PUMA Palermo Vine/Clementine (Niños)"
  },
  {
+  "codigo": "DOM-21850",
+  "nombre": "Nike Mercurial Superfly 10 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21851",
+  "nombre": "Nike Phantom Luna 2 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21852",
+  "nombre": "Nike Mercurial Vapor 16 Pro MDS FG Cleats"
+ },
+ {
+  "codigo": "DOM-21853",
+  "nombre": "Nike Mercurial Vapor 16 Pro KM FG Cleats"
+ },
+ {
+  "codigo": "DOM-21854",
+  "nombre": "Nike Phantom Luna 2 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21855",
+  "nombre": "Nike Zoom Mercurial Superfly 9 Pro FG Cleats"
+ },
+ {
+  "codigo": "DOM-21856",
+  "nombre": "Nike Phantom GX Pro DF FG Cleats"
+ },
+ {
+  "codigo": "DOM-21857",
+  "nombre": "Nike Mercurial Superfly 10 Pro Mbappe FG Cleats"
+ },
+ {
+  "codigo": "DOM-21858",
+  "nombre": "Nike Phantom GX 2 Elite AG-Pro Cleats"
+ },
+ {
+  "codigo": "DOM-21859",
+  "nombre": "Nike Mercurial Superfly 10 Elite AG-Pro Cleats"
+ },
+ {
   "codigo": "DOM-2186",
   "nombre": "New Balance 520v8 Mid Century Pink/Team Sky Blue (Niños)"
+ },
+ {
+  "codigo": "DOM-21860",
+  "nombre": "NIKE Vaporposite Pro x Victor Solomon Mens Training Shoes (White/Metallic Gold/Black)"
+ },
+ {
+  "codigo": "DOM-21861",
+  "nombre": "NIKE Vaporposite Pro Football Cleats Game Royal Mens Training Shoes (Game Royal/White/Black)"
+ },
+ {
+  "codigo": "DOM-21862",
+  "nombre": "NIKE Vaporposite Pro Football Cleats University Red Mens Training Shoes (University Red/White/Black)"
+ },
+ {
+  "codigo": "DOM-21863",
+  "nombre": "Nike Vaporposite Pro (Black/White)"
+ },
+ {
+  "codigo": "DOM-21864",
+  "nombre": "Nike Vaporposite Pro Football Cleats Color: Black/White Style: HM6870-001"
+ },
+ {
+  "codigo": "DOM-21865",
+  "nombre": "Puma Ultra Ultimate FG/AG Cleats"
+ },
+ {
+  "codigo": "DOM-21866",
+  "nombre": "Puma Future 7 Ultimate FG/AG Cleats"
+ },
+ {
+  "codigo": "DOM-21867",
+  "nombre": "Puma Future 7 Ultimate FG/AG Cleats"
+ },
+ {
+  "codigo": "DOM-21868",
+  "nombre": "adidas Copa Pure 2 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21869",
+  "nombre": "Nike Tiempo Legend 10 Elite FG Cleats"
  },
  {
   "codigo": "DOM-2187",
   "nombre": "SKECHERS Swifters T-Rex Brights Red (Niños)"
  },
  {
+  "codigo": "DOM-21870",
+  "nombre": "Nike Tiempo Legend 10 Elite FG Cleats"
+ },
+ {
   "codigo": "DOM-21871",
   "nombre": "Nike Tiempo Legend 9 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21872",
+  "nombre": "Nike Tiempo Maestro Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21873",
+  "nombre": "adidas F50 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21874",
+  "nombre": "adidas F50 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21875",
+  "nombre": "adidas Predator Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21876",
+  "nombre": "adidas Predator Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21877",
+  "nombre": "adidas Copa Pure IV Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21878",
+  "nombre": "Nike Phantom 6 Low Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21879",
+  "nombre": "Nike Mercurial Vapor 16 Elite FG Cleats"
  },
  {
   "codigo": "DOM-2188",
   "nombre": "adidas Lightorama Runner Elastic Lace (Toddler) - Ice Lavender/Silver Metallic/Flash Aqua"
  },
  {
+  "codigo": "DOM-21880",
+  "nombre": "adidas Copa Pure 3 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21881",
+  "nombre": "Nike Mercurial Vapor 16 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21882",
+  "nombre": "Nike Phantom GX 2 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21883",
+  "nombre": "Nike Phantom GX 2 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21884",
+  "nombre": "adidas Predator Elite Laceless FG Cleats"
+ },
+ {
+  "codigo": "DOM-21885",
+  "nombre": "adidas X Crazyfast Elite Laceless FG Cleats"
+ },
+ {
+  "codigo": "DOM-21886",
+  "nombre": "Nike Jordan Tiempo Maestro Elite SE FG Cleats"
+ },
+ {
+  "codigo": "DOM-21887",
+  "nombre": "adidas F50 Messi Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21888",
+  "nombre": "adidas F50 Hyperfast Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21889",
+  "nombre": "adidas F50 Hyperfast Elite Laceless Cleats"
+ },
+ {
   "codigo": "DOM-2189",
   "nombre": "adidas Breaknet Sleek (Little Kid) - White/Black/Orange Tint"
+ },
+ {
+  "codigo": "DOM-21890",
+  "nombre": "Nike Mercurial Vapor 17 Elite SE FG Cleats"
+ },
+ {
+  "codigo": "DOM-21891",
+  "nombre": "Nike Mercurial Vapor 17 Elite SE AG Cleats"
+ },
+ {
+  "codigo": "DOM-21892",
+  "nombre": "Nike Mercurial Vapor 17 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21893",
+  "nombre": "Nike Phantom 6 Low Elite Haaland FG Cleats"
+ },
+ {
+  "codigo": "DOM-21894",
+  "nombre": "Nike Phantom 6 Low Elite LV8 FG Cleats"
+ },
+ {
+  "codigo": "DOM-21895",
+  "nombre": "Nike Mercurial Vapor 16 Elite Mbappe FG Cleats"
+ },
+ {
+  "codigo": "DOM-21896",
+  "nombre": "Nike Mercurial Vapor 16 Elite LV8 FG Cleats"
+ },
+ {
+  "codigo": "DOM-21897",
+  "nombre": "Nike Phantom 6 Low Elite LV8 FG Cleats"
+ },
+ {
+  "codigo": "DOM-21898",
+  "nombre": "Nike United Mercurial Vapor 16 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21899",
+  "nombre": "Nike Mercurial Vapor 16 Elite Mbappe FG Cleats"
  },
  {
   "codigo": "DOM-219",
@@ -50853,44 +53193,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Teva Original Universal (Little Kid/Big Kid) — Blue Multi"
  },
  {
+  "codigo": "DOM-21900",
+  "nombre": "Nike Phantom GX 2 Elite LV8 FG Cleats"
+ },
+ {
+  "codigo": "DOM-21901",
+  "nombre": "Nike United Mercurial Vapor 16 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21902",
+  "nombre": "Nike Mercurial Vapor 16 Elite MDS FG Cleats"
+ },
+ {
+  "codigo": "DOM-21903",
+  "nombre": "Nike Mercurial Vapor 16 Elite KM FG Cleats"
+ },
+ {
+  "codigo": "DOM-21904",
+  "nombre": "Nike Zoom Mercurial Vapor 15 Elite MDS FG Cleats"
+ },
+ {
+  "codigo": "DOM-21905",
+  "nombre": "Nike Phantom 6 High Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21906",
+  "nombre": "Nike Phantom 6 Low Elite FG Alexia Putellas Cleats"
+ },
+ {
+  "codigo": "DOM-21907",
+  "nombre": "Nike Phantom 6 High Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21908",
+  "nombre": "Nike Mercurial Superfly 10 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21909",
+  "nombre": "Nike Mercurial Superfly 10 Elite FG Cleats"
+ },
+ {
   "codigo": "DOM-2191",
   "nombre": "Hey Dude Camden Cuff Wool Cozy Bota (Women) — Tan"
+ },
+ {
+  "codigo": "DOM-21910",
+  "nombre": "Nike Phantom Luna 2 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21911",
+  "nombre": "Nike Phantom Luna 2 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21912",
+  "nombre": "Nike United Phantom Luna 2 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21913",
+  "nombre": "Nike Zoom Mercurial Superfly 10 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21914",
+  "nombre": "Nike Zoom Mercurial Superfly 10 Elite FG Cleats"
+ },
+ {
+  "codigo": "DOM-21915",
+  "nombre": "adidas Adizero Aruku Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-21916",
+  "nombre": "adidas Adizero Aruku Shoes — White"
+ },
+ {
+  "codigo": "DOM-21917",
+  "nombre": "adidas Court Stabil Indoor Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-21918",
+  "nombre": "adidas Court Stabil Indoor Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-21919",
+  "nombre": "adidas Crazychaos 2000 Shoes — Off White"
  },
  {
   "codigo": "DOM-2192",
   "nombre": "Cougar Flick Bota de Invierno (Women) — Black"
  },
  {
+  "codigo": "DOM-21920",
+  "nombre": "adidas Crazyflight 6 Mid Indoor Shoes — Off White"
+ },
+ {
+  "codigo": "DOM-21921",
+  "nombre": "adidas Duramo 10 Shoes — White"
+ },
+ {
+  "codigo": "DOM-21922",
+  "nombre": "adidas Exhibit Select Mid Trainers — Blue/Green"
+ },
+ {
+  "codigo": "DOM-21923",
+  "nombre": "adidas Galaxy 7 Running Shoes — White"
+ },
+ {
+  "codigo": "DOM-21924",
+  "nombre": "ADIDAS Switch Move — White/Silver Met/Crystal White"
+ },
+ {
+  "codigo": "DOM-21925",
+  "nombre": "AVIA Avi-Luz — Triple Black"
+ },
+ {
+  "codigo": "DOM-21926",
+  "nombre": "AVIA Avi-Luz — Country Air/Black"
+ },
+ {
+  "codigo": "DOM-21927",
+  "nombre": "AVIA Avi-Move Wide — Jet Black/White/Pale Gold"
+ },
+ {
+  "codigo": "DOM-21928",
+  "nombre": "AVIA Avi-Move Wide — Blush/Pink/Black/White"
+ },
+ {
+  "codigo": "DOM-21929",
+  "nombre": "AVIA Junction — Black/Pink"
+ },
+ {
   "codigo": "DOM-2193",
   "nombre": "adidas Grand Court Alpha Shoes (Women)"
+ },
+ {
+  "codigo": "DOM-21930",
+  "nombre": "Diadora x ACBC Mythos Blushield Volo 3 Running Shoe — Blue"
+ },
+ {
+  "codigo": "DOM-21931",
+  "nombre": "diadora Equipe Nucleo Running Shoe — Black"
+ },
+ {
+  "codigo": "DOM-21932",
+  "nombre": "diadora Equipe Nucleo Wide Running Shoe — Blue/White"
+ },
+ {
+  "codigo": "DOM-21933",
+  "nombre": "diadora Equipe Sestriere XT Trail Running Shoe — Black"
+ },
+ {
+  "codigo": "DOM-21934",
+  "nombre": "diadora Frequenza Running Shoe — Blue/White"
+ },
+ {
+  "codigo": "DOM-21935",
+  "nombre": "diadora Mythos Blushield 7 Vortice Running Shoe — Blue"
+ },
+ {
+  "codigo": "DOM-21936",
+  "nombre": "diadora Mythos Blushield 7 Vortice Running Shoe — Grey/Pink"
+ },
+ {
+  "codigo": "DOM-21937",
+  "nombre": "diadora Mythos Blushield 8 Vortice Hip Wide Running Shoe — Black"
+ },
+ {
+  "codigo": "DOM-21938",
+  "nombre": "diadora Mythos Blushield Vigore Running Shoe — Grey"
+ },
+ {
+  "codigo": "DOM-21939",
+  "nombre": "diadora Mythos Blushield Vigore 2 Running Shoe — Black"
  },
  {
   "codigo": "DOM-2194",
   "nombre": "Vans Old Skool Two-Tone Sneaker (Women) - 2-Tone Lilac Mist"
  },
  {
+  "codigo": "DOM-21940",
+  "nombre": "diadora Speed Competition 7 Plus AG Tennis Shoe — Blue"
+ },
+ {
+  "codigo": "DOM-21941",
+  "nombre": "diadora Trofeo 2 All Ground Pickleball Shoe — Purple"
+ },
+ {
+  "codigo": "DOM-21942",
+  "nombre": "diadora Trofeo 2 All Ground Pickleball Shoe — Grey/Purple"
+ },
+ {
+  "codigo": "DOM-21943",
+  "nombre": "Fila Rifaso Pickleball Shoe — White"
+ },
+ {
   "codigo": "DOM-21944",
   "nombre": "Nike A'ja Wilson A'symmetric Reversible Dri-FIT Basketball Top — Pink"
+ },
+ {
+  "codigo": "DOM-21945",
+  "nombre": "adidas Court Flight Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-21946",
+  "nombre": "adidas Court Flight Shoes — White"
+ },
+ {
+  "codigo": "DOM-21947",
+  "nombre": "adidas Adipure Shift Running Shoes — White"
+ },
+ {
+  "codigo": "DOM-21948",
+  "nombre": "adidas Adizero Adios 9 Lightstrike Pro Running Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-21949",
+  "nombre": "adidas Adizero Boston 12 Shoes — Black"
  },
  {
   "codigo": "DOM-2195",
   "nombre": "Jellypop Kara Flats (Women) — Negro"
  },
  {
+  "codigo": "DOM-21950",
+  "nombre": "adidas Adizero Evo SL Shoes — White"
+ },
+ {
+  "codigo": "DOM-21951",
+  "nombre": "adidas Adizero Evo SL Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-21952",
+  "nombre": "ADIDAS Adizero Pacer — Grey One/Bliss Pink/Core White"
+ },
+ {
+  "codigo": "DOM-21953",
+  "nombre": "ADIDAS Adizero Pacer — White/Core Black/Crystal White"
+ },
+ {
+  "codigo": "DOM-21954",
+  "nombre": "adidas Adizero SL2 Shoes — White"
+ },
+ {
+  "codigo": "DOM-21955",
+  "nombre": "adidas Adizero SL2 Shoes — Black"
+ },
+ {
+  "codigo": "DOM-21956",
+  "nombre": "adidas Adizero Ubersonic 5 Tennis Shoes — White"
+ },
+ {
+  "codigo": "DOM-21957",
+  "nombre": "adidas Dropset Control Training Shoes — White"
+ },
+ {
+  "codigo": "DOM-21958",
+  "nombre": "adidas Dropset Control Training Shoes — Black"
+ },
+ {
+  "codigo": "DOM-21959",
+  "nombre": "adidas Duramo SL 2 Running Shoes — White"
+ },
+ {
   "codigo": "DOM-2196",
   "nombre": "PUMA Shibui Cat (Men) - Putty/Putty"
+ },
+ {
+  "codigo": "DOM-21960",
+  "nombre": "adidas Duramo SL 2 Running Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-21961",
+  "nombre": "adidas Duramo SL Running Shoes — Black"
+ },
+ {
+  "codigo": "DOM-21962",
+  "nombre": "adidas Duramo SL Running Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-21963",
+  "nombre": "ADIDAS Duramo SL2 — Chalk White/Cyber Metallic/Crystal Linen"
+ },
+ {
+  "codigo": "DOM-21964",
+  "nombre": "ADIDAS Duramo SL2 — Black/Black"
+ },
+ {
+  "codigo": "DOM-21965",
+  "nombre": "adidas Duramo SL2 Running Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-21966",
+  "nombre": "adidas Galaxy 7 Running Shoes — Black"
+ },
+ {
+  "codigo": "DOM-21967",
+  "nombre": "adidas Jump Hook Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-21968",
+  "nombre": "ADIDAS Lightshift 2.0 — Carbon/Black/Iron Metallic"
+ },
+ {
+  "codigo": "DOM-21969",
+  "nombre": "ADIDAS Lightshift 2.0 — White/Black/White/Matte Silver/Black"
  },
  {
   "codigo": "DOM-2197",
   "nombre": "adidas Adilette Comfort Mono Slide Sandal (Men) - Dark Blue"
  },
  {
+  "codigo": "DOM-21970",
+  "nombre": "adidas Rapidmove Go Training Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-21971",
+  "nombre": "adidas Rapidmove Go Training Shoes — Grey"
+ },
+ {
+  "codigo": "DOM-21972",
+  "nombre": "adidas Response 2 Running Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-21973",
+  "nombre": "adidas Run 60s 4.0 Shoes — Green"
+ },
+ {
+  "codigo": "DOM-21974",
+  "nombre": "adidas Runfalcon 5 Running Shoes — Black"
+ },
+ {
+  "codigo": "DOM-21975",
+  "nombre": "adidas Runfalcon 6 Running Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-21976",
+  "nombre": "ADIDAS Spiritain 2000 — Wonder White/Zero Metallic/Alumina"
+ },
+ {
+  "codigo": "DOM-21977",
+  "nombre": "ADIDAS Supernova Ease 2 — Core Black/White/Carbon"
+ },
+ {
+  "codigo": "DOM-21978",
+  "nombre": "ADIDAS Supernova Ease 2 — Distilled Pink/Silver Metallic/True Pink"
+ },
+ {
+  "codigo": "DOM-21979",
+  "nombre": "adidas Supernova Prima Running Shoes — Blue/White"
+ },
+ {
   "codigo": "DOM-2198",
   "nombre": "Under Armour M Ignite Select Sport Slides (Men) - Black/Black"
  },
  {
+  "codigo": "DOM-21980",
+  "nombre": "adidas Supernova Prima Running Shoes — Grey"
+ },
+ {
+  "codigo": "DOM-21981",
+  "nombre": "adidas Supernova Rise 2 Running Shoes — White"
+ },
+ {
+  "codigo": "DOM-21982",
+  "nombre": "adidas Supernova Rise 2 Running Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-21983",
+  "nombre": "adidas Supernova Rise 3 Running Shoes — White"
+ },
+ {
+  "codigo": "DOM-21984",
+  "nombre": "adidas Supernova Rise 3 Running Shoe — White"
+ },
+ {
+  "codigo": "DOM-21985",
+  "nombre": "adidas by Stella McCartney Adistar — Black"
+ },
+ {
+  "codigo": "DOM-21986",
+  "nombre": "adidas by Stella McCartney Dropset 4 Training Shoe — Beige"
+ },
+ {
+  "codigo": "DOM-21987",
+  "nombre": "adidas Novaflight 2 Indoor Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-21988",
+  "nombre": "adidas Adizero Adios Pro 4 Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-21989",
+  "nombre": "adidas Adizero Adios Pro 4 Shoes — White"
+ },
+ {
   "codigo": "DOM-2199",
   "nombre": "Body Glove Current Water Shoes (Men) - Black/Blue"
+ },
+ {
+  "codigo": "DOM-21990",
+  "nombre": "adidas Adizero Boston 13 Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-21991",
+  "nombre": "adidas Adizero Boston 13 Running Shoes — White"
+ },
+ {
+  "codigo": "DOM-21992",
+  "nombre": "adidas Adizero Dropset Pro Training Shoes — White"
+ },
+ {
+  "codigo": "DOM-21993",
+  "nombre": "adidas Adizero Dropset Pro Training Shoes — Black"
+ },
+ {
+  "codigo": "DOM-21994",
+  "nombre": "adidas Adizero Evolution SL Shoes — Black"
+ },
+ {
+  "codigo": "DOM-21995",
+  "nombre": "adidas Adizero Evolution SL Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-21996",
+  "nombre": "adidas Adizero Ubersonic 5 Tennis Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-21997",
+  "nombre": "adidas Court Pickleball 2 Shoes — White"
+ },
+ {
+  "codigo": "DOM-21998",
+  "nombre": "adidas Crazyflight 7 Shoes — White"
+ },
+ {
+  "codigo": "DOM-21999",
+  "nombre": "adidas Crazyflight 7 Shoes — Blue"
  },
  {
   "codigo": "DOM-220",
@@ -50901,8 +53637,64 @@ var ZAP_HISTORIAL = [
   "nombre": "PUMA Attacanto II Indoor Trainer Soccer Shoes (Men) - Black/White"
  },
  {
+  "codigo": "DOM-22000",
+  "nombre": "adidas Dropset 4 Training Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-22001",
+  "nombre": "adidas Dropset 4 Training Shoes — White"
+ },
+ {
+  "codigo": "DOM-22002",
+  "nombre": "adidas Ghost Sprint Shoes — Beige"
+ },
+ {
+  "codigo": "DOM-22003",
+  "nombre": "adidas Ghost Sprint Shoes — Brown"
+ },
+ {
+  "codigo": "DOM-22004",
+  "nombre": "adidas Hyperboost ATR Running Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-22005",
+  "nombre": "adidas Gazelle Indoor Shoes — Green"
+ },
+ {
+  "codigo": "DOM-22006",
+  "nombre": "adidas Handball Spezial Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-22007",
+  "nombre": "adidas Samba OG Shoes — Green"
+ },
+ {
+  "codigo": "DOM-22008",
+  "nombre": "adidas Samba OG Shoes — Yellow"
+ },
+ {
+  "codigo": "DOM-22009",
+  "nombre": "Avia Avi-Junction Slip On Sneaker — Black"
+ },
+ {
   "codigo": "DOM-2201",
   "nombre": "Nike Court Shot (Men) - Dark Hazel/Phantom/Velvet Brown"
+ },
+ {
+  "codigo": "DOM-22010",
+  "nombre": "Cole Haan Grandsport Journey Lace Up Sneaker — White"
+ },
+ {
+  "codigo": "DOM-22011",
+  "nombre": "Corkys Waiting List Floral Lace Up Sneaker — Grey/White"
+ },
+ {
+  "codigo": "DOM-22012",
+  "nombre": "Fila Vulc 13 High Top Lace Up Sneaker — Pink"
+ },
+ {
+  "codigo": "DOM-22013",
+  "nombre": "Fila Vulc 13 High Top Lace Up Sneaker — Grey"
  },
  {
   "codigo": "DOM-22014",
@@ -50913,36 +53705,324 @@ var ZAP_HISTORIAL = [
   "nombre": "Jordan Brooklyn Short-Sleeve Top — Black"
  },
  {
+  "codigo": "DOM-22016",
+  "nombre": "PUMA Bella Donna Suede Lace Up Sneakers — Green"
+ },
+ {
+  "codigo": "DOM-22017",
+  "nombre": "PUMA Cunning Suede Lace Up Sneakers — Beige"
+ },
+ {
+  "codigo": "DOM-22018",
+  "nombre": "PUMA Mayze Catwoman Logo Platform Sneakers — Black"
+ },
+ {
+  "codigo": "DOM-22019",
+  "nombre": "PUMA Mayze Lace Up Platform Sneakers — White"
+ },
+ {
   "codigo": "DOM-2202",
   "nombre": "etnies Jameson 2 Eco (Men) - (Vegan) Navy/Gum/Gold"
+ },
+ {
+  "codigo": "DOM-22020",
+  "nombre": "PUMA Palermo Lady Court Lace Up Sneakers — White"
+ },
+ {
+  "codigo": "DOM-22021",
+  "nombre": "PUMA X LIBERTY Suede Mayu Floral Slip On Sneakers — Beige"
+ },
+ {
+  "codigo": "DOM-22022",
+  "nombre": "PUMA X THE RAGGED PRIEST Slipstream Lace Up Sneakers — Black/Purple"
+ },
+ {
+  "codigo": "DOM-22023",
+  "nombre": "PUMA X THE RAGGED PRIEST Slipstream Lace Up Sneakers — White"
+ },
+ {
+  "codigo": "DOM-22024",
+  "nombre": "PUMA Slipstream Hi Thrifted High Top Sneakers — White"
+ },
+ {
+  "codigo": "DOM-22025",
+  "nombre": "PUMA Suede Mayu Slip-On Canvas Wns — White"
+ },
+ {
+  "codigo": "DOM-22026",
+  "nombre": "PUMA Suede Mayu Teddy Slip-On Shoes — Black"
+ },
+ {
+  "codigo": "DOM-22027",
+  "nombre": "REEBOK Princess Wide — White"
+ },
+ {
+  "codigo": "DOM-22028",
+  "nombre": "REEBOK Princess Wide — Black"
+ },
+ {
+  "codigo": "DOM-22029",
+  "nombre": "Sperry Crest Vibe Metallic Camo Lace Up Sneaker — Green"
  },
  {
   "codigo": "DOM-2203",
   "nombre": "Jordan Air Jordan 1 Retro Low OG Garden Mens Lifestyle Shoes (Black/Varsity Red/Summit White)"
  },
  {
+  "codigo": "DOM-22030",
+  "nombre": "Sperry Rebecca Minkoff x Leopard High Top Sneaker — Brown"
+ },
+ {
+  "codigo": "DOM-22031",
+  "nombre": "adidas Disney Princess Court Stabil Indoor Shoes — Orange"
+ },
+ {
+  "codigo": "DOM-22032",
+  "nombre": "adidas Break Start Low Shoes — Black"
+ },
+ {
+  "codigo": "DOM-22033",
+  "nombre": "ADIDAS Campus 00s — Black/White/True Pink"
+ },
+ {
+  "codigo": "DOM-22034",
+  "nombre": "ADIDAS Campus 00s — (Dia De Muertos) Cream/Pink"
+ },
+ {
+  "codigo": "DOM-22035",
+  "nombre": "adidas Campus 00s Shoes — Black"
+ },
+ {
+  "codigo": "DOM-22036",
+  "nombre": "adidas Campus 00s Shoes — Black/Off White"
+ },
+ {
+  "codigo": "DOM-22037",
+  "nombre": "adidas Gazelle Bold Shoes — Brown"
+ },
+ {
+  "codigo": "DOM-22038",
+  "nombre": "adidas Gazelle Bold Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-22039",
+  "nombre": "adidas Gazelle Indoor Shoes — Pink"
+ },
+ {
   "codigo": "DOM-2204",
   "nombre": "Puma PWR Hybrid Training Shoes"
+ },
+ {
+  "codigo": "DOM-22040",
+  "nombre": "adidas Gazelle LO Pro Shoes — Pink"
+ },
+ {
+  "codigo": "DOM-22041",
+  "nombre": "adidas Gazelle Lo Pro Shoes — Beige"
+ },
+ {
+  "codigo": "DOM-22042",
+  "nombre": "adidas Gazelle Shoes — Yellow"
+ },
+ {
+  "codigo": "DOM-22043",
+  "nombre": "adidas Gazelle Spikeless Golf Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-22044",
+  "nombre": "ADIDAS Grand Court 2.0 — Black/Pink"
+ },
+ {
+  "codigo": "DOM-22045",
+  "nombre": "ADIDAS Grand Court 2.0 — Black/White"
+ },
+ {
+  "codigo": "DOM-22046",
+  "nombre": "ADIDAS Grand Court 3.0 — (Leopard Stripes) Beige/Crystal Linen/Aurora Coffee/Matte Gold"
+ },
+ {
+  "codigo": "DOM-22047",
+  "nombre": "ADIDAS Grand Court 3.0 Wide — Black/White"
+ },
+ {
+  "codigo": "DOM-22048",
+  "nombre": "adidas Grand Court Alpha Shoes — Green"
+ },
+ {
+  "codigo": "DOM-22049",
+  "nombre": "adidas Grand Court LO Shoes — Green"
  },
  {
   "codigo": "DOM-2205",
   "nombre": "Jordan Retro 1 Low OG Phantom and Pine Green - Mens"
  },
  {
+  "codigo": "DOM-22050",
+  "nombre": "ADIDAS Grand Court Lo — (Metallic Stripe) Crystal White/Cyber Metallic/Gum"
+ },
+ {
+  "codigo": "DOM-22051",
+  "nombre": "adidas Grand Court Shoes — White"
+ },
+ {
+  "codigo": "DOM-22052",
+  "nombre": "adidas Grand Court Shoes — Black"
+ },
+ {
+  "codigo": "DOM-22053",
+  "nombre": "adidas Handball Spezial Shoes — Green/Yellow"
+ },
+ {
+  "codigo": "DOM-22054",
+  "nombre": "adidas Samba Jane Shoes — White"
+ },
+ {
+  "codigo": "DOM-22055",
+  "nombre": "ADIDAS Superstar II — (Rhinestones) White"
+ },
+ {
+  "codigo": "DOM-22056",
+  "nombre": "ADIDAS Superstar II — (Valentine's Day) Cream White/Better Scarlet/Sandy Pink/Gum"
+ },
+ {
+  "codigo": "DOM-22057",
+  "nombre": "adidas Superstar II Shoes — White"
+ },
+ {
+  "codigo": "DOM-22058",
+  "nombre": "adidas Superstar II Shoes — Green"
+ },
+ {
+  "codigo": "DOM-22059",
+  "nombre": "Ariat Buckeye Waterproof Slip On Sneaker — Beige"
+ },
+ {
   "codigo": "DOM-2206",
   "nombre": "adidas Pro Shell Mid Trainers"
+ },
+ {
+  "codigo": "DOM-22060",
+  "nombre": "Ariat Buckeye Waterproof Slip On Sneaker — Brown"
+ },
+ {
+  "codigo": "DOM-22061",
+  "nombre": "Ariat Skylar Platform Lace Up Sneaker — Brown"
+ },
+ {
+  "codigo": "DOM-22062",
+  "nombre": "Ariat Skylar Star Slip On Sneaker — Brown"
+ },
+ {
+  "codigo": "DOM-22063",
+  "nombre": "Betsey Johnson Archy Rhinestone Football Sneaker — Red"
+ },
+ {
+  "codigo": "DOM-22064",
+  "nombre": "adidas Liberty London Handball Spezial Shoes — Brown"
+ },
+ {
+  "codigo": "DOM-22065",
+  "nombre": "adidas Liberty London Gazelle Indoor Shoes — Purple"
+ },
+ {
+  "codigo": "DOM-22066",
+  "nombre": "Adidas Samba Jane — Black"
+ },
+ {
+  "codigo": "DOM-22067",
+  "nombre": "Adidas Samba OG — Tan"
+ },
+ {
+  "codigo": "DOM-22068",
+  "nombre": "Adidas  Samba OG — Black"
+ },
+ {
+  "codigo": "DOM-22069",
+  "nombre": "Adidas Superstar II Rhinestone — Black"
  },
  {
   "codigo": "DOM-2207",
   "nombre": "Puma V-S2 Goalgetter Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22070",
+  "nombre": "adidas Adizero Evo SL Exo Suede Lightstrike Pro Running Shoes — White"
+ },
+ {
+  "codigo": "DOM-22071",
+  "nombre": "adidas Samba Jane Shoes — Black"
+ },
+ {
+  "codigo": "DOM-22072",
+  "nombre": "adidas Samba LT Shoes — Red"
+ },
+ {
+  "codigo": "DOM-22073",
+  "nombre": "adidas Samba Lt Shoes — Brown"
+ },
+ {
+  "codigo": "DOM-22074",
+  "nombre": "adidas Stan Smith Lo Pro Shoes — White"
+ },
+ {
+  "codigo": "DOM-22075",
+  "nombre": "adidas Stan Smith Shoes — White"
+ },
+ {
+  "codigo": "DOM-22076",
+  "nombre": "adidas Stan Smith Square Toe Shoes — White"
+ },
+ {
+  "codigo": "DOM-22077",
+  "nombre": "adidas Superstar II Latte Shoes — Beige"
+ },
+ {
+  "codigo": "DOM-22078",
+  "nombre": "adidas Superstar Lo Pro Shoes — White"
+ },
+ {
+  "codigo": "DOM-22079",
+  "nombre": "adidas Superstar Lo Pro Shoes — Brown"
+ },
+ {
   "codigo": "DOM-2208",
   "nombre": "Lugz Echo Lace Up Boots"
  },
  {
+  "codigo": "DOM-22080",
+  "nombre": "Ariat Skylar Lace Up Sneaker — Brown"
+ },
+ {
   "codigo": "DOM-22081",
   "nombre": "Jordan Flight Space Jam Long-Sleeve Jersey — Multi"
+ },
+ {
+  "codigo": "DOM-22082",
+  "nombre": "Jordan Air Jordan 1 Mid SE — Black"
+ },
+ {
+  "codigo": "DOM-22083",
+  "nombre": "Windsor High Standards Foldover Stiletto Boots"
+ },
+ {
+  "codigo": "DOM-22084",
+  "nombre": "Windsor Wild Card Snake Print Knee High Boots"
+ },
+ {
+  "codigo": "DOM-22085",
+  "nombre": "Windsor Icon Walk Rhinestone Stiletto Boots"
+ },
+ {
+  "codigo": "DOM-22086",
+  "nombre": "Windsor Polished Out West Stiletto Cowboy Boots"
+ },
+ {
+  "codigo": "DOM-22087",
+  "nombre": "Windsor Fall For Me Wide Calf Knee-High Boots"
+ },
+ {
+  "codigo": "DOM-22088",
+  "nombre": "Windsor Major Strut Faux Leather Knee-High Stiletto Boots"
  },
  {
   "codigo": "DOM-22089",
@@ -50951,6 +54031,30 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2209",
   "nombre": "Justin Boots Austin Square Toe Pull On Cowboy Boots"
+ },
+ {
+  "codigo": "DOM-22090",
+  "nombre": "Public Desire UK Witchcraft Black Lace Up Knee High Boots"
+ },
+ {
+  "codigo": "DOM-22091",
+  "nombre": "Public Desire UK Scorpion Burgundy Mid Heel Sock Knee High Boots"
+ },
+ {
+  "codigo": "DOM-22092",
+  "nombre": "Public Desire UK Jessie Wide Fit White Pu Western Pointed Toe Block Heeled Ankle Boots"
+ },
+ {
+  "codigo": "DOM-22093",
+  "nombre": "Public Desire UK Jessie White Pu Western Black Contrast Sole Block Heeled Ankle Boots"
+ },
+ {
+  "codigo": "DOM-22094",
+  "nombre": "Journee Collection SETHIE PUFFY SNOW BOOTS - Ivory"
+ },
+ {
+  "codigo": "DOM-22095",
+  "nombre": "Journee Collection SETHIE PUFFY SNOW BOOTS - Green"
  },
  {
   "codigo": "DOM-22096",
@@ -51005,20 +54109,68 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection SETHIE PUFFY SNOW BOOTIES"
  },
  {
+  "codigo": "DOM-22107",
+  "nombre": "Journee Collection NORALINN SOCK BOOTIES IN KNIT FABRIC - Tan"
+ },
+ {
+  "codigo": "DOM-22108",
+  "nombre": "Journee Collection NORALINN SOCK BOOTIES IN KNIT FABRIC - Off White"
+ },
+ {
+  "codigo": "DOM-22109",
+  "nombre": "Journee Collection NORALINN SOCK BOOTIES IN WIDE - Tan"
+ },
+ {
   "codigo": "DOM-2211",
   "nombre": "Georgia Boots Giant Romeo Oil Resistant Soft Toe Work Shoes"
+ },
+ {
+  "codigo": "DOM-22110",
+  "nombre": "Journee Collection NORALINN SOCK BOOTIES IN KNIT FABRIC - Rust"
+ },
+ {
+  "codigo": "DOM-22111",
+  "nombre": "Journee Collection WINNY KNEE HIGH BOOTS IN WIDE CALF - Taupe"
+ },
+ {
+  "codigo": "DOM-22112",
+  "nombre": "Journee Collection ELANIE ZIP UP BOOTIE IN FAUX CROCO - Tan"
+ },
+ {
+  "codigo": "DOM-22113",
+  "nombre": "Journee Collection SONNY KNEE HIGH BOOT IN EXTRA WIDE CALF"
+ },
+ {
+  "codigo": "DOM-22114",
+  "nombre": "Journee Collection SONNY KNEE HIGH BOOT IN WIDE CALF"
+ },
+ {
+  "codigo": "DOM-22115",
+  "nombre": "Journee Collection SONNY KNEE HIGH BOOT IN EXTRA WIDE CALF - Black"
  },
  {
   "codigo": "DOM-22116",
   "nombre": "Journee Collection DARIA COWGIRL BOOTS IN VEGAN LEATHER"
  },
  {
+  "codigo": "DOM-22117",
+  "nombre": "Journee Collection DARIA COWGIRL BOOTS IN VEGAN LEATHER - Bone PU"
+ },
+ {
   "codigo": "DOM-22118",
   "nombre": "Journee Collection RHIANAH KNEE HIGH BOOTS IN VEGAN LEATHER"
  },
  {
+  "codigo": "DOM-22119",
+  "nombre": "Journee Collection DARIA COWGIRL BOOTS IN VEGAN LEATHER - Black PU"
+ },
+ {
   "codigo": "DOM-2212",
   "nombre": "Skechers Relaxed Fit Respected Boswell - Mens"
+ },
+ {
+  "codigo": "DOM-22120",
+  "nombre": "Journee Collection RHIANAH KNEE HIGH BOOTS IN VEGAN LEATHER - Tan"
  },
  {
   "codigo": "DOM-22121",
@@ -51049,12 +54201,76 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection TESSA CUTOUT BOOTIE IN VEGAN LEATHER"
  },
  {
+  "codigo": "DOM-22128",
+  "nombre": "Journee Collection SONNET SLOUCHY BOOTS - Greige Pebble"
+ },
+ {
+  "codigo": "DOM-22129",
+  "nombre": "Journee Collection SONNET SLOUCHY BOOTS - Crimson Pebble"
+ },
+ {
   "codigo": "DOM-2213",
   "nombre": "Georgia Boots Core 37 8 Inch Waterproof Steel Toe Work Boots"
  },
  {
+  "codigo": "DOM-22130",
+  "nombre": "Journee Collection SONNET SLOUCHY BOOTS - Black Pebble"
+ },
+ {
+  "codigo": "DOM-22131",
+  "nombre": "Journee Collection SONNET SLOUCHY BOOTS - Rust Pebble"
+ },
+ {
+  "codigo": "DOM-22132",
+  "nombre": "Journee Collection REHELA KNEE HIGH BOOTS IN VEGAN LEATHER - Oxblood Patent"
+ },
+ {
+  "codigo": "DOM-22133",
+  "nombre": "Journee Collection AMEYLIA KNEE-HIGH BOOTS - Cranberry"
+ },
+ {
+  "codigo": "DOM-22134",
+  "nombre": "Journee Collection AMEYLIA VEGAN LEATHER KNEE-HIGH BOOTS - Taupe PU"
+ },
+ {
+  "codigo": "DOM-22135",
+  "nombre": "Journee Collection AMEYLIA VEGAN LEATHER KNEE-HIGH BOOTS - Black PU"
+ },
+ {
+  "codigo": "DOM-22136",
+  "nombre": "Journee Collection REHELA KNEE HIGH BOOTS IN VEGAN LEATHER - Tan"
+ },
+ {
+  "codigo": "DOM-22137",
+  "nombre": "Journee Collection REHELA KNEE HIGH BOOTS IN VEGAN LEATHER - Bone"
+ },
+ {
+  "codigo": "DOM-22138",
+  "nombre": "Journee Collection REHELA BOOTS IN EXTRA WIDE CALF - Oxblood Patent"
+ },
+ {
+  "codigo": "DOM-22139",
+  "nombre": "Journee Collection REHELA BOOTS IN EXTRA WIDE CALF - Black Patent"
+ },
+ {
   "codigo": "DOM-2214",
   "nombre": "Jordan AJ 1 Low Palomino - Mens"
+ },
+ {
+  "codigo": "DOM-22140",
+  "nombre": "Journee Collection REHELA BOOTS IN EXTRA WIDE CALF - Bone"
+ },
+ {
+  "codigo": "DOM-22141",
+  "nombre": "Journee Collection REHELA BOOTS IN EXTRA WIDE CALF - Black"
+ },
+ {
+  "codigo": "DOM-22142",
+  "nombre": "Journee Collection REHELA BOOTS IN EXTRA WIDE CALF - Greige Pebble"
+ },
+ {
+  "codigo": "DOM-22143",
+  "nombre": "Journee Collection REHELA BOOTS IN EXTRA WIDE CALF - Rust Pebble"
  },
  {
   "codigo": "DOM-22144",
@@ -51141,6 +54357,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection LENONN STRAPPY BLOCK HEELS IN LEATHER"
  },
  {
+  "codigo": "DOM-22163",
+  "nombre": "Journee Collection LENONN STRAPPY BLOCK HEELS IN LEATHER - Off White"
+ },
+ {
   "codigo": "DOM-22164",
   "nombre": "Journee Collection HETHER STRAPPY BLOCK HEELS IN SUEDE"
  },
@@ -51153,6 +54373,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection LIZAA PLATFORM D'ORSAY IN VEGAN LEATHER"
  },
  {
+  "codigo": "DOM-22167",
+  "nombre": "Journee Collection AKEELY STRAPPY HEELS IN VEGAN LEATHER - Tan"
+ },
+ {
+  "codigo": "DOM-22168",
+  "nombre": "Journee Collection LIZAA PLATFORM D'ORSAY IN VEGAN LEATHER - Taupe"
+ },
+ {
   "codigo": "DOM-22169",
   "nombre": "Journee Collection RUMI POINTED TOE KITTEN HEELS IN PATENT"
  },
@@ -51161,16 +54389,132 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Milenio Tech 2000 Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22170",
+  "nombre": "Journee Collection LORELEI STRAPPY HEELS IN VEGAN LEATHER - Off White"
+ },
+ {
   "codigo": "DOM-22171",
   "nombre": "Journee Collection JULIETTE STILETTO HEEL MULES IN LEATHER"
+ },
+ {
+  "codigo": "DOM-22172",
+  "nombre": "Journee Collection JULIETTE STILETTO HEEL MULES IN LEATHER - Tan"
+ },
+ {
+  "codigo": "DOM-22173",
+  "nombre": "Journee Collection MERYL STRAPPY BLOCK HEELS IN FABRIC - Black"
+ },
+ {
+  "codigo": "DOM-22174",
+  "nombre": "Journee Collection WENDY MARY JANE PUMP HEELS IN PATENT - Beige"
+ },
+ {
+  "codigo": "DOM-22175",
+  "nombre": "Journee Collection WENDY MARY JANE PUMP HEELS IN PATENT - Blush"
+ },
+ {
+  "codigo": "DOM-22176",
+  "nombre": "Journee Collection KALANI STILETTO HEELS IN GLITTER MATERIAL - Rose Gold Glitter 2"
+ },
+ {
+  "codigo": "DOM-22177",
+  "nombre": "Journee Collection KALANI STILETTO HEELS IN GLITTER MATERIAL - Gold Glitter 2"
+ },
+ {
+  "codigo": "DOM-22178",
+  "nombre": "Journee Collection SAAR II LOW PUMP HEELS IN PATENT - Black Patent"
+ },
+ {
+  "codigo": "DOM-22179",
+  "nombre": "Journee Collection SAAR II PATENT PUMP HEELS IN WIDE - Black Patent"
  },
  {
   "codigo": "DOM-2218",
   "nombre": "Puma Suede Vintage Hairy Suede Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22180",
+  "nombre": "Journee Collection SAAR II PATENT PUMP HEELS IN WIDE - Blue Patent"
+ },
+ {
+  "codigo": "DOM-22181",
+  "nombre": "Journee Collection SAAR II LOW PUMP HEELS IN PATENT - Oxblood Patent"
+ },
+ {
+  "codigo": "DOM-22182",
+  "nombre": "Journee Collection SAAR II PATENT PUMP HEELS IN WIDE - Champagne PU"
+ },
+ {
+  "codigo": "DOM-22183",
+  "nombre": "Journee Collection SAAR II PATENT PUMP HEELS IN WIDE - Oxblood Patent"
+ },
+ {
+  "codigo": "DOM-22184",
+  "nombre": "Journee Collection SAAR II PATENT PUMP HEELS IN WIDE - Silver PU"
+ },
+ {
+  "codigo": "DOM-22185",
+  "nombre": "Journee Collection SAAR II LOW PUMP HEELS IN PATENT - Pink Patent"
+ },
+ {
+  "codigo": "DOM-22186",
+  "nombre": "Journee Collection YVON COOL SHADE STILETTO PUMP HEELS IN NARROW - Vanilla"
+ },
+ {
+  "codigo": "DOM-22187",
+  "nombre": "Journee Collection YVON COOL SHADE STILETTO PUMP HEELS IN NARROW - Rosewood"
+ },
+ {
+  "codigo": "DOM-22188",
+  "nombre": "Journee Collection YVON COOL SHADE STILETTO PUMP HEELS IN NARROW - Almond"
+ },
+ {
+  "codigo": "DOM-22189",
+  "nombre": "Journee Collection SCARLETT STILETTO HEELS IN PATENT - Grey"
+ },
+ {
   "codigo": "DOM-2219",
   "nombre": "adidas Ultradream DNA Shoes"
+ },
+ {
+  "codigo": "DOM-22190",
+  "nombre": "Journee Collection SCARLETT STILETTO HEELS IN PATENT - Beige"
+ },
+ {
+  "codigo": "DOM-22191",
+  "nombre": "Journee Collection SCARLETT STILETTO HEELS IN PATENT - Patent Oxblood"
+ },
+ {
+  "codigo": "DOM-22192",
+  "nombre": "Journee Collection SCARLETT STILETTO HEELS IN PATENT - Patent Chocolate"
+ },
+ {
+  "codigo": "DOM-22193",
+  "nombre": "Journee Collection EVYLINN STRAPPY HEELS IN WIDE - Black Knit"
+ },
+ {
+  "codigo": "DOM-22194",
+  "nombre": "Journee Collection ZEVI STRAPPY BLOCK HEELS IN FABRIC IN WIDE"
+ },
+ {
+  "codigo": "DOM-22195",
+  "nombre": "Journee Collection ZEVI STRAPPY BLOCK HEELS IN VEGAN LEATHER IN WIDE"
+ },
+ {
+  "codigo": "DOM-22196",
+  "nombre": "Journee Collection EVYLINN STRAPPY HEELS IN WIDE - Beige Knit"
+ },
+ {
+  "codigo": "DOM-22197",
+  "nombre": "Journee Collection ZEVI STRAPPY BLOCK HEELS IN FABRIC IN WIDE - Hot Pink"
+ },
+ {
+  "codigo": "DOM-22198",
+  "nombre": "Journee Collection ZEVI STRAPPY BLOCK HEELS IN FABRIC - Hot Pink"
+ },
+ {
+  "codigo": "DOM-22199",
+  "nombre": "Journee Collection SAAR II LOW PUMP HEELS IN PATENT - Silver PU"
  },
  {
   "codigo": "DOM-222",
@@ -51181,12 +54525,104 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma RS Trck Super Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22200",
+  "nombre": "Journee Collection EVYLINN STRAPPY HEELS IN KNIT FABRIC - Black Knit"
+ },
+ {
+  "codigo": "DOM-22201",
+  "nombre": "Journee Collection NAIRRI STRAPPY HEELS IN FAUX SUEDE - Black"
+ },
+ {
+  "codigo": "DOM-22202",
+  "nombre": "Journee Collection NAIRRI STRAPPY HEELS IN VEGAN LEATHER - Brown"
+ },
+ {
+  "codigo": "DOM-22203",
+  "nombre": "Journee Collection EVYLINN STRAPPY HEELS IN KNIT FABRIC - Taupe Knit"
+ },
+ {
+  "codigo": "DOM-22204",
+  "nombre": "Journee Collection NAIRRI FAUX SUEDE STRAPPY HEELS IN WIDE - Blue"
+ },
+ {
+  "codigo": "DOM-22205",
+  "nombre": "Journee Collection NAIRRI VEGAN LEATHER STRAPPY HEELS IN WIDE - Brown"
+ },
+ {
+  "codigo": "DOM-22206",
+  "nombre": "COCONUTS by Matisse Kimbra Platform Loafer"
+ },
+ {
+  "codigo": "DOM-22207",
+  "nombre": "COCONUTS by Matisse Bess Platform Loafer"
+ },
+ {
+  "codigo": "DOM-22208",
+  "nombre": "COCONUTS by Matisse Bess Platform Loafer — variante 048"
+ },
+ {
+  "codigo": "DOM-22209",
+  "nombre": "Steve Madden Mino Rhinestone Mesh Flats"
+ },
+ {
   "codigo": "DOM-2221",
   "nombre": "Puma Rs-X Mid Black Ice Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22210",
+  "nombre": "Bella Vita Marigold Jewel Knot Pump"
+ },
+ {
+  "codigo": "DOM-22211",
+  "nombre": "Bella Vita Marigold Jewel Knot Pump — variante 242"
+ },
+ {
+  "codigo": "DOM-22212",
+  "nombre": "Bella Vita Avalon Lug Platform Slip On Loafer"
+ },
+ {
+  "codigo": "DOM-22213",
+  "nombre": "Bella Vita Avalon Lug Platform Slip On Loafer — variante 001"
+ },
+ {
+  "codigo": "DOM-22214",
+  "nombre": "VANELi Aliz Metallic Round Toe Slingback Pumps"
+ },
+ {
+  "codigo": "DOM-22215",
+  "nombre": "VANELi Astyr Glitter Pointed Toe Block Heel Pumps"
+ },
+ {
+  "codigo": "DOM-22216",
+  "nombre": "VANELi Nevis Water Resistant Platform Loafer"
+ },
+ {
+  "codigo": "DOM-22217",
+  "nombre": "VANELi Nevis Water Resistant Platform Loafer — variante 317584"
+ },
+ {
+  "codigo": "DOM-22218",
+  "nombre": "Journee Collection EKKO VEGAN LEATHER FLATS IN WIDE"
+ },
+ {
+  "codigo": "DOM-22219",
+  "nombre": "Journee Collection EKKO WOVEN FLATS IN VEGAN LEATHER - White PU"
+ },
+ {
   "codigo": "DOM-2222",
   "nombre": "adidas Barreda Decode Shoes"
+ },
+ {
+  "codigo": "DOM-22220",
+  "nombre": "Journee Collection EKKO VEGAN LEATHER FLATS IN WIDE - Black"
+ },
+ {
+  "codigo": "DOM-22221",
+  "nombre": "Journee Collection EKKO WOVEN FLATS IN VEGAN LEATHER - Sand Nubuck"
+ },
+ {
+  "codigo": "DOM-22222",
+  "nombre": "Journee Collection EKKO WOVEN FLATS IN VEGAN LEATHER - Grey PU"
  },
  {
   "codigo": "DOM-22223",
@@ -51199,6 +54635,18 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-22225",
   "nombre": "Journee Collection ALISIA MULED BLOCK HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22226",
+  "nombre": "Journee Collection ALISIA MULED BLOCK HEELS IN VEGAN LEATHER - Pink"
+ },
+ {
+  "codigo": "DOM-22227",
+  "nombre": "Journee Collection ADELAIDE MULE BLOCK HEELS IN FAUX SUEDE - Nude"
+ },
+ {
+  "codigo": "DOM-22228",
+  "nombre": "Journee Collection EKKO WOVEN FLATS IN METALLIC - Champagne PU"
  },
  {
   "codigo": "DOM-22229",
@@ -51265,6 +54713,26 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection SIMONNE WARM SHADE PUMP HEELS IN NARROW"
  },
  {
+  "codigo": "DOM-22243",
+  "nombre": "Journee Collection LAKENN RUCHED LOAFER FLAT IN VEGAN LEATHER - Taupe"
+ },
+ {
+  "codigo": "DOM-22244",
+  "nombre": "Journee Collection LAKENN RUCHED LOAFER FLAT IN VEGAN LEATHER - Stone"
+ },
+ {
+  "codigo": "DOM-22245",
+  "nombre": "Journee Collection LESLEE MULE HEELS IN VEGAN LEATHER - Camel"
+ },
+ {
+  "codigo": "DOM-22246",
+  "nombre": "Journee Collection DORISA MULE HEELS IN FAUX SUEDE - Brown"
+ },
+ {
+  "codigo": "DOM-22247",
+  "nombre": "Journee Collection ALIAH OXFORD FLATS IN VEGAN LEATHER - Tan"
+ },
+ {
   "codigo": "DOM-22248",
   "nombre": "Journee Collection LOUISSE MULTI STRAP HEELS IN VEGAN LEATHER"
  },
@@ -51281,32 +54749,216 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection GRAYSN WEDGE HEELS IN VEGAN LEATHER"
  },
  {
+  "codigo": "DOM-22251",
+  "nombre": "Journee Collection JEZLIN D'ORSAY FLATS IN FAUX SUEDE - Blue"
+ },
+ {
+  "codigo": "DOM-22252",
+  "nombre": "Journee Collection JEZLIN D'ORSAY FLATS IN FAUX SUEDE - Grey"
+ },
+ {
   "codigo": "DOM-22253",
   "nombre": "Journee Collection SAYDEE LOAFER FLATS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22254",
+  "nombre": "Journee Collection ISADORAH VEGAN LEATHER HEELS IN WIDE"
+ },
+ {
+  "codigo": "DOM-22255",
+  "nombre": "Journee Collection HESSTER PUMP HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22256",
+  "nombre": "Journee Collection SAYDEE LOAFER FLATS IN VEGAN LEATHER - Taupe"
+ },
+ {
+  "codigo": "DOM-22257",
+  "nombre": "Journee Collection ISADORAH MARY JANE HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22258",
+  "nombre": "Journee Collection STARLING STATEMENT KITTEN HEELS IN WIDE - Ivory"
+ },
+ {
+  "codigo": "DOM-22259",
+  "nombre": "Journee Collection STARLING VEGAN LEATHER KITTEN HEELS IN WIDE - Solid Black"
  },
  {
   "codigo": "DOM-2226",
   "nombre": "Timberland Pro Boondock Ultralight 6 Inch Waterproof Soft Toe Work Boots"
  },
  {
+  "codigo": "DOM-22260",
+  "nombre": "Journee Collection STARLING VEGAN LEATHER KITTEN HEELS IN WIDE - Black"
+ },
+ {
+  "codigo": "DOM-22261",
+  "nombre": "Journee Collection STARLING STATEMENT KITTEN HEELS IN WIDE - Silver"
+ },
+ {
+  "codigo": "DOM-22262",
+  "nombre": "Journee Collection STARLING STATEMENT KITTEN HEELS IN WIDE - Gold PU"
+ },
+ {
+  "codigo": "DOM-22263",
+  "nombre": "Journee Collection STARLING KITTEN HEELS IN VEGAN LEATHER - Solid Black"
+ },
+ {
+  "codigo": "DOM-22264",
+  "nombre": "Journee Collection STARLING SLIP ON KITTEN HEELS IN STATEMENT - Silver"
+ },
+ {
+  "codigo": "DOM-22265",
+  "nombre": "Journee Collection STARLING SLIP ON KITTEN HEELS IN STATEMENT - Tan"
+ },
+ {
+  "codigo": "DOM-22266",
+  "nombre": "Journee Collection NELLIA SLINGBACK KITTEN HEELS IN TWEED - Black and Pink Houndstooth"
+ },
+ {
+  "codigo": "DOM-22267",
+  "nombre": "Journee Collection LUU LOW PUMP HEELS IN VEGAN LEATHER - Nude"
+ },
+ {
   "codigo": "DOM-22268",
   "nombre": "Journee Collection LUU LOW PUMP HEELS IN VEGAN LEATHER"
+ },
+ {
+  "codigo": "DOM-22269",
+  "nombre": "Journee Collection SASHAA TOE BAND HEELS IN VEGAN LEATHER - Red"
  },
  {
   "codigo": "DOM-2227",
   "nombre": "Diadora Mythos Blushield Volo 4 Running Shoes"
  },
  {
+  "codigo": "DOM-22270",
+  "nombre": "Journee Collection SASHAA TOE BAND HEELS IN VEGAN LEATHER - White"
+ },
+ {
+  "codigo": "DOM-22271",
+  "nombre": "Journee Collection BERTIE SLINGBACK FLATS IN VEGAN LEATHER - White"
+ },
+ {
+  "codigo": "DOM-22272",
+  "nombre": "Journee Collection MARGEENE SLINGBLACK HEELS IN VEGAN LEATHER - Pink"
+ },
+ {
   "codigo": "DOM-22273",
   "nombre": "Journee Collection WENDY MARY JANE PUMP HEELS IN STATEMENT"
+ },
+ {
+  "codigo": "DOM-22274",
+  "nombre": "Journee Collection WENDY MARY JANE PUMP HEELS IN STATEMENT - Grey"
+ },
+ {
+  "codigo": "DOM-22275",
+  "nombre": "Journee Collection FOSTER D'ORSAY PUMP HEELS IN FAUX SUEDE - Taupe"
+ },
+ {
+  "codigo": "DOM-22276",
+  "nombre": "Journee Collection FOSTER D'ORSAY PUMP HEELS IN FAUX SUEDE - Wine"
+ },
+ {
+  "codigo": "DOM-22277",
+  "nombre": "Journee Collection FOSTER D'ORSAY PUMP HEELS IN FAUX SUEDE - Navy Nubuck"
+ },
+ {
+  "codigo": "DOM-22278",
+  "nombre": "Journee Collection OKENNA MARY JANE PUMP HEELS IN WIDE - Cream Chocolate Plaid"
+ },
+ {
+  "codigo": "DOM-22279",
+  "nombre": "Journee Collection OKENNA MARY JANE PUMP HEELS IN WIDE - Pine"
  },
  {
   "codigo": "DOM-2228",
   "nombre": "Puma Rebound Layup Atypical Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22280",
+  "nombre": "Journee Collection OKENNA MARY JANE PUMP HEELS IN WIDE - Navy Plaid"
+ },
+ {
+  "codigo": "DOM-22281",
+  "nombre": "Journee Collection CARRIE BALLET FLATS IN PATENT"
+ },
+ {
+  "codigo": "DOM-22282",
+  "nombre": "Journee Collection MARYANN KNIT FABRIC BALLET FLATS - Grey Knit"
+ },
+ {
+  "codigo": "DOM-22283",
+  "nombre": "Journee Collection DARLIN BALLET FLATS IN VEGAN LEATHER - White PU"
+ },
+ {
+  "codigo": "DOM-22284",
+  "nombre": "Journee Collection DARLIN BALLET FLATS IN VEGAN LEATHER - Nude PU"
+ },
+ {
+  "codigo": "DOM-22285",
+  "nombre": "Journee Collection CARRIE BALLET FLATS IN PATENT - Silver PU"
+ },
+ {
+  "codigo": "DOM-22286",
+  "nombre": "Journee Collection CARRIE BALLET FLATS IN PATENT - Nude Patent"
+ },
+ {
+  "codigo": "DOM-22287",
+  "nombre": "Journee Collection CARRIE BALLET FLATS IN PATENT - Red Patent"
+ },
+ {
+  "codigo": "DOM-22288",
+  "nombre": "Journee Collection DARLIN BALLET FLATS IN STATEMENT - Silver PU"
+ },
+ {
+  "codigo": "DOM-22289",
+  "nombre": "Journee Collection DARLIN BALLET FLATS IN STATEMENT - Gold PU"
+ },
+ {
   "codigo": "DOM-2229",
   "nombre": "Deer Stags Nordic Slipper"
+ },
+ {
+  "codigo": "DOM-22290",
+  "nombre": "Journee Collection DARLIN BALLET FLATS IN STATEMENT - Red Patent"
+ },
+ {
+  "codigo": "DOM-22291",
+  "nombre": "Journee Collection DARLIN BALLET FLATS IN STATEMENT - Black Patent"
+ },
+ {
+  "codigo": "DOM-22292",
+  "nombre": "Journee Collection DARLIN BALLET FLATS IN STATEMENT - Crinkle Navy"
+ },
+ {
+  "codigo": "DOM-22293",
+  "nombre": "Journee Collection DARLIN BALLET FLATS IN STATEMENT - Crinkle Olive"
+ },
+ {
+  "codigo": "DOM-22294",
+  "nombre": "Journee Collection MARYANN KNIT FABRIC BALLET FLATS IN STATEMENT - Navy Knit"
+ },
+ {
+  "codigo": "DOM-22295",
+  "nombre": "Bella Vita Kimiko Slip On Flat"
+ },
+ {
+  "codigo": "DOM-22296",
+  "nombre": "Matisse Eloise Ballet Flats"
+ },
+ {
+  "codigo": "DOM-22297",
+  "nombre": "Bella Vita Marquette Kitten Heel Pump"
+ },
+ {
+  "codigo": "DOM-22298",
+  "nombre": "Bella Vita Marquette Kitten Heel Pump — variante 608"
+ },
+ {
+  "codigo": "DOM-22299",
+  "nombre": "Ariat Stratford Leopard Lug Sole Slip On Loafer"
  },
  {
   "codigo": "DOM-223",
@@ -51317,8 +54969,64 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma PLAY LOUD Suede Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22300",
+  "nombre": "Corkys So Put Together Slip On Loafer"
+ },
+ {
+  "codigo": "DOM-22301",
+  "nombre": "Ariat Margot Driving Moccasin"
+ },
+ {
+  "codigo": "DOM-22302",
+  "nombre": "Diba True Exec Utive Mary Jane Flat"
+ },
+ {
+  "codigo": "DOM-22303",
+  "nombre": "Seychelles Avalon Flats"
+ },
+ {
+  "codigo": "DOM-22304",
+  "nombre": "Easy Spirit Kaisley Slingback Pump"
+ },
+ {
+  "codigo": "DOM-22305",
+  "nombre": "Easy Spirit Francene Mary Jane Flat"
+ },
+ {
+  "codigo": "DOM-22306",
+  "nombre": "Seychelles Ambitous Heeled Loafer"
+ },
+ {
+  "codigo": "DOM-22307",
+  "nombre": "Easy Spirit Francene Mary Jane Flat — variante 150"
+ },
+ {
+  "codigo": "DOM-22308",
+  "nombre": "Clarks Code L Edge Loafer"
+ },
+ {
+  "codigo": "DOM-22309",
+  "nombre": "Clarks Code L Edge Loafer — variante 26327469"
+ },
+ {
   "codigo": "DOM-2231",
   "nombre": "Justin Boots Three Bars Smooth Ostrich Square Toe Cowboy Boots"
+ },
+ {
+  "codigo": "DOM-22310",
+  "nombre": "Bella Vita Kimiko Slip On Flat — variante 204"
+ },
+ {
+  "codigo": "DOM-22311",
+  "nombre": "Steve Madden Mino Pearl Mesh Flats"
+ },
+ {
+  "codigo": "DOM-22312",
+  "nombre": "COCONUTS by Matisse Petra Boat Flat"
+ },
+ {
+  "codigo": "DOM-22313",
+  "nombre": "Bella Vita Astro Mary Jane Flat"
  },
  {
   "codigo": "DOM-22314",
@@ -51341,8 +55049,20 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection MCKELL WEDGE HEEL SANDALS IN VEGAN LEATHER"
  },
  {
+  "codigo": "DOM-22319",
+  "nombre": "Journee Collection MCKELL WEDGE HEEL SANDALS IN VEGAN LEATHER - Black"
+ },
+ {
   "codigo": "DOM-2232",
   "nombre": "Georgia Boots Eagle Superlyte Chukka Booties"
+ },
+ {
+  "codigo": "DOM-22320",
+  "nombre": "Journee Collection CHARRA MULTI STRAP SANDALS IN PATENT - Tan"
+ },
+ {
+  "codigo": "DOM-22321",
+  "nombre": "Journee Collection CHARRA MULTI STRAP SANDALS IN PATENT - Taupe"
  },
  {
   "codigo": "DOM-22322",
@@ -51357,6 +55077,26 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection SIENNE HEELED SANDALS IN ROPE"
  },
  {
+  "codigo": "DOM-22325",
+  "nombre": "Journee Collection JANIA BLOCK HEELED SANDALS IN PATENT - Black"
+ },
+ {
+  "codigo": "DOM-22326",
+  "nombre": "Journee Collection EVVIE HEELED SANDALS IN VEGAN LEATHER - Black"
+ },
+ {
+  "codigo": "DOM-22327",
+  "nombre": "Journee Collection GENEVIVE T-STRAP SANDALS IN VEGAN LEATHER - Mustard2 PU"
+ },
+ {
+  "codigo": "DOM-22328",
+  "nombre": "Journee Collection SOLAY MULTI STRAP SANDALS IN VEGAN LEATHER - White"
+ },
+ {
+  "codigo": "DOM-22329",
+  "nombre": "Journee Collection SOLAY MULTI STRAP SANDALS IN VEGAN LEATHER - Tan"
+ },
+ {
   "codigo": "DOM-2233",
   "nombre": "Puma Trinity 2 Lace Up Sneakers"
  },
@@ -51365,32 +55105,304 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection FREEDA STRAPPY HEELED SANDALS IN LEATHER"
  },
  {
+  "codigo": "DOM-22331",
+  "nombre": "Journee Collection FREEDA STRAPPY HEELED SANDALS IN LEATHER - Black"
+ },
+ {
+  "codigo": "DOM-22332",
+  "nombre": "Journee Collection FREEDA STRAPPY HEELED SANDALS IN LEATHER - Off White"
+ },
+ {
+  "codigo": "DOM-22333",
+  "nombre": "Journee Collection JUSTINA HEELED SANDALS IN FAUX RAFFLA - Orange Faux Raffia"
+ },
+ {
+  "codigo": "DOM-22334",
+  "nombre": "Journee Collection JUSTINA HEELED SANDALS IN FAUX RAFFLA - Blue Faux Raffia"
+ },
+ {
+  "codigo": "DOM-22335",
+  "nombre": "Journee Collection ASHLEE ESPADRILLE WEDGE SANDALS - White"
+ },
+ {
+  "codigo": "DOM-22336",
+  "nombre": "Journee Collection ASHLEE ESPADRILLE WEDGE SANDALS - Pink"
+ },
+ {
+  "codigo": "DOM-22337",
+  "nombre": "Journee Collection DELILAH GLADIATOR SANDALS IN VEGAN LEATHER - Tan"
+ },
+ {
+  "codigo": "DOM-22338",
+  "nombre": "Journee Collection DELILAH GLADIATOR SANDALS IN VEGAN LEATHER - Nude"
+ },
+ {
+  "codigo": "DOM-22339",
+  "nombre": "Journee Collection DELILAH GLADIATOR SANDALS IN STATEMENT WIDE"
+ },
+ {
   "codigo": "DOM-2234",
   "nombre": "adidas Alphaboost V2 Shoes"
+ },
+ {
+  "codigo": "DOM-22340",
+  "nombre": "Journee Collection DELILAH GLADIATOR SANDALS IN STATEMENT WIDE - Pewter"
+ },
+ {
+  "codigo": "DOM-22341",
+  "nombre": "Journee Collection DELILAH GLADIATOR SANDALS IN STATEMENT - Pewter"
+ },
+ {
+  "codigo": "DOM-22342",
+  "nombre": "Journee Collection DELILAH GLADIATOR SANDALS IN STATEMENT - Champagne"
+ },
+ {
+  "codigo": "DOM-22343",
+  "nombre": "Journee Collection CLEMENTINE WEDGE SANDALS - White"
+ },
+ {
+  "codigo": "DOM-22344",
+  "nombre": "Journee Collection CRISIE ESPADRILLE WEDGE HEELED SANDALS - Black Faux Suede"
+ },
+ {
+  "codigo": "DOM-22345",
+  "nombre": "Journee Collection CRISIE ESPADRILLE WEDGE HEELED SANDALS - Pink Faux Suede"
+ },
+ {
+  "codigo": "DOM-22346",
+  "nombre": "Journee Collection CRISIE ESPADRILLE WEDGE HEELED SANDALS - Taupe Suede"
  },
  {
   "codigo": "DOM-22347",
   "nombre": "Journee Collection RAILEE STRAPPY HEELED SANDALS IN SUEDE"
  },
  {
+  "codigo": "DOM-22348",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS IN STATEMENT - Tan"
+ },
+ {
+  "codigo": "DOM-22349",
+  "nombre": "Journee Collection LAVINE STATEMENT MULTI STRAP SANDALS IN WIDE - Tan"
+ },
+ {
   "codigo": "DOM-2235",
   "nombre": "adidas Pro Model High Top Sneakers"
+ },
+ {
+  "codigo": "DOM-22350",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS IN STATEMENT - Brown"
+ },
+ {
+  "codigo": "DOM-22351",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS IN WIDE - Black"
+ },
+ {
+  "codigo": "DOM-22352",
+  "nombre": "Journee Collection LAVINE SANDALS IN VEGAN LEATHER - Black"
+ },
+ {
+  "codigo": "DOM-22353",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS IN STATEMENT - Raspberry"
+ },
+ {
+  "codigo": "DOM-22354",
+  "nombre": "Journee Collection LAVINE STATEMENT MULTI STRAP SANDALS IN WIDE - Red"
+ },
+ {
+  "codigo": "DOM-22355",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS NEW WIDE - Champagne PU"
+ },
+ {
+  "codigo": "DOM-22356",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS NEW - Black Patent"
+ },
+ {
+  "codigo": "DOM-22357",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS IN WIDE - White"
+ },
+ {
+  "codigo": "DOM-22358",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS NEW WIDE - Black Patent"
+ },
+ {
+  "codigo": "DOM-22359",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS NEW WIDE - Blush PU"
  },
  {
   "codigo": "DOM-2236",
   "nombre": "Puma Ultra 6 Carbon Relentless Firm Ground Soccer Cleats"
  },
  {
+  "codigo": "DOM-22360",
+  "nombre": "Journee Collection LAVINE SANDALS IN VEGAN LEATHER - White"
+ },
+ {
+  "codigo": "DOM-22361",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS NEW - Silver PU"
+ },
+ {
+  "codigo": "DOM-22362",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS NEW - Denim Blue"
+ },
+ {
+  "codigo": "DOM-22363",
+  "nombre": "Journee Collection LAVINE STATEMENT MULTI STRAP SANDALS IN WIDE - Raspberry"
+ },
+ {
+  "codigo": "DOM-22364",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS NEW WIDE - SilverPU"
+ },
+ {
+  "codigo": "DOM-22365",
+  "nombre": "Journee Collection LAVINE MULTI STRAP SANDALS NEW - Champagne PU"
+ },
+ {
+  "codigo": "DOM-22366",
+  "nombre": "Journee Collection SHILIN DRESS SANDALS - Black"
+ },
+ {
+  "codigo": "DOM-22367",
+  "nombre": "Journee Collection SHILIN DRESS SANDALS - Red"
+ },
+ {
+  "codigo": "DOM-22368",
+  "nombre": "Journee Collection HANNI GLADIATOR SANDALS IN WIDE - Nude PU"
+ },
+ {
+  "codigo": "DOM-22369",
+  "nombre": "Journee Collection HANNI GLADIATOR SANDALS IN WIDE - Black PU"
+ },
+ {
   "codigo": "DOM-2237",
   "nombre": "adidas Adizero Evo SL Zip"
+ },
+ {
+  "codigo": "DOM-22370",
+  "nombre": "Journee Collection ROSEY ESPADRILLE WEDGE HEELED SLIDE SANDALS - Leopard"
+ },
+ {
+  "codigo": "DOM-22371",
+  "nombre": "Journee Collection ROSEY ESPADRILLE WEDGE HEELED SLIDE SANDALS IN STATEMENT - Lilac"
+ },
+ {
+  "codigo": "DOM-22372",
+  "nombre": "Journee Collection ROSEY ESPADRILLE WEDGE HEELED SLIDE SANDALS - Navy Nubuck"
+ },
+ {
+  "codigo": "DOM-22373",
+  "nombre": "Journee Collection ROSEY ESPADRILLE WEDGE HEELED SLIDE SANDALS - Blush"
+ },
+ {
+  "codigo": "DOM-22374",
+  "nombre": "Journee Collection ROSEY ESPADRILLE WEDGE HEELED SLIDE SANDALS - Black Fabric"
+ },
+ {
+  "codigo": "DOM-22375",
+  "nombre": "Journee Collection FRANCIS IN GOLD"
+ },
+ {
+  "codigo": "DOM-22376",
+  "nombre": "Journee Collection FRANCIS IN FUCHSIA"
+ },
+ {
+  "codigo": "DOM-22377",
+  "nombre": "Journee Collection ROSEY ESPADRILLE WEDGE HEELED SLIDE SANDALS IN STATEMENT - Peach"
+ },
+ {
+  "codigo": "DOM-22378",
+  "nombre": "Journee Collection BIANCA WEDGE HEELED SANDALS IN VEGAN LEATHER - White PU"
+ },
+ {
+  "codigo": "DOM-22379",
+  "nombre": "Journee Collection BIANCA WEDGE HEELED SANDALS IN VEGAN LEATHER - Tan PU"
  },
  {
   "codigo": "DOM-2238",
   "nombre": "Nike Vomero 18 Mens Running Shoes (Black/Black/Dark Smoke Grey/Light Smoke Grey)"
  },
  {
+  "codigo": "DOM-22380",
+  "nombre": "Journee Collection BIANCA SANDALS IN STATEMENT COLORS - Red"
+ },
+ {
+  "codigo": "DOM-22381",
+  "nombre": "Journee Collection BIANCA SANDALS IN STATEMENT COLORS - Tan"
+ },
+ {
+  "codigo": "DOM-22382",
+  "nombre": "Journee Collection BIANCA WEDGE HEELED SANDALS IN CLASSIC COLORS - White"
+ },
+ {
+  "codigo": "DOM-22383",
+  "nombre": "Journee Collection BIANCA WEDGE HEELED SANDALS IN CLASSIC COLORS - Black"
+ },
+ {
+  "codigo": "DOM-22384",
+  "nombre": "Bella Vita Carmen Rhinestone Metallic Block Heel Sandal"
+ },
+ {
+  "codigo": "DOM-22385",
+  "nombre": "COCONUTS by Matisse Cassian Ankle Strap Sandal"
+ },
+ {
+  "codigo": "DOM-22386",
+  "nombre": "COCONUTS by Matisse Cassian Ankle Strap Sandal — variante 015"
+ },
+ {
+  "codigo": "DOM-22387",
+  "nombre": "COCONUTS by Matisse Trinity Slingback Sandal"
+ },
+ {
+  "codigo": "DOM-22388",
+  "nombre": "Propet Breezy Walker Slingback Sandals"
+ },
+ {
+  "codigo": "DOM-22389",
+  "nombre": "Steve Madden Marika Beaded Sandals"
+ },
+ {
   "codigo": "DOM-2239",
   "nombre": "R. Watson Boots Boar Cowboy Boot"
+ },
+ {
+  "codigo": "DOM-22390",
+  "nombre": "Matisse Elvie Sandals"
+ },
+ {
+  "codigo": "DOM-22391",
+  "nombre": "Shu Shop Eliza Platform Block Heel Sandal"
+ },
+ {
+  "codigo": "DOM-22392",
+  "nombre": "Shu Shop Eliza Platform Block Heel Sandal — variante 200"
+ },
+ {
+  "codigo": "DOM-22393",
+  "nombre": "Shu Shop Demi Sandal"
+ },
+ {
+  "codigo": "DOM-22394",
+  "nombre": "Shu Shop Demi Sandal — variante 247"
+ },
+ {
+  "codigo": "DOM-22395",
+  "nombre": "Steve Madden Trippy Platform Sandals"
+ },
+ {
+  "codigo": "DOM-22396",
+  "nombre": "Diba True Seen It All Wedge Slingback Sandal"
+ },
+ {
+  "codigo": "DOM-22397",
+  "nombre": "VANELi Monde Metallic Slingback Sandals"
+ },
+ {
+  "codigo": "DOM-22398",
+  "nombre": "VANELi Huda Casual Sandals"
+ },
+ {
+  "codigo": "DOM-22399",
+  "nombre": "VANELi Ekon Wedge Sandals"
  },
  {
   "codigo": "DOM-224",
@@ -51401,44 +55413,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Lugz Forager Moc Toe Chukka Boots"
  },
  {
+  "codigo": "DOM-22400",
+  "nombre": "VANELi Oksana Block Heel Sandals"
+ },
+ {
+  "codigo": "DOM-22401",
+  "nombre": "Bella Vita Majesty Rhinestone Sandal"
+ },
+ {
+  "codigo": "DOM-22402",
+  "nombre": "Bella Vita Majesty Rhinestone Sandal — variante 001"
+ },
+ {
+  "codigo": "DOM-22403",
+  "nombre": "Bella Vita Carmen Rhinestone Metallic Block Heel Sandal — variante 242"
+ },
+ {
   "codigo": "DOM-22404",
   "nombre": "Journee Collection AKZA MULED LOAFER FLATS"
+ },
+ {
+  "codigo": "DOM-22405",
+  "nombre": "Journee Collection COLETTE SLIDE SANDALS IN VEGAN LEATHER - Brown"
+ },
+ {
+  "codigo": "DOM-22406",
+  "nombre": "Journee Collection COLETTE SLIDE SANDALS IN WIDE - Brown"
+ },
+ {
+  "codigo": "DOM-22407",
+  "nombre": "Journee Collection COLETTE SLIDE SANDALS IN VEGAN LEATHER - Black"
+ },
+ {
+  "codigo": "DOM-22408",
+  "nombre": "Journee Collection COLETTE SLIDE SANDALS IN WIDE - Black"
+ },
+ {
+  "codigo": "DOM-22409",
+  "nombre": "Journee Collection COLETTE SLIDE SANDALS IN VEGAN LEATHER - Mango"
  },
  {
   "codigo": "DOM-2241",
   "nombre": "adidas Fear of God Athletics II High Top Basketball Shoes"
  },
  {
+  "codigo": "DOM-22410",
+  "nombre": "Journee Collection SHEAH LOAFER CLOGS IN VEGAN LEATHER - Tan"
+ },
+ {
+  "codigo": "DOM-22411",
+  "nombre": "Journee Collection SHEAH LOAFER CLOGS IN VEGAN LEATHER - Black"
+ },
+ {
+  "codigo": "DOM-22412",
+  "nombre": "Journee Collection WINDY CROCO MARY JANE PUMP HEELS IN NARROW - Grey"
+ },
+ {
+  "codigo": "DOM-22413",
+  "nombre": "Journee Collection WINDY CROCO MARY JANE PUMP HEELS IN NARROW - Black"
+ },
+ {
+  "codigo": "DOM-22414",
+  "nombre": "Journee Collection AKZA MULED LOAFER FLATS - Blush PU"
+ },
+ {
+  "codigo": "DOM-22415",
+  "nombre": "Sanuk Bianca Crochet Lace Up Flats"
+ },
+ {
+  "codigo": "DOM-22416",
+  "nombre": "Sanuk Bianca Crochet Lace Up Flats — variante wotm"
+ },
+ {
+  "codigo": "DOM-22417",
+  "nombre": "TOMS Alpargata Mallow Molded Mules"
+ },
+ {
+  "codigo": "DOM-22418",
+  "nombre": "Disney Mickey And Friends Graphic Flip Flops"
+ },
+ {
+  "codigo": "DOM-22419",
+  "nombre": "PUMA Sandy Flip Flip Flops"
+ },
+ {
   "codigo": "DOM-2242",
   "nombre": "Jordan Max Aura - Mens"
+ },
+ {
+  "codigo": "DOM-22420",
+  "nombre": "PUMA Cool Cat Ice Cream Swirl Slides"
+ },
+ {
+  "codigo": "DOM-22421",
+  "nombre": "PUMA Care Of Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22422",
+  "nombre": "PUMA Popcat Chrome Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22423",
+  "nombre": "Disney Retro Mickey Mouse Flip Flops"
+ },
+ {
+  "codigo": "DOM-22424",
+  "nombre": "PUMA Care Of Slide Sandals — variante 02"
+ },
+ {
+  "codigo": "DOM-22425",
+  "nombre": "adidas Adilette Lite Slides"
+ },
+ {
+  "codigo": "DOM-22426",
+  "nombre": "adidas Adilette Lite Slides — variante ie2991"
+ },
+ {
+  "codigo": "DOM-22427",
+  "nombre": "Cole Haan Findra Slide Sandal"
+ },
+ {
+  "codigo": "DOM-22428",
+  "nombre": "Cole Haan Abbie Slide Sandal"
+ },
+ {
+  "codigo": "DOM-22429",
+  "nombre": "PUMA Shibuchi Femme Slide Sandals"
  },
  {
   "codigo": "DOM-2243",
   "nombre": "Puma Ultra 6 Pro Kidsuper X Christian Pulisic Firm Ground/Artificial Ground Soccer Cleat"
  },
  {
+  "codigo": "DOM-22430",
+  "nombre": "Cole Haan Findra Slide Sandal — variante w26012"
+ },
+ {
+  "codigo": "DOM-22431",
+  "nombre": "Cole Haan Abbie Slide Sandal — variante w26058"
+ },
+ {
+  "codigo": "DOM-22432",
+  "nombre": "TOMS Savanna Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22433",
+  "nombre": "Sanuk Yoga Spree 4 Metallic Flip Flops"
+ },
+ {
+  "codigo": "DOM-22434",
+  "nombre": "PUMA Cool Cat Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22435",
+  "nombre": "PUMA Cool Cat Distressed Metallic Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22436",
+  "nombre": "PUMA Leadcat 2.0 Fuzz Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22437",
+  "nombre": "PUMA Cool Cat 2.0 Sport BX Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22438",
+  "nombre": "PUMA Cool Cat 2.0 Toss Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22439",
+  "nombre": "PUMA Fluff X Strap Slide Sandals"
+ },
+ {
   "codigo": "DOM-2244",
   "nombre": "adidas F50 Elite Firm Ground Boots"
+ },
+ {
+  "codigo": "DOM-22440",
+  "nombre": "PUMA Fluff Remix Metallic BX Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22441",
+  "nombre": "PUMA Fluff X Strap Slide Sandals — variante 38493602"
+ },
+ {
+  "codigo": "DOM-22442",
+  "nombre": "PUMA Cool Cat Echo Logo Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22443",
+  "nombre": "PUMA Fluff Remix Slide Sandals"
+ },
+ {
+  "codigo": "DOM-22444",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN KNIT FABRIC IN WIDE - Black"
+ },
+ {
+  "codigo": "DOM-22445",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN KNIT FABRIC - Black"
+ },
+ {
+  "codigo": "DOM-22446",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN STATEMENT - Red"
+ },
+ {
+  "codigo": "DOM-22447",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN STATEMENT - Black Open Raffia"
+ },
+ {
+  "codigo": "DOM-22448",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN STATEMENT - White"
+ },
+ {
+  "codigo": "DOM-22449",
+  "nombre": "Journee Collection BRISA MULTI STRAP SLIDE SANDALS - Cork"
  },
  {
   "codigo": "DOM-2245",
   "nombre": "adidas Kantai Trail Shoes"
  },
  {
+  "codigo": "DOM-22450",
+  "nombre": "Journee Collection BRISA MULTI STRAP SLIDE SANDALS"
+ },
+ {
+  "codigo": "DOM-22451",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN STATEMENT IN WIDE - White"
+ },
+ {
+  "codigo": "DOM-22452",
+  "nombre": "Journee Collection BRISA SLIDE SANDALS IN VEGAN LEATHER - Black PU"
+ },
+ {
+  "codigo": "DOM-22453",
+  "nombre": "Journee Collection BRISA SLIDE SANDALS IN VEGAN LEATHER - White PU"
+ },
+ {
+  "codigo": "DOM-22454",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN STATEMENT - Cognac Open Raffia"
+ },
+ {
+  "codigo": "DOM-22455",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN KNIT FABRIC IN WIDE - Blue"
+ },
+ {
+  "codigo": "DOM-22456",
+  "nombre": "Journee Collection BRISA MULTI STRAP SLIDE SANDALS - Denim"
+ },
+ {
+  "codigo": "DOM-22457",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN KNIT FABRIC - Taupe"
+ },
+ {
+  "codigo": "DOM-22458",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN STATEMENT IN WIDE - Cork"
+ },
+ {
+  "codigo": "DOM-22459",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN STATEMENT IN WIDE - Blush"
+ },
+ {
   "codigo": "DOM-2246",
   "nombre": "adidas Stabil 16 Indoor Shoes"
+ },
+ {
+  "codigo": "DOM-22460",
+  "nombre": "Journee Collection BRISA SLIDE SANDALS IN VEGAN LEATHER - Snake"
+ },
+ {
+  "codigo": "DOM-22461",
+  "nombre": "Journee Collection PRISILLA SLIDE SANDALS IN STATEMENT - Cork"
+ },
+ {
+  "codigo": "DOM-22462",
+  "nombre": "Journee Collection ARRINA SLIDE SANDALS IN STATEMENT PATENT"
+ },
+ {
+  "codigo": "DOM-22463",
+  "nombre": "Journee Collection ARRINA STATEMENT PATENT SLIDE SANDALS IN WIDE"
+ },
+ {
+  "codigo": "DOM-22464",
+  "nombre": "Journee Collection ARRINA SLIDE SANDALS IN BASIC PATENT - White Patent"
+ },
+ {
+  "codigo": "DOM-22465",
+  "nombre": "Journee Collection ARRINA BASIC PATENT SLIDE SANDALS IN WIDE - White Patent"
+ },
+ {
+  "codigo": "DOM-22466",
+  "nombre": "Journee Collection BRINSLEY CUTOUT SANDALS IN CROCO - Tan Croco"
+ },
+ {
+  "codigo": "DOM-22467",
+  "nombre": "Journee Collection BRINSLEY CROCO SANDALS IN WIDE"
+ },
+ {
+  "codigo": "DOM-22468",
+  "nombre": "Journee Collection BRINSLEY CROCO SANDALS IN WIDE - Tan"
+ },
+ {
+  "codigo": "DOM-22469",
+  "nombre": "Journee Collection ARRINA BASIC PATENT SLIDE SANDALS IN WIDE - Champagne PU"
  },
  {
   "codigo": "DOM-2247",
   "nombre": "adidas Court Stabil Indoor Shoes"
  },
  {
+  "codigo": "DOM-22470",
+  "nombre": "Journee Collection SERLINA PLEATED SLIDE SANDALS IN FOIL - Gold PU 2"
+ },
+ {
+  "codigo": "DOM-22471",
+  "nombre": "Journee Collection BRINSLEY CROCO SANDALS IN WIDE - Bone Croco"
+ },
+ {
+  "codigo": "DOM-22472",
+  "nombre": "Journee Collection ARRINA STATEMENT PATENT SLIDE SANDALS IN WIDE - Hot Pink Patent"
+ },
+ {
+  "codigo": "DOM-22473",
+  "nombre": "Journee Collection SERLINA PLEATED SLIDE SANDALS IN WIDE - Gold PU 2"
+ },
+ {
+  "codigo": "DOM-22474",
+  "nombre": "Journee Collection ARRINA SLIDE SANDALS IN BASIC PATENT - Black Patent"
+ },
+ {
+  "codigo": "DOM-22475",
+  "nombre": "Journee Collection BRINSLEY CUTOUT SANDALS IN CROCO - Bone Croco"
+ },
+ {
+  "codigo": "DOM-22476",
+  "nombre": "Journee Collection ARRINA BASIC PATENT SLIDE SANDALS IN WIDE - Taupe Patent"
+ },
+ {
+  "codigo": "DOM-22477",
+  "nombre": "Journee Collection SERLINA PLEATED SLIDE SANDALS IN WIDE - Light Blue"
+ },
+ {
+  "codigo": "DOM-22478",
+  "nombre": "Journee Collection SERLINA PLEATED SLIDE SANDALS IN WIDE - Dark Floral Fabric"
+ },
+ {
+  "codigo": "DOM-22479",
+  "nombre": "Journee Collection SERLINA PLEATED SLIDE SANDALS IN WIDE - Black"
+ },
+ {
   "codigo": "DOM-2248",
   "nombre": "adidas Jabbar Hi Shoes"
  },
  {
+  "codigo": "DOM-22480",
+  "nombre": "Journee Collection ARRINA STATEMENT PATENT SLIDE SANDALS IN WIDE - Rose Patent"
+ },
+ {
+  "codigo": "DOM-22481",
+  "nombre": "Journee Collection ARRINA SLIDE SANDALS IN BASIC PATENT - Champagne PU"
+ },
+ {
+  "codigo": "DOM-22482",
+  "nombre": "Harley-Davidson Footwear Kitty Mules"
+ },
+ {
+  "codigo": "DOM-22483",
+  "nombre": "COCONUTS by Matisse River Mule"
+ },
+ {
+  "codigo": "DOM-22484",
+  "nombre": "COCONUTS by Matisse River Mule — variante 212"
+ },
+ {
+  "codigo": "DOM-22485",
+  "nombre": "Matisse Remy Mule Flats"
+ },
+ {
+  "codigo": "DOM-22486",
+  "nombre": "Shu Shop Tilly Clog"
+ },
+ {
+  "codigo": "DOM-22487",
+  "nombre": "Shu Shop Tilly Clog — variante 242"
+ },
+ {
+  "codigo": "DOM-22488",
+  "nombre": "adidas Liberty London Adimule Slides"
+ },
+ {
+  "codigo": "DOM-22489",
+  "nombre": "Shu Shop Tori Mule Clogs"
+ },
+ {
   "codigo": "DOM-2249",
   "nombre": "Nike Lebron XXIII Elite Good Intentions Mens Basketball Shoes (Hyper Pink/Alabaster/Black/Voltage Green)"
+ },
+ {
+  "codigo": "DOM-22490",
+  "nombre": "COCONUTS by Matisse Krista Platform Slip On Clog"
+ },
+ {
+  "codigo": "DOM-22491",
+  "nombre": "Steve Madden Caleb Mule Loafers"
+ },
+ {
+  "codigo": "DOM-22492",
+  "nombre": "Shu Shop Tulsa Loafer Mule"
+ },
+ {
+  "codigo": "DOM-22493",
+  "nombre": "Steve Madden Cutesy Ballet Mules"
+ },
+ {
+  "codigo": "DOM-22494",
+  "nombre": "Diba True Prod Igee Slide Sandal"
+ },
+ {
+  "codigo": "DOM-22495",
+  "nombre": "Dolce Vita Dixi Slide Sandal"
+ },
+ {
+  "codigo": "DOM-22496",
+  "nombre": "Seychelles Windswept Tassle Clogs"
+ },
+ {
+  "codigo": "DOM-22497",
+  "nombre": "Seychelles Come Together II Platform Mule Clogs"
+ },
+ {
+  "codigo": "DOM-22498",
+  "nombre": "Olukai Paniolo Beach Flip Flops"
+ },
+ {
+  "codigo": "DOM-22499",
+  "nombre": "Olukai Honu Beach Flip Flops"
  },
  {
   "codigo": "DOM-225",
@@ -51449,44 +55857,352 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Kobe Bryant Air Force 1 Low 'Electric Green'"
  },
  {
+  "codigo": "DOM-22500",
+  "nombre": "Olukai Paniolo Beach Flip Flop"
+ },
+ {
+  "codigo": "DOM-22501",
+  "nombre": "Olukai Southshore Beach Flip Flops"
+ },
+ {
+  "codigo": "DOM-22502",
+  "nombre": "Jessica Simpson Vilyria 3D Floral Embellished High Heel — White"
+ },
+ {
+  "codigo": "DOM-22503",
+  "nombre": "Lauren Ralph Lauren Francesca Bow-Trim Velvet Pumps — Black"
+ },
+ {
+  "codigo": "DOM-22504",
+  "nombre": "Arezzo Bradie Low Stiletto Pumps — Red"
+ },
+ {
+  "codigo": "DOM-22505",
+  "nombre": "COACH Margot Slingback with Crystal Signature — Brown"
+ },
+ {
+  "codigo": "DOM-22506",
+  "nombre": "Marc Joseph New York Court Sling Pumps — Metallic"
+ },
+ {
+  "codigo": "DOM-22507",
+  "nombre": "KAYLEEN Western Boot"
+ },
+ {
+  "codigo": "DOM-22508",
+  "nombre": "APRES Park City Boot"
+ },
+ {
+  "codigo": "DOM-22509",
+  "nombre": "APRES Alondra Platform Low Boot"
+ },
+ {
   "codigo": "DOM-2251",
   "nombre": "Puma King Ultimate Soccer Cleats"
+ },
+ {
+  "codigo": "DOM-22510",
+  "nombre": "Public Desire UK Wild One Black Diamante Western Cowboy Pointed Toe Block Heel Ankle Boots"
+ },
+ {
+  "codigo": "DOM-22511",
+  "nombre": "Public Desire UK Ines Black Patent Buckle Detail Knee High Heeled Boots"
+ },
+ {
+  "codigo": "DOM-22512",
+  "nombre": "Journee Collection SETHIE PUFFY SNOW BOOTS - Rust"
+ },
+ {
+  "codigo": "DOM-22513",
+  "nombre": "Journee Collection SETHIE PUFFY SNOW BOOTS - Black"
+ },
+ {
+  "codigo": "DOM-22514",
+  "nombre": "Journee Collection NORALINN SOCK BOOTIES IN WIDE - Brown"
+ },
+ {
+  "codigo": "DOM-22515",
+  "nombre": "Journee Collection ROMER BLOCK HEEL BOOTIES IN VEGAN LEATHER - Black"
+ },
+ {
+  "codigo": "DOM-22516",
+  "nombre": "Journee Collection NORALINN SOCK BOOTIES IN WIDE - Beige"
+ },
+ {
+  "codigo": "DOM-22517",
+  "nombre": "Princess Polly Serene Faux Suede Pointed Toe Ankle Boots Burgundy"
+ },
+ {
+  "codigo": "DOM-22518",
+  "nombre": "Public Desire UK Dixie Tan Fold Over Studded Western Ankle Boots"
+ },
+ {
+  "codigo": "DOM-22519",
+  "nombre": "Public Desire UK Dixie Black Fold Over Studded Western Ankle Boots"
  },
  {
   "codigo": "DOM-2252",
   "nombre": "Puma Voltaic Evo Training Shoes"
  },
  {
+  "codigo": "DOM-22520",
+  "nombre": "Princess Polly Vesper Knee High Boots Black"
+ },
+ {
+  "codigo": "DOM-22521",
+  "nombre": "Public Desire UK Pose Dark Green Zip Up Knee High Slim Block Heeled Boots"
+ },
+ {
+  "codigo": "DOM-22522",
+  "nombre": "Public Desire UK Pose Burgundy Patent Zip Knee High Slim Block Heeled Boots"
+ },
+ {
+  "codigo": "DOM-22523",
+  "nombre": "Public Desire UK Dusty Black Chunky Sole Faux Suede Fold Over Boots"
+ },
+ {
+  "codigo": "DOM-22524",
+  "nombre": "Public Desire UK Dusty Beige Chunky Sole Faux Suede Fold Over Boots"
+ },
+ {
+  "codigo": "DOM-22525",
+  "nombre": "Princess Polly Montgomery Boots Matte Brown"
+ },
+ {
+  "codigo": "DOM-22526",
+  "nombre": "Princess Polly Montgomery Boots Matte Black"
+ },
+ {
+  "codigo": "DOM-22527",
+  "nombre": "Journee Collection AMEYLIA VEGAN LEATHER KNEE-HIGH BOOTS - Brown PU"
+ },
+ {
+  "codigo": "DOM-22528",
+  "nombre": "Journee Collection REHELA BOOTS IN EXTRA WIDE CALF - Taupe Patent"
+ },
+ {
+  "codigo": "DOM-22529",
+  "nombre": "Journee Collection REHELA BOOTS IN WIDE WIDTH & CALF - Greige Pebble"
+ },
+ {
   "codigo": "DOM-2253",
   "nombre": "Propet Vestrio Hiking Shoes"
+ },
+ {
+  "codigo": "DOM-22530",
+  "nombre": "Princess Polly Sawyer Knee High Boots Black"
+ },
+ {
+  "codigo": "DOM-22531",
+  "nombre": "Lemonade Wrecked Western Boots Black"
+ },
+ {
+  "codigo": "DOM-22532",
+  "nombre": "Lemonade Wrecked Western Boots Brown"
+ },
+ {
+  "codigo": "DOM-22533",
+  "nombre": "Princess Polly Sawyer Knee High Boots Brown"
  },
  {
   "codigo": "DOM-22534",
   "nombre": "Journee Collection ROMILLY KNEE HIGH BOOTS IN VEGAN LEATHER"
  },
  {
+  "codigo": "DOM-22535",
+  "nombre": "Windsor Statement Stomp Chunky Boots"
+ },
+ {
+  "codigo": "DOM-22536",
+  "nombre": "Public Desire UK Audrina Black Suede Block Heel Knee High Sock Boots"
+ },
+ {
+  "codigo": "DOM-22537",
+  "nombre": "Public Desire UK Zelda Black Pocket and Zip Detail Over the Knee Boots"
+ },
+ {
+  "codigo": "DOM-22538",
+  "nombre": "Public Desire UK Finery Ecru Croc Metal Toe Capped Zip Up Knee High Stiletto Boots"
+ },
+ {
+  "codigo": "DOM-22539",
+  "nombre": "Windsor Glossed Up Patent Knee High Stiletto Boots"
+ },
+ {
   "codigo": "DOM-2254",
   "nombre": "Globe Sabre Hertiage Classic Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22540",
+  "nombre": "Windsor Sleek Stance Faux Leather Stiletto Boots"
+ },
+ {
+  "codigo": "DOM-22541",
+  "nombre": "Palladium Pampa Desert Wash Round Toe Lace Up Booties"
+ },
+ {
+  "codigo": "DOM-22542",
+  "nombre": "Journee Collection SONNY KNEE HIGH BOOT IN EXTRA WIDE CALF - Cognac"
+ },
+ {
+  "codigo": "DOM-22543",
+  "nombre": "Public Desire UK Lola Brown Micro Kitten Heel Knee High Boots"
+ },
+ {
+  "codigo": "DOM-22544",
+  "nombre": "Roper Ava Embroidered Snip Toe Cowboy Booties"
+ },
+ {
+  "codigo": "DOM-22545",
+  "nombre": "Windsor High Step Platform Knee High Boots"
  },
  {
   "codigo": "DOM-22546",
   "nombre": "Public Desire UK Glitter Nude Wrap Around Diamante Bow Square Toe Heels"
  },
  {
+  "codigo": "DOM-22547",
+  "nombre": "Public Desire UK Pearl Wide Fit Clear Perspex Wrap Around Party Stiletto Court Heels"
+ },
+ {
+  "codigo": "DOM-22548",
+  "nombre": "Public Desire UK Confession Lime Metallic Diamante Broach Detail Slingback Court Shoes"
+ },
+ {
+  "codigo": "DOM-22549",
+  "nombre": "Public Desire UK Lacey White Square Toe Strappy Lace Up Stiletto Heels"
+ },
+ {
   "codigo": "DOM-2255",
   "nombre": "Diadora Equipe Nucleo Running Shoes"
+ },
+ {
+  "codigo": "DOM-22550",
+  "nombre": "Public Desire UK Smitten Ivory Satin Lily Flower Barely There High Heels"
  },
  {
   "codigo": "DOM-22551",
   "nombre": "Public Desire UK Volta Bronze Metallic Triple Strap Barely There Heels"
  },
  {
+  "codigo": "DOM-22552",
+  "nombre": "Public Desire UK Ultra Chic Pink Diamante Strappy Square Toe Slim Block Illusion Heel"
+ },
+ {
+  "codigo": "DOM-22553",
+  "nombre": "Public Desire UK Ultra Chic Black Diamante Strappy Square Toe Slim Block Illusion Heel"
+ },
+ {
+  "codigo": "DOM-22554",
+  "nombre": "Windsor Shine Hour Metallic Strappy Stiletto Heels"
+ },
+ {
+  "codigo": "DOM-22555",
+  "nombre": "Windsor Made You Sparkle Rhinestone Block Heels"
+ },
+ {
+  "codigo": "DOM-22556",
+  "nombre": "Windsor Worth Dressing Up For Metallic Heels"
+ },
+ {
+  "codigo": "DOM-22557",
+  "nombre": "Windsor On The List Stiletto Mule Heels"
+ },
+ {
+  "codigo": "DOM-22558",
+  "nombre": "Windsor Chic Little Bow Platform Heels"
+ },
+ {
+  "codigo": "DOM-22559",
+  "nombre": "Windsor RSVP Ready Slingback Stiletto Heels"
+ },
+ {
   "codigo": "DOM-2256",
   "nombre": "Puma Pacer Future Street Plus Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22560",
+  "nombre": "Public Desire UK Taliah Cream Pu Strappy Flare Platform High Heels"
+ },
+ {
+  "codigo": "DOM-22561",
+  "nombre": "Public Desire UK Martini Pink Satin Bow Detail With Diamante High Heels"
+ },
+ {
+  "codigo": "DOM-22562",
+  "nombre": "Public Desire UK Belsa Burgundy Diamante Strappy High Heel"
+ },
+ {
+  "codigo": "DOM-22563",
+  "nombre": "Bella Vita Avalon Lug Platform Slip On Loafer"
+ },
+ {
+  "codigo": "DOM-22564",
+  "nombre": "Public Desire UK Glimmer Nude Patent Wide Fit Wrap Around Diamante Bow Square Toe Heels"
+ },
+ {
+  "codigo": "DOM-22565",
+  "nombre": "Public Desire UK Loved Up Pink Heart Embellished Strappy Round Toe Stiletto Heels"
+ },
+ {
+  "codigo": "DOM-22566",
+  "nombre": "Public Desire UK Aspen Hot Pink Knot Strap Lace Up Square Toe Stiletto Heels"
+ },
+ {
+  "codigo": "DOM-22567",
+  "nombre": "Public Desire UK Aloha Pink Metallic Lace Up Block Mid Heeled Sandals"
+ },
+ {
+  "codigo": "DOM-22568",
+  "nombre": "Windsor Sweet Steps Bow Thong Sandals"
+ },
+ {
+  "codigo": "DOM-22569",
+  "nombre": "Public Desire UK Super Yacht Black Patterned Lace Up Sandal"
+ },
+ {
   "codigo": "DOM-2257",
   "nombre": "R. Watson Boots Sueded Back Cut Python Embroidered Wide Square Toe Cowboy Boots"
+ },
+ {
+  "codigo": "DOM-22570",
+  "nombre": "Public Desire UK Haboo Black Loafers"
+ },
+ {
+  "codigo": "DOM-22571",
+  "nombre": "CROCS Saturday Metallic Buckle Sandal"
+ },
+ {
+  "codigo": "DOM-22572",
+  "nombre": "CROCS Miami Toe Loop Sandal"
+ },
+ {
+  "codigo": "DOM-22573",
+  "nombre": "Bella Vita Majesty Rhinestone Sandal"
+ },
+ {
+  "codigo": "DOM-22574",
+  "nombre": "Bella Vita Damsel Strappy Heeled Sandal"
+ },
+ {
+  "codigo": "DOM-22575",
+  "nombre": "Public Desire UK Glimmer White Wide Fit Wrap Around Pearl Square Toe Cake Stand Heels"
+ },
+ {
+  "codigo": "DOM-22576",
+  "nombre": "Public Desire UK Glimmer Wide Fit Black Wrap Around Diamante Bow Square Toe Heels"
+ },
+ {
+  "codigo": "DOM-22577",
+  "nombre": "Public Desire UK Birdie Gold Cracked Pu Lace Up Mid Heels"
+ },
+ {
+  "codigo": "DOM-22578",
+  "nombre": "Billini Silas Heels White"
+ },
+ {
+  "codigo": "DOM-22579",
+  "nombre": "adidas Adilette Lite Slides"
  },
  {
   "codigo": "DOM-2258",
@@ -51497,20 +56213,84 @@ var ZAP_HISTORIAL = [
   "nombre": "WSS ATHLETIC Woven Running Short — Sea Spray"
  },
  {
+  "codigo": "DOM-22581",
+  "nombre": "STARTER Star Light X — White/Pink/Silver"
+ },
+ {
+  "codigo": "DOM-22582",
+  "nombre": "STARTER Star Light X — (Floral) Pale Lilac"
+ },
+ {
   "codigo": "DOM-22583",
   "nombre": "REEBOK Lite 5 — Black/White/Washed Black"
+ },
+ {
+  "codigo": "DOM-22584",
+  "nombre": "SKECHERS Bobs Squad Waves — Rose"
+ },
+ {
+  "codigo": "DOM-22585",
+  "nombre": "PUMA Catch Soleil Ballerina — (Perla) Powder Pink/Warm White"
+ },
+ {
+  "codigo": "DOM-22586",
+  "nombre": "SKECHERS Bobs Squad Waves — Slate"
+ },
+ {
+  "codigo": "DOM-22587",
+  "nombre": "SKECHERS Bobs B Flex Slip On Wide — Off White"
+ },
+ {
+  "codigo": "DOM-22588",
+  "nombre": "NIKE Winflo 12 — Hyper Pink/Black/Laser Crimson"
+ },
+ {
+  "codigo": "DOM-22589",
+  "nombre": "NIKE Winflo 12 — Black/Purple Pulse/Gridiron"
  },
  {
   "codigo": "DOM-2259",
   "nombre": "Birkenstock Arizona Oiled Leather Sandals"
  },
  {
+  "codigo": "DOM-22590",
+  "nombre": "REEBOK Workout Plus — Black/Black/Black"
+ },
+ {
   "codigo": "DOM-22591",
   "nombre": "Jordan Flight Jersey — Black"
  },
  {
+  "codigo": "DOM-22592",
+  "nombre": "NIKE Air Force 1 '07 — Hazelnut/Fauna Brown/White"
+ },
+ {
   "codigo": "DOM-22593",
   "nombre": "Jordan Flight Jersey — White"
+ },
+ {
+  "codigo": "DOM-22594",
+  "nombre": "CONVERSE Chuck Taylor All Star Ox — (Valentine's Day Charms) Red/Egret/Navy"
+ },
+ {
+  "codigo": "DOM-22595",
+  "nombre": "V5 RNR Preschool Running Shoes (Taupe Haze/Burgundy Ash/Tattoo Silt)"
+ },
+ {
+  "codigo": "DOM-22596",
+  "nombre": "Omni 9 Grade School Running Shoes (Beige/Black)"
+ },
+ {
+  "codigo": "DOM-22597",
+  "nombre": "Omni 9 Grade School Running Shoes (Black/Multi)"
+ },
+ {
+  "codigo": "DOM-22598",
+  "nombre": "Omni 9 Preschool Running Shoes (White/Red)"
+ },
+ {
+  "codigo": "DOM-22599",
+  "nombre": "Omni 9 Preschool Running Shoes (Black/Silver)"
  },
  {
   "codigo": "DOM-226",
@@ -51521,12 +56301,132 @@ var ZAP_HISTORIAL = [
   "nombre": "Laredo Larkin Round Toe Pull On Cowboy Boots"
  },
  {
+  "codigo": "DOM-22600",
+  "nombre": "Ride Millenium Preschool Running Shoes (Pink)"
+ },
+ {
+  "codigo": "DOM-22601",
+  "nombre": "VL Court 3.0 - Toddler"
+ },
+ {
+  "codigo": "DOM-22602",
+  "nombre": "VL Court 3.0 Shoes (Infant-Toddler)"
+ },
+ {
+  "codigo": "DOM-22603",
+  "nombre": "Grand Court 3.0 Shoes (Infant-Toddler)"
+ },
+ {
+  "codigo": "DOM-22604",
+  "nombre": "PUMA X 2K Scoot Zeros II Basketball Shoes (Youth)"
+ },
+ {
+  "codigo": "DOM-22605",
+  "nombre": "Playmaker Pro Basketball Shoes (Youth)"
+ },
+ {
+  "codigo": "DOM-22606",
+  "nombre": "MB.02 Whispers Basketball Shoes (Youth)"
+ },
+ {
+  "codigo": "DOM-22607",
+  "nombre": "Scoot Zeros O.D.D. City Basketball Shoes (Youth)"
+ },
+ {
+  "codigo": "DOM-22608",
+  "nombre": "Avi-Factor 2.0 Running Shoe (Youth)"
+ },
+ {
+  "codigo": "DOM-22609",
+  "nombre": "Scoot Zeros Pred Basketball Shoes (Youth)"
+ },
+ {
   "codigo": "DOM-2261",
   "nombre": "Crocs Crocband Gum Clog - Mens"
  },
  {
+  "codigo": "DOM-22610",
+  "nombre": "MB.03 Hills Basketball Shoes (Youth)"
+ },
+ {
+  "codigo": "DOM-22611",
+  "nombre": "New Balance Fresh Foam Arishi v4 Bungee Lace with Hook-and-Loop Top Strap (Little Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-22612",
+  "nombre": "New Balance Rave Run v2 (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22613",
+  "nombre": "Under Armour Scramjet 7 Running Shoes (Little Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-22614",
+  "nombre": "New Balance Rave Run v2 (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22615",
+  "nombre": "New Balance Fresh Foam Arishi v4 Bungee Lace with Hook-and-Loop Top Strap (Infant/Toddler) — Multi"
+ },
+ {
+  "codigo": "DOM-22616",
+  "nombre": "Nike Cosmic Runner Light (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22617",
+  "nombre": "Under Armour Surge 5 Alternate Closure Running Shoes (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22618",
+  "nombre": "PUMA Softride One4All Slip-On Shoes (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22619",
+  "nombre": "adidas Lite Racer Adapt 7.0 Shoes (Toddler) — White"
+ },
+ {
   "codigo": "DOM-2262",
   "nombre": "adidas Predator Elite Fold-Over Tongue Firm Ground Boots"
+ },
+ {
+  "codigo": "DOM-22620",
+  "nombre": "New Balance Rave Run Hook-and-Loop (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22621",
+  "nombre": "SKECHERS Hands Free Slip-Ins: Bounder-Brisk-Burst 403822N (Toddler) — Gray"
+ },
+ {
+  "codigo": "DOM-22622",
+  "nombre": "Nike Flex Runner 4 SE (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22623",
+  "nombre": "PUMA Rebound Slam Lo Alternative Closure Shoes (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22624",
+  "nombre": "Converse Chuck Taylor All Star Lift Platform Polka Dots (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22625",
+  "nombre": "adidas Hoops 4.0 Shoes (Little Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-22626",
+  "nombre": "Nike Air Force 1 Low Toddler"
+ },
+ {
+  "codigo": "DOM-22627",
+  "nombre": "Saucony Ride Millennium Pre-School"
+ },
+ {
+  "codigo": "DOM-22628",
+  "nombre": "Smash Edge - Youth"
+ },
+ {
+  "codigo": "DOM-22629",
+  "nombre": "Rush Runner Slip-On - Youth"
  },
  {
   "codigo": "DOM-2263",
@@ -51537,28 +56437,304 @@ var ZAP_HISTORIAL = [
   "nombre": "Cure - Youth"
  },
  {
+  "codigo": "DOM-22631",
+  "nombre": "FlexFocus Lite - Youth"
+ },
+ {
+  "codigo": "DOM-22632",
+  "nombre": "Rush Runner 6.0 - Youth"
+ },
+ {
+  "codigo": "DOM-22633",
+  "nombre": "Skech-O-Saurus - Toddler"
+ },
+ {
+  "codigo": "DOM-22634",
+  "nombre": "Caven 2.0 - Toddler"
+ },
+ {
+  "codigo": "DOM-22635",
+  "nombre": "Omni 9 Grade School Running Shoes (White/Red)"
+ },
+ {
+  "codigo": "DOM-22636",
+  "nombre": "V5 RNR Grade School Running Shoes (Black/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22637",
+  "nombre": "V5 RNR Grade School Running Shoes (Black/Black/Pink Rise)"
+ },
+ {
+  "codigo": "DOM-22638",
+  "nombre": "V5 RNR Grade School Running Shoes (Off-White/Vast Grey/Silver Lilac/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22639",
+  "nombre": "V5 RNR Grade School Running Shoes (Black/Black/Anthracite)"
+ },
+ {
   "codigo": "DOM-2264",
   "nombre": "Inov-8 F-Fly Training Shoes"
+ },
+ {
+  "codigo": "DOM-22640",
+  "nombre": "V5 RNR Grade School Running Shoes (Black/Anthracite/Smoke Grey/Black)"
+ },
+ {
+  "codigo": "DOM-22641",
+  "nombre": "Dunk Low Grade School Basketball Shoes (White/Light Grey/White)"
+ },
+ {
+  "codigo": "DOM-22642",
+  "nombre": "Air Max 95 Big Bubble Neon Grade School Running Shoes (Black/Neon Yellow/Anthracite/Light Graphite)"
+ },
+ {
+  "codigo": "DOM-22643",
+  "nombre": "Vomero 5 Grade School Running Shoes (Taupe Haze/Tatto Silt/Red/Pale Ivory)"
+ },
+ {
+  "codigo": "DOM-22644",
+  "nombre": "Shai 001 Lace Up Berry Grade School Basketball Shoes (Berry)"
+ },
+ {
+  "codigo": "DOM-22645",
+  "nombre": "V5 RNR Grade School Running Shoes (Summit White/Light Crimson/Pink Foam)"
+ },
+ {
+  "codigo": "DOM-22646",
+  "nombre": "Vomero 5 Reflective Accents Grade School Running Shoes (Phantom/Cream II/Sail/Light Bone)"
+ },
+ {
+  "codigo": "DOM-22647",
+  "nombre": "Shai 001 Lace Up Cheetah Grade School Basketball Shoes (Cheetah)"
+ },
+ {
+  "codigo": "DOM-22648",
+  "nombre": "1906R Grade School Running Shoes (Silver Metallic/Black)"
+ },
+ {
+  "codigo": "DOM-22649",
+  "nombre": "V5 RNR Grade School Running Shoes (Pearl Pink/Pink Rise)"
  },
  {
   "codigo": "DOM-2265",
   "nombre": "Puma Court Ultra Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22650",
+  "nombre": "Omni 9 Grade School Running Shoes (Black/Silver)"
+ },
+ {
+  "codigo": "DOM-22651",
+  "nombre": "Air Max Moto 2K Grade School Running Shoes (Black/Pink Foam/Pink Rise)"
+ },
+ {
+  "codigo": "DOM-22652",
+  "nombre": "Air Max 95 Big Bubble Neon Preschool Running Shoes (Black/Neon Yellow/Anthracite/Light Graphite)"
+ },
+ {
+  "codigo": "DOM-22653",
+  "nombre": "Vomero 5 Preschool Running Shoes (Iron Grey/Chrome/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22654",
+  "nombre": "Vomero 5 Preschool Running Shoes (Photon Dust/Chrome/Gridiron/Sail)"
+ },
+ {
+  "codigo": "DOM-22655",
+  "nombre": "740 Preschool Running Shoes (Black/Silver Metallic)"
+ },
+ {
+  "codigo": "DOM-22656",
+  "nombre": "V5 RNR Preschool Running Shoes (Black/Black/Anthracite)"
+ },
+ {
+  "codigo": "DOM-22657",
+  "nombre": "1906R Preschool Running Shoes (Phantom)"
+ },
+ {
+  "codigo": "DOM-22658",
+  "nombre": "V5 RNR Preschool Running Shoes (Black/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22659",
+  "nombre": "Gel 1130 Preschool Running Shoes (White/Dragon Fruit)"
+ },
+ {
   "codigo": "DOM-2266",
   "nombre": "Puma Contempt Demi Training Shoes"
+ },
+ {
+  "codigo": "DOM-22660",
+  "nombre": "V5 RNR Preschool Running Shoes (Pearl Pink/Pink Rise)"
+ },
+ {
+  "codigo": "DOM-22661",
+  "nombre": "2002R Preschool Running Shoes (Black/Black Metallic)"
+ },
+ {
+  "codigo": "DOM-22662",
+  "nombre": "V5 RNR Preschool Running Shoes (Black/Pink Rise)"
+ },
+ {
+  "codigo": "DOM-22663",
+  "nombre": "Spizike Low Preschool Basketball Shoes (Black/White/Anthracite/White)"
+ },
+ {
+  "codigo": "DOM-22664",
+  "nombre": "V5 RNR Preschool Running Shoes (White/Black/Vast Grey/College Grey)"
+ },
+ {
+  "codigo": "DOM-22665",
+  "nombre": "6 Rings Preschool Basketball Shoes (Gym Red/Black/White)"
+ },
+ {
+  "codigo": "DOM-22666",
+  "nombre": "ProGrid Guide 7 Preschool Running Shoes (Pink/Black)"
+ },
+ {
+  "codigo": "DOM-22667",
+  "nombre": "Spizike Low UNC Preschool Basketball Shoes (White/Wolf Grey/Anthracite/University Blue)"
+ },
+ {
+  "codigo": "DOM-22668",
+  "nombre": "Court Borough Low Recraft - Kids"
+ },
+ {
+  "codigo": "DOM-22669",
+  "nombre": "Court Graffik - Youth"
  },
  {
   "codigo": "DOM-2267",
   "nombre": "Timberland Pro Titan Tasker 6 Inch Waterproof Alloy Toe Work Boots"
  },
  {
+  "codigo": "DOM-22670",
+  "nombre": "Court Borough Low Recraft - Youth"
+ },
+ {
+  "codigo": "DOM-22671",
+  "nombre": "Court Borough Low Recraft - Toddler"
+ },
+ {
+  "codigo": "DOM-22672",
+  "nombre": "VL Court 3.0 - Youth"
+ },
+ {
+  "codigo": "DOM-22673",
+  "nombre": "Court Borough Mid 2 - Kids"
+ },
+ {
+  "codigo": "DOM-22674",
+  "nombre": "VL Court 3.0 - Kids"
+ },
+ {
+  "codigo": "DOM-22675",
+  "nombre": "Air Diamond Turf II Patent Grade School Basketball Shoes (Black/Gym Red/Metallic Gold)"
+ },
+ {
+  "codigo": "DOM-22676",
+  "nombre": "Air Diamond Turf II Patent Infant Toddler Basketball Shoes (Black/Gym Red/Metallic Gold)"
+ },
+ {
+  "codigo": "DOM-22677",
+  "nombre": "Vomero 5 Reflective Accents Preschool Running Shoes (Vast Grey/Silver Lilac/White/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22678",
+  "nombre": "Vomero 5 Grade School Running Shoes (Vast Grey/Silver Lilac/White/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22679",
+  "nombre": "P-6000 Grade School Running Shoes (Black/Black)"
+ },
+ {
   "codigo": "DOM-2268",
   "nombre": "adidas Predator League Indoor Soccer Shoes"
  },
  {
+  "codigo": "DOM-22680",
+  "nombre": "Spizike Low Grade School Basketball Shoes (Black/Anthracite)"
+ },
+ {
+  "codigo": "DOM-22681",
+  "nombre": "Spizike Low Jam Central Grade School Basketball Shoes (Black/Green Strike/Racer Blue/Atomic Orange)"
+ },
+ {
+  "codigo": "DOM-22682",
+  "nombre": "Spizike Low Jam Central Preschool Basketball Shoes (Black/Green Strike/Racer Blue/Atomic Orange)"
+ },
+ {
+  "codigo": "DOM-22683",
+  "nombre": "Spizike Low Grade School Basketball Shoes (White/Obsidian/Grey Fog/Pink Foam)"
+ },
+ {
+  "codigo": "DOM-22684",
+  "nombre": "Vomero 5 Grade School Running Shoes (Black/Black)"
+ },
+ {
+  "codigo": "DOM-22685",
+  "nombre": "Vomero 5 Grade School Running Shoes (Vintage Lilac/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22686",
+  "nombre": "Spizike Low Grade School Basketball Shoes (White/Black/Anthracite/Laser Fuchsia)"
+ },
+ {
+  "codigo": "DOM-22687",
+  "nombre": "Vomero 5 Preschool Running Shoes (Vintage Lilac/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22688",
+  "nombre": "Vomero 5 Grade School Running Shoes (Photon Dust/Chrome/Gridiron Sail)"
+ },
+ {
+  "codigo": "DOM-22689",
+  "nombre": "Spizike Low Grade School Basketball Shoes (Cool Grey/University Red/Black/Wolf Grey)"
+ },
+ {
   "codigo": "DOM-2269",
   "nombre": "Jordan AJ 1 Mid - Mens"
+ },
+ {
+  "codigo": "DOM-22690",
+  "nombre": "Spizike Low Grade School Basketball Shoes (Black/Metallic Silver)"
+ },
+ {
+  "codigo": "DOM-22691",
+  "nombre": "Air Max 90 Chrome Yellow Grade School Running Shoes (Black/Chrome Yellow/Black)"
+ },
+ {
+  "codigo": "DOM-22692",
+  "nombre": "Air Diamond Turf II Grade School Basketball Shoes (Black/White/Fire Red/Metallic Gold)"
+ },
+ {
+  "codigo": "DOM-22693",
+  "nombre": "Little Posite Pro Premium Black And Multicolor Grade School Basketball Shoes (Black/Black/Voltage Green/Gum Dark/Brown)"
+ },
+ {
+  "codigo": "DOM-22694",
+  "nombre": "Gel 1130 Grade School Running Shoes (Pink Cloud/Cream)"
+ },
+ {
+  "codigo": "DOM-22695",
+  "nombre": "Floafers Prodigy Driver Sparkle (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22696",
+  "nombre": "Floafers Prodigy Driver Sparkle (Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-22697",
+  "nombre": "Stride Rite SRT Ames (Toddler/Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22698",
+  "nombre": "Reebok Classic Leather (Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22699",
+  "nombre": "Dr. Martens Raffe Shoe Y (Big Kid) — Black"
  },
  {
   "codigo": "DOM-227",
@@ -51569,48 +56745,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Timberland Pro Boondock 8 Inch Waterproof Composite Toe Work Boots"
  },
  {
+  "codigo": "DOM-22700",
+  "nombre": "PUMA Palermo Dora Shoes (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22701",
+  "nombre": "Converse Chuck Taylor All Star Cribster (infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22702",
+  "nombre": "Floafers Prodigy Driver Metallic (Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22703",
+  "nombre": "Floafers Prodigy Driver Metallic (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22704",
+  "nombre": "Floafers Prodigy Driver Patent (Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-22705",
+  "nombre": "Floafers Prodigy Driver Patent (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22706",
+  "nombre": "Stride Rite SRT Alfredo (Toddler/Little Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-22707",
+  "nombre": "Stride Rite Sm Mini Alfredo (Infant/Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-22708",
+  "nombre": "Stride Rite SRT Quinn (Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-22709",
+  "nombre": "Stride Rite SRT Winslow 2.0 (Toddler) — Navy"
+ },
+ {
   "codigo": "DOM-2271",
   "nombre": "Puma SkyJet Prisco Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22710",
+  "nombre": "Stride Rite SRT Juniper (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-22711",
+  "nombre": "Stride Rite SM Rockstar(Infant/Toddler) — Gold"
+ },
+ {
+  "codigo": "DOM-22712",
+  "nombre": "Stride Rite Srt Ian 2.0 (Toddler) — Purple"
+ },
+ {
+  "codigo": "DOM-22713",
+  "nombre": "Reebok Classic Leather (Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22714",
+  "nombre": "Reebok Classic Leather (Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-22715",
+  "nombre": "Reebok Classic Leather (Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22716",
+  "nombre": "Reebok Classic Leather (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22717",
+  "nombre": "FootMates Riley-Leather (Infant/Toddler/Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22718",
+  "nombre": "victoria Oslo Leather Effect & Contract (Toddler/Little Kid/Big Kid) — Green"
+ },
+ {
+  "codigo": "DOM-22719",
+  "nombre": "Dr. Martens 1460 Serena Mono J(Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-2272",
   "nombre": "Jordan Air Jordan 4 Retro x J Balvin Amazonas Mens Lifestyle Shoes (Lemonade/Lemonade)"
  },
  {
+  "codigo": "DOM-22720",
+  "nombre": "PUMA Rebound Layup Shoes (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22721",
+  "nombre": "Under Armour Grade School Size Lockdown 8 Basketball Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22722",
+  "nombre": "Dr. Martens Raffe Moc Shoes Y (Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22723",
+  "nombre": "Tsukihoshi Kids Glitz (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22724",
+  "nombre": "Tsukihoshi Kids Racer (Infant/Toddler) — Gray"
+ },
+ {
+  "codigo": "DOM-22725",
+  "nombre": "Tsukihoshi Kids Tokyo (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22726",
+  "nombre": "Tsukihoshi Kids Tokyo (Toddler/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22727",
+  "nombre": "PUMA Rebound Layup Mesh Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22728",
+  "nombre": "PUMA Rebound Layup Nubuck Arctic Hook-and-Loop Shoes (Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22729",
+  "nombre": "PUMA Rebound Layup Mid Hook-and-Loop Shoes (Little Kid) — Black"
+ },
+ {
   "codigo": "DOM-2273",
   "nombre": "Puma Club II Era The Stands Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22730",
+  "nombre": "PUMA Caven III Nubuck Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22731",
+  "nombre": "PUMA Palermo Hook And Loop Shoes (Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22732",
+  "nombre": "Johnston & Murphy Zeke Boat Shoes (Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-22733",
+  "nombre": "PUMA Easy Rider Hello Kitty and Friends Hook and Loop Shoes (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-22734",
+  "nombre": "Dr. Martens Raffe Moc Shoes J (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22735",
+  "nombre": "Sperry Authentic Original Boat Shoes (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22736",
+  "nombre": "PUMA Rebound Layup Mid Jurassic World Shoes (Big Kid) — Olive"
+ },
+ {
+  "codigo": "DOM-22737",
+  "nombre": "PUMA Skyjet Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22738",
+  "nombre": "adidas Runfalcon 3.0 Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22739",
+  "nombre": "adidas Lite Racer Adapt 7.0 Lifestyle Shoes (Little Kid/Big Kid) — White"
  },
  {
   "codigo": "DOM-2274",
   "nombre": "Puma Palermo Leather Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22740",
+  "nombre": "adidas Hoops Mid Classic Basketball Shoes (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22741",
+  "nombre": "Nike Giannis Immortality 5 (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22742",
+  "nombre": "VEJA Small V-90 Organically Traced Leather (Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22743",
+  "nombre": "VEJA Small V-90 Organically Traced Leather (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22744",
+  "nombre": "BILLY Footwear BILLY Cozy Goat (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22745",
+  "nombre": "Nike Air Max Fire (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22746",
+  "nombre": "VEJA Small Canary Veja X Marimekko (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-22747",
+  "nombre": "BILLY Footwear BILLY Goat DZ High (Little Kid/Big Kid) — Brown"
+ },
+ {
   "codigo": "DOM-22748",
   "nombre": "New Balance 9060 Lace (GS) - Vintage Indigo/Apollo Gold"
+ },
+ {
+  "codigo": "DOM-22749",
+  "nombre": "Nike Giannis Immortality 5 (Big Kid) — Green"
  },
  {
   "codigo": "DOM-2275",
   "nombre": "Johnston & Murphy Conard 2.0 Oxford Plain Toe Dress Shoes"
  },
  {
+  "codigo": "DOM-22750",
+  "nombre": "Saucony Hurricane KDZ (Little Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-22751",
+  "nombre": "Mizuno Cyclone Speed 5 (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22752",
+  "nombre": "Nike Giannis Immortality 4 (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22753",
+  "nombre": "New Balance 327 (Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-22754",
+  "nombre": "BILLY Footwear BILLY Goat DZ High (Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-22755",
+  "nombre": "L'Amour Shoes Leo (Infant/Toddler) — Neutral"
+ },
+ {
+  "codigo": "DOM-22756",
+  "nombre": "Converse Chuck Taylor All Star Malden Street Boots (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22757",
+  "nombre": "Converse Chuck Taylor All Star Malden Street Boots (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22758",
+  "nombre": "adidas CODECHAOS BOA Spikeless Golf Shoes (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22759",
+  "nombre": "Florsheim Reveal Wingtip Jr. (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2276",
   "nombre": "Oboz Bozeman II Low Hiking Shoes"
+ },
+ {
+  "codigo": "DOM-22760",
+  "nombre": "Florsheim Reveal Cap Toe Ox, Jr. (Toddler/Little Kid/Big Kid) — Black Patent"
+ },
+ {
+  "codigo": "DOM-22761",
+  "nombre": "Florsheim Reveal Bit Jr. (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22762",
+  "nombre": "Floafers Prodigy Driver Patent (Toddler/Little Kid) — Red Patent/Black"
+ },
+ {
+  "codigo": "DOM-22763",
+  "nombre": "Floafers Prodigy Driver Patent (Toddler/Little Kid) — Alaskan Blue Patent/Putty"
+ },
+ {
+  "codigo": "DOM-22764",
+  "nombre": "Floafers Prodigy Driver Patent (Big Kid) — Bone Patent/Gum"
+ },
+ {
+  "codigo": "DOM-22765",
+  "nombre": "Vans K Loafer 53 (Little Kid) — Patent Black/Black"
+ },
+ {
+  "codigo": "DOM-22766",
+  "nombre": "Dr. Martens 1460 J (Little Kid/Big Kid) — Black Patent Lamper"
+ },
+ {
+  "codigo": "DOM-22767",
+  "nombre": "Dr. Martens 1460 T (Toddler) — Black Patent Lamper"
  },
  {
   "codigo": "DOM-22768",
   "nombre": "Jordan Brand Jordan 1 Mid SE (PS) - White/Field Silver"
  },
  {
+  "codigo": "DOM-22769",
+  "nombre": "Converse Chuck Taylor All Star Malden Street Easy-On (Little Kid) — Black"
+ },
+ {
   "codigo": "DOM-2277",
   "nombre": "adidas Superskate Shoes"
+ },
+ {
+  "codigo": "DOM-22770",
+  "nombre": "Cienta 133034-03 (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-22771",
+  "nombre": "Stride Rite PW Bonnie (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22772",
+  "nombre": "Josmo Essential Walker (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22773",
+  "nombre": "Stride Rite Lacey 2.0 (Toddler/Little Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-22774",
+  "nombre": "Vans Loafer 53 (Toddler/Little Kid) — Animal Print"
+ },
+ {
+  "codigo": "DOM-22775",
+  "nombre": "Hey Dude Wendy Y Stretch Jersey (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22776",
+  "nombre": "Merrell Jungle Moc Leather (Toddler/Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22777",
+  "nombre": "Floafers Anchor (Infant) — Pink"
+ },
+ {
+  "codigo": "DOM-22778",
+  "nombre": "Hey Dude Lil Dudes (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22779",
+  "nombre": "Hey Dude Wally Stretch (Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-2278",
   "nombre": "Puma AllPro NITRO 2 Basketball Shoes"
  },
  {
+  "codigo": "DOM-22780",
+  "nombre": "Hey Dude Wally Stretch (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22781",
+  "nombre": "Hey Dude Wally Basic (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22782",
+  "nombre": "Native Shoes Jefferson Print (Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-22783",
+  "nombre": "Converse Chuck Taylor All Star Core Hi (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22784",
+  "nombre": "Converse Chuck Taylor All Star Core Ox (Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-22785",
+  "nombre": "Converse Chuck Taylor 2V Ox (Infant/Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-22786",
+  "nombre": "Vans Authentic Core (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22787",
+  "nombre": "Josmo Essential Walker (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22788",
+  "nombre": "adidas Disney Run 70s 2.0 Elastic Lace & Strap Shoes (Toddler/Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-22789",
+  "nombre": "New Balance Fresh Foam 650v1 Bungee Lace with Top Strap (Little Kid/Big Kid) — Pink"
+ },
+ {
   "codigo": "DOM-2279",
   "nombre": "PUMA X CARROTS Suede XL 2 Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22790",
+  "nombre": "Converse Chuck Taylor All Star One Strap Mystical Rainbows (Infant/Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-22791",
+  "nombre": "TOMS Cruz Double Strap (Toddler/Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-22792",
+  "nombre": "TOMS Cruz Double Strap (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22793",
+  "nombre": "TOMS Cruz Double Strap (Toddler/Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22794",
+  "nombre": "adidas Run Falcon 6 Elastic Lace & Strap (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22795",
+  "nombre": "adidas X_PLR Path Elastic Lace & Strap (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22796",
+  "nombre": "adidas X_PLR Path Elastic Lace & Strap (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22797",
+  "nombre": "adidas Marvel RunFalcon 6 Elastic Lace & Strap (Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22798",
+  "nombre": "adidas VL Court 3.0 Elastic Lace & Strap (Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-22799",
+  "nombre": "Vans Old Skool V (Infant/Toddler) — Pink"
  },
  {
   "codigo": "DOM-228",
@@ -51621,56 +57189,436 @@ var ZAP_HISTORIAL = [
   "nombre": "Timberland Euro Hiker"
  },
  {
+  "codigo": "DOM-22800",
+  "nombre": "Converse Chuck Taylor All Star Core Ox (Infant/Toddler) — Red"
+ },
+ {
+  "codigo": "DOM-22801",
+  "nombre": "L'Amour Shoes Kyle (Toddler/Little Kid) — Chestnut"
+ },
+ {
+  "codigo": "DOM-22802",
+  "nombre": "Florsheim Vibe Jr. Boys Plain Toe Saddle Shoe (Toddler/Little Kid/Big Kid) — Cognac Multi"
+ },
+ {
+  "codigo": "DOM-22803",
+  "nombre": "Florsheim Highland Canvas Plain Toe Oxford Jr. (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22804",
+  "nombre": "Florsheim Lookout Jr. Plain Toe Oxford (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22805",
+  "nombre": "Florsheim Vibe Plain Toe Oxford Jr. (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22806",
+  "nombre": "Florsheim Rolan Cap Toe Oxford (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22807",
+  "nombre": "Johnston & Murphy Upton Knit Plain Toe (Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-22808",
+  "nombre": "FootMates Todd 3 (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22809",
+  "nombre": "Kenneth Cole Reaction Klay Flex Slip (Toddler) — Tan"
+ },
+ {
   "codigo": "DOM-2281",
   "nombre": "Puma Mostro OG Slip On Sneakers"
+ },
+ {
+  "codigo": "DOM-22810",
+  "nombre": "Eastland 1955 Edition Plainview (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22811",
+  "nombre": "Converse Chuck Taylor All Star Malden Street Boots Easy-On (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22812",
+  "nombre": "Lacoste Courtcage Set Sneakers (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22813",
+  "nombre": "Johnston & Murphy Zeke Boat Shoe (Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-22814",
+  "nombre": "Stride Rite Colby (Toddler/Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22815",
+  "nombre": "Sperry Authentic Original (Toddler/Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22816",
+  "nombre": "Stride Rite Artin 5.0 (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22817",
+  "nombre": "Stride Rite SR Lighted Bow (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-22818",
+  "nombre": "Florsheim Berwyn Jr. II (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22819",
+  "nombre": "Lacoste Courtcage Set Sneakers (Little Kid) — White"
  },
  {
   "codigo": "DOM-2282",
   "nombre": "Justin Boots Norman Square Toe Pull On Cowboy Boots"
  },
  {
+  "codigo": "DOM-22820",
+  "nombre": "Camper Peu Cami First Walker Twins (Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-22821",
+  "nombre": "Sperry Authentic Original Slip On (Little Kid/Big Kid) — Orange"
+ },
+ {
+  "codigo": "DOM-22822",
+  "nombre": "Johnston & Murphy Zeke Boat Shoe (Little Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-22823",
+  "nombre": "Marjen Alex (Toddler/Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22824",
+  "nombre": "FootMates Brooklyn (Toddler/Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-22825",
+  "nombre": "Justin Whinny (Toddler/Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-22826",
+  "nombre": "Stride Rite SM Ashtyn(Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22827",
+  "nombre": "Stride Rite SM Mara Mini (Infant/Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-22828",
+  "nombre": "Dr. Martens 1460 Serena Mono T (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22829",
+  "nombre": "Dr. Martens 2976 Leonore Mono T (Toddler) — Black"
+ },
+ {
   "codigo": "DOM-2283",
   "nombre": "PUMA X LAMELO BALL MB.04 Lo Team Basketball Shoes"
+ },
+ {
+  "codigo": "DOM-22830",
+  "nombre": "Stride Rite SR Susie (Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-22831",
+  "nombre": "Ten Little Chelsea Boots (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22832",
+  "nombre": "Merrell Snowday (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22833",
+  "nombre": "Bearpaw Saige (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22834",
+  "nombre": "Marjen Sam (Toddler/Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-22835",
+  "nombre": "New Balance 410 Lace (Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22836",
+  "nombre": "Florsheim High-Rise Cap Toe Elastic Lace, Jr. Hands-Free (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22837",
+  "nombre": "Dr. Martens 1461 (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22838",
+  "nombre": "Eastland 1955 Edition Buck (Toddler/Little Kid/Big Kid) — Khaki"
+ },
+ {
+  "codigo": "DOM-22839",
+  "nombre": "Johnston & Murphy Braxton (Little Kid/Big Kid) — Brown"
  },
  {
   "codigo": "DOM-2284",
   "nombre": "adidas Retropy E5 Shoes"
  },
  {
+  "codigo": "DOM-22840",
+  "nombre": "Eastland 1955 Edition Falmouth (Toddler/Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-22841",
+  "nombre": "FootMates Cheer 3 (Infant/Toddler/Little Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-22842",
+  "nombre": "VEJA Small Canary Light Alveomesh (Toddler) — Silver"
+ },
+ {
+  "codigo": "DOM-22843",
+  "nombre": "Camper Norte K900149 (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22844",
+  "nombre": "Camper Duet (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22845",
+  "nombre": "MOON BOOT JR Park Strap (Toddler/Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22846",
+  "nombre": "mou Eskimo Special Leather (Big Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-22847",
+  "nombre": "mou Eskimo Special Leather (Little Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-22848",
+  "nombre": "mou Eskimo Suede (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22849",
+  "nombre": "MOON BOOT JR Park Lace Mid (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2285",
   "nombre": "Nike Vomero Plus"
+ },
+ {
+  "codigo": "DOM-22850",
+  "nombre": "MOON BOOT JR Park Strap (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22851",
+  "nombre": "HOKA Hopara 2 (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22852",
+  "nombre": "Clarks Wallabee K (Little Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22853",
+  "nombre": "Dr. Martens 1461 T (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-22854",
+  "nombre": "Stride Rite SRT Elliot (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22855",
+  "nombre": "Hey Dude Wally Linen (Toddler/Little Kid/Big Kid) — Neutral"
+ },
+ {
+  "codigo": "DOM-22856",
+  "nombre": "FootMates Bucky BTS (Little Kid/Big Kid) — Taupe"
+ },
+ {
+  "codigo": "DOM-22857",
+  "nombre": "New Balance 574v1 (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22858",
+  "nombre": "New Balance 574 (Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22859",
+  "nombre": "New Balance DynaSoft Reveal v4 BOA (Big Kid) — Blue"
  },
  {
   "codigo": "DOM-2286",
   "nombre": "Jordan Air Jordan 3 Retro Laser Phantom And Palomino Mens Lifestyle Shoes (Phantom/Palomino/Sail/University Red)"
  },
  {
+  "codigo": "DOM-22860",
+  "nombre": "New Balance DynaSoft Reveal v4 BOA (Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22861",
+  "nombre": "New Balance 574 Bungee Lace (Infant/Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-22862",
+  "nombre": "Vans Loafer 53 (Little Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-22863",
+  "nombre": "Florsheim Crossover Moc Toe Slip-On Jr. (Toddler/Little Kid/Big Kid) — Neutral"
+ },
+ {
+  "codigo": "DOM-22864",
+  "nombre": "Hey Dude Wally Stretch Jersey (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22865",
+  "nombre": "Floafers Prodigy Driver Faux Suede (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22866",
+  "nombre": "Floafers Pace (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22867",
+  "nombre": "Von Dutch Ryder Low Toddler"
+ },
+ {
   "codigo": "DOM-22868",
   "nombre": "Ed Hardy Geisha Low Grade-School"
+ },
+ {
+  "codigo": "DOM-22869",
+  "nombre": "Von Dutch Reese Low Pre-School"
  },
  {
   "codigo": "DOM-2287",
   "nombre": "Puma Caven 2.0 Sandstorm Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22870",
+  "nombre": "Von Dutch Ryder Low Pre-School"
+ },
+ {
+  "codigo": "DOM-22871",
+  "nombre": "Von Dutch Reese Low Toddler"
+ },
+ {
+  "codigo": "DOM-22872",
+  "nombre": "Ed Hardy Skull Butterfly Hi Pre-School"
+ },
+ {
+  "codigo": "DOM-22873",
+  "nombre": "Steve Madden Pryce Pre-School"
+ },
+ {
+  "codigo": "DOM-22874",
+  "nombre": "Ed Hardy Skull Butterfly Hi Grade-School"
+ },
+ {
+  "codigo": "DOM-22875",
+  "nombre": "Ed Hardy Geisha Low Pre-School"
+ },
+ {
+  "codigo": "DOM-22876",
+  "nombre": "Javi Elevate Pre-School"
+ },
+ {
+  "codigo": "DOM-22877",
+  "nombre": "Steve Madden Possession Pre-School"
+ },
+ {
+  "codigo": "DOM-22878",
+  "nombre": "Javi Elevate Toddler"
+ },
+ {
+  "codigo": "DOM-22879",
+  "nombre": "Steve Madden Pryce Grade-School"
+ },
+ {
   "codigo": "DOM-2288",
   "nombre": "Georgia Boots Durablend Edge 6 Inch Waterproof Alloy Toe Work Boots"
+ },
+ {
+  "codigo": "DOM-22880",
+  "nombre": "Air Force 1 Low Preschool Lifestyle Shoes (Black/Smoke Grey)"
+ },
+ {
+  "codigo": "DOM-22881",
+  "nombre": "Omni 9 Preschool Lifestyle Shoes (Fuchsia/Iridescent)"
+ },
+ {
+  "codigo": "DOM-22882",
+  "nombre": "Air Force 1 Low Valentines Day Preschool Lifestyle Shoes (University Red/University Red/Black)"
+ },
+ {
+  "codigo": "DOM-22883",
+  "nombre": "Air Force 1 Low Preschool Lifestyle Shoes (Black/Arctic Green/Anthracite)"
+ },
+ {
+  "codigo": "DOM-22884",
+  "nombre": "Dunk Low Triple Pink Preschool Lifestyle Shoe (Pink)"
  },
  {
   "codigo": "DOM-22885",
   "nombre": "Raceway Short Preschool Set (Black)"
  },
  {
+  "codigo": "DOM-22886",
+  "nombre": "Chuck Taylor All Star Ox Core - Toddler"
+ },
+ {
+  "codigo": "DOM-22887",
+  "nombre": "Old Skool V - Toddler"
+ },
+ {
+  "codigo": "DOM-22888",
+  "nombre": "Royal Prime 2.0 - Youth"
+ },
+ {
+  "codigo": "DOM-22889",
+  "nombre": "Royal Prime 2.0 - Kids"
+ },
+ {
   "codigo": "DOM-2289",
   "nombre": "Ariat Harrison Moccasin Slippers"
+ },
+ {
+  "codigo": "DOM-22890",
+  "nombre": "Spiderman Lighted - Kids"
  },
  {
   "codigo": "DOM-22891",
   "nombre": "Festival Cargo Short - Youth"
  },
  {
+  "codigo": "DOM-22892",
+  "nombre": "Classic Slip-On - Toddler"
+ },
+ {
+  "codigo": "DOM-22893",
+  "nombre": "Classic Slip-On - Kids"
+ },
+ {
+  "codigo": "DOM-22894",
+  "nombre": "Authentic - Toddler"
+ },
+ {
+  "codigo": "DOM-22895",
+  "nombre": "Spiderman Lighted - Toddler"
+ },
+ {
   "codigo": "DOM-22896",
   "nombre": "Mesh PE Short - Youth"
+ },
+ {
+  "codigo": "DOM-22897",
+  "nombre": "Zig Dynamica - Kids"
+ },
+ {
+  "codigo": "DOM-22898",
+  "nombre": "Zig Dynamica - Youth"
  },
  {
   "codigo": "DOM-22899",
@@ -51685,44 +57633,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Timberland Pro Endurance CSA 6 Inch Waterproof Steel Toe Work Boots"
  },
  {
+  "codigo": "DOM-22900",
+  "nombre": "Galaxy 8 Shoes"
+ },
+ {
+  "codigo": "DOM-22901",
+  "nombre": "One4All 2.0 Glitter Easy On Sneakers (Youth)"
+ },
+ {
+  "codigo": "DOM-22902",
+  "nombre": "Campus 00s Comfort Closure Elastic Lace Shoes (Infant-Toddler)"
+ },
+ {
+  "codigo": "DOM-22903",
+  "nombre": "BMW M Motorsport Skyrocket Lite Lace Up Sneakers (Youth)"
+ },
+ {
+  "codigo": "DOM-22904",
+  "nombre": "Jordan Air Jordan 1 Retro High OG 'Nails and Grails’ Pre-School"
+ },
+ {
+  "codigo": "DOM-22905",
+  "nombre": "Jordan Air Jordan 1 Retro High OG 'Nails and Grails’ Toddler"
+ },
+ {
+  "codigo": "DOM-22906",
+  "nombre": "Converse SHAI 001 Lace Up 'Cheetah' Grade-School"
+ },
+ {
+  "codigo": "DOM-22907",
+  "nombre": "Kurt Geiger Baby Southbank Infant"
+ },
+ {
+  "codigo": "DOM-22908",
+  "nombre": "Kurt Geiger Mini Southbank Grade-School"
+ },
+ {
+  "codigo": "DOM-22909",
+  "nombre": "Kurt Geiger Mini Southbank Toddler"
+ },
+ {
   "codigo": "DOM-2291",
   "nombre": "Puma H Street OG Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22910",
+  "nombre": "Kurt Geiger Mini Southbank Pre-School"
+ },
+ {
+  "codigo": "DOM-22911",
+  "nombre": "Nike Little Posite Pro Toddler"
+ },
+ {
+  "codigo": "DOM-22912",
+  "nombre": "Converse SHAI 001 Lace Up 'Berry' Grade-School"
+ },
+ {
+  "codigo": "DOM-22913",
+  "nombre": "Adidas Top Ten Hi OG Grade-School"
+ },
+ {
+  "codigo": "DOM-22914",
+  "nombre": "Jordan Air Jordan 1 Low Grade-School"
+ },
+ {
+  "codigo": "DOM-22915",
+  "nombre": "Kurt Geiger Mini Chelsea Combat Boots Pre-School"
+ },
+ {
+  "codigo": "DOM-22916",
+  "nombre": "Kurt Geiger Mini Chelsea Combat Boots Toddler"
+ },
+ {
+  "codigo": "DOM-22917",
+  "nombre": "Kurt Geiger Baby Chelsea Combat Boots Toddler"
+ },
+ {
+  "codigo": "DOM-22918",
+  "nombre": "Jordan Air Jordan 6 Retro 'Oreo' Toddler"
+ },
+ {
+  "codigo": "DOM-22919",
+  "nombre": "Nike Force 1 Low Toddler"
  },
  {
   "codigo": "DOM-2292",
   "nombre": "Dan Post Boots Zandor Caiman Belly Square Toe Pull On Cowboy Boots"
  },
  {
+  "codigo": "DOM-22920",
+  "nombre": "Jordan Air Jordan 3 Retro 'Play Your Way' Pre-School"
+ },
+ {
+  "codigo": "DOM-22921",
+  "nombre": "Jordan Air Jordan 3 Retro 'Play Your Way' Toddler"
+ },
+ {
+  "codigo": "DOM-22922",
+  "nombre": "New Balance 2010 'Summer Steps' Pre-School"
+ },
+ {
+  "codigo": "DOM-22923",
+  "nombre": "New Balance 2010 'Summer Steps' Grade-School"
+ },
+ {
+  "codigo": "DOM-22924",
+  "nombre": "New Balance 2010 Bungee 'Summer Steps' Toddler"
+ },
+ {
+  "codigo": "DOM-22925",
+  "nombre": "Kurt Geiger Mini Chelsea Combat Boots Grade-School"
+ },
+ {
+  "codigo": "DOM-22926",
+  "nombre": "Under Armour Arc 96 'Fresh Set' Grade-School"
+ },
+ {
+  "codigo": "DOM-22927",
+  "nombre": "Nike KD 6 'Meteorology' Toddler"
+ },
+ {
+  "codigo": "DOM-22928",
+  "nombre": "Nike KD 6 'Meteorology' Pre-School"
+ },
+ {
+  "codigo": "DOM-22929",
+  "nombre": "Kurt Geiger Mini Laney Pre-School"
+ },
+ {
   "codigo": "DOM-2293",
   "nombre": "Jordan Spizike Low Black Denim Mens Basketball Shoes (Black/University Red/Gum Medium Brown/Sail)"
+ },
+ {
+  "codigo": "DOM-22930",
+  "nombre": "New Balance 2010 Bungee 'Carbon' Toddler"
+ },
+ {
+  "codigo": "DOM-22931",
+  "nombre": "New Balance 2010 'Carbon' Pre-School"
+ },
+ {
+  "codigo": "DOM-22932",
+  "nombre": "New Balance 2010 'Carbon' Grade-School"
+ },
+ {
+  "codigo": "DOM-22933",
+  "nombre": "New Balance 9060 Grade-School"
+ },
+ {
+  "codigo": "DOM-22934",
+  "nombre": "Adidas Samba Rhinestone Pre-School"
+ },
+ {
+  "codigo": "DOM-22935",
+  "nombre": "Jordan Air Jordan 4 Retro 'Pale Ivory and Tough Red' Pre-School"
+ },
+ {
+  "codigo": "DOM-22936",
+  "nombre": "Jordan Air Jordan 5 Retro 'Black and University Blue' Toddler"
+ },
+ {
+  "codigo": "DOM-22937",
+  "nombre": "Jordan  Air Jordan 3 Retro 'True Blue' Infant"
+ },
+ {
+  "codigo": "DOM-22938",
+  "nombre": "Asics GEL-1130 Pre-School"
+ },
+ {
+  "codigo": "DOM-22939",
+  "nombre": "New Balance 9060 Pre-School"
  },
  {
   "codigo": "DOM-2294",
   "nombre": "Puma Scuderia Ferrarri Suede XL Desert Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-22940",
+  "nombre": "Nike Force 1 Low Pre-School"
+ },
+ {
+  "codigo": "DOM-22941",
+  "nombre": "Nike Air Diamond Turf 2 '49ers' Grade-School"
+ },
+ {
+  "codigo": "DOM-22942",
+  "nombre": "Jordan Air Jordan 4 Retro 'Tour Yellow' Pre-School"
+ },
+ {
+  "codigo": "DOM-22943",
+  "nombre": "Jordan Air Jordan 8 Retro 'Chrome' Grade-School"
+ },
+ {
+  "codigo": "DOM-22944",
+  "nombre": "Jordan Air Jordan 8 Retro 'Chrome' Pre-School"
+ },
+ {
+  "codigo": "DOM-22945",
+  "nombre": "Jordan Air Jordan 8 Retro 'Chrome' Toddler"
+ },
+ {
+  "codigo": "DOM-22946",
+  "nombre": "Nike Air More Uptempo Pre-School"
+ },
+ {
+  "codigo": "DOM-22947",
+  "nombre": "Jordan Air Jordan 1 Mid Grade-School"
+ },
+ {
+  "codigo": "DOM-22948",
+  "nombre": "Nike P-6000 Grade-School"
+ },
+ {
+  "codigo": "DOM-22949",
+  "nombre": "UGG Mini Bailey Bow II Boots Pre-School"
+ },
+ {
   "codigo": "DOM-2295",
   "nombre": "Javi Virtue"
+ },
+ {
+  "codigo": "DOM-22950",
+  "nombre": "Nike Air Force 1 Low Grade-School"
+ },
+ {
+  "codigo": "DOM-22951",
+  "nombre": "Asics GEL-1130 Grade-School"
+ },
+ {
+  "codigo": "DOM-22952",
+  "nombre": "Jordan Air Jordan 6 Retro 'Oreo' Grade-School"
+ },
+ {
+  "codigo": "DOM-22953",
+  "nombre": "Jordan Air Jordan 3 Retro 'Play Your Way' Grade-School"
+ },
+ {
+  "codigo": "DOM-22954",
+  "nombre": "Jordan  Air Jordan 3 Retro 'True Blue' Grade-School"
+ },
+ {
+  "codigo": "DOM-22955",
+  "nombre": "Nike Air Max 95 Grade-School"
+ },
+ {
+  "codigo": "DOM-22956",
+  "nombre": "Nike KD 6 'Meteorology' Grade-School"
  },
  {
   "codigo": "DOM-22957",
   "nombre": "Jordan Air Jordan 5 Retro 'White Metallic' Grade-School"
  },
  {
+  "codigo": "DOM-22958",
+  "nombre": "Jordan Air Jordan 4 Retro 'Toro Bravo' Pre-School"
+ },
+ {
+  "codigo": "DOM-22959",
+  "nombre": "Star Wars R2-D2 Classic Clog Preschool Sandals (White/Blue/Light Grey)"
+ },
+ {
   "codigo": "DOM-2296",
   "nombre": "Puma Inhale Color Shifting Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-22960",
+  "nombre": "Pokemon Classic Clog Preschool/Grade School Sandals (Black/Orange)"
+ },
+ {
+  "codigo": "DOM-22961",
+  "nombre": "Adilette Sandal 3 Sandals (Infant-Toddler)"
+ },
+ {
+  "codigo": "DOM-22962",
+  "nombre": "Teva Hurricane XLT Jr (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-22963",
+  "nombre": "Crocs Crocband Cruiser Sandal (Little Kids/Big Kids) — Purple"
+ },
+ {
+  "codigo": "DOM-22964",
+  "nombre": "Teva Hurricane XLT Jr Gleam (Little Kid/Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-22965",
+  "nombre": "KEEN Moxie Sandals (Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-22966",
+  "nombre": "Teva Psyclone XLT (Toddler) — Green"
+ },
+ {
+  "codigo": "DOM-22967",
+  "nombre": "Teva Toachi Hydratrek (Toddler/Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-22968",
+  "nombre": "Kamik Crab (Toddler/Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-22969",
+  "nombre": "Crocs Crocband Cruiser Sandal (Toddler) — Bone"
  },
  {
   "codigo": "DOM-2297",
   "nombre": "Ariat Pay Window Embroidered Square Toe Pull On Cowboy Boots"
  },
  {
+  "codigo": "DOM-22970",
+  "nombre": "Kamik Seaturtle 2 (Toddler/Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22971",
+  "nombre": "Reef Little Ahi Convertible (Infant/Toddler/Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-22972",
+  "nombre": "Teva Hurricane XLT Jr (Toddler) — Multi"
+ },
+ {
+  "codigo": "DOM-22973",
+  "nombre": "Stride Rite Ms. Rachel Light Up Bow Sandals (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-22974",
+  "nombre": "Merrell Hut Ultra (Little Kids/Big Kids) — Black"
+ },
+ {
+  "codigo": "DOM-22975",
+  "nombre": "Josmo Sonic The Hedgehog Lighted Sandals (Toddler/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22976",
+  "nombre": "Naturino Flower Mountain Nazca 2 Junior (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22977",
+  "nombre": "Crocs Classic Sandal V2 (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22978",
+  "nombre": "Nike Sunray Protect 4 Sandals (Infant/Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-22979",
+  "nombre": "Reef Rio Slide (Big Kid) — Khaki"
+ },
+ {
   "codigo": "DOM-2298",
   "nombre": "adidas Terrex Agravic Speed Ultra 2 Trail Running Shoes"
  },
  {
+  "codigo": "DOM-22980",
+  "nombre": "adidas Adilette Lumia (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22981",
+  "nombre": "Nike Kawa Slide (Infant/Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-22982",
+  "nombre": "Nike Calm Slide 2.0 Premium (Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22983",
+  "nombre": "Nike Calm 2.0 Slides (Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22984",
+  "nombre": "Crocs Brooklyn Sandals (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22985",
+  "nombre": "The North Face Base Camp Flip-Flops (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-22986",
+  "nombre": "Birkenstock Arizona EVA Essentials (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22987",
+  "nombre": "Birkenstock Arizona Eva Essentials Flower Buckle (Toddler/Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-22988",
+  "nombre": "Hunter Belize (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22989",
+  "nombre": "Crocs Classic Fisherman Sandals (Toddler) — Navy"
+ },
+ {
   "codigo": "DOM-2299",
   "nombre": "Propet Stability X Walking Slip On Sneakers"
+ },
+ {
+  "codigo": "DOM-22990",
+  "nombre": "Josmo Minions Slide Sandal (Toddler/Little Kid) — Yellow"
+ },
+ {
+  "codigo": "DOM-22991",
+  "nombre": "Crocs Classic Fisherman Sandals (Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-22992",
+  "nombre": "Birkenstock Milano EVA Essentials (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-22993",
+  "nombre": "Birkenstock Arizona EVA Essentials (Toddler/Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22994",
+  "nombre": "Crocs Classic Cozzzy Slippers (Toddler) — Neutral"
+ },
+ {
+  "codigo": "DOM-22995",
+  "nombre": "Josmo Mickey Mouse Aqua Sock (Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-22996",
+  "nombre": "Native Shoes Jefferson Clog (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22997",
+  "nombre": "Josmo Paw Patrol Lighted Sandals (Toddler/Little Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-22998",
+  "nombre": "Crocs Classic Clogs (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-22999",
+  "nombre": "Kurt Geiger Mini Orson Quilted Sandal Grade-School"
  },
  {
   "codigo": "DOM-230",
@@ -51733,40 +58077,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Reax 8 TR - Mens"
  },
  {
+  "codigo": "DOM-23000",
+  "nombre": "Shimmer Bow Classic Clog Infant Toddler Sandals (Bubble Ice)"
+ },
+ {
+  "codigo": "DOM-23001",
+  "nombre": "Hello Kitty And Friends Lace Classic Clog Grade School Sandals (Pink/Pink)"
+ },
+ {
+  "codigo": "DOM-23002",
+  "nombre": "Disney Frozen Olaf Classic Clog Infant Toddler Sandals (Multicolor)"
+ },
+ {
+  "codigo": "DOM-23003",
+  "nombre": "Monster Mash Classic Clog Infant Toddler Sandals (Ribbon Blue)"
+ },
+ {
+  "codigo": "DOM-23004",
+  "nombre": "Disney Frozen Elsa Classic Clog Infant Toddler Sandals (Multicolor)"
+ },
+ {
+  "codigo": "DOM-23005",
+  "nombre": "Hello Kitty And Friends Lace Infant Toddler Classic Clog Infant Toddler Sandals (Pink/Pink)"
+ },
+ {
+  "codigo": "DOM-23006",
+  "nombre": "ReactX Rejuven8 Grade School Sandals (Black/Black/Black)"
+ },
+ {
+  "codigo": "DOM-23007",
+  "nombre": "Classic Clog Preschool/Grade School Sandals (Black)"
+ },
+ {
+  "codigo": "DOM-23008",
+  "nombre": "Super Mario Classic Clog Preschool/Grade School Sandals (Blue/Green) Free Shipping"
+ },
+ {
+  "codigo": "DOM-23009",
+  "nombre": "Disney And Pixar's Lightning Mcqueen Dinoco Crocband Preschool Sandals (Multicolor)"
+ },
+ {
   "codigo": "DOM-2301",
   "nombre": "Laredo Whitaker Snip Toe Pull On Cowboy Boots"
+ },
+ {
+  "codigo": "DOM-23010",
+  "nombre": "Classic Clog - Youth"
+ },
+ {
+  "codigo": "DOM-23011",
+  "nombre": "Classic Clog - Kids"
+ },
+ {
+  "codigo": "DOM-23012",
+  "nombre": "Classic Clog - Toddler"
+ },
+ {
+  "codigo": "DOM-23013",
+  "nombre": "Floafers Lane 4 Sandals (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23014",
+  "nombre": "Columbia Techsun Adventure (Toddler/Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23015",
+  "nombre": "Teva Tanza (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23016",
+  "nombre": "KEEN Elle Backstrap (Toddler/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23017",
+  "nombre": "Stride Rite M2P Lakota (Toddler/Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23018",
+  "nombre": "KEEN Newport H2 (Toddler/Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23019",
+  "nombre": "The North Face Explore Camp Shandals (Toddler/Little Kid/Big Kid) — Bronze"
  },
  {
   "codigo": "DOM-2302",
   "nombre": "Roper Magnum Round Toe Chelsea Boots"
  },
  {
+  "codigo": "DOM-23020",
+  "nombre": "KEEN Newport Boundless Sandal (Toddler/Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23021",
+  "nombre": "KEEN Elle Backstrap (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23022",
+  "nombre": "KEEN Newport H2 (Toddler/Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23023",
+  "nombre": "Merrell Bare Steps Sandal (Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23024",
+  "nombre": "KEEN Hyperport H2 Sandals (Toddler/Little Kid) — Yellow"
+ },
+ {
+  "codigo": "DOM-23025",
+  "nombre": "KEEN Moxie Sandals (Toddler/Little Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23026",
+  "nombre": "VEJA Mini Etna Lite (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23027",
+  "nombre": "Columbia Techsun Adventure PT (Toddler/Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23028",
+  "nombre": "Birkenstock Mogami Hook-and-Loop (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23029",
+  "nombre": "KEEN Seacamp II CNX (Toddler/Little Kid/Big Kid) — Blue"
+ },
+ {
   "codigo": "DOM-2303",
   "nombre": "Justin Original Workboots Homeland Akron Waterproof Soft Toe Work Boots"
+ },
+ {
+  "codigo": "DOM-23030",
+  "nombre": "KEEN Hyperport H2 (Toddler/Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23031",
+  "nombre": "KEEN HyperFLT Clog (Toddler/Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23032",
+  "nombre": "KEEN Moxie Sandals (Toddler) — Silver"
+ },
+ {
+  "codigo": "DOM-23033",
+  "nombre": "Hunter Dottie (Toddler/Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23034",
+  "nombre": "Merrell Hydro Trekker (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23035",
+  "nombre": "KEEN Newport H2 (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23036",
+  "nombre": "KEEN Hyperport H2 Sandals (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23037",
+  "nombre": "KEEN Seacamp II CNX (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23038",
+  "nombre": "KEEN Newport H2 (Toddler) — Gray"
+ },
+ {
+  "codigo": "DOM-23039",
+  "nombre": "UGG Tazz Spotted Slippers Grade-School"
  },
  {
   "codigo": "DOM-2304",
   "nombre": "Jordan Sixty Plus - Mens"
  },
  {
+  "codigo": "DOM-23040",
+  "nombre": "UGG Tasman II Spotted Slippers Toddler"
+ },
+ {
+  "codigo": "DOM-23041",
+  "nombre": "UGG Tazz Spotted Slippers Pre-School"
+ },
+ {
+  "codigo": "DOM-23042",
+  "nombre": "Tazz Shiny Dots Slipper Grade School Sandals (Chestnut)"
+ },
+ {
+  "codigo": "DOM-23043",
+  "nombre": "Tasman Mule Slipper Grade School Boot (Chestnut)"
+ },
+ {
+  "codigo": "DOM-23044",
+  "nombre": "Tasman Slipper Grade School Sandals (Chestnut)"
+ },
+ {
+  "codigo": "DOM-23045",
+  "nombre": "Birkenstock Boston Shearling Lined Birkibuc (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23046",
+  "nombre": "UGG Lowmel Mule Grade-School"
+ },
+ {
+  "codigo": "DOM-23047",
+  "nombre": "UGG  Tasman Mule Grade-School"
+ },
+ {
+  "codigo": "DOM-23048",
+  "nombre": "Lowmel Mule Grade School Boots (Chestnut)"
+ },
+ {
+  "codigo": "DOM-23049",
+  "nombre": "Tasman II Slipper Grade School Sandals (Black)"
+ },
+ {
   "codigo": "DOM-2305",
   "nombre": "Georgia Boots Wedge 6 Inch Slip Resistant Soft Toe Work Boots"
+ },
+ {
+  "codigo": "DOM-23050",
+  "nombre": "Tazz Slipper Grade School Sandals (Chestnut)"
+ },
+ {
+  "codigo": "DOM-23051",
+  "nombre": "KEEN Seacamp II CNX (Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23052",
+  "nombre": "KEEN Seacamp II CNX (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23053",
+  "nombre": "VEJA Mini Etna Lite (Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-23054",
+  "nombre": "See Kai Run Wilder II (Toddler/Little Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23055",
+  "nombre": "KEEN Seacamp II CNX (Toddler) — Multi"
+ },
+ {
+  "codigo": "DOM-23056",
+  "nombre": "KEEN Newport Neo H2 (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23057",
+  "nombre": "KEEN Motozoa Sandal (Toddler/Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23058",
+  "nombre": "Teva Manatee (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23059",
+  "nombre": "Dr. Martens Adrian J (Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-2306",
   "nombre": "Dingo Dean Harness Motorcycle Cowboy Boot"
  },
  {
+  "codigo": "DOM-23060",
+  "nombre": "Dr. Martens Adrian Y (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23061",
+  "nombre": "Nike Revolution 7 (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23062",
+  "nombre": "PUMA Skyjet Shoes (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23063",
+  "nombre": "adidas Run Falcon 6 Elastic Lace & Strap (Infant/Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-23064",
+  "nombre": "adidas Tensor Run 4.0 Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23065",
+  "nombre": "Under Armour Flash (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23066",
+  "nombre": "New Balance Rave Run v2 Bungee Lace with Top Strap (Infant/Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23067",
+  "nombre": "Merrell Hydro Force (Little Kids/Big Kids) — Khaki"
+ },
+ {
+  "codigo": "DOM-23068",
+  "nombre": "Merrell Moab 2 Low Lace (Little Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23069",
+  "nombre": "Merrell Trail Chaser (Toddler) — Gray"
+ },
+ {
   "codigo": "DOM-2307",
   "nombre": "Puma Beisser Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23070",
+  "nombre": "Native Shoes Jefferson Roam (Toddler) — Gray"
+ },
+ {
+  "codigo": "DOM-23071",
+  "nombre": "Nike Tennis Essential Suede (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23072",
+  "nombre": "PUMA Court Classic Vulc Hook And Loop Shoes (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23073",
+  "nombre": "adidas Marvel Vl Court 3.0 Hook & Loop (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23074",
+  "nombre": "PUMA Puma Kids Court Classic Vulc Faux Suede Sneakers (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23075",
+  "nombre": "adidas Grand Court Low (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23076",
+  "nombre": "Ground Up Cheetah Print Court Sneakers (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23077",
+  "nombre": "Ground Up Bluey Light Up Athletic (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23078",
+  "nombre": "Ground Up Paw Patrol Court Sneaker (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23079",
+  "nombre": "Saucony Turbo XT (Little Kid/Big Kid) — Blue"
  },
  {
   "codigo": "DOM-2308",
   "nombre": "Nike Vomero 18 'Houston Texans'"
  },
  {
+  "codigo": "DOM-23080",
+  "nombre": "adidas Marvel Grand Court Elastic Lace & Strap (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23081",
+  "nombre": "adidas Run Falcon 6 (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23082",
+  "nombre": "Saucony Volt 1000 (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23083",
+  "nombre": "New Balance Rave Run v2 Bungee Lace with Top Strap (Little Kid/Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23084",
+  "nombre": "Under Armour Surge 4 Alternate Closure (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23085",
+  "nombre": "Under Armour Pre School Surge 5 Alternate Closure Running Shoes (Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23086",
+  "nombre": "Nike Omni (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23087",
+  "nombre": "Nike Stratos Shift 2000 (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23088",
+  "nombre": "BILLY Footwear BILLY Sport Inclusion (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23089",
+  "nombre": "Reebok Futura Dash (Little Kid/Big Kid) — Purple"
+ },
+ {
   "codigo": "DOM-2309",
   "nombre": "Propet Findley Round Toe Chukka Boots"
+ },
+ {
+  "codigo": "DOM-23090",
+  "nombre": "PUMA Softride One4All Slip-On Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23091",
+  "nombre": "BILLY Footwear Goat (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23092",
+  "nombre": "Lacoste T-Clip Set Sneakers (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23093",
+  "nombre": "adidas Grand Court 2.0 Sneaker (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23094",
+  "nombre": "adidas X_PLR Path Shoes (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23095",
+  "nombre": "BILLY Footwear BILLY Retro Jogger (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23096",
+  "nombre": "adidas Run 70s 2.0 Shoes (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23097",
+  "nombre": "adidas Marvel Spider-Man Run Falcon Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23098",
+  "nombre": "Reebok Aniwa (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23099",
+  "nombre": "Reebok Aniwa (Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-231",
@@ -51777,40 +58521,440 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Italia 70s Shoes"
  },
  {
+  "codigo": "DOM-23100",
+  "nombre": "ASICS Gel-Game (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23101",
+  "nombre": "PUMA Skyjet Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23102",
+  "nombre": "Nike LeBron Witness 10 (Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23103",
+  "nombre": "New Balance Rave Run Lace (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23104",
+  "nombre": "New Balance Rave Run v2 (Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23105",
+  "nombre": "adidas Kaptir 4.0 Shoes (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23106",
+  "nombre": "adidas Lightblaze Shoes (Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23107",
+  "nombre": "New Balance Fresh Foam Arishi Lux (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23108",
+  "nombre": "Under Armour Surge 5 Alternate Closure Running Shoes (Infant/Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23109",
+  "nombre": "Nike Stellar Ride (Big Kid) — Gray"
+ },
+ {
   "codigo": "DOM-2311",
   "nombre": "Durango PRCA Collection Shrunken Bullhide Embroidered Square Toe Pull On Cowboy Boots"
+ },
+ {
+  "codigo": "DOM-23110",
+  "nombre": "Nike Cosmic Runner (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23111",
+  "nombre": "ASICS Upcourt 6 GS (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23112",
+  "nombre": "Salomon XA Pro (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23113",
+  "nombre": "Under Armour Ascend Running Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23114",
+  "nombre": "Saucony Wind 3.0 Alternative Closure (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23115",
+  "nombre": "The North Face Altamesa (Toddler/Little Kid/Big Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23116",
+  "nombre": "New Balance Rave Run v2 (Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23117",
+  "nombre": "Nike Star Runner 5 (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23118",
+  "nombre": "Under Armour Assert 10 (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23119",
+  "nombre": "Reebok Angel Reese 1 (Little Kid/Big Kid) — Green"
  },
  {
   "codigo": "DOM-2312",
   "nombre": "Puma V-S1 Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-23120",
+  "nombre": "On Cloud Sky (Big Kid) — Coral"
+ },
+ {
+  "codigo": "DOM-23121",
+  "nombre": "Nike Vomero 18 (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23122",
+  "nombre": "Nike Pegasus 41 (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23123",
+  "nombre": "HOKA Clifton 10 (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23124",
+  "nombre": "Nike Pegasus 42 (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23125",
+  "nombre": "HOKA Clifton 10 (Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23126",
+  "nombre": "HOKA Speedgoat 7 (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23127",
+  "nombre": "HOKA Mach 7 (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23128",
+  "nombre": "New Balance 204L Lace (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23129",
+  "nombre": "HOKA Transport Freedom (Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2313",
   "nombre": "Reef Shoreline La Jolla Slip On Sneakers"
+ },
+ {
+  "codigo": "DOM-23130",
+  "nombre": "On Cloud Play 2 (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23131",
+  "nombre": "The North Face Back-To-Berkeley IV Hiker (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23132",
+  "nombre": "Salomon XA Pro Mid Waterproof (Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23133",
+  "nombre": "The North Face Fastpack II Mid Waterproof (Toddler/Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23134",
+  "nombre": "Ariat Trail Cam Wide Square Toe Western Boots (Toddler/Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23135",
+  "nombre": "Saucony Cohesion TR14 LTT (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23136",
+  "nombre": "adidas Supernova Step Running Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23137",
+  "nombre": "PUMA Softride Enzo 5 Alternative Closure Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23138",
+  "nombre": "Salomon Xa Pro V8 (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23139",
+  "nombre": "Nike Cosmic Runner SE 2 (Big Kid) — White"
  },
  {
   "codigo": "DOM-2314",
   "nombre": "Diadora Brasil Elite Veloce Ground Light Polyurethane Soccer Cleats"
  },
  {
+  "codigo": "DOM-23140",
+  "nombre": "Nike Cosmic Runner Swoosh (Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23141",
+  "nombre": "Nike Air Max Nova (Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23142",
+  "nombre": "New Balance 574 (Big Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23143",
+  "nombre": "New Balance Fresh Foam Arishi v4 Tiralux (Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23144",
+  "nombre": "Nike Cosmic Runner Light (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23145",
+  "nombre": "Nike Free Ride (Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23146",
+  "nombre": "Tsukihoshi Kids Velocity (Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23147",
+  "nombre": "Saucony Wind 3.0 (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23148",
+  "nombre": "PUMA Softride One4All Slip-On Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23149",
+  "nombre": "HOKA Rincon 4 (Big Kid) — Blue"
+ },
+ {
   "codigo": "DOM-2315",
   "nombre": "Diadora Mythos Blushield Vigore 2 Running Shoes"
+ },
+ {
+  "codigo": "DOM-23150",
+  "nombre": "Nike Sonic Fly (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23151",
+  "nombre": "New Balance ARISHI Lace (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23152",
+  "nombre": "Nike Uplift SC (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23153",
+  "nombre": "New Balance Rave Run v2 Bungee Lace with Top Strap (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23154",
+  "nombre": "New Balance 530 (Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23155",
+  "nombre": "HOKA Rincon 4 (Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23156",
+  "nombre": "New Balance DynaSoft Nitrel v6 Bungee Lace with Top Strap (Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23157",
+  "nombre": "Nike Swoosh 1 Essential (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23158",
+  "nombre": "New Balance Fresh Foam Arishi Lux Bungee Lace (Little Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23159",
+  "nombre": "adidas FortaRun 2.0 Sportswear Shoes (Big Kid) — Black"
  },
  {
   "codigo": "DOM-2316",
   "nombre": "adidas Forum Low CL Shoes"
  },
  {
+  "codigo": "DOM-23160",
+  "nombre": "PUMA One 4 All Slip-On Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23161",
+  "nombre": "Nina Rose (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23162",
+  "nombre": "Nina Bluee (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23163",
+  "nombre": "Janie and Jack Flower Flat (Toddler/Little Kids/Big Kids) — Multi"
+ },
+ {
+  "codigo": "DOM-23164",
+  "nombre": "Ground Up Disney Minnie Mouse Ballet Flats (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23165",
+  "nombre": "Michael Kors Jem Cameron (Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23166",
+  "nombre": "Nina Natty-T (Toddler) — White"
+ },
+ {
+  "codigo": "DOM-23167",
+  "nombre": "Mini Melissa Campana Papel Baby(Toddler/Little Kid) — Green"
+ },
+ {
+  "codigo": "DOM-23168",
+  "nombre": "Mini Melissa Ultragirl Classic Bow Baby (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23169",
+  "nombre": "Marjen Andie (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
   "codigo": "DOM-2317",
   "nombre": "adidas Duramo SL 2 Running Shoes"
+ },
+ {
+  "codigo": "DOM-23170",
+  "nombre": "Ground Up Bluey Ballet Flat (Toddler) — Purple"
+ },
+ {
+  "codigo": "DOM-23171",
+  "nombre": "Mini Melissa Ultragirl Springtime (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23172",
+  "nombre": "Vans Mary Jane (Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23173",
+  "nombre": "Vans Mary Jane (Infant/Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23174",
+  "nombre": "TOMS Alpargata Classic (Toddler/Little Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23175",
+  "nombre": "Ground Up Bluey Light Up Cowgirl Boots (Toddler/Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23176",
+  "nombre": "Stride Rite Claire (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23177",
+  "nombre": "Stride Rite Claire (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23178",
+  "nombre": "Stride Rite SM Kiki 2.0 (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-23179",
+  "nombre": "Stride Rite Cheyenne (Infant/Toddler) — Tan"
  },
  {
   "codigo": "DOM-2318",
   "nombre": "adidas Terrex Tracefinder Plus Trail Running Shoes"
  },
  {
+  "codigo": "DOM-23180",
+  "nombre": "SKECHERS Ultra Flex 3.0 303782L (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23181",
+  "nombre": "Converse Chuck Taylor All Star Dainty Mary Jane Disco Easy On (Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23182",
+  "nombre": "Ground Up Frozen Elsa and Anna Play Heels (Toddler/Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23183",
+  "nombre": "Nina Macey (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23184",
+  "nombre": "Converse Chuck Taylor All Star Core Ox (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23185",
+  "nombre": "Converse Chuck Taylor All Star Easy-On Velvet Bows (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23186",
+  "nombre": "Converse Chuck Taylor All Star Eva Lift Platform Bubble Flowers (Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23187",
+  "nombre": "PUMA Palermo Dora Alternative Closure Shoes (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23188",
+  "nombre": "Keds Daphne (Toddler/Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23189",
+  "nombre": "Kurt Geiger London Mini Kensington Flower (Little Kid/Big Kid) — Bone"
+ },
+ {
   "codigo": "DOM-2319",
   "nombre": "Puma Indoor Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23190",
+  "nombre": "Kurt Geiger London Mini Kensington Flower (Toddler) — Bone"
+ },
+ {
+  "codigo": "DOM-23191",
+  "nombre": "Vans Sk8-Mid Reissue V (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23192",
+  "nombre": "Tsukihoshi Kids Mako H&L 2 (Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23193",
+  "nombre": "Tsukihoshi Kids Youth Tokyo (Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23194",
+  "nombre": "Merrell Stowe Low (Little Kids/Big Kids) — Beige"
+ },
+ {
+  "codigo": "DOM-23195",
+  "nombre": "ASICS Gel-Resolution X Grade School (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23196",
+  "nombre": "Tsukihoshi Kids Rainbow (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23197",
+  "nombre": "Tsukihoshi Kids Storm (Toddler/Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23198",
+  "nombre": "Tsukihoshi Kids Charge BTS (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23199",
+  "nombre": "Tsukihoshi Kids Rainbow (Toddler/Little Kid) — Blue"
  },
  {
   "codigo": "DOM-232",
@@ -51821,40 +58965,440 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Terrex Agravic Speed Trail Running Shoes"
  },
  {
+  "codigo": "DOM-23200",
+  "nombre": "Tsukihoshi Kids Tokyo (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23201",
+  "nombre": "Tsukihoshi Kids Youth Rainbow (Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23202",
+  "nombre": "Tsukihoshi Kids Mako H&L 2 (Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23203",
+  "nombre": "Sam Edelman Maeve Michela (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23204",
+  "nombre": "Nina Nicola (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23205",
+  "nombre": "Nina Joansie (Toddler/Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23206",
+  "nombre": "Dr. Martens Polley II Bow J (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23207",
+  "nombre": "Naturino Darling (Toddler/Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23208",
+  "nombre": "Stride Rite SRT London Mary Jane (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23209",
+  "nombre": "Steve Madden Roree (Little Kid/Big Kid) — Neutral"
+ },
+ {
   "codigo": "DOM-2321",
   "nombre": "adidas Dame X Basketball Shoes"
+ },
+ {
+  "codigo": "DOM-23210",
+  "nombre": "Mini Melissa Sweet Love Chrome (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23211",
+  "nombre": "Janie and Jack Bow Flats (Toddler/Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23212",
+  "nombre": "L'Amour Shoes Natasha (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23213",
+  "nombre": "Sam Edelman Maeve Michaela (Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23214",
+  "nombre": "Naturino Valy (Toddler/Little Kid/Big Kid) — Khaki"
+ },
+ {
+  "codigo": "DOM-23215",
+  "nombre": "Sam Edelman Maeve Michela (Toddler) — Gold"
+ },
+ {
+  "codigo": "DOM-23216",
+  "nombre": "Mini Melissa Sweet Love + Disney Princess (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23217",
+  "nombre": "Sperry Mary Jane Flats (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23218",
+  "nombre": "Mini Melissa Ultragirl Classy (Toddler/Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23219",
+  "nombre": "Mini Melissa Hip Ballerina (Toddler/Little Kid) — Purple"
  },
  {
   "codigo": "DOM-2322",
   "nombre": "Puma Enzo 5 Speckle Running Shoes"
  },
  {
+  "codigo": "DOM-23220",
+  "nombre": "FootMates Laura (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23221",
+  "nombre": "FootMates Sherry 2 (Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23222",
+  "nombre": "L'Amour Shoes Alia (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23223",
+  "nombre": "Rothy's Tux Bow Mary Jane (Toddler/Little Kid/Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23224",
+  "nombre": "Dr. Martens Polley II J (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23225",
+  "nombre": "Marjen Cassie (Infant/Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23226",
+  "nombre": "Naturino Naturino Valy (Little Kid/ Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23227",
+  "nombre": "Marjen Mila (Infant/Toddler/Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23228",
+  "nombre": "Ten Little Velvet Ballet Flats (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23229",
+  "nombre": "Stride Rite SRT Nell (Toddler) — Brown"
+ },
+ {
   "codigo": "DOM-2323",
   "nombre": "Eurostar 6\" Defiant Moc - Mens"
+ },
+ {
+  "codigo": "DOM-23230",
+  "nombre": "Naturino Darling (Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23231",
+  "nombre": "Old Soles Frilly Jane (Toddler/Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23232",
+  "nombre": "On The Roger Youth (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23233",
+  "nombre": "On Cloudnova Youth (Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23234",
+  "nombre": "On Cloudswift Youth (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23235",
+  "nombre": "On The Roger CH Pro Youth (Big Kid) — Olive"
+ },
+ {
+  "codigo": "DOM-23236",
+  "nombre": "On Cloudsurfer Youth (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23237",
+  "nombre": "On Cloudnova Kids (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23238",
+  "nombre": "On Cloudswift Kids (Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23239",
+  "nombre": "Camper Spiral Comet 80356 (Toddler/Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-2324",
   "nombre": "Under Armour Arc 96 'No Maps'"
  },
  {
+  "codigo": "DOM-23240",
+  "nombre": "Ariat Fatbaby Western Boots (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23241",
+  "nombre": "Naturino Flower Mountain Doi Junior (Toddle/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23242",
+  "nombre": "Naturino Flower Mountain Riku Junior Waterproof Vl (Toddler/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23243",
+  "nombre": "Ariat Hybrid Rancher (Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-23244",
+  "nombre": "FootMates Allie (Infant/Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23245",
+  "nombre": "Old Soles Lady Jane (Toddler/Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23246",
+  "nombre": "Marjen Estrella (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23247",
+  "nombre": "Marjen Caroline (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23248",
+  "nombre": "Marjen Betty (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23249",
+  "nombre": "Sperry Piper Ballet Flats (Little Kid/Big Kid) — Gold"
+ },
+ {
   "codigo": "DOM-2325",
   "nombre": "Diadora Magic Basket Low Icona Leather Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23250",
+  "nombre": "Rothy's Big Bow Mary Jane (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23251",
+  "nombre": "Dr. Martens Polley II T (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23252",
+  "nombre": "L'Amour Shoes Alia (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23253",
+  "nombre": "L'Amour Shoes Victoria (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23254",
+  "nombre": "Sam Edelman Felicia S Flex (Little Kid/Big Kid) — Burgundy"
+ },
+ {
+  "codigo": "DOM-23255",
+  "nombre": "Rothy's Bow Mary Jane (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23256",
+  "nombre": "Naturino Naturino Catania 2 (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23257",
+  "nombre": "Cienta 400075 (Infant/Toddler) — Burgundy"
+ },
+ {
+  "codigo": "DOM-23258",
+  "nombre": "L'Amour Shoes Victoria (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23259",
+  "nombre": "L'Amour Shoes Cara (Infant/Toddler) — Black"
  },
  {
   "codigo": "DOM-2326",
   "nombre": "Puma Fade Nitro Ripstop Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-23260",
+  "nombre": "L'Amour Shoes Dottie (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-23261",
+  "nombre": "TOMS Carolina Lace-Up (Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23262",
+  "nombre": "MIA Kescia (Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23263",
+  "nombre": "Marjen Alma (Infant/Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23264",
+  "nombre": "Nina Ruthi-T (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23265",
+  "nombre": "Mini Melissa Mini Campana Papel BB (Toddler) — Purple"
+ },
+ {
+  "codigo": "DOM-23266",
+  "nombre": "Steve Madden Anaya (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23267",
+  "nombre": "Stride Rite Claire (Toddler/Little Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23268",
+  "nombre": "Sperry Bahama Mary Jane (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23269",
+  "nombre": "Mini Melissa Sweet Love + Snow White (Little Kid/Big Kid) — Blue"
+ },
+ {
   "codigo": "DOM-2327",
   "nombre": "adidas Terrex Hikster Lt Hiking Shoes"
+ },
+ {
+  "codigo": "DOM-23270",
+  "nombre": "Steve Madden Prettyy (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23271",
+  "nombre": "MIA Little Pratt-A (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23272",
+  "nombre": "Josmo Minnie Slip-On Sneaker (Toddler/Little Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23273",
+  "nombre": "Native Shoes Miles Slip-On (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23274",
+  "nombre": "MIA Mollee (Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-23275",
+  "nombre": "Steve Madden Avenue (Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23276",
+  "nombre": "TOMS Mia (Toddler/Little Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23277",
+  "nombre": "MIA Jenise (Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-23278",
+  "nombre": "Kurt Geiger London Mini Kensington Espadrille (Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23279",
+  "nombre": "Vans Authentic (Little Kid/Big Kid) — White"
  },
  {
   "codigo": "DOM-2328",
   "nombre": "PUMA X HARRY POTTER Palermo Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-23280",
+  "nombre": "Vans Mary Jane (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23281",
+  "nombre": "SKECHERS Microspec Plus - School Sweet (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23282",
+  "nombre": "Converse Chuck Taylor All Star Dainty Mary Jane (Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23283",
+  "nombre": "Converse Chuck Taylor All Star Dainty Mary Jane Checkered Easy On (Infant/Toddler) — White"
+ },
+ {
+  "codigo": "DOM-23284",
+  "nombre": "adidas Barreda Mary Jane (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23285",
+  "nombre": "TOMS Carolina Lace-Up (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23286",
+  "nombre": "Nina Sidnee (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23287",
+  "nombre": "Marjen Alma (Infant/Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23288",
+  "nombre": "Nina Tuley (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23289",
+  "nombre": "Sam Edelman Maeve Michaela (Little Kid/Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2329",
   "nombre": "adidas Grand Court 3.0 - Mens"
+ },
+ {
+  "codigo": "DOM-23290",
+  "nombre": "Ground Up Bluey Mary Jane Court Sneaker (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23291",
+  "nombre": "Stride Rite Ms Rachel Hi Friends Mary Jane (Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-23292",
+  "nombre": "Camper Peu Cami First Walker Mary Janes (Toddler) — Gray"
+ },
+ {
+  "codigo": "DOM-23293",
+  "nombre": "Cienta 56013 (Infant/Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23294",
+  "nombre": "Saucony Velocer A/C Sneaker (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23295",
+  "nombre": "Under Armour Pre School Surge 5 Alternate Closure Running Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23296",
+  "nombre": "Nike Court Legacy (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23297",
+  "nombre": "Converse Chuck Taylor 2V Ox (Infant/Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23298",
+  "nombre": "Merrell Jungle Moc Leather (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23299",
+  "nombre": "adidas Galaxy 8 Shoes (Little Kid) — Black"
  },
  {
   "codigo": "DOM-233",
@@ -51865,40 +59409,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Diadora Serifos 90 Slide Sandals"
  },
  {
+  "codigo": "DOM-23300",
+  "nombre": "adidas Grand Court Low (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23301",
+  "nombre": "Heelys Gio (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23302",
+  "nombre": "adidas Kaptir 4.0 (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23303",
+  "nombre": "adidas Kaptir 4.0 Shoes (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23304",
+  "nombre": "Heelys Minecraft Pro25 (Little Kid/Big Kid/Adult) — Multi"
+ },
+ {
+  "codigo": "DOM-23305",
+  "nombre": "PUMA Softride Enzo 5 Speckle Alternative Closure Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23306",
+  "nombre": "Saucony Cohesion TR14 LTT Trail Running Shoes (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23307",
+  "nombre": "ASICS Novablast 5 Grade School (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23308",
+  "nombre": "Under Armour Grade School Ascend Big Logo Running Shoes (Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23309",
+  "nombre": "ASICS GT-1000 13 Pre-School (Toddler/Little Kid) — Green"
+ },
+ {
   "codigo": "DOM-2331",
   "nombre": "adidas Busenitz Pro Shoes"
+ },
+ {
+  "codigo": "DOM-23310",
+  "nombre": "Under Armour Grade School Surge 5 Running Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23311",
+  "nombre": "Under Armour Pre School Size Lockdown 8 Basketball Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23312",
+  "nombre": "Nina Meryl (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23313",
+  "nombre": "Sam Edelman Maeve Shine (Toddler) — Red"
+ },
+ {
+  "codigo": "DOM-23314",
+  "nombre": "Marjen Carla (Toddler/Little Kid/Big Kid) — Animal Print"
+ },
+ {
+  "codigo": "DOM-23315",
+  "nombre": "Dr. Martens Polley II Y (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23316",
+  "nombre": "Mini Melissa Soft Ballerina (Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23317",
+  "nombre": "Rothy's Mary Jane (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23318",
+  "nombre": "Mini Melissa Mini Melissa Sophie Crush Baby (Toddler/Little Kid) — Yellow"
+ },
+ {
+  "codigo": "DOM-23319",
+  "nombre": "Stride Rite SR Mara (Toddler/Little Kid) — Brown"
  },
  {
   "codigo": "DOM-2332",
   "nombre": "Puma Mostro Mesh Slip On Sneakers"
  },
  {
+  "codigo": "DOM-23320",
+  "nombre": "Mini Melissa Ultragirl Classy (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23321",
+  "nombre": "L'Amour Shoes Rebecca (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23322",
+  "nombre": "Nina Sparklin (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23323",
+  "nombre": "Nina Izza-T (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23324",
+  "nombre": "Mini Melissa Soft Ballerina (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23325",
+  "nombre": "Stride Rite Lacey 2.0 (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23326",
+  "nombre": "Mini Melissa Pollen (Toddler/Little Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23327",
+  "nombre": "Sam Edelman Maeve Michaela (Toddler) — Animal Print"
+ },
+ {
+  "codigo": "DOM-23328",
+  "nombre": "Sam Edelman Maeve Shine (Little Kid/ Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23329",
+  "nombre": "Cienta 500-075 (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2333",
   "nombre": "adidas Predator Sala Shoes"
+ },
+ {
+  "codigo": "DOM-23330",
+  "nombre": "Stride Rite Claire (Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23331",
+  "nombre": "Sam Edelman Kelly (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23332",
+  "nombre": "Mini Melissa Campana Papel (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23333",
+  "nombre": "See Kai Run Lucia (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23334",
+  "nombre": "Mini Melissa Sweet Love BB (Toddler/Little Kid) — Clear"
+ },
+ {
+  "codigo": "DOM-23335",
+  "nombre": "Mini Melissa Furadinha Pop Baby (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23336",
+  "nombre": "Mini Melissa Mini Sophie (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23337",
+  "nombre": "Janie and Jack Denim Ballet Flats (Toddler/Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23338",
+  "nombre": "PUMA Speedcat Ballet Suede Shoes (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23339",
+  "nombre": "PUMA Replicatch Ballet Suede Shoes (Big Kid) — Black"
  },
  {
   "codigo": "DOM-2334",
   "nombre": "adidas Racer TR23 Shoes"
  },
  {
+  "codigo": "DOM-23340",
+  "nombre": "Sam Edelman Felicia Lia (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23341",
+  "nombre": "Hunter Original Kids' Classic Rain Boot (Little Kid/Big Kid) — Green"
+ },
+ {
+  "codigo": "DOM-23342",
+  "nombre": "Hunter Original Kids' Gloss Rain Boot (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23343",
+  "nombre": "BILLY Footwear BILLY Goat Hoop (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23344",
+  "nombre": "On Cloudleap (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23345",
+  "nombre": "VEJA Small Esplar Veja X Jelly Mallow (Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-23346",
+  "nombre": "Mini Melissa Mini Melissa Sweet Love Baby (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23347",
+  "nombre": "Sam Edelman Candice Cross Charm (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23348",
+  "nombre": "Polo Ralph Lauren Frazier (Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23349",
+  "nombre": "FootMates Tina 2 (Infant/Toddler) — Pink"
+ },
+ {
   "codigo": "DOM-2335",
   "nombre": "Puma Inhale Tech Street X Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23350",
+  "nombre": "Kenneth Cole Reaction Klay Captain (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23351",
+  "nombre": "Floafers Prodigy Faux Suede (Toddler/Little Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23352",
+  "nombre": "Floafers Prodigy Driver (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23353",
+  "nombre": "Floafers Prodigy Print (Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23354",
+  "nombre": "Floafers Prodigy Faux Suede (Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23355",
+  "nombre": "Floafers Prodigy Driver Faux Suede (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23356",
+  "nombre": "Floafers Prodigy Driver (Toddler/Little Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23357",
+  "nombre": "Floafers Prodigy Driver Print (Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23358",
+  "nombre": "Floafers Prodigy Driver Print (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23359",
+  "nombre": "Floafers Pace (Toddler) — Black"
  },
  {
   "codigo": "DOM-2336",
   "nombre": "adidas Nizza RF Shoes"
  },
  {
+  "codigo": "DOM-23360",
+  "nombre": "Vans Loafer 53 (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23361",
+  "nombre": "TOMS Cruz Double Strap (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23362",
+  "nombre": "SKECHERS Boundless - Color Blitz 303599L (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23363",
+  "nombre": "Steve Madden Verdict (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23364",
+  "nombre": "SKECHERS Streamline 304208L (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23365",
+  "nombre": "Nike Stratos Shift 2000 (Infant/Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23366",
+  "nombre": "SKECHERS Glide-Step Drift 303682l (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23367",
+  "nombre": "Saucony Velocer A/C Sneaker (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23368",
+  "nombre": "SKECHERS Sprinta 304065L (Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23369",
+  "nombre": "Converse Chuck Taylor All Star Easy-on Glitter & Sequins (infant/Toddler) — Pink"
+ },
+ {
   "codigo": "DOM-2337",
   "nombre": "Puma Brasil Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23370",
+  "nombre": "Converse Chuck Taylor All Star Easy-On Glitter & Sequins (Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23371",
+  "nombre": "Josmo Minnie Mouse Lighted Sneaker (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23372",
+  "nombre": "Josmo Frozen Sneakers (Toddler/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23373",
+  "nombre": "SKECHERS Cosmic Glow 2.0 303737L (Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23374",
+  "nombre": "Ground Up Bluey High Top Sneaker (Toddler/Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23375",
+  "nombre": "Naturino Ayasy (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23376",
+  "nombre": "SKECHERS Twinkle Sparks, Lighted 314473L (Little Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23377",
+  "nombre": "Vans Old Skool V (Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23378",
+  "nombre": "BILLY Footwear Classic Lace High (Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23379",
+  "nombre": "Cienta 56083 (Infant/Toddler/Little Kid/Big Kid) — Multi"
  },
  {
   "codigo": "DOM-2338",
   "nombre": "Puma Future 8 Ultimate Artificial Ground Soccer Cleats"
  },
  {
+  "codigo": "DOM-23380",
+  "nombre": "Vans Old Skool V (Infant/Toddler) — Silver"
+ },
+ {
+  "codigo": "DOM-23381",
+  "nombre": "Vans Authentic Hi 2.0 Zip (Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23382",
+  "nombre": "Vans Old Skool (Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23383",
+  "nombre": "Ground Up Bluey Glitter Rain Boots (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23384",
+  "nombre": "Ground Up Bluey Chelsea Boot (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23385",
+  "nombre": "TOMS Alpargata (Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23386",
+  "nombre": "Hey Dude Austin Lift Y Leather (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23387",
+  "nombre": "TOMS Valencia (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23388",
+  "nombre": "Hey Dude Wendy Unicorn Sparkle (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23389",
+  "nombre": "TOMS Alpargata (Little Kid/Big Kid) — Pink"
+ },
+ {
   "codigo": "DOM-2339",
   "nombre": "Under Armour Charged Surge 4 Running Shoes"
+ },
+ {
+  "codigo": "DOM-23390",
+  "nombre": "Hey Dude LILDUDE Slip-On Novelty (Infant/Toddler) — Multi"
+ },
+ {
+  "codigo": "DOM-23391",
+  "nombre": "Hey Dude Wendy Bow Tweed (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23392",
+  "nombre": "TOMS Alpargata (Toddler/Little Kid) — Yellow"
+ },
+ {
+  "codigo": "DOM-23393",
+  "nombre": "Hey Dude Wendy Luxe Leopard (Toddler) — Multi"
+ },
+ {
+  "codigo": "DOM-23394",
+  "nombre": "TOMS Clare (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23395",
+  "nombre": "TOMS Mia (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23396",
+  "nombre": "MIA Lil Khaly (Toddler/Little Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23397",
+  "nombre": "Josmo Paw Patrol Girl Lighted Sneakers (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23398",
+  "nombre": "Sam Edelman Lenny Erika (Little Kid/Big Kids) — Gold"
+ },
+ {
+  "codigo": "DOM-23399",
+  "nombre": "Under Armour Surge 4 Sneakers (Big Kid) — White"
  },
  {
   "codigo": "DOM-234",
@@ -51909,40 +59853,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma BMW M Motorsport x RS TRCk Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-23400",
+  "nombre": "Saucony Cadence (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23401",
+  "nombre": "New Balance Fresh Foam Arishi v4 (Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23402",
+  "nombre": "SKECHERS Microspec Max Advance 303859L (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23403",
+  "nombre": "Reebok Swiftstrike (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23404",
+  "nombre": "Nike V5 RNR (Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23405",
+  "nombre": "Nike V5 RNR (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23406",
+  "nombre": "Saucony Eclipse 2.0 Kdz (Little Kid/Big Kid) — Green"
+ },
+ {
+  "codigo": "DOM-23407",
+  "nombre": "SKECHERS Hands Free Slip-Ins-Vapor Foam - Heartclub 304113L (Little Kid/Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23408",
+  "nombre": "Reebok Swiftstrike (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23409",
+  "nombre": "SKECHERS D'Lites 304155L (Little Kid/Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2341",
   "nombre": "adidas Intimidation Low Shoes"
+ },
+ {
+  "codigo": "DOM-23410",
+  "nombre": "Nike Air Max Nova (Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23411",
+  "nombre": "Saucony Originals Jazz Original (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23412",
+  "nombre": "Saucony Kinvara 14 A/C Sneakers (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23413",
+  "nombre": "Saucony Ride KDZ (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23414",
+  "nombre": "SKECHERS Enchanted Heart Lights 303266L (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23415",
+  "nombre": "Saucony Flash XT (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23416",
+  "nombre": "New Balance 530 Bungee (Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23417",
+  "nombre": "New Balance 574 (Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23418",
+  "nombre": "SKECHERS Uno Gen1 310343L (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23419",
+  "nombre": "Ten Little MotionX Sneakers (Toddler/Little Kid/Big Kid) — Blue"
  },
  {
   "codigo": "DOM-2342",
   "nombre": "adidas Rivalry Lux Low Shoes"
  },
  {
+  "codigo": "DOM-23420",
+  "nombre": "adidas Lightorama Runner (Little Kid) — Green"
+ },
+ {
+  "codigo": "DOM-23421",
+  "nombre": "Nike S.T. Dynamite (Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23422",
+  "nombre": "New Balance 1440v1 (Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23423",
+  "nombre": "New Balance 1440v1 (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23424",
+  "nombre": "Saucony Cohesion FST (Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23425",
+  "nombre": "Saucony Eclipse KDZ (Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23426",
+  "nombre": "SKECHERS Divine Heart Lights 303740L (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23427",
+  "nombre": "SKECHERS Hands Free Slip-Ins-Wave 92 304053L (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23428",
+  "nombre": "SKECHERS Dream Racer 303067L (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23429",
+  "nombre": "Kurt Geiger London Laney Fringe (Little Kid/Big Kid) — Multi"
+ },
+ {
   "codigo": "DOM-2343",
   "nombre": "adidas CLIMACOOL Spw Shoes"
+ },
+ {
+  "codigo": "DOM-23430",
+  "nombre": "New Balance DynaSoft Reveal v4 BOA (Big Kid) — Coral"
+ },
+ {
+  "codigo": "DOM-23431",
+  "nombre": "KEEN Motozoa Sneaker (Toddler/Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23432",
+  "nombre": "Tsukihoshi Kids Velocity (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23433",
+  "nombre": "VEJA Small Canary Light (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23434",
+  "nombre": "Nike Air Max 270 (Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23435",
+  "nombre": "Ariat Round Up Bliss (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23436",
+  "nombre": "UGG Peyton Boots (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23437",
+  "nombre": "Pajar CANADA Galaxy Kids Hi (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23438",
+  "nombre": "SOREL Sorel Explorer III Lace WP (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23439",
+  "nombre": "Dr. Martens Genaya Hearts+Stars (Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-2344",
   "nombre": "Puma Park Lifestyle Sk8 Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-23440",
+  "nombre": "Ariat Casanova D Toe Western Boots (Toddler/Little Kid/Big Kid) — Bone"
+ },
+ {
+  "codigo": "DOM-23441",
+  "nombre": "Camper Peu Cami (Toddler/Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23442",
+  "nombre": "MOON BOOT JR Park Boots (Toddler/Little Kid/Big Kid) — Orange"
+ },
+ {
+  "codigo": "DOM-23443",
+  "nombre": "Ariat Anthem Patriot Western Boots (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23444",
+  "nombre": "Ariat Scout Zip Paddock (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23445",
+  "nombre": "Pajar CANADA Chantal (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23446",
+  "nombre": "Camper Duet (Toddler/Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23447",
+  "nombre": "MOON BOOT JR Park Lace Mid (Toddler/Little Kid/Big Kid) — Pewter"
+ },
+ {
+  "codigo": "DOM-23448",
+  "nombre": "Blundstone Range Chelsea Boot (Toddler/Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23449",
+  "nombre": "Dr. Martens 1460 Pascal (Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2345",
   "nombre": "adidas Swift Run 1.0 Shoes"
+ },
+ {
+  "codigo": "DOM-23450",
+  "nombre": "Dr. Martens 1460 Y (Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23451",
+  "nombre": "Hunter Cuddles (Little Kids/Big Kids) — Black"
+ },
+ {
+  "codigo": "DOM-23452",
+  "nombre": "Steve Madden Fifii (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23453",
+  "nombre": "MIA Elodee Too (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23454",
+  "nombre": "Mini Melissa Free Platform Slide (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23455",
+  "nombre": "Mini Melissa Free Platform Slide + Hello Kitty And Friends (Little Kid/Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23456",
+  "nombre": "Sam Edelman Bella Bay (Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-23457",
+  "nombre": "Sperry Parrotfish Flip Flop Sandals (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23458",
+  "nombre": "Josmo Gabby's Dollhouse Molded Clog (Toddler/Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23459",
+  "nombre": "Ground Up Stitch Cozy Slippers (Little Kid/Big Kid) — Brown"
  },
  {
   "codigo": "DOM-2346",
   "nombre": "New Balance 740 'Letters to Legacy'"
  },
  {
+  "codigo": "DOM-23460",
+  "nombre": "Crocs Classic Glitter Clogs (Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-23461",
+  "nombre": "Crocs Classic Glitter Clogs (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23462",
+  "nombre": "Crocs Classic Mary Jane Clogs (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23463",
+  "nombre": "Crocs Classic Mary Jane Clogs (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23464",
+  "nombre": "Crocs Handle It Rain Boots (Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23465",
+  "nombre": "Ground Up Bluey Slipper Boots (Toddler/Little Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23466",
+  "nombre": "Crocs LOL Surprise Diva Classic Clog (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23467",
+  "nombre": "Ground Up Pooh Slipper Boots (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23468",
+  "nombre": "Crocs Unfurgettable Vegan Suede Clogs (Little Kid/Big Kid) — Khaki"
+ },
+ {
+  "codigo": "DOM-23469",
+  "nombre": "Crocs Classic Camo Clogs (Little Kid/Big Kid) — Navy"
+ },
+ {
   "codigo": "DOM-2347",
   "nombre": "Lugz Brace Hi Fleece Round Toe Lace Up Boots"
+ },
+ {
+  "codigo": "DOM-23470",
+  "nombre": "Crocs Classic Superman Clogs (Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23471",
+  "nombre": "Crocs Animal Crossing Classic Clogs (Little Kid/Big Kid) — Green"
+ },
+ {
+  "codigo": "DOM-23472",
+  "nombre": "Crocs Classic Barbie Clogs (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23473",
+  "nombre": "Crocs Classic Clogs with Patterns and Graphics (Toddler/Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23474",
+  "nombre": "Crocs Toy Story Classic Clog (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23475",
+  "nombre": "Crocs Disney© Maui Classic Clogs (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23476",
+  "nombre": "Birkenstock Birki Flow (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23477",
+  "nombre": "SKECHERS Sweetheart 308374L (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23478",
+  "nombre": "MIA Salae (Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-23479",
+  "nombre": "Crocs Classic Glitter Clogs (Toddler) — Pink"
  },
  {
   "codigo": "DOM-2348",
   "nombre": "Reebok Zig Dynamica 6 - Mens"
  },
  {
+  "codigo": "DOM-23480",
+  "nombre": "Crocs Classic Crafted Canvas Clogs (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23481",
+  "nombre": "Crocs Classic Camo Clogs (Toddler) — Gray"
+ },
+ {
+  "codigo": "DOM-23482",
+  "nombre": "Crocs Classic Holiday Lights Clogs (Toddler) — Green"
+ },
+ {
+  "codigo": "DOM-23483",
+  "nombre": "Bearpaw Snuggle Martis (Little Kid/Big Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23484",
+  "nombre": "Crocs Classic Marbled Tie-Dye Clogs (Toddler) — Coral"
+ },
+ {
+  "codigo": "DOM-23485",
+  "nombre": "Crocs Classic Clogs with Patterns and Graphics (Toddler) — White"
+ },
+ {
+  "codigo": "DOM-23486",
+  "nombre": "Crocs Classic Clogs with Floral Cut Out Design (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23487",
+  "nombre": "Crocs CoComelon Classic Clog (Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-23488",
+  "nombre": "Merrell Hydro Moc (Toddler/Little Kids/Big Kids) — Black"
+ },
+ {
+  "codigo": "DOM-23489",
+  "nombre": "Crocs Classic Buckle Clogs (Toddler) — White"
+ },
+ {
   "codigo": "DOM-2349",
   "nombre": "Puma Desierto v3 PureTex Round Toe Lace Up Boots"
+ },
+ {
+  "codigo": "DOM-23490",
+  "nombre": "Crocs Bluey Classic Clogs (Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-23491",
+  "nombre": "SKECHERS Garage - Glam Racer 304351L (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23492",
+  "nombre": "PUMA Speedcat Ballet Suede Shoes (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23493",
+  "nombre": "adidas Anthony Edwards 3 Basketball (Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23494",
+  "nombre": "Steve Madden Beastie (Toddler/Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23495",
+  "nombre": "Steve Madden Heart (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23496",
+  "nombre": "Nike Stellar Ride (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23497",
+  "nombre": "The North Face Altamesa (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23498",
+  "nombre": "Nina Noula (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23499",
+  "nombre": "Bearpaw Delphi (Little Kid/Big Kid) — Brown"
  },
  {
   "codigo": "DOM-235",
@@ -51953,40 +60297,440 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Purechill Slides"
  },
  {
+  "codigo": "DOM-23500",
+  "nombre": "Salt Water Sandal by Hoy Shoes Classic Slide (Big Kid/Adult) — Tan"
+ },
+ {
+  "codigo": "DOM-23501",
+  "nombre": "Kurt Geiger London Mini Meena Eagle (Toddler/Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23502",
+  "nombre": "Birkenstock Arizona (Toddler/Little Kid/Big Kid) — Taupe"
+ },
+ {
+  "codigo": "DOM-23503",
+  "nombre": "Birkenstock Arizona - Silver Sparkling (Toddler/Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23504",
+  "nombre": "UGG Goldenstar (Little Kid/Big Kid) — Khaki"
+ },
+ {
+  "codigo": "DOM-23505",
+  "nombre": "Kurt Geiger London Mini Meena Eagle (Toddler/Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23506",
+  "nombre": "Birkenstock Arizona - Hologram (Toddler/Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23507",
+  "nombre": "Naturino See (Toddler/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23508",
+  "nombre": "Hey Dude Wendy Funk Friendship Lace (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23509",
+  "nombre": "UGG Goldenstar Clogs (Toddler) — Black"
+ },
+ {
   "codigo": "DOM-2351",
   "nombre": "Puma Pwrframe Op-1 Cyber Sneakers"
+ },
+ {
+  "codigo": "DOM-23510",
+  "nombre": "Kurt Geiger London Mini Kensingtion Slippers (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23511",
+  "nombre": "adidas Purechill — Pink"
+ },
+ {
+  "codigo": "DOM-23512",
+  "nombre": "UGG Cozy II (Toddler/Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23513",
+  "nombre": "Bogs Skyline Rain Chelsea Glitter (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23514",
+  "nombre": "KEEN Skua Durable Easy On Comfortable Waterproof (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23515",
+  "nombre": "Josmo Disney Princess Slip-On Sneaker (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23516",
+  "nombre": "Nina Adey-T (Toddler) — Gold"
+ },
+ {
+  "codigo": "DOM-23517",
+  "nombre": "Native Shoes Jefferson Print (Toddler) — Blue"
+ },
+ {
+  "codigo": "DOM-23518",
+  "nombre": "Bogs Skyline Rain Chelsea (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23519",
+  "nombre": "KEEN Skua Durable Easy On Comfortable Waterproof (Toddler/Little Kid) — Pink"
  },
  {
   "codigo": "DOM-2352",
   "nombre": "Puma Attacanto II Indoor Soccer Shoes"
  },
  {
+  "codigo": "DOM-23520",
+  "nombre": "Cienta 50000 (Infant/Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23521",
+  "nombre": "Cienta 50013 (Infant/Toddler/Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23522",
+  "nombre": "Heelys Reebok Club C (Little Kid/Big Kid/Adult) — Black"
+ },
+ {
+  "codigo": "DOM-23523",
+  "nombre": "Mini Melissa Possession Shiny BB (Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23524",
+  "nombre": "Crocs Classic Neo Puff Boots (Toddler/Little Kid/Big Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23525",
+  "nombre": "Native Shoes Miles Slip-On Sneakers (Little Kid/Big Kid) — Green"
+ },
+ {
+  "codigo": "DOM-23526",
+  "nombre": "Native Shoes Jefferson Stonewash (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23527",
+  "nombre": "Native Shoes Robbie Block (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23528",
+  "nombre": "Hunter Codys (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23529",
+  "nombre": "Merrell Jungle Moc KDZ (Little Kid/Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2353",
   "nombre": "Asics GEL-1130"
+ },
+ {
+  "codigo": "DOM-23530",
+  "nombre": "UGG Classic Hop Slip-On (Toddler) — Gray"
+ },
+ {
+  "codigo": "DOM-23531",
+  "nombre": "UGG Classic Hop Slip-On (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23532",
+  "nombre": "New Balance 204L Lace (Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23533",
+  "nombre": "Camper Right (Toddler/Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23534",
+  "nombre": "Birkenstock Boston (Toddler/Little Kid/Big Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23535",
+  "nombre": "UGG Tasman Mule (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23536",
+  "nombre": "VEJA Small Esplar Veja X Jelly Mallow (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23537",
+  "nombre": "UGG Lo Lowmel (Little Kid/Big Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23538",
+  "nombre": "UGG Cozy II Knit (Toddler/Little Kid/Big Kid) — Bone"
+ },
+ {
+  "codigo": "DOM-23539",
+  "nombre": "UGG Tazz (Little Kid/Big Kid) — Brown"
  },
  {
   "codigo": "DOM-2354",
   "nombre": "Javi Resume"
  },
  {
+  "codigo": "DOM-23540",
+  "nombre": "UGG Disquette Glisten (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23541",
+  "nombre": "UGG Classic Fluffed Slip-On (Little Kid/Big Kid) — Bronze"
+ },
+ {
+  "codigo": "DOM-23542",
+  "nombre": "UGG Bailey Slippers (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23543",
+  "nombre": "UGG Tazzelle (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23544",
+  "nombre": "UGG Disquette Glisten (Little Kid/Big Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23545",
+  "nombre": "mou Slippers Back Strap - Letter Logo (Little Kid) — Gray"
+ },
+ {
+  "codigo": "DOM-23546",
+  "nombre": "mou Slippers Suede - Letter Logo (Little Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-23547",
+  "nombre": "UGG Disquette (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23548",
+  "nombre": "UGG Tazz Shiny Dots (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23549",
+  "nombre": "Nina Diaz (Little Kid/Big Kid) — Silver"
+ },
+ {
   "codigo": "DOM-2355",
   "nombre": "And1 Athletic Slide Sandals"
+ },
+ {
+  "codigo": "DOM-23550",
+  "nombre": "Josmo Frozen Lighted Sandals (Toddler/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23551",
+  "nombre": "Ground Up Disney Princess Play Heels (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23552",
+  "nombre": "MIA Lil Jenise (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23553",
+  "nombre": "Sam Edelman Lucia Buckle (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23554",
+  "nombre": "MIA Buffy (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23555",
+  "nombre": "Steve Madden Savvy (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23556",
+  "nombre": "TOMS Diana (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23557",
+  "nombre": "Josmo Minnie Lighted River Sandals (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23558",
+  "nombre": "Josmo Frozen Lighted Sandals (Toddler/Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23559",
+  "nombre": "Stride Rite Kamila Sandals (Infant/Toddler/Little Kid) — Pink"
  },
  {
   "codigo": "DOM-2356",
   "nombre": "Puma Shibui Cat Slide Sandals"
  },
  {
+  "codigo": "DOM-23560",
+  "nombre": "Mini Melissa Mar Sandals + Disney (Little Kid/Big Kid) — Clear"
+ },
+ {
+  "codigo": "DOM-23561",
+  "nombre": "Kurt Geiger London Mini Fringe Sandals (Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23562",
+  "nombre": "Dr. Martens Klaire Y (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23563",
+  "nombre": "Nina Mila (Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23564",
+  "nombre": "Stride Rite Kamila Sandals (Infant/Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23565",
+  "nombre": "Stride Rite Summer Time (Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23566",
+  "nombre": "Dr. Martens Klaire J (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23567",
+  "nombre": "KEEN KS86 Comfortable Durable Retro Style Sneakers (Toddler/Little Kid/Big Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23568",
+  "nombre": "KEEN KS86 Sneakers (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23569",
+  "nombre": "KEEN KS86 Sneakers (Toddler/Little Kid) — Navy"
+ },
+ {
   "codigo": "DOM-2357",
   "nombre": "L.b. Evans Aristocrat Opera Slippers"
+ },
+ {
+  "codigo": "DOM-23570",
+  "nombre": "L'Amour Shoes Ruthie (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23571",
+  "nombre": "Bearpaw Caprice (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23572",
+  "nombre": "L'Amour Shoes Chloe (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23573",
+  "nombre": "Nina Charma (Toddler/Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23574",
+  "nombre": "Naturino Olya (Toddler/Little Kid) — Red"
+ },
+ {
+  "codigo": "DOM-23575",
+  "nombre": "Sam Edelman Rach Cheetah (Little Kid/Big Kid) — Brown"
+ },
+ {
+  "codigo": "DOM-23576",
+  "nombre": "Mini Melissa June (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23577",
+  "nombre": "Steve Madden Krista (Little Kid/Big Kid) — Clear"
+ },
+ {
+  "codigo": "DOM-23578",
+  "nombre": "Camper Peu Cami First Walker Mary Janes (Toddler) — Gold"
+ },
+ {
+  "codigo": "DOM-23579",
+  "nombre": "Mini Melissa Mini Melissa Ultragirl Fly III Baby (Toddler/Little Kid) — Beige"
  },
  {
   "codigo": "DOM-2358",
   "nombre": "adidas Hoops 4.0 Shoes"
  },
  {
+  "codigo": "DOM-23580",
+  "nombre": "Stride Rite Holly (Toddler) — Gold"
+ },
+ {
+  "codigo": "DOM-23581",
+  "nombre": "Nina Rose-T (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23582",
+  "nombre": "Nina Nami (Toddler/Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23583",
+  "nombre": "Naturino Jelki 2 (Toddler/Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23584",
+  "nombre": "Birkenstock Arizona - Shiny Glitter (Toddler/Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23585",
+  "nombre": "Steve Madden Cinthia (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23586",
+  "nombre": "Steve Madden Haze (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23587",
+  "nombre": "Salt Water Sandal by Hoy Shoes Sun-San - Sweetheart (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23588",
+  "nombre": "Salt Water Sandal by Hoy Shoes Sun-San - Surfer (Toddler/Little Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23589",
+  "nombre": "Salt Water Sandal by Hoy Shoes The Original Sandal (Toddler/Little Kid) — Gold"
+ },
+ {
   "codigo": "DOM-2359",
   "nombre": "Puma Voltaic Evo Premium Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23590",
+  "nombre": "Salt Water Sandal by Hoy Shoes Salt Water Original Sandals (Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23591",
+  "nombre": "Stride Rite Summer Time (Toddler) — White"
+ },
+ {
+  "codigo": "DOM-23592",
+  "nombre": "Steve Madden Elinor (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23593",
+  "nombre": "Nina Mila (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23594",
+  "nombre": "L'Amour Shoes Eden (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23595",
+  "nombre": "L'Amour Shoes Josie (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23596",
+  "nombre": "See Kai Run Gloria V (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23597",
+  "nombre": "Steve Madden Carrson (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23598",
+  "nombre": "Steve Madden Golden (Little Kid/Big Kid) — Neutral"
+ },
+ {
+  "codigo": "DOM-23599",
+  "nombre": "Steve Madden Mayson (Little Kid/Big Kid) — Tan"
  },
  {
   "codigo": "DOM-236",
@@ -51997,40 +60741,440 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Future 8 Play Indoor Soccer Shoes"
  },
  {
+  "codigo": "DOM-23600",
+  "nombre": "Nina Marysol (Little Kid/Big Kid) — Bone"
+ },
+ {
+  "codigo": "DOM-23601",
+  "nombre": "Steve Madden Adia (Little Kid/Big Kid) — White"
+ },
+ {
+  "codigo": "DOM-23602",
+  "nombre": "Steve Madden Cookie (Little Kid/Big Kid) — Neutral"
+ },
+ {
+  "codigo": "DOM-23603",
+  "nombre": "Nina Mercy (Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23604",
+  "nombre": "Steve Madden Abigl (Little Kid/Big Kid) — Khaki"
+ },
+ {
+  "codigo": "DOM-23605",
+  "nombre": "Steve Madden Kiko (Little Kid/Big Kid) — Neutral"
+ },
+ {
+  "codigo": "DOM-23606",
+  "nombre": "Nina Carla (Little Kid/Big Kid) — Silver"
+ },
+ {
+  "codigo": "DOM-23607",
+  "nombre": "Nina Larna (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23608",
+  "nombre": "Jack Rogers Girls Lauren High Wedge (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23609",
+  "nombre": "Mini Melissa Aranha 79 II (Little Kid/Big Kid) — Black"
+ },
+ {
   "codigo": "DOM-2361",
   "nombre": "adidas Lightblaze Glow Shoes"
+ },
+ {
+  "codigo": "DOM-23610",
+  "nombre": "L'Amour Shoes Leigh (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23611",
+  "nombre": "L'Amour Shoes Ella (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23612",
+  "nombre": "KEEN Hightrail Waterproof Hiking Shoes (Little Kid/Big Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23613",
+  "nombre": "KEEN Zionic ADV Sandals (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23614",
+  "nombre": "KEEN Zionic ADV Sandals (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23615",
+  "nombre": "Naturino Fersie (Toddler) — Beige"
+ },
+ {
+  "codigo": "DOM-23616",
+  "nombre": "Naturino Falcotto Mipos (Toddler) — Beige"
+ },
+ {
+  "codigo": "DOM-23617",
+  "nombre": "Naturino See (Toddler/Little Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23618",
+  "nombre": "Josmo Paw Patrol Lighted River Sandal (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23619",
+  "nombre": "Nina Tuley (Toddler/Little Kid) — Silver"
  },
  {
   "codigo": "DOM-2362",
   "nombre": "Puma Carter Leather Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-23620",
+  "nombre": "See Kai Run Gloria V (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23621",
+  "nombre": "Mini Melissa Mini Melissa Hip Heart Ballerina Baby (Toddler/Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23622",
+  "nombre": "Mini Melissa Fly Sandals III (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-23623",
+  "nombre": "Mini Melissa Aranha 79 II (Toddler/Little Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23624",
+  "nombre": "Mini Melissa Smash (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23625",
+  "nombre": "KEEN Jasper III Sneakers (Toddler/Little Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23626",
+  "nombre": "KEEN KNX Lace Up Lightweight Barefoot Feel Sneakers (Toddler/Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23627",
+  "nombre": "KEEN Puffrider Insulated Waterproof Durable Easy On (Little Kid) — Purple"
+ },
+ {
+  "codigo": "DOM-23628",
+  "nombre": "KEEN Hypowser Waterproof Chukka (Toddler/Little Kid) — Taupe"
+ },
+ {
+  "codigo": "DOM-23629",
+  "nombre": "Nina Cameena (Toddler/Little Kid/Big Kid) — Multi"
+ },
+ {
   "codigo": "DOM-2363",
   "nombre": "Puma Astro Play Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23630",
+  "nombre": "Mini Melissa Starry (Toddler/Little Kid) — Navy"
+ },
+ {
+  "codigo": "DOM-23631",
+  "nombre": "Mini Melissa Aranha 79 II (Little Kid/Big Kid) — Beige"
+ },
+ {
+  "codigo": "DOM-23632",
+  "nombre": "Jack Rogers Lauren Flat Sandals (Little Kid/Big Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23633",
+  "nombre": "Kurt Geiger London Mini Orson Hearts (Little Kid/Big Kid) — Bone"
+ },
+ {
+  "codigo": "DOM-23634",
+  "nombre": "Hunter Finley (Toddler/Little Kid) — Pink"
+ },
+ {
+  "codigo": "DOM-23635",
+  "nombre": "Salt Water Sandal by Hoy Shoes Sun-San - Sweetheart (Toddler/Little Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23636",
+  "nombre": "Nina Alisia (Little Kid/Big Kid) — Blue"
+ },
+ {
+  "codigo": "DOM-23637",
+  "nombre": "Nina Lacey (Toddler/Little Kid/Big Kid) — Gold"
+ },
+ {
+  "codigo": "DOM-23638",
+  "nombre": "UGG Adventurer Sandals (Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-23639",
+  "nombre": "UGG Goldenglow (Toddler/Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-2364",
   "nombre": "Puma Ultra 5 Match Soccer Cleats"
  },
  {
+  "codigo": "DOM-23640",
+  "nombre": "See Kai Run Brook III (Infant/Toddler) — Pink"
+ },
+ {
+  "codigo": "DOM-23641",
+  "nombre": "Kurt Geiger London Baby Kensington Fisherman (Infant) — Multi"
+ },
+ {
+  "codigo": "DOM-23642",
+  "nombre": "Stride Rite SRT Archie 2.0 (Toddler) — Tan"
+ },
+ {
+  "codigo": "DOM-23643",
+  "nombre": "Dr. Martens Klaire T (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-23644",
+  "nombre": "Dr. Martens Klaire Y (Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23645",
+  "nombre": "Reef Little Water Vista (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-23646",
+  "nombre": "Nina Dance-T (Toddler/Little Kid/Big Kid) — Tan"
+ },
+ {
+  "codigo": "DOM-23647",
+  "nombre": "Kurt Geiger London Mini Orson (Toddler) — Multi"
+ },
+ {
+  "codigo": "DOM-23648",
+  "nombre": "Kurt Geiger London Mini Orson (Toddler/Little Kid/Big Kid) — Multi"
+ },
+ {
+  "codigo": "DOM-23649",
+  "nombre": "Lugz Trax Lace Up Sneakers — Black"
+ },
+ {
   "codigo": "DOM-2365",
   "nombre": "adidas Busenitz Vulc II Shoes"
+ },
+ {
+  "codigo": "DOM-23650",
+  "nombre": "Cole Haan Grand Atlantic Penny Loafer — Brown"
+ },
+ {
+  "codigo": "DOM-23651",
+  "nombre": "Rush by Gordon Rush Fulton Oxford Plain Toe Dress Shoes — Black"
+ },
+ {
+  "codigo": "DOM-23652",
+  "nombre": "PUMA Electron 2.0 Mesh Training Shoes — Black"
+ },
+ {
+  "codigo": "DOM-23653",
+  "nombre": "New Balance Rave Run v2 (Big Kid) — Negro/Blanco"
+ },
+ {
+  "codigo": "DOM-23654",
+  "nombre": "Floafers Prodigy Driver Patent (Big Kid) — Black Patent/Black"
+ },
+ {
+  "codigo": "DOM-23655",
+  "nombre": "Florsheim Rucci Jr. Wing Tip Oxford (Toddler/Little Kid/Big Kid) — Negro"
+ },
+ {
+  "codigo": "DOM-23656",
+  "nombre": "adidas Gazelle Bold (Big Kid) — Alumina/Rosa"
+ },
+ {
+  "codigo": "DOM-23657",
+  "nombre": "adidas Runfalcon 5 Running Shoes — Off White / Core Black / Lime Burst"
+ },
+ {
+  "codigo": "DOM-23658",
+  "nombre": "Diamond Supply Co. YC Runner Skate Shoe — Black"
+ },
+ {
+  "codigo": "DOM-23659",
+  "nombre": "Lugz Trax Lace Up Sneakers — White"
  },
  {
   "codigo": "DOM-2366",
   "nombre": "Puma Brasil Capoeira Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-23660",
+  "nombre": "PUMA AGF Evonknit C9 Training Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-23661",
+  "nombre": "adidas Copa Pure IV Club Firm Ground / Multi Ground Soccer Cleats — Black"
+ },
+ {
+  "codigo": "DOM-23662",
+  "nombre": "SeaVees SeaChange High Top Sneakers"
+ },
+ {
+  "codigo": "DOM-23663",
+  "nombre": "Justin Boots Zila Moccasin Booties"
+ },
+ {
+  "codigo": "DOM-23664",
+  "nombre": "Cole Haan Viana 75 Pointed Toe Pump"
+ },
+ {
+  "codigo": "DOM-23665",
+  "nombre": "Nike Victori One Slides — White/Black/White"
+ },
+ {
+  "codigo": "DOM-23666",
+  "nombre": "SKECHERS Meditation Luxe - Heart Breaker — White/Silver"
+ },
+ {
+  "codigo": "DOM-23667",
+  "nombre": "Sam & Libby Leanne — Black"
+ },
+ {
+  "codigo": "DOM-23668",
+  "nombre": "Cole Haan Go-To Valinda Ballet Flats — Cashmere Rose Suede"
+ },
+ {
+  "codigo": "DOM-23669",
+  "nombre": "Vans Authentic — Color Theory Pink Fizz"
+ },
+ {
   "codigo": "DOM-2367",
   "nombre": "Puma Transport Running Shoes"
+ },
+ {
+  "codigo": "DOM-23670",
+  "nombre": "Roxy Bayshore Plus Slip-On — White"
+ },
+ {
+  "codigo": "DOM-23671",
+  "nombre": "PUMA Suede XL Hairy — Alpine Snow"
+ },
+ {
+  "codigo": "DOM-23672",
+  "nombre": "Reef Ginger Slide Sandal — Cream / Tan"
+ },
+ {
+  "codigo": "DOM-23673",
+  "nombre": "MIA Letizia Boot — Stone"
+ },
+ {
+  "codigo": "DOM-23674",
+  "nombre": "Nike Marina Women's Slides — Barely Green/Mica Green"
+ },
+ {
+  "codigo": "DOM-23675",
+  "nombre": "Nike Offcourt Adjust Women's Slides — Black/Black/White"
+ },
+ {
+  "codigo": "DOM-23676",
+  "nombre": "Journee Collection REBEL ZIP-UP BOOTIES IN VEGAN LEATHER - Leopard"
+ },
+ {
+  "codigo": "DOM-23677",
+  "nombre": "Journee Collection KELLEE BLOCK HEELED MULES IN LEATHER - Off White"
+ },
+ {
+  "codigo": "DOM-23678",
+  "nombre": "Journee Collection JOSSETTE BLOCK HEEL MULES IN LEATHER - Pink"
+ },
+ {
+  "codigo": "DOM-23679",
+  "nombre": "Journee Collection JETTAH STRAPPY BLOCK HEELS IN LEATHER - Tan and Bone Leather"
  },
  {
   "codigo": "DOM-2368",
   "nombre": "Avia Avi-Forte 2.0 Running Shoes"
  },
  {
+  "codigo": "DOM-23680",
+  "nombre": "Journee Collection DENALI STRAPPY HEELS IN VEGAN LEATHER - Red PU"
+ },
+ {
+  "codigo": "DOM-23681",
+  "nombre": "Journee Collection WINDY STATEMENT MARY JANE PUMP HEELS IN NARROW - Red"
+ },
+ {
+  "codigo": "DOM-23682",
+  "nombre": "Journee Collection HESSTER D'ORSAY PUMP HEELS IN PATENT - Tan"
+ },
+ {
+  "codigo": "DOM-23683",
+  "nombre": "Journee Collection ALLANA POINTED TOE KITTEN HEELS IN MESH - Tan Mesh"
+ },
+ {
+  "codigo": "DOM-23684",
+  "nombre": "Journee Collection SIMONNE WARM SHADE PUMP HEELS IN NARROW - Honey"
+ },
+ {
+  "codigo": "DOM-23685",
+  "nombre": "Journee Collection YVON WARM SHADE STILETTO PUMP HEELS IN NARROW - Shell"
+ },
+ {
+  "codigo": "DOM-23686",
+  "nombre": "Journee Collection ISADORAH MARY JANE HEELS IN VEGAN LEATHER - Gold PU"
+ },
+ {
+  "codigo": "DOM-23687",
+  "nombre": "Lugz Clipper Protege Classic Slip On Sneakers — Black"
+ },
+ {
+  "codigo": "DOM-23688",
+  "nombre": "Keds Double Decker Canvas Slip On Sneakers — Off White"
+ },
+ {
+  "codigo": "DOM-23689",
+  "nombre": "SeaVees Monterey x Trina Turk Graphic Lace Up Sneakers — Blue"
+ },
+ {
   "codigo": "DOM-2369",
   "nombre": "Puma Softride Carson Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23690",
+  "nombre": "Sperry Crest Twin Gore Camo Slip On Sneakers — Off White"
+ },
+ {
+  "codigo": "DOM-23691",
+  "nombre": "Avia Avi Coast 2.0 Walking Shoe — Off White"
+ },
+ {
+  "codigo": "DOM-23692",
+  "nombre": "Propet Washable Walker Walking Shoes — Grey"
+ },
+ {
+  "codigo": "DOM-23693",
+  "nombre": "Corkys Room Service Pull On Platform Round Toe Boot — Beige"
+ },
+ {
+  "codigo": "DOM-23694",
+  "nombre": "Keds Scout IV Switch Splash Lace Up Boots — Green"
+ },
+ {
+  "codigo": "DOM-23695",
+  "nombre": "Lugz Rucker Hi Faux Fur Round Toe Lace Up Boots — Brown/Purple"
+ },
+ {
+  "codigo": "DOM-23696",
+  "nombre": "COCONUTS by Matisse Limelight Slide Sandal — Orange"
+ },
+ {
+  "codigo": "DOM-23697",
+  "nombre": "Corkys Bless Her Heart Footbed Sandal — Beige/Grey"
+ },
+ {
+  "codigo": "DOM-23698",
+  "nombre": "SKECHERS Martha Stewart Ultra Flex 3.0 Slip-In Shine On Us — Navy Knit/White"
+ },
+ {
+  "codigo": "DOM-23699",
+  "nombre": "REEBOK Cityride — Grey/Silver Met/White"
  },
  {
   "codigo": "DOM-237",
@@ -52041,28 +61185,272 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma FlexFocus Lite Modern Running Shoes"
  },
  {
+  "codigo": "DOM-23700",
+  "nombre": "STARTER Fastbreak Low X — (Lace) White/Grey/Lavender"
+ },
+ {
+  "codigo": "DOM-23701",
+  "nombre": "STARTER Fastbreak Low X — Black/Fuchsia"
+ },
+ {
+  "codigo": "DOM-23702",
+  "nombre": "NIKE Victori One Print — White/Metallic Gold"
+ },
+ {
+  "codigo": "DOM-23703",
+  "nombre": "PUMA Cool Cat 2.0 — (Tossed Pattern) Bridal Rose/Metallic Gold/Puma Silver"
+ },
+ {
+  "codigo": "DOM-23704",
+  "nombre": "KAYLEEN Slingback Pump — Black"
+ },
+ {
+  "codigo": "DOM-23705",
+  "nombre": "Reebok NFX Trainer 2 — Black/Neon Cherry/White"
+ },
+ {
+  "codigo": "DOM-23706",
+  "nombre": "Reebok Mundo — Glass Blue/Batik Blue/White"
+ },
+ {
+  "codigo": "DOM-23707",
+  "nombre": "Andrea Casual Athletic Sneakers with Cushioned Sole — Black"
+ },
+ {
+  "codigo": "DOM-23708",
+  "nombre": "Andrea Athletic-Inspired Comfort Sneakers — Black"
+ },
+ {
+  "codigo": "DOM-23709",
+  "nombre": "Skechers Foamies: Glitzy — Black"
+ },
+ {
   "codigo": "DOM-2371",
   "nombre": "And1 Nothing But Net Slide Sandals"
+ },
+ {
+  "codigo": "DOM-23710",
+  "nombre": "Skechers Foamies: Arch Fit Footsteps - Pearl — Blush"
+ },
+ {
+  "codigo": "DOM-23711",
+  "nombre": "Jellypop Women's Energy Sneaker — Black"
+ },
+ {
+  "codigo": "DOM-23712",
+  "nombre": "Blowfish Malibu Women's Hangout Slip On Sneaker — White"
+ },
+ {
+  "codigo": "DOM-23713",
+  "nombre": "Blowfish Malibu Women's Sadie Sun Lace Up Sneaker — White / Daisy / Floral"
+ },
+ {
+  "codigo": "DOM-23714",
+  "nombre": "Sam and Libby Women's Fredi Mary Jane Flat — Cream Linen"
+ },
+ {
+  "codigo": "DOM-23715",
+  "nombre": "b.o.c Women's Hensley Floral Thong Sandal — Light Blue"
+ },
+ {
+  "codigo": "DOM-23716",
+  "nombre": "HEYDUDE Women's Maui Breeze Toe Loop Sandal — Black"
+ },
+ {
+  "codigo": "DOM-23717",
+  "nombre": "Madden Girl Women's Hailey Sandal — Cognac"
+ },
+ {
+  "codigo": "DOM-23718",
+  "nombre": "DV Dolce Vita Women's Landon Dress Sandal — Toffee"
+ },
+ {
+  "codigo": "DOM-23719",
+  "nombre": "Blowfish Malibu Women's Ez Does Knit Flat — Black"
  },
  {
   "codigo": "DOM-2372",
   "nombre": "adidas Hoops 4.0 Mid Shoes"
  },
  {
+  "codigo": "DOM-23720",
+  "nombre": "Madden Girl Saffron — Black"
+ },
+ {
+  "codigo": "DOM-23721",
+  "nombre": "Madden Girl Georgiie — Natural Raffia"
+ },
+ {
+  "codigo": "DOM-23722",
+  "nombre": "Sam & Libby Hanfleur — Cuoio"
+ },
+ {
+  "codigo": "DOM-23723",
+  "nombre": "Madden Girl Lullaby — Black Fabric"
+ },
+ {
+  "codigo": "DOM-23724",
+  "nombre": "Journee Collection Theah — Champagne"
+ },
+ {
+  "codigo": "DOM-23725",
+  "nombre": "Nine West Disko — Pink Patent"
+ },
+ {
+  "codigo": "DOM-23726",
+  "nombre": "Bandolino Adana — Light Pink Patent"
+ },
+ {
+  "codigo": "DOM-23727",
+  "nombre": "Anne Klein Cavina — Nude Patent"
+ },
+ {
+  "codigo": "DOM-23728",
+  "nombre": "Journee Collection Oreta — Beige"
+ },
+ {
+  "codigo": "DOM-23729",
+  "nombre": "Jessica Simpson Fulian Ankle Strap Block Heel Pump — Silver"
+ },
+ {
   "codigo": "DOM-2373",
   "nombre": "adidas Adizero Aruku Shoes"
+ },
+ {
+  "codigo": "DOM-23730",
+  "nombre": "Journee Collection Sylvia Pumps — Tan PU"
+ },
+ {
+  "codigo": "DOM-23731",
+  "nombre": "Journee Collection Vidda — Black"
+ },
+ {
+  "codigo": "DOM-23732",
+  "nombre": "Journee Collection Freeda — Black"
+ },
+ {
+  "codigo": "DOM-23733",
+  "nombre": "MIA MLE-Pascha — Sand"
+ },
+ {
+  "codigo": "DOM-23734",
+  "nombre": "Blowfish Malibu Marshlo 3 Espadrille Sandals — Multi"
+ },
+ {
+  "codigo": "DOM-23735",
+  "nombre": "Steve Madden Tilly — Black"
+ },
+ {
+  "codigo": "DOM-23736",
+  "nombre": "Journee Collection Markka — Bone"
+ },
+ {
+  "codigo": "DOM-23737",
+  "nombre": "Journee Collection Underwood — White"
+ },
+ {
+  "codigo": "DOM-23738",
+  "nombre": "Journee Collection Taliah — Bone"
+ },
+ {
+  "codigo": "DOM-23739",
+  "nombre": "Cougar Arlo — Black"
  },
  {
   "codigo": "DOM-2374",
   "nombre": "Puma Neutron Training Shoes"
  },
  {
+  "codigo": "DOM-23740",
+  "nombre": "PAWZ Lynx Short Boots — Black"
+ },
+ {
+  "codigo": "DOM-23741",
+  "nombre": "Madden Girl Jumper — Ballet Pink"
+ },
+ {
+  "codigo": "DOM-23742",
+  "nombre": "Reebok Hammer Street (Blue/Pink/Gum)"
+ },
+ {
+  "codigo": "DOM-23743",
+  "nombre": "Puma Super Team SD (New Navy-Puma Black)"
+ },
+ {
+  "codigo": "DOM-23744",
+  "nombre": "Reebok Club C Grounds UK (Aqua/Orange/Gum)"
+ },
+ {
+  "codigo": "DOM-23745",
+  "nombre": "Puma Blaze of Glory “ReverseClas” (White/Black)"
+ },
+ {
+  "codigo": "DOM-23746",
+  "nombre": "Reebok Classic Nylon - Kids — Dark Indigo/White"
+ },
+ {
+  "codigo": "DOM-23747",
+  "nombre": "AVIA Rex — Medieval Blue"
+ },
+ {
+  "codigo": "DOM-23748",
+  "nombre": "Reebok NFX Trainer 2 — Hazy Green/Black/White"
+ },
+ {
+  "codigo": "DOM-23749",
+  "nombre": "Reebok Energen Lux — Black/Grey/White"
+ },
+ {
   "codigo": "DOM-2375",
   "nombre": "adidas Spezialist Indoor Shoes"
  },
  {
+  "codigo": "DOM-23750",
+  "nombre": "AVIA Move — Moonbeam/Black/Sand Papyrus"
+ },
+ {
+  "codigo": "DOM-23751",
+  "nombre": "Reebok Club C Grounds UK 1.0 — Espresso/Breakout Blue/Chalk"
+ },
+ {
+  "codigo": "DOM-23752",
+  "nombre": "Reebok Court LXS — Black/White/New Grey 1"
+ },
+ {
+  "codigo": "DOM-23753",
+  "nombre": "Journee Collection ALARA CHELSEA BOOTIES IN VEGAN LEATHER - Natural PU"
+ },
+ {
+  "codigo": "DOM-23754",
+  "nombre": "Public Desire Robin Gold Wide Strappy Square Toe Mid Block Heels"
+ },
+ {
+  "codigo": "DOM-23755",
+  "nombre": "Journee Collection EMALYNN SLIDE SANDALS IN VEGAN LEATHER - Blue PU"
+ },
+ {
+  "codigo": "DOM-23756",
+  "nombre": "Journee Collection TOMI BRAIDED FLIP FLOP SANDAL - Tan"
+ },
+ {
+  "codigo": "DOM-23757",
+  "nombre": "Journee Collection PRIZZIE SLIP ON FLAT SANDALS - Champagne"
+ },
+ {
+  "codigo": "DOM-23758",
+  "nombre": "Javi Elect (Toddler) — Negro/Blanco"
+ },
+ {
+  "codigo": "DOM-23759",
+  "nombre": "Steve Madden Possession (Toddler) — Negro"
+ },
+ {
   "codigo": "DOM-2376",
   "nombre": "Puma BMW M Motorsport Vis2K Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-23760",
+  "nombre": "Javi Elevate (Toddler) — Negro"
  },
  {
   "codigo": "DOM-2377",
