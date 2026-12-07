@@ -61457,6 +61457,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Lugz Clipper Slip On Sneakers"
  },
  {
+  "codigo": "DOM-23778",
+  "nombre": "NIKE Guard Stay"
+ },
+ {
+  "codigo": "DOM-23779",
+  "nombre": "NIKE Guard Stay"
+ },
+ {
   "codigo": "DOM-2378",
   "nombre": "Puma Rebound LayUp Lo Nubuck Lace Up Sneakers"
  },
@@ -61833,6 +61841,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas X_PLR Path Shoes"
  },
  {
+  "codigo": "DOM-24629",
+  "nombre": "Princess Polly Flow Rider No Waist Low Rise Bootleg Jean Vintage Blue Wash"
+ },
+ {
   "codigo": "DOM-2463",
   "nombre": "Puma Scuderia Ferrari Vis2K Lace Up Sneakers"
  },
@@ -61957,6 +61969,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Converse Madison Ox — Black"
  },
  {
+  "codigo": "DOM-24905",
+  "nombre": "CIS Walter's Foam Heel Cushions"
+ },
+ {
   "codigo": "DOM-2491",
   "nombre": "Converse Chuck Taylor All Star Hi — (Lace) Icy Demeanor / Vintage White / Black"
  },
@@ -61993,6 +62009,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Skechers Go Walk Joy Aurora Wide — Navy"
  },
  {
+  "codigo": "DOM-24995",
+  "nombre": "Public Desire UK Shipping Protection"
+ },
+ {
   "codigo": "DOM-250",
   "nombre": "Crocs Classic Beach Clog Nácar (Niños · Niños pequeños)"
  },
@@ -62001,8 +62021,32 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Run Swift 3 Wide — Black / White"
  },
  {
+  "codigo": "DOM-25003",
+  "nombre": "CIS Walter's Gel Sandal Cushion"
+ },
+ {
   "codigo": "DOM-2501",
   "nombre": "Nike V5 RNR — Summit White / Lt Orewood Brown / Sail / Black"
+ },
+ {
+  "codigo": "DOM-25013",
+  "nombre": "Princess Polly Lower Impact Deyla Sequin Crochet Hair Scarf Gold"
+ },
+ {
+  "codigo": "DOM-25014",
+  "nombre": "Windsor Delicate Detail Cubic Zirconia Slider Bracelet"
+ },
+ {
+  "codigo": "DOM-25015",
+  "nombre": "Princess Polly Keighla Crochet Hair Scarf Black"
+ },
+ {
+  "codigo": "DOM-25016",
+  "nombre": "Windsor Luxe Taste Croc-Embossed Faux Leather Flask"
+ },
+ {
+  "codigo": "DOM-25017",
+  "nombre": "Windsor Flower Hour Pearl Rhinestone Slider Bracelet"
  },
  {
   "codigo": "DOM-2502",
@@ -62013,8 +62057,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Skechers Slip-Ins Squad Chaos SR Wide — Black"
  },
  {
+  "codigo": "DOM-25036",
+  "nombre": "Windsor Buckle Up Croc Embossed Shoulder Bag"
+ },
+ {
   "codigo": "DOM-2504",
   "nombre": "Nike V5 RNR (Suede) — Lt Orewood Brown / Pale Ivory / Black"
+ },
+ {
+  "codigo": "DOM-25047",
+  "nombre": "Windsor Beach Please Crochet Poncho"
  },
  {
   "codigo": "DOM-2505",
@@ -62035,6 +62087,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2509",
   "nombre": "Nike Initiator — Sail / White / Cream II"
+ },
+ {
+  "codigo": "DOM-25092",
+  "nombre": "Windsor City Agenda Croc Embossed Shoulder Bag"
  },
  {
   "codigo": "DOM-251",
@@ -62133,8 +62189,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Dr. Martens Bota 1460 Smooth Leather — Black Smooth"
  },
  {
+  "codigo": "DOM-25306",
+  "nombre": "Nike Crew Undershirt 2-Pack Grade-School"
+ },
+ {
   "codigo": "DOM-2531",
   "nombre": "Steve Madden Bota Alta Everest — Black Leather"
+ },
+ {
+  "codigo": "DOM-25314",
+  "nombre": "Nike Crew Undershirt 2-Pack Grade-School"
  },
  {
   "codigo": "DOM-2532",
@@ -62143,6 +62207,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2533",
   "nombre": "Marc Fisher LTD Tacón Zala — Dark Red Patent Leather"
+ },
+ {
+  "codigo": "DOM-25333",
+  "nombre": "Shoe Shop Graphic Grade School Short Sleeve Shirt (White)"
  },
  {
   "codigo": "DOM-2534",

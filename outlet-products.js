@@ -2168,70 +2168,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-23778",
-  "marca": "NIKE",
-  "nombre": "NIKE Guard Stay",
-  "genero": "Hombre",
-  "precio": 31.79,
-  "precio_c": 1169,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SE0047101_1.jpg"
-  ],
-  "descripcion": "NIKE Guard Stay: Diseñado para entrenar y correr con una pisada cómoda y segura durante todo el día.",
-  "detalles": [
-   "Capellada ligera y transpirable",
-   "Amortiguación cómoda en cada paso",
-   "Suela de goma con buena tracción",
-   "Ajuste seguro para entrenar o correr"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-23779",
-  "marca": "NIKE",
-  "nombre": "NIKE Guard Stay",
-  "genero": "Hombre",
-  "precio": 31.79,
-  "precio_c": 1169,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SE0047001_1.jpg"
-  ],
-  "descripcion": "NIKE Guard Stay: Diseñado para entrenar y correr con una pisada cómoda y segura durante todo el día.",
-  "detalles": [
-   "Capellada ligera y transpirable",
-   "Amortiguación cómoda en cada paso",
-   "Suela de goma con buena tracción",
-   "Ajuste seguro para entrenar o correr"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-23780",
   "marca": "ASICS",
   "nombre": "ASICS Skyhand OG Mens Lifestyle Shoes (Coneflower/Terracotta)",
@@ -28636,33 +28572,6 @@ var ZAPATOS = [
   "categoria": "Botines"
  },
  {
-  "codigo": "DOM-24629",
-  "marca": "Princess Polly",
-  "nombre": "Princess Polly Flow Rider No Waist Low Rise Bootleg Jean Vintage Blue Wash",
-  "genero": "Mujer",
-  "precio": 43.08,
-  "precio_c": 1584,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-karolina-us2_5a171e90-b652-45a1-87a2-9c1be9c8951a.jpg?v=1784672811",
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1-modelinfo-kali-us2_e0a2f33a-374f-4e16-a79b-e8128458268e.jpg?v=1784672816",
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/2-modelinfo-kali-us2_4d9e6f1e-06b2-4baf-8003-9157e27ff6a2.jpg?v=1784672820",
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/3-modelinfo-kali-us2_a081fa19-850d-41c1-bb9e-9c8d84f2f895.jpg?v=1784672825"
-  ],
-  "descripcion": "Botín de mujer con silueta femenina y pisada estable, ideal para elevar cualquier atuendo con comodidad todo el día.",
-  "detalles": [
-   "Parte superior de buen acabado con ajuste cómodo",
-   "Caña con soporte para el tobillo",
-   "Plantilla acolchada para comodidad todo el día",
-   "Suela resistente con buena tracción"
-  ],
-  "tallas": [
-   "US 4",
-   "US 8",
-   "US 10"
-  ],
-  "categoria": "Botines"
- },
- {
   "codigo": "DOM-24630",
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Jessie Wide Fit White Pu Western Pointed Toe Block Heeled Ankle Boots",
@@ -35985,39 +35894,6 @@ var ZAPATOS = [
   "categoria": "Formales"
  },
  {
-  "codigo": "DOM-24905",
-  "marca": "CIS",
-  "nombre": "CIS Walter's Foam Heel Cushions",
-  "genero": "Mujer",
-  "precio": 18.03,
-  "precio_c": 663,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0910/2462/1874/files/product_13527976_mel_no_20colour_000_main_sq_gy.jpg?v=1757981225",
-   "https://cdn.shopify.com/s/files/1/0910/2462/1874/files/base_6702_product_13527976_mel_no_20colour_000_sw_sq.jpg?v=1757981225",
-   "https://cdn.shopify.com/s/files/1/0910/2462/1874/files/product_13527976_mel_no_20colour_000_alt1_sq_gy.jpg?v=1757981225"
-  ],
-  "descripcion": "Zapato formal de mujer de línea clásica y acabado pulido, ideal para la oficina y ocasiones de vestir.",
-  "detalles": [
-   "Línea clásica de vestir con acabado pulido",
-   "Interior suave y cómodo",
-   "Plantilla acolchada para jornadas largas",
-   "Suela resistente con buena tracción"
-  ],
-  "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10",
-   "11"
-  ],
-  "categoria": "Formales"
- },
- {
   "codigo": "DOM-24906",
   "marca": "Windsor",
   "nombre": "Windsor Clear The Calendar Jelly Flats",
@@ -38391,37 +38267,6 @@ var ZAPATOS = [
   "categoria": "Formales"
  },
  {
-  "codigo": "DOM-24995",
-  "marca": "Public Desire UK",
-  "nombre": "Public Desire UK Shipping Protection",
-  "genero": "Mujer",
-  "precio": 23.17,
-  "precio_c": 852,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/shipping-protection.png?v=1727120659"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10",
-   "11"
-  ],
-  "categoria": "Chanclas"
- },
- {
   "codigo": "DOM-24996",
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Radiance White Buckle Trim Flat Sandals",
@@ -38596,39 +38441,6 @@ var ZAPATOS = [
    "UK 3 / EU 36 / US 5",
    "UK 4 / EU 37 / US 6",
    "UK 5 / EU 38 / US 7"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-25003",
-  "marca": "CIS",
-  "nombre": "CIS Walter's Gel Sandal Cushion",
-  "genero": "Mujer",
-  "precio": 18.57,
-  "precio_c": 683,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0910/2462/1874/files/product_13528100_elkport_white_103_main_sq_gy.jpg?v=1761108063",
-   "https://cdn.shopify.com/s/files/1/0910/2462/1874/files/base_6666_product_13528100_elkport_white_103_sw_sq.jpg?v=1761108061",
-   "https://cdn.shopify.com/s/files/1/0910/2462/1874/files/product_13528100_elkport_white_103_alt1_sq_gy.jpg?v=1757981222"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10",
-   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -38866,121 +38678,6 @@ var ZAPATOS = [
    "UK 3 / EU 36 / US 5",
    "UK 5 / EU 38 / US 7",
    "UK 6 / EU 39 / US 8"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-25013",
-  "marca": "Princess Polly Lower Impact",
-  "nombre": "Princess Polly Lower Impact Deyla Sequin Crochet Hair Scarf Gold",
-  "genero": "Mujer",
-  "precio": 31.82,
-  "precio_c": 1170,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0_1656d72b-cfe6-4496-88d9-96ced3d8e7f2.jpg?v=1783031424",
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1_7d599a5b-3bc5-4de2-a749-7def0f7dbd72.jpg?v=1783031424",
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/2_fd703718-391b-4c92-b0b2-4edf61557b9c.jpg?v=1783031425"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "ONE SIZE"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-25014",
-  "marca": "Windsor",
-  "nombre": "Windsor Delicate Detail Cubic Zirconia Slider Bracelet",
-  "genero": "Mujer",
-  "precio": 31.79,
-  "precio_c": 1169,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07003-000270_2_SILVER_SCZLEAFSLIDERBRACELET07003000270006_685a80ff-8123-41e7-836a-badda332c910.jpg?v=1783986881"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "SILVER"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-25015",
-  "marca": "Princess Polly",
-  "nombre": "Princess Polly Keighla Crochet Hair Scarf Black",
-  "genero": "Mujer",
-  "precio": 33.97,
-  "precio_c": 1249,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0_3934f1bb-0307-4567-8969-76b5ed99ed3d.jpg?v=1792994312",
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1_daab86b9-a7ca-47de-9168-cf600e3a3920.jpg?v=1792994311",
-   "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/2_ef09a43d-94b6-4599-b0bb-4199f50a80c6.jpg?v=1792994311"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "ONE SIZE"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-25016",
-  "marca": "Windsor",
-  "nombre": "Windsor Luxe Taste Croc-Embossed Faux Leather Flask",
-  "genero": "Mujer",
-  "precio": 33.93,
-  "precio_c": 1248,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07308-000168_1_BURGUNDY_LuxeTasteCrocEmbossedFauxLeatherFlask.jpg?v=1794854984",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07308-000168_3_BURGUNDY_LuxeTasteCrocEmbossedFauxLeatherFlask.jpg?v=1794854984"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "BURGUNDY"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-25017",
-  "marca": "Windsor",
-  "nombre": "Windsor Flower Hour Pearl Rhinestone Slider Bracelet",
-  "genero": "Mujer",
-  "precio": 33.93,
-  "precio_c": 1248,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07003-000336_1_GOLD_FlowerHourPearlRhinestoneSliderBracelet_c3f01210-df8e-4281-a960-0dfd0d255d59.jpg?v=1790031193"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "GOLD"
   ],
   "categoria": "Chanclas"
  },
@@ -39444,31 +39141,6 @@ var ZAPATOS = [
   "categoria": "Chanclas"
  },
  {
-  "codigo": "DOM-25036",
-  "marca": "Windsor",
-  "nombre": "Windsor Buckle Up Croc Embossed Shoulder Bag",
-  "genero": "Mujer",
-  "precio": 50.02,
-  "precio_c": 1839,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07203-000218_1_BLACK_BuckleUpCrocEmbossedShoulderBag_88b3c469-52d2-4aa5-b338-2cfe965105a7.jpg?v=1789598179",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07203-000218_2_BLACK_BuckleUpCrocEmbossedShoulderBag_5226699c-70a4-4a53-a953-ef3aa9af6c07.jpg?v=1789682558",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07203-000218_3_BLACK_BuckleUpCrocEmbossedShoulderBag_924edd93-7759-4490-a3d8-20858cfd7d51.jpg?v=1789598179",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07203-000218_4_BLACK_BuckleUpCrocEmbossedShoulderBag_c59ef66e-886b-4538-bd84-cc6206e25a36.jpg?v=1789598179"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "BLACK"
-  ],
-  "categoria": "Chanclas"
- },
- {
   "codigo": "DOM-25037",
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Soho Black Croc Barely There Strappy Stiletto Heels",
@@ -39726,31 +39398,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "UK 4 / EU 37 / US 6"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-25047",
-  "marca": "Windsor",
-  "nombre": "Windsor Beach Please Crochet Poncho",
-  "genero": "Mujer",
-  "precio": 57.53,
-  "precio_c": 2116,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/06005-000388_1_NATURAL_PONCHOLUREXCROCHET06005000388014.jpg?v=1780005283",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/06005-000388_2_NATURAL_PONCHOLUREXCROCHET06005000388014.jpg?v=1780005283",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/06005-000388_3_NATURAL_PONCHOLUREXCROCHET06005000388014.jpg?v=1780005283",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/06005-000388_4_NATURAL_PONCHOLUREXCROCHET06005000388014.jpg?v=1780005287"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "WHITE"
   ],
   "categoria": "Chanclas"
  },
@@ -40944,31 +40591,6 @@ var ZAPATOS = [
    "UK 5 / EU 38 / US 7",
    "UK 6 / EU 39 / US 8",
    "UK 7 / EU 40 / US 9"
-  ],
-  "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-25092",
-  "marca": "Windsor",
-  "nombre": "Windsor City Agenda Croc Embossed Shoulder Bag",
-  "genero": "Mujer",
-  "precio": 48.95,
-  "precio_c": 1800,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07203-000236_1_BROWN_CityAgendaCrocEmbossedShoulderBag_3455f9fb-178a-4e82-8bde-d3a04cea4c8e.jpg?v=1794854980",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07203-000236_2_BROWN_CityAgendaCrocEmbossedShoulderBag_4425d76d-4245-44e7-87f5-9842271d6445.jpg?v=1795476318",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07203-000236_3_BROWN_CityAgendaCrocEmbossedShoulderBag_be088d6f-d839-40c8-af99-26485a2d1bc0.jpg?v=1794854980",
-   "https://cdn.shopify.com/s/files/1/0070/8853/7651/files/07203-000236_4_BROWN_CityAgendaCrocEmbossedShoulderBag_668a5609-5654-4366-9c6f-e750525796dd.jpg?v=1794854980"
-  ],
-  "descripcion": "Chancla de mujer ligera y cómoda, perfecta para el día a día, la playa y el descanso con estilo relajado.",
-  "detalles": [
-   "Diseño ligero tipo slide o flip-flop",
-   "Material suave de secado rápido",
-   "Plantilla cómoda para uso diario",
-   "Suela flexible con buena tracción"
-  ],
-  "tallas": [
-   "BROWN"
   ],
   "categoria": "Chanclas"
  },
@@ -48925,34 +48547,6 @@ var ZAPATOS = [
   "subcat": "niño"
  },
  {
-  "codigo": "DOM-25306",
-  "marca": "Nike",
-  "nombre": "Nike Crew Undershirt 2-Pack Grade-School",
-  "genero": "Niños",
-  "precio": 39.4,
-  "precio_c": 1449,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/Nike_9N0968_023_01.jpg?v=1775575114",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/Nike_9N0968_023.jpg?v=1775575121",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/Nike_9N0968_023_02.jpg?v=1775575128"
-  ],
-  "descripcion": "Tenis casuales Nike para niños grandes, de estilo urbano y cómodos para la escuela y el uso diario.",
-  "detalles": [
-   "Diseño urbano fácil de combinar",
-   "Interior acolchado y cómodo",
-   "Suela resistente para el uso diario",
-   "Cierre de cordones o velcro según la talla"
-  ],
-  "tallas": [
-   "SM",
-   "MED",
-   "LG",
-   "XLG"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
   "codigo": "DOM-25307",
   "marca": "Javi",
   "nombre": "Javi Elevate Pre-School",
@@ -49155,33 +48749,6 @@ var ZAPATOS = [
    "8",
    "9",
    "10"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
-  "codigo": "DOM-25314",
-  "marca": "Nike",
-  "nombre": "Nike Crew Undershirt 2-Pack Grade-School",
-  "genero": "Niños",
-  "precio": 39.4,
-  "precio_c": 1449,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/Nike_9N0968_001_01.jpg?v=1775575099",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/Nike_9N0968_001.jpg?v=1775575106"
-  ],
-  "descripcion": "Tenis casuales Nike para niños grandes, de estilo urbano y cómodos para la escuela y el uso diario.",
-  "detalles": [
-   "Diseño urbano fácil de combinar",
-   "Interior acolchado y cómodo",
-   "Suela resistente para el uso diario",
-   "Cierre de cordones o velcro según la talla"
-  ],
-  "tallas": [
-   "SM",
-   "MED",
-   "LG",
-   "XLG"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -49691,33 +49258,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4C"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
-  "codigo": "DOM-25333",
-  "marca": "Adidas",
-  "nombre": "Shoe Shop Graphic Grade School Short Sleeve Shirt (White)",
-  "genero": "Niños",
-  "precio": 44.76,
-  "precio_c": 1646,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/cbf42626fb0343de0f58c52ff3228236.jpg?v=1774973686",
-   "https://cdn.shopify.com/s/files/1/0852/3376/files/8ff26b9b1033098097d5639f62a71f54.jpg?v=1774973686"
-  ],
-  "descripcion": "Tenis casuales Adidas para niños grandes, de estilo urbano y cómodos para la escuela y el uso diario.",
-  "detalles": [
-   "Diseño urbano fácil de combinar",
-   "Interior acolchado y cómodo",
-   "Suela resistente para el uso diario",
-   "Cierre de cordones o velcro según la talla"
-  ],
-  "tallas": [
-   "S",
-   "M",
-   "L",
-   "XL"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
