@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "8 de diciembre de 2026";
+var ZAP_VERIFICADO = "9 de diciembre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -424,7 +424,8 @@ var ZAPATOS = [
    "Suela de goma con buen agarre"
   ],
   "tallas": [
-   "4.5"
+   "4.5",
+   "6.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -879,8 +880,8 @@ var ZAPATOS = [
   "marca": "Sam Edelman",
   "nombre": "Sam Edelman Mocasín Chunky Lea (Women) — Cuero Negro",
   "genero": "Mujer",
-  "precio": 121.68,
-  "precio_c": 4475,
+  "precio": 121.58,
+  "precio_c": 4471,
   "fotos": [
    "https://m.media-amazon.com/images/I/61INk0dq5TL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61NeTjQ+96L._AC_SX1024_.jpg"
@@ -1451,7 +1452,6 @@ var ZAPATOS = [
    "Suela de goma durable con tracción flexible"
   ],
   "tallas": [
-   "6",
    "6.5",
    "7",
    "7.5",
@@ -1464,7 +1464,6 @@ var ZAPATOS = [
    "11.5",
    "12",
    "12.5",
-   "13",
    "13.5",
    "14.5"
   ],
@@ -1912,6 +1911,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
+   "7.5",
    "9.5",
    "10"
   ],
@@ -1969,7 +1969,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "11.5"
+   "11.5",
+   "14"
   ],
   "categoria": "Deportivos"
  },
@@ -1991,6 +1992,7 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
+   "10",
    "11",
    "11.5"
   ],
@@ -2040,7 +2042,6 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -2169,16 +2170,16 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2200,16 +2201,16 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2231,18 +2232,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2286,14 +2287,14 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "8",
-   "8.5",
-   "9",
-   "10",
-   "11",
+   "08.0",
+   "08.5",
+   "09.0",
+   "10.0",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2318,8 +2319,7 @@ var ZAPATOS = [
    "6.5",
    "8.5",
    "9.5",
-   "10",
-   "10.5"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -2397,18 +2397,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2461,8 +2461,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2484,11 +2484,11 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "9.5",
+   "07.0",
+   "09.5",
    "10.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2510,10 +2510,10 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "8",
-   "10",
-   "13"
+   "07.0",
+   "08.0",
+   "10.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2567,16 +2567,16 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2669,7 +2669,7 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "12"
+   "12.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2691,19 +2691,19 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2725,14 +2725,14 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "11",
-   "13"
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "11.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2754,17 +2754,17 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2786,15 +2786,15 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12"
+   "12.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2816,17 +2816,17 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12"
+   "12.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2848,19 +2848,19 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13",
-   "14"
+   "12.0",
+   "13.0",
+   "14.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2882,17 +2882,17 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12"
+   "12.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2914,13 +2914,13 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "8",
-   "9",
-   "10",
-   "11",
-   "12",
-   "13"
+   "07.0",
+   "08.0",
+   "09.0",
+   "10.0",
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2942,18 +2942,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2975,17 +2975,17 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12"
+   "12.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3007,13 +3007,13 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "8",
-   "9",
-   "10",
-   "11",
-   "12",
-   "13"
+   "07.0",
+   "08.0",
+   "09.0",
+   "10.0",
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3035,18 +3035,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "6.5"
+   "12.0",
+   "06.5"
   ],
   "categoria": "Deportivos"
  },
@@ -3068,18 +3068,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3101,19 +3101,19 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13",
-   "6.5"
+   "12.0",
+   "13.0",
+   "06.5"
   ],
   "categoria": "Deportivos"
  },
@@ -3135,17 +3135,17 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3201,7 +3201,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10",
-   "10.5",
    "11.5"
   ],
   "categoria": "Deportivos"
@@ -3252,14 +3251,14 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
+   "11.0",
    "11.5",
-   "12"
+   "12.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3414,18 +3413,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3482,18 +3481,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3515,20 +3514,20 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13",
-   "14",
-   "15"
+   "12.0",
+   "13.0",
+   "14.0",
+   "15.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3550,18 +3549,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3583,21 +3582,21 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.0",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13",
-   "14"
+   "12.0",
+   "13.0",
+   "14.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3619,20 +3618,20 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.0",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3682,11 +3681,11 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "6",
-   "6.5",
-   "8",
-   "9",
-   "14"
+   "06.0",
+   "06.5",
+   "08.0",
+   "09.0",
+   "14.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3709,17 +3708,17 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10"
+   "12.0",
+   "13.0",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3884,13 +3883,13 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "8.5",
-   "9",
-   "9.5",
+   "07.0",
+   "08.5",
+   "09.0",
+   "09.5",
    "10.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -3934,17 +3933,17 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
-   "12",
-   "13"
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -4101,18 +4100,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -4134,18 +4133,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -4167,18 +4166,18 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Deportivos"
  },
@@ -4563,18 +4562,18 @@ var ZAPATOS = [
    "Suela elegante de perfil bajo"
   ],
   "tallas": [
-   "10",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5"
+   "12.0",
+   "13.0",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5"
   ],
   "categoria": "Formales"
  },
@@ -4583,8 +4582,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Jarvis Moccasin Toe Slip-On Dress Casual Business Loafers",
   "genero": "Hombre",
-  "precio": 66.22,
-  "precio_c": 2435,
+  "precio": 66.11,
+  "precio_c": 2431,
   "fotos": [
    "https://m.media-amazon.com/images/I/61MRj+UjikL._AC_SX500_.jpg"
   ],
@@ -4616,8 +4615,8 @@ var ZAPATOS = [
   "marca": "Dr. Scholl's",
   "nombre": "Dr. Scholl's City Cloud Oxford",
   "genero": "Hombre",
-  "precio": 68.2,
-  "precio_c": 2508,
+  "precio": 68.18,
+  "precio_c": 2507,
   "fotos": [
    "https://m.media-amazon.com/images/I/714I2++cRBL._AC_SX500_.jpg"
   ],
@@ -4641,8 +4640,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Jarvis Plain Toe Oxford Dress Casual Business Formal Lace Up",
   "genero": "Hombre",
-  "precio": 68.14,
-  "precio_c": 2506,
+  "precio": 68.12,
+  "precio_c": 2505,
   "fotos": [
    "https://m.media-amazon.com/images/I/61C15k4TclL._AC_SX500_.jpg"
   ],
@@ -4853,7 +4852,6 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10.5",
-   "11",
    "11.5",
    "13",
    "14"
@@ -4865,8 +4863,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Kore City Walk EZ Moccasin Toe Lace-Up Lightweight Easy-On Easy-Off Oxford",
   "genero": "Hombre",
-  "precio": 69.29,
-  "precio_c": 2548,
+  "precio": 69.15,
+  "precio_c": 2543,
   "fotos": [
    "https://m.media-amazon.com/images/I/71H-wIA9OZL._AC_SX500_.jpg"
   ],
@@ -4927,8 +4925,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush KORE City Rally Oxford Athletic Style Moccasin Toe Lightweight Lace-Up",
   "genero": "Hombre",
-  "precio": 70.29,
-  "precio_c": 2585,
+  "precio": 70.05,
+  "precio_c": 2576,
   "fotos": [
    "https://m.media-amazon.com/images/I/81DbJOJGDGL._AC_SX500_.jpg",
    "https://m.media-amazon.com/images/I/71pgJxz9K-L._AC_SX500_.jpg",
@@ -5790,7 +5788,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "11",
    "11.5",
@@ -6216,7 +6213,7 @@ var ZAPATOS = [
   "marca": "Kenneth Cole",
   "nombre": "Kenneth Cole Nio Wing Lace Up Oxford",
   "genero": "Hombre",
-  "precio": 81.8,
+  "precio": 81.79,
   "precio_c": 3008,
   "fotos": [
    "https://m.media-amazon.com/images/I/616nJ8mAtAL._AC_SX500_.jpg"
@@ -6721,8 +6718,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Davenport Venetian",
   "genero": "Hombre",
-  "precio": 95.96,
-  "precio_c": 3529,
+  "precio": 96.04,
+  "precio_c": 3532,
   "fotos": [
    "https://m.media-amazon.com/images/I/61BQXUZDwWL._AC_SX500_.jpg"
   ],
@@ -7225,6 +7222,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
+   "11",
    "11.5",
    "12",
    "13"
@@ -8824,8 +8822,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Jarvis Cap Toe Oxford Dress Casual Business Formal Lace Up",
   "genero": "Hombre",
-  "precio": 65.77,
-  "precio_c": 2419,
+  "precio": 65.72,
+  "precio_c": 2417,
   "fotos": [
    "https://m.media-amazon.com/images/I/71vwAgbrM5L._AC_SX500_.jpg"
   ],
@@ -9372,7 +9370,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -10273,8 +10270,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Sorrento Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 128.01,
-  "precio_c": 4707,
+  "precio": 123.06,
+  "precio_c": 4525,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Y6667fq2L._AC_SX500_.jpg"
   ],
@@ -10361,8 +10358,8 @@ var ZAPATOS = [
   "marca": "Johnston & Murphy",
   "nombre": "Johnston & Murphy Beck Leather Bit Loafer",
   "genero": "Hombre",
-  "precio": 126.59,
-  "precio_c": 4655,
+  "precio": 106.44,
+  "precio_c": 3914,
   "fotos": [
    "https://m.media-amazon.com/images/I/61CP18uDKrL._AC_SX500_.jpg"
   ],
@@ -10374,10 +10371,8 @@ var ZAPATOS = [
    "Suela de vestir con buen agarre"
   ],
   "tallas": [
-   "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11"
@@ -10549,8 +10544,8 @@ var ZAPATOS = [
   "marca": "A.Veer",
   "nombre": "A.Veer Maddox Cap-Toe Oxford",
   "genero": "Hombre",
-  "precio": 134.52,
-  "precio_c": 4947,
+  "precio": 127.6,
+  "precio_c": 4692,
   "fotos": [
    "https://m.media-amazon.com/images/I/715wae48QNL._AC_SX500_.jpg"
   ],
@@ -10686,8 +10681,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Bryant Cap Toe Lace Up",
   "genero": "Hombre",
-  "precio": 142.75,
-  "precio_c": 5249,
+  "precio": 142.98,
+  "precio_c": 5258,
   "fotos": [
    "https://m.media-amazon.com/images/I/71zRkvZT8zL._AC_SX500_.jpg"
   ],
@@ -10826,7 +10821,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -10964,8 +10958,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Dayton - Wingtip",
   "genero": "Hombre",
-  "precio": 133.07,
-  "precio_c": 4894,
+  "precio": 149.41,
+  "precio_c": 5494,
   "fotos": [
    "https://m.media-amazon.com/images/I/710VBCLvldL._AC_SX500_.jpg"
   ],
@@ -12958,8 +12952,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Karnak Plain Toe Boots Chukka",
   "genero": "Hombre",
-  "precio": 84.89,
-  "precio_c": 3122,
+  "precio": 100.63,
+  "precio_c": 3701,
   "fotos": [
    "https://m.media-amazon.com/images/I/71+tr9AbfEL._AC_SX500_.jpg"
   ],
@@ -13817,7 +13811,6 @@ var ZAPATOS = [
    "Interior acolchado y cómodo"
   ],
   "tallas": [
-   "9",
    "9.5",
    "11.5"
   ],
@@ -13895,6 +13888,7 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
+   "8",
    "8.5",
    "9",
    "10",
@@ -14247,8 +14241,8 @@ var ZAPATOS = [
   "marca": "Wolverine",
   "nombre": "Wolverine Loader 6\\\" Wedge Boot Soft Toe",
   "genero": "Hombre",
-  "precio": 122.57,
-  "precio_c": 4507,
+  "precio": 115.07,
+  "precio_c": 4232,
   "fotos": [
    "https://m.media-amazon.com/images/I/81j0qQReb-L._AC_SX500_.jpg"
   ],
@@ -14369,8 +14363,8 @@ var ZAPATOS = [
   "marca": "Rockport",
   "nombre": "Rockport Northfield Waterproof Boots",
   "genero": "Hombre",
-  "precio": 127.96,
-  "precio_c": 4706,
+  "precio": 117.2,
+  "precio_c": 4310,
   "fotos": [
    "https://m.media-amazon.com/images/I/61mq03jAXOL._AC_SX500_.jpg"
   ],
@@ -14865,8 +14859,8 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
+   "10",
    "11",
-   "13",
    "14",
    "18"
   ],
@@ -15949,6 +15943,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
+   "06.0",
    "07.0",
    "08.0",
    "09.0",
@@ -16240,8 +16235,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Lightshift Slides",
   "genero": "Hombre",
-  "precio": 52.85,
-  "precio_c": 1944,
+  "precio": 48.56,
+  "precio_c": 1786,
   "fotos": [
    "https://m.media-amazon.com/images/I/51d6uv8RlEL._AC_SX500_.jpg"
   ],
@@ -16953,8 +16948,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "PUMA Ultra 5 Pro Firm/Artificial Ground Soccer Cleats",
   "genero": "Hombre",
-  "precio": 72.74,
-  "precio_c": 2675,
+  "precio": 76.48,
+  "precio_c": 2812,
   "fotos": [
    "https://m.media-amazon.com/images/I/71sjXlo9gsL._AC_SX500_.jpg"
   ],
@@ -16970,10 +16965,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "10.5",
-   "11",
-   "12",
-   "13"
+   "11"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -16982,8 +16974,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance Furon Pro IN V8 Soccer Cleats",
   "genero": "Hombre",
-  "precio": 96.39,
-  "precio_c": 3545,
+  "precio": 96.36,
+  "precio_c": 3544,
   "fotos": [
    "https://m.media-amazon.com/images/I/617sYchEODL._AC_SX500_.jpg"
   ],
@@ -17006,8 +16998,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 442 Pro In V3 Soccer Shoes",
   "genero": "Hombre",
-  "precio": 101.54,
-  "precio_c": 3734,
+  "precio": 101.52,
+  "precio_c": 3733,
   "fotos": [
    "https://m.media-amazon.com/images/I/71tB2+8Xp0L._AC_SX500_.jpg"
   ],
@@ -17038,8 +17030,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 442 Pro Tf V3 Soccer Shoes",
   "genero": "Hombre",
-  "precio": 104.65,
-  "precio_c": 3848,
+  "precio": 104.42,
+  "precio_c": 3840,
   "fotos": [
    "https://m.media-amazon.com/images/I/71fnIxUhNIL._AC_SX500_.jpg"
   ],
@@ -17216,8 +17208,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance Furon Pro FG V8 Soccer Cleats",
   "genero": "Hombre",
-  "precio": 124.64,
-  "precio_c": 4584,
+  "precio": 124.61,
+  "precio_c": 4582,
   "fotos": [
    "https://m.media-amazon.com/images/I/61V9HffliAL._AC_SX500_.jpg"
   ],
@@ -18527,8 +18519,7 @@ var ZAPATOS = [
    "Construidos para partidos exigentes"
   ],
   "tallas": [
-   "8.5",
-   "12.5"
+   "8.5"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -20567,6 +20558,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
+   "08.5",
    "09.5",
    "10.0",
    "10.5",
@@ -20633,8 +20625,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Amplimove Trainer — Black",
   "genero": "Mujer",
-  "precio": 47.54,
-  "precio_c": 1748,
+  "precio": 43.78,
+  "precio_c": 1610,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Lv313byoL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/711AuFd7-TL._AC_SX1024_.jpg",
@@ -20651,7 +20643,6 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "7",
    "11"
   ],
   "categoria": "Deportivos"
@@ -20833,7 +20824,6 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
-   "9",
    "11"
   ],
   "categoria": "Deportivos"
@@ -20873,8 +20863,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor All Star Malden Street Low Top — Navy",
   "genero": "Mujer",
-  "precio": 61.69,
-  "precio_c": 2269,
+  "precio": 61.76,
+  "precio_c": 2271,
   "fotos": [
    "https://m.media-amazon.com/images/I/71QznejKOvL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71eSQgS8PIL._AC_SX1024_.jpg",
@@ -20890,7 +20880,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "11.5",
    "12",
    "12.5",
    "13",
@@ -21316,8 +21305,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Run Falcon 5 — Black",
   "genero": "Mujer",
-  "precio": 66.96,
-  "precio_c": 2462,
+  "precio": 66.53,
+  "precio_c": 2447,
   "fotos": [
    "https://m.media-amazon.com/images/I/71SfyU46v2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61iJ3bbW6sL._AC_SX1024_.jpg",
@@ -21343,8 +21332,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "Darter Pro 2 Chrome Running Shoes — White",
   "genero": "Mujer",
-  "precio": 66.67,
-  "precio_c": 2452,
+  "precio": 67.37,
+  "precio_c": 2477,
   "fotos": [
    "https://m.media-amazon.com/images/I/71M3xZuDARL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61oJqfkT2mL._AC_SX1024_.jpg",
@@ -21409,8 +21398,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Duramo SL 2.0 — Black",
   "genero": "Mujer",
-  "precio": 68.96,
-  "precio_c": 2536,
+  "precio": 66.84,
+  "precio_c": 2458,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Q3kofDeTL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61Yk5Rt8QxL._AC_SX1024_.jpg",
@@ -21425,17 +21414,9 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
    "7",
-   "7.5",
    "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "10.5",
    "11"
   ],
   "categoria": "Deportivos"
@@ -21678,8 +21659,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Basketball Legends Low Basketball Shoes — White",
   "genero": "Mujer",
-  "precio": 70.16,
-  "precio_c": 2580,
+  "precio": 70.82,
+  "precio_c": 2604,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Z-y436kML._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/612pDEOUYZL._AC_SX1024_.jpg",
@@ -21852,8 +21833,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Run 72 — Black",
   "genero": "Mujer",
-  "precio": 73.0,
-  "precio_c": 2685,
+  "precio": 73.03,
+  "precio_c": 2686,
   "fotos": [
    "https://m.media-amazon.com/images/I/718Mid6Vq1L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71HjkW5IGxL._AC_SX1024_.jpg",
@@ -21888,8 +21869,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "JET '23 — Green",
   "genero": "Mujer",
-  "precio": 70.06,
-  "precio_c": 2576,
+  "precio": 78.37,
+  "precio_c": 2882,
   "fotos": [
    "https://m.media-amazon.com/images/I/61F-p7FRy2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/618MeSCwtgL._AC_SX1024_.jpg",
@@ -21919,8 +21900,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Ascend Running Shoes — White",
   "genero": "Mujer",
-  "precio": 82.34,
-  "precio_c": 3028,
+  "precio": 70.33,
+  "precio_c": 2586,
   "fotos": [
    "https://m.media-amazon.com/images/I/61FsVCeVG6L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61caLzz-vDL._AC_SX1024_.jpg",
@@ -22044,8 +22025,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Surge 5 Running Shoes — Pink",
   "genero": "Mujer",
-  "precio": 72.74,
-  "precio_c": 2675,
+  "precio": 58.98,
+  "precio_c": 2169,
   "fotos": [
    "https://m.media-amazon.com/images/I/812CWoeiSIL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81w43wyGS2L._AC_SX1024_.jpg",
@@ -22174,8 +22155,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "Go Run Consistent 3 Core Track — Black",
   "genero": "Mujer",
-  "precio": 73.65,
-  "precio_c": 2708,
+  "precio": 73.55,
+  "precio_c": 2705,
   "fotos": [
    "https://m.media-amazon.com/images/I/71G7pSLWRDL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71L-dWRiqiL._AC_SX1024_.jpg",
@@ -22241,8 +22222,8 @@ var ZAPATOS = [
   "marca": "Reebok",
   "nombre": "Swiftstrike — White",
   "genero": "Mujer",
-  "precio": 73.96,
-  "precio_c": 2720,
+  "precio": 74.0,
+  "precio_c": 2721,
   "fotos": [
    "https://m.media-amazon.com/images/I/61kZ38+U1WL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61zxOHXIYIL._AC_SX1024_.jpg",
@@ -22291,7 +22272,6 @@ var ZAPATOS = [
   "tallas": [
    "8",
    "9.5",
-   "10",
    "12"
   ],
   "categoria": "Deportivos"
@@ -23828,7 +23808,7 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "5"
+   "6"
   ],
   "categoria": "Casuales"
  },
@@ -25367,8 +25347,8 @@ var ZAPATOS = [
   "marca": "Blowfish Malibu",
   "nombre": "Sadie-Sun — Tan",
   "genero": "Mujer",
-  "precio": 51.67,
-  "precio_c": 1900,
+  "precio": 51.74,
+  "precio_c": 1903,
   "fotos": [
    "https://m.media-amazon.com/images/I/719+lRAN6mL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71nUY8NzizL._AC_SX1024_.jpg",
@@ -25422,8 +25402,8 @@ var ZAPATOS = [
   "marca": "Blowfish Malibu",
   "nombre": "Martina Too Lace-Up Shoes — White",
   "genero": "Mujer",
-  "precio": 52.87,
-  "precio_c": 1944,
+  "precio": 74.34,
+  "precio_c": 2734,
   "fotos": [
    "https://m.media-amazon.com/images/I/61MIYqHBVLL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/615EMQEdWRL._AC_SX1024_.jpg",
@@ -27110,8 +27090,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "5",
-   "10"
+   "5"
   ],
   "categoria": "Botines"
  },
@@ -27444,8 +27423,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "7",
-   "8"
+   "7"
   ],
   "categoria": "Botines"
  },
@@ -27606,11 +27584,14 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
+   "5.5",
    "6",
    "6.5",
    "7",
    "7.5",
+   "8",
    "8.5",
+   "9",
    "10"
   ],
   "categoria": "Botines"
@@ -27716,10 +27697,11 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "10",
+   "6",
    "7",
    "8",
    "9",
+   "10",
    "11"
   ],
   "categoria": "Botines"
@@ -27745,6 +27727,14 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
    "10"
   ],
   "categoria": "Botines"
@@ -27754,8 +27744,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Zelda Black Pocket and Zip Detail Over the Knee Boots",
   "genero": "Mujer",
-  "precio": 68.2,
-  "precio_c": 2508,
+  "precio": 82.93,
+  "precio_c": 3050,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ZELDA-1_7c56da38-925e-4862-a384-7ab45e32bd71.jpg?v=1756821087",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ZELDA-2.jpg?v=1756821087",
@@ -27780,8 +27770,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Audrina Black Suede Block Heel Knee High Sock Boots",
   "genero": "Mujer",
-  "precio": 68.2,
-  "precio_c": 2508,
+  "precio": 82.93,
+  "precio_c": 3050,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/AUDRINABLACKSUEDE-1.jpg?v=1760103663",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/AUDRINABLACKSUEDE-2.jpg?v=1760103663",
@@ -27806,8 +27796,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Galleria Leopard Print Knee High Boots",
   "genero": "Mujer",
-  "precio": 69.27,
-  "precio_c": 2547,
+  "precio": 84.0,
+  "precio_c": 3089,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GALLERIALEOPARD0014.jpg?v=1795520309",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GALLERIALEOPARD0016.jpg?v=1795180103",
@@ -27869,8 +27859,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Cordelia Chocolate Suedette Pointed Toe Knee High Slouchy Heeled Boots",
   "genero": "Mujer",
-  "precio": 71.42,
-  "precio_c": 2626,
+  "precio": 87.22,
+  "precio_c": 3207,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CordeliaChoc-1.jpg?v=1791384088",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CordeliaChoc-2.jpg?v=1791384088",
@@ -27899,8 +27889,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Lola Brown Micro Kitten Heel Knee High Boots",
   "genero": "Mujer",
-  "precio": 71.42,
-  "precio_c": 2626,
+  "precio": 87.22,
+  "precio_c": 3207,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LOLABROWNMICRO-1.jpg?v=1790933758",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LOLABROWNMICRO-2.jpg?v=1790933758",
@@ -27927,8 +27917,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Lola Cream Pu Kitten Heel Knee High Boot",
   "genero": "Mujer",
-  "precio": 71.42,
-  "precio_c": 2626,
+  "precio": 87.22,
+  "precio_c": 3207,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LOLACREAM-1_9a44df90-5978-4caa-bc47-f2c1896acb6b.jpg?v=1791382286",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LOLACREAM-2_211160a5-c76d-4bcf-b1d9-98a4ba6c10fc.jpg?v=1791382286",
@@ -27974,6 +27964,7 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "7",
+   "8",
    "9",
    "10",
    "11"
@@ -28098,7 +28089,14 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6.5"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Botines"
  },
@@ -28240,10 +28238,15 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
+   "5.5",
+   "6",
    "6.5",
+   "7",
    "7.5",
    "8",
-   "8.5"
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Botines"
  },
@@ -28252,8 +28255,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Saffron Tan Brown Suedette Knee High Biker Boot",
   "genero": "Mujer",
-  "precio": 72.49,
-  "precio_c": 2666,
+  "precio": 89.36,
+  "precio_c": 3286,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SAFFRONCHOCOLATE0074.jpg?v=1795520658",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SAFFRONCHOCOLATE0077.jpg?v=1795180033",
@@ -39409,7 +39412,13 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Black PU"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -39459,7 +39468,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Pewter PU"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -39509,10 +39527,17 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Blue",
-   "White",
-   "Black",
-   "Grey"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12",
+   "9.5",
+   "6",
+   "6.5"
   ],
   "categoria": "Chanclas"
  },
@@ -39537,7 +39562,14 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "White"
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -39562,9 +39594,7 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "SHOE US 7",
-   "SHOE US 8",
-   "SHOE US 9"
+   "8"
   ],
   "categoria": "Chanclas"
  },
@@ -39589,11 +39619,11 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Chanclas"
  },
@@ -39646,7 +39676,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Lilac"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -39671,7 +39711,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Lilac"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -39696,7 +39746,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Blue"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -39721,7 +39781,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Blue"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -39746,7 +39816,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -39771,7 +39851,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -39796,7 +39886,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Pink Faux Raffia"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -39821,7 +39920,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Pink"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -39846,7 +39955,12 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
-   "Green"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8"
   ],
   "categoria": "Elegantes"
  },
@@ -39871,7 +39985,17 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Rust Croco"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -40066,16 +40190,11 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "10.0",
+   "06.0",
+   "07.0",
+   "08.0",
+   "09.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40100,16 +40219,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40134,16 +40249,14 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "03.5",
+   "04.0",
+   "04.5",
+   "05.0",
+   "05.5",
+   "06.0",
+   "06.5",
+   "07.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40202,16 +40315,10 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "03.5",
+   "04.0",
+   "04.5",
+   "05.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40236,16 +40343,11 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "10.0",
+   "06.0",
+   "07.0",
+   "08.0",
+   "09.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40270,16 +40372,7 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "07.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40304,16 +40397,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40338,16 +40427,13 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "04.0",
+   "05.0",
+   "06.0",
+   "07.0",
+   "08.0",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40372,16 +40458,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40406,16 +40488,9 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "04.0",
+   "05.0",
+   "07.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40440,16 +40515,14 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "03.5",
+   "04.0",
+   "04.5",
+   "05.0",
+   "05.5",
+   "06.0",
+   "06.5",
+   "07.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40474,16 +40547,8 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "07.0",
+   "04.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40508,16 +40573,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40542,16 +40603,14 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "03.5",
+   "04.0",
+   "04.5",
+   "05.0",
+   "05.5",
+   "06.0",
+   "06.5",
+   "07.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40576,16 +40635,13 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "10.0",
+   "04.0",
+   "05.0",
+   "06.0",
+   "07.0",
+   "08.0",
+   "09.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40610,16 +40666,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40644,16 +40696,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40678,16 +40726,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40712,16 +40756,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40746,16 +40786,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40780,16 +40816,11 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "04.0",
+   "06.0",
+   "07.0",
+   "04.5",
+   "03.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40814,16 +40845,14 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "03.5",
+   "04.0",
+   "04.5",
+   "05.0",
+   "05.5",
+   "06.0",
+   "06.5",
+   "07.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40848,16 +40877,11 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "06.0",
+   "07.0",
+   "08.0",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40882,16 +40906,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40916,16 +40936,13 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "10.0",
+   "04.0",
+   "05.0",
+   "06.0",
+   "07.0",
+   "08.0",
+   "09.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -40950,16 +40967,14 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "10.5C",
-   "11C",
-   "12C",
-   "13C",
-   "1Y",
-   "2Y",
-   "3Y",
-   "4Y",
-   "5Y",
-   "6Y"
+   "04.0",
+   "05.0",
+   "05.5",
+   "06.0",
+   "06.5",
+   "07.0",
+   "04.5",
+   "03.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -41394,8 +41409,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Omni 9 Grade School Running Shoes (White/Red)",
   "genero": "Niños",
-  "precio": 60.82,
-  "precio_c": 2237,
+  "precio": 58.23,
+  "precio_c": 2141,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0852/3376/files/81f66b60fb84444e9bf1a2d63370b599.jpg?v=1761327814",
    "https://cdn.shopify.com/s/files/1/0852/3376/files/947387e8c3081bdd9cb0c97a015f5f7b.jpg?v=1761327814",
@@ -41412,7 +41427,6 @@ var ZAPATOS = [
    "4.5Y",
    "5Y",
    "5.5Y",
-   "6Y",
    "6.5Y"
   ],
   "categoria": "Deportivos",
@@ -41503,8 +41517,8 @@ var ZAPATOS = [
   "marca": "Newbalance",
   "nombre": "2002R Grade School Running Shoes (Black/Black Metallic)",
   "genero": "Niños",
-  "precio": 87.63,
-  "precio_c": 3223,
+  "precio": 85.04,
+  "precio_c": 3127,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0852/3376/files/c7a9afb6c8b60c22357541a978733a0e.jpg?v=1771866871",
    "https://cdn.shopify.com/s/files/1/0852/3376/files/54cde45f28823855995a248b62047219.jpg?v=1771866871",
@@ -41534,8 +41548,8 @@ var ZAPATOS = [
   "marca": "Newbalance",
   "nombre": "2002R Infant Toddler Running Shoes (Black/Phantom)",
   "genero": "Niños",
-  "precio": 60.82,
-  "precio_c": 2237,
+  "precio": 58.23,
+  "precio_c": 2141,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0852/3376/products/564663b425854207f2c0094e526b87c5.jpg?v=1709926531"
   ],
@@ -41647,8 +41661,8 @@ var ZAPATOS = [
   "marca": "Newbalance",
   "nombre": "2010 Lace Preschool Running Shoes (Black/Shadow Grey)",
   "genero": "Niños",
-  "precio": 82.27,
-  "precio_c": 3025,
+  "precio": 79.68,
+  "precio_c": 2930,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0852/3376/files/1a6423b4df17887b70bb41efd4ad2772.jpg?v=1777995924",
    "https://cdn.shopify.com/s/files/1/0852/3376/files/1f3917a78755d824c8c12e9f60011385.jpg?v=1777995924",
@@ -41932,7 +41946,6 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "4Y",
    "4.5Y",
    "5Y",
    "5.5Y",
@@ -42182,8 +42195,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Vomero 5 Pre-School",
   "genero": "Niños",
-  "precio": 103.73,
-  "precio_c": 3815,
+  "precio": 111.89,
+  "precio_c": 4115,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IR4587_20001_PS034.jpg?v=1776369132",
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IR4587_20001_PS036.jpg?v=1776369132",
@@ -42212,8 +42225,8 @@ var ZAPATOS = [
   "marca": "Hoka",
   "nombre": "Rincon 4 Grade School Running Shoes (Black/Black)",
   "genero": "Niños",
-  "precio": 114.48,
-  "precio_c": 4210,
+  "precio": 95.77,
+  "precio_c": 3522,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0852/3376/files/9b62074752fa70ba3b5c234a6c3b6693.jpg?v=1756484844",
    "https://cdn.shopify.com/s/files/1/0852/3376/files/010db067ea8a3e47dc14a8087429b0f2.jpg?v=1756484844",
@@ -42860,7 +42873,6 @@ var ZAPATOS = [
    "5",
    "6",
    "7",
-   "9",
    "10"
   ],
   "categoria": "Elegantes",
@@ -43308,8 +43320,8 @@ var ZAPATOS = [
   "marca": "Kenneth Cole Reaction",
   "nombre": "Kenneth Cole Reaction Klay Flex Slip (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 50.55,
-  "precio_c": 1859,
+  "precio": 50.42,
+  "precio_c": 1854,
   "fotos": [
    "https://m.media-amazon.com/images/I/61NCCF6I+-L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61NCCF6I+-L._AC_SX1024_.jpg",
@@ -43899,6 +43911,7 @@ var ZAPATOS = [
   "tallas": [
    "11",
    "12",
+   "13",
    "1",
    "2",
    "3"
@@ -44415,8 +44428,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Kearny Jr. (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 80.73,
-  "precio_c": 2969,
+  "precio": 68.26,
+  "precio_c": 2510,
   "fotos": [
    "https://m.media-amazon.com/images/I/61NBxTMzfZL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61NBxTMzfZL._AC_SX1024_.jpg",
@@ -44608,8 +44621,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Supacush Plain Toe Ox, Jr. (Toddler/Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 80.73,
-  "precio_c": 2969,
+  "precio": 69.23,
+  "precio_c": 2546,
   "fotos": [
    "https://m.media-amazon.com/images/I/718gEhySrcL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/718gEhySrcL._AC_SX1024_.jpg",
@@ -44658,8 +44671,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Midtown Plain Ox, Jr. (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 80.73,
-  "precio_c": 2969,
+  "precio": 79.64,
+  "precio_c": 2929,
   "fotos": [
    "https://m.media-amazon.com/images/I/81rjfjxXC4L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81rjfjxXC4L._AC_SX1024_.jpg",
@@ -44992,8 +45005,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Bogan Jr. II (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 80.73,
-  "precio_c": 2969,
+  "precio": 72.59,
+  "precio_c": 2669,
   "fotos": [
    "https://m.media-amazon.com/images/I/61wOzm+ZVIL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61wOzm+ZVIL._AC_SX1024_.jpg",
@@ -45172,6 +45185,7 @@ var ZAPATOS = [
    "Suela formal con buena presentación"
   ],
   "tallas": [
+   "8",
    "9",
    "10"
   ],
@@ -45183,8 +45197,8 @@ var ZAPATOS = [
   "marca": "Johnston & Murphy",
   "nombre": "Johnston & Murphy Upton Venetian (Little Kid/Big Kid) — Tan",
   "genero": "Niños",
-  "precio": 69.42,
-  "precio_c": 2553,
+  "precio": 69.55,
+  "precio_c": 2558,
   "fotos": [
    "https://m.media-amazon.com/images/I/61gxenFM-oL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61gxenFM-oL._AC_SX1024_.jpg",
@@ -45444,8 +45458,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Faux Suede (Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 84.0,
-  "precio_c": 3089,
+  "precio": 81.78,
+  "precio_c": 3007,
   "fotos": [
    "https://m.media-amazon.com/images/I/61-6FnmpyLL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61-6FnmpyLL._AC_SX1024_.jpg",
@@ -45539,6 +45553,7 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
+   "12.5",
    "13",
    "13.5",
    "1",
@@ -46262,7 +46277,6 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "5C",
    "6C",
    "7C",
    "8C",
@@ -46684,6 +46698,7 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
+   "5.5",
    "6"
   ],
   "categoria": "Casuales",
@@ -47586,8 +47601,7 @@ var ZAPATOS = [
    "4",
    "5",
    "5.5",
-   "6",
-   "6.5"
+   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -48665,8 +48679,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Sunray Protect 4 Sandals (Little Kid) — Black",
   "genero": "Niños",
-  "precio": 47.78,
-  "precio_c": 1757,
+  "precio": 47.81,
+  "precio_c": 1758,
   "fotos": [
    "https://m.media-amazon.com/images/I/71-KUk2u8FL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71-KUk2u8FL._AC_SX1024_.jpg",
@@ -48804,8 +48818,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Kawa Slide (Infant/Toddler) — Blue",
   "genero": "Niños",
-  "precio": 40.03,
-  "precio_c": 1472,
+  "precio": 37.03,
+  "precio_c": 1362,
   "fotos": [
    "https://m.media-amazon.com/images/I/61vCL2RS-aL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61vCL2RS-aL._AC_SX1024_.jpg",
@@ -49250,8 +49264,7 @@ var ZAPATOS = [
    "Ideales para playa, alberca y casa"
   ],
   "tallas": [
-   "4",
-   "7"
+   "4"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -49482,7 +49495,6 @@ var ZAPATOS = [
    "Ideales para playa, alberca y casa"
   ],
   "tallas": [
-   "11C",
    "12C",
    "13C",
    "1Y",
@@ -51686,8 +51698,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Surge 5 Alternate Closure Running Shoes (Infant/Toddler) — Castlerock/White/Black",
   "genero": "Niños",
-  "precio": 45.14,
-  "precio_c": 1660,
+  "precio": 46.2,
+  "precio_c": 1699,
   "fotos": [
    "https://m.media-amazon.com/images/I/71THW7TZvFL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71kq3wmxyqL._AC_SX1024_.jpg"
@@ -51730,7 +51742,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "5",
    "6",
    "7"
   ],
@@ -53990,8 +54001,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Pollen (Toddler/Little Kid) — Pearly Blue",
   "genero": "Niños",
-  "precio": 54.51,
-  "precio_c": 2005,
+  "precio": 54.47,
+  "precio_c": 2003,
   "fotos": [
    "https://m.media-amazon.com/images/I/71C+1BwFZLL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71IuPLmcdjL._AC_SX1024_.jpg",
@@ -54570,7 +54581,8 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "7"
+   "7",
+   "8"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -54638,8 +54650,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Hip Ballerina Star (Toddler/Little Kid) — Pearly Pink",
   "genero": "Niños",
-  "precio": 63.57,
-  "precio_c": 2338,
+  "precio": 62.55,
+  "precio_c": 2300,
   "fotos": [
    "https://m.media-amazon.com/images/I/71K-1xmgyLL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71wIfL8nODL._AC_SX1024_.jpg",
@@ -54667,8 +54679,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Hip Ballerina Star (Toddler/Little Kid) — Pearly Blue /Pink",
   "genero": "Niños",
-  "precio": 63.57,
-  "precio_c": 2338,
+  "precio": 62.55,
+  "precio_c": 2300,
   "fotos": [
    "https://m.media-amazon.com/images/I/61A0NWBUDPL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61zaMDQvF0L._AC_SX1024_.jpg",
@@ -55026,6 +55038,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
+   "12",
    "13",
    "1",
    "2",
@@ -55236,8 +55249,8 @@ var ZAPATOS = [
   "marca": "Dr. Martens",
   "nombre": "Dr. Martens Maccy Y (Big Kid) — Black Patent 1",
   "genero": "Niños",
-  "precio": 71.04,
-  "precio_c": 2612,
+  "precio": 71.01,
+  "precio_c": 2611,
   "fotos": [
    "https://m.media-amazon.com/images/I/71vO1jyzrNL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/616dQoXShxL._AC_SX1024_.jpg",
@@ -55318,8 +55331,8 @@ var ZAPATOS = [
   "marca": "Rothy&apos;s",
   "nombre": "Rothy&apos;s Big Bow Mary Jane (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 74.35,
-  "precio_c": 2734,
+  "precio": 73.28,
+  "precio_c": 2695,
   "fotos": [
    "https://m.media-amazon.com/images/I/715mV7HBXhL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71jlphYaFjL._AC_SX1024_.jpg",
@@ -55346,8 +55359,8 @@ var ZAPATOS = [
   "marca": "Rothy&apos;s",
   "nombre": "Rothy&apos;s Big Bow Mary Jane (Toddler/Little Kid/Big Kid) — Dragonfruit",
   "genero": "Niños",
-  "precio": 74.35,
-  "precio_c": 2734,
+  "precio": 73.28,
+  "precio_c": 2695,
   "fotos": [
    "https://m.media-amazon.com/images/I/715mV7HBXhL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/715dM-NdDEL._AC_SX1024_.jpg",
@@ -55454,8 +55467,7 @@ var ZAPATOS = [
    "11",
    "12",
    "1",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -57534,8 +57546,8 @@ var ZAPATOS = [
   "marca": "Nina",
   "nombre": "Nina Nicola (Toddler/Little Kid/Big Kid) — Black Smooth",
   "genero": "Niños",
-  "precio": 53.55,
-  "precio_c": 1969,
+  "precio": 53.45,
+  "precio_c": 1966,
   "fotos": [
    "https://m.media-amazon.com/images/I/61RLMpgykCL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61SZyR5l0cL._AC_SX1024_.jpg",
@@ -57563,8 +57575,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Cookie (Little Kid/Big Kid) — White Multi",
   "genero": "Niños",
-  "precio": 54.56,
-  "precio_c": 2006,
+  "precio": 54.4,
+  "precio_c": 2001,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Jowd6E8JL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71K8UYQcnuL._AC_SX1024_.jpg"
@@ -57604,7 +57616,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "12",
    "13",
    "1",
    "2",
@@ -57644,8 +57655,8 @@ var ZAPATOS = [
   "marca": "Nina",
   "nombre": "Nina Rozy (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 57.19,
-  "precio_c": 2103,
+  "precio": 43.77,
+  "precio_c": 1610,
   "fotos": [
    "https://m.media-amazon.com/images/I/61WxEqiMQBL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61NiDXO5VrL._AC_SX1024_.jpg",
@@ -58346,8 +58357,8 @@ var ZAPATOS = [
   "marca": "Marjen",
   "nombre": "Marjen Caroline (Toddler/Little Kid) — Nude",
   "genero": "Niños",
-  "precio": 67.49,
-  "precio_c": 2482,
+  "precio": 78.64,
+  "precio_c": 2892,
   "fotos": [
    "https://m.media-amazon.com/images/I/61qZVAq0STL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61UTRypPg1L._AC_SX1024_.jpg",
@@ -62490,8 +62501,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12",
-   "2"
+   "12"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -63878,8 +63888,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Disney Mickey Minnie Mouse Clogs (Little Kid/Big Kid) — Mickey",
   "genero": "Niños",
-  "precio": 54.23,
-  "precio_c": 1994,
+  "precio": 60.14,
+  "precio_c": 2212,
   "fotos": [
    "https://m.media-amazon.com/images/I/61B-sqfIuAL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61pdeWkreQL._AC_SX1024_.jpg",
@@ -64509,7 +64519,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "12",
    "13",
    "1",
    "3"
@@ -64748,8 +64757,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Sunray Protect 4 Sandals (Little Kid) — Black/White/Anthracite",
   "genero": "Niños",
-  "precio": 47.78,
-  "precio_c": 1757,
+  "precio": 47.81,
+  "precio_c": 1758,
   "fotos": [
    "https://m.media-amazon.com/images/I/71-KUk2u8FL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71vHDFVk7FL._AC_SX1024_.jpg",
@@ -64821,8 +64830,7 @@ var ZAPATOS = [
   "tallas": [
    "13",
    "1",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -65568,8 +65576,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport H2 (Toddler/Little Kid) — Legion Blue/Hot Pink",
   "genero": "Niños",
-  "precio": 62.18,
-  "precio_c": 2287,
+  "precio": 61.34,
+  "precio_c": 2256,
   "fotos": [
    "https://m.media-amazon.com/images/I/81BXDnbmJyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81b6H-kko9L._AC_SX1024_.jpg"
@@ -65585,6 +65593,7 @@ var ZAPATOS = [
    "8",
    "10",
    "11",
+   "12",
    "13"
   ],
   "categoria": "Sandalias",
@@ -66023,8 +66032,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Hyperport H2 Sandals (Little Kid/Big Kid) — Birch/Plaza Taupe",
   "genero": "Niños",
-  "precio": 61.91,
-  "precio_c": 2277,
+  "precio": 62.16,
+  "precio_c": 2286,
   "fotos": [
    "https://m.media-amazon.com/images/I/71X+hKgtqNL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/717j8R5FF1L._AC_SX1024_.jpg",
@@ -66427,8 +66436,8 @@ var ZAPATOS = [
   "marca": "Columbia",
   "nombre": "Columbia Techsun Adventure (Toddler/Little Kid/Big Kid) — Crushed Blue/Blush Rose",
   "genero": "Niños",
-  "precio": 63.19,
-  "precio_c": 2324,
+  "precio": 59.56,
+  "precio_c": 2190,
   "fotos": [
    "https://m.media-amazon.com/images/I/61-sSEklYmL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61KhcFLrGkL._AC_SX1024_.jpg",
@@ -66510,8 +66519,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Avril (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 64.01,
-  "precio_c": 2354,
+  "precio": 63.39,
+  "precio_c": 2331,
   "fotos": [
    "https://m.media-amazon.com/images/I/712XTKzQwML._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71+6H+ffq0L._AC_SX1024_.jpg",
@@ -66538,8 +66547,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Avril (Little Kid/Big Kid) — Natural",
   "genero": "Niños",
-  "precio": 64.01,
-  "precio_c": 2354,
+  "precio": 65.56,
+  "precio_c": 2411,
   "fotos": [
    "https://m.media-amazon.com/images/I/71+gMxtpUbL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81YN5qfrz4L._AC_SX1024_.jpg",
@@ -66649,8 +66658,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport H2 (Toddler/Little Kid) — Bright Aqua/Pink-A-Boo",
   "genero": "Niños",
-  "precio": 65.74,
-  "precio_c": 2418,
+  "precio": 66.38,
+  "precio_c": 2441,
   "fotos": [
    "https://m.media-amazon.com/images/I/81BXDnbmJyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81b6H-kko9L._AC_SX1024_.jpg"
@@ -66896,7 +66905,7 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport H2 (Toddler/Little Kid/Big Kid) — Charisma/Daiquiri Green",
   "genero": "Niños",
-  "precio": 72.18,
+  "precio": 72.16,
   "precio_c": 2654,
   "fotos": [
    "https://m.media-amazon.com/images/I/71cra07tu5L._AC_SX1024_.jpg",
@@ -67060,8 +67069,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport H2 (Toddler/Little Kid/Big Kid) — Magnet/Brilliant Blue",
   "genero": "Niños",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 68.99,
+  "precio_c": 2537,
   "fotos": [
    "https://m.media-amazon.com/images/I/71cra07tu5L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/714qUOBuP7L._AC_SX1024_.jpg"
