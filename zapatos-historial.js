@@ -61893,6 +61893,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Grand Court 2.0 — Black / White"
  },
  {
+  "codigo": "DOM-24735",
+  "nombre": "Public Desire UK Lillah Silver Metallic Heart Detail Flats"
+ },
+ {
   "codigo": "DOM-2474",
   "nombre": "adidas VL Court 3.0 — White / Black / Grey"
  },
@@ -62427,6 +62431,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2582",
   "nombre": "Tacón bloque de tiras con hebilla - Café oscuro"
+ },
+ {
+  "codigo": "DOM-25823",
+  "nombre": "Nike ReactX Rejuven8 Pre-School"
  },
  {
   "codigo": "DOM-2583",
