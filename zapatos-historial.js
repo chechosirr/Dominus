@@ -61673,6 +61673,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Indoor R Suede Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-24248",
+  "nombre": "Azalea Wang Studded Cesario Clogs"
+ },
+ {
   "codigo": "DOM-2425",
   "nombre": "adidas D.O.N. Issue 6 Shoes"
  },
