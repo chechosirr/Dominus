@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "10 de diciembre de 2026";
+var ZAP_VERIFICADO = "26 de octubre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -69168,5 +69168,104 @@ var ZAPATOS = [
    "11"
   ],
   "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26112",
+  "marca": "Salomon",
+  "nombre": "Salomon Pulsar — Shadow Gray / Deep Blue / Butterfly",
+  "genero": "Mujer",
+  "precio": 130.6,
+  "precio_c": 4803,
+  "fotos": [
+   "https://cdn.dam.salomon.com/57e53238-5711-4c9e-95c6-b31b00b85022/L48000200/PNG-2000px-max-72dpi.png?width=3840&fit=cover&optimize=medium&bg-color=f5f5f5&format=pjpg&auto=avif&canvas=116p%2C144p"
+  ],
+  "descripcion": "El Pulsar de Salomon es un zapato de trail running ligero y rápido, con suela Contagrip para tracción en senderos mixtos. En oferta en la tienda oficial, solo queda la talla 9.5 en este color.",
+  "detalles": [
+   "Suela Contagrip para agarre en terreno mixto",
+   "Capellada ligera y transpirable",
+   "Diseño rápido para trail y entrenamientos",
+   "Solo talla 9.5 disponible en el color en oferta"
+  ],
+  "tallas": [
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26113",
+  "marca": "Salomon",
+  "nombre": "Salomon X Ultra 5 GORE-TEX — Asphalt / Gray Green / Eden",
+  "genero": "Hombre",
+  "precio": 154.73,
+  "precio_c": 5690,
+  "fotos": [
+   "https://cdn.dam.salomon.com/8ae50c34-3109-4dad-9977-b31b00bb0a32/L47725400/PNG-2000px-max-72dpi.png?width=3840&fit=cover&optimize=medium&bg-color=f5f5f5&format=pjpg&auto=avif&canvas=116p%2C144p"
+  ],
+  "descripcion": "El X Ultra 5 GORE-TEX es un zapato de senderismo impermeable pensado para terreno rocoso y técnico, con chasis estable y suela de gran tracción. En oferta en la tienda oficial de Salomon.",
+  "detalles": [
+   "Membrana GORE-TEX impermeable y transpirable",
+   "Chasis estable para terreno técnico",
+   "Suela Contagrip de gran tracción",
+   "Tallas 10 a 12.5 disponibles en el color en oferta"
+  ],
+  "tallas": [
+   "10",
+   "11",
+   "11.5",
+   "12",
+   "12.5"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26114",
+  "marca": "Salomon",
+  "nombre": "Salomon Speedcross 6 — Castlerock / Vanilla Ice / Smoke",
+  "genero": "Mujer",
+  "precio": 121.84,
+  "precio_c": 4481,
+  "fotos": [
+   "https://www.rei.com/media/ff88e9aa-11b3-4a80-b063-59ab734e0ef6?size=2000"
+  ],
+  "descripcion": "El Speedcross 6 es el clásico de Salomon para trail en terreno blando y barro, con tacos profundos de gran agarre y ajuste preciso. En oferta en REI, quedan las tallas 6 y 11 en este color.",
+  "detalles": [
+   "Tacos profundos para barro y terreno blando",
+   "Ajuste preciso con cordones Quicklace",
+   "Suela Contagrip de máxima tracción",
+   "Solo tallas 6 y 11 disponibles en el color en oferta"
+  ],
+  "tallas": [
+   "6",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26115",
+  "marca": "Salomon",
+  "nombre": "Salomon Aero Glide 4 GRVL — Safari / Vanilla Ice / Earth Brown",
+  "genero": "Hombre",
+  "precio": 138.62,
+  "precio_c": 5098,
+  "fotos": [
+   "https://www.rei.com/media/87e237bd-9ddc-4466-ab9e-9b53bf508341?size=2000"
+  ],
+  "descripcion": "El Aero Glide 4 GRVL combina la amortiguación Energy Foam de los modelos de carretera con tracción para grava y senderos suaves. En oferta en REI con envío estándar gratis.",
+  "detalles": [
+   "Amortiguación Energy Foam suave y reactiva",
+   "Pensado para carretera, grava y sendero suave",
+   "Capellada ligera de una pieza",
+   "Envío estándar gratis en REI por superar $100"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Deportivos"
  }
 ];
