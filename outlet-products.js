@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "9 de diciembre de 2026";
+var ZAP_VERIFICADO = "26 de octubre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -299,8 +299,7 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -424,8 +423,7 @@ var ZAPATOS = [
    "Suela de goma con buen agarre"
   ],
   "tallas": [
-   "4.5",
-   "6.5"
+   "4.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -1457,15 +1455,13 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9.5",
    "10",
    "10.5",
    "11",
    "11.5",
    "12",
    "12.5",
-   "13.5",
-   "14.5"
+   "13.5"
   ],
   "categoria": "Casuales"
  },
@@ -1655,10 +1651,10 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5"
+   "8",
+   "8.5",
+   "9",
+   "9.5"
   ],
   "categoria": "Deportivos"
  },
@@ -1680,9 +1676,9 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "08.5",
-   "09.0",
-   "09.5"
+   "8.5",
+   "9",
+   "9.5"
   ],
   "categoria": "Deportivos"
  },
@@ -1704,14 +1700,13 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "10.0",
-   "11.0",
-   "12.0"
+   "7",
+   "7.5",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -1733,15 +1728,15 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
-   "12.0",
-   "13.0"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "12",
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -1750,8 +1745,8 @@ var ZAPATOS = [
   "marca": "REEBOK",
   "nombre": "REEBOK Dash Pro - Mens",
   "genero": "Hombre",
-  "precio": 46.78,
-  "precio_c": 1720,
+  "precio": 35.73,
+  "precio_c": 1314,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100262186_1.jpg"
   ],
@@ -1763,14 +1758,14 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0",
-   "10.0",
-   "11.0",
-   "12.0",
-   "13.0"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -1779,8 +1774,8 @@ var ZAPATOS = [
   "marca": "REEBOK",
   "nombre": "REEBOK Dash Pro - Mens",
   "genero": "Hombre",
-  "precio": 46.78,
-  "precio_c": 1720,
+  "precio": 35.73,
+  "precio_c": 1314,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100262193_1.jpg"
   ],
@@ -1792,14 +1787,14 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0",
-   "10.0",
-   "11.0",
-   "12.0",
-   "13.0"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -1821,17 +1816,17 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
-   "12.0",
-   "13.0"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -1853,17 +1848,17 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
-   "12.0",
-   "13.0"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -1910,7 +1905,6 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
    "7.5",
    "9.5",
    "10"
@@ -4468,6 +4462,7 @@ var ZAPATOS = [
    "Suela elegante de perfil bajo"
   ],
   "tallas": [
+   "8",
    "10",
    "11",
    "12",
@@ -5432,6 +5427,7 @@ var ZAPATOS = [
    "11.5",
    "12",
    "13",
+   "14",
    "15"
   ],
   "categoria": "Formales"
@@ -6387,7 +6383,6 @@ var ZAPATOS = [
    "Suela elegante de perfil bajo"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -8919,10 +8914,16 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
+   "8",
    "8.5",
    "9",
+   "9.5",
    "10",
-   "12"
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -9188,7 +9189,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "11.5",
    "12",
    "13"
   ],
@@ -9639,7 +9639,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11",
@@ -10270,8 +10269,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Sorrento Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 123.06,
-  "precio_c": 4525,
+  "precio": 138.69,
+  "precio_c": 5100,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Y6667fq2L._AC_SX500_.jpg"
   ],
@@ -10348,7 +10347,6 @@ var ZAPATOS = [
    "8",
    "9.5",
    "10",
-   "11",
    "11.5"
   ],
   "categoria": "Elegantes"
@@ -11071,7 +11069,6 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
    "13"
   ],
   "categoria": "Elegantes"
@@ -13888,9 +13885,9 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
+   "9.5",
    "10",
    "14"
   ],
@@ -14340,6 +14337,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
+   "5.5",
    "6",
    "6.5",
    "7",
@@ -14859,6 +14857,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
+   "9",
    "10",
    "11",
    "14",
@@ -19104,7 +19103,6 @@ var ZAPATOS = [
    "8.5",
    "9",
    "11.5",
-   "13",
    "13.5"
   ],
   "categoria": "Tacos para fútbol"
@@ -19866,7 +19864,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.5"
+   "7.5"
   ],
   "categoria": "Casuales"
  },
@@ -19891,19 +19889,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -19928,19 +19926,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -19965,19 +19963,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -20038,19 +20036,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -20075,19 +20073,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -20113,6 +20111,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8.5",
+   "9",
    "12.5"
   ],
   "categoria": "Casuales"
@@ -20293,11 +20292,11 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0",
-   "10.0"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -20493,13 +20492,13 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "07.0",
-   "08.0",
-   "09.0",
-   "10.0",
-   "11.0",
-   "12.0",
-   "13.0"
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Chanclas"
  },
@@ -20524,6 +20523,7 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
+   "7",
    "8",
    "8.5",
    "9",
@@ -20558,13 +20558,13 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "08.5",
-   "09.5",
-   "10.0",
-   "10.5",
+   "8.5",
+   "9.5",
+   "10",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -20642,8 +20642,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
-   "11"
+   "5.5"
   ],
   "categoria": "Deportivos"
  },
@@ -20850,7 +20849,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -20880,7 +20878,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12",
    "12.5",
    "13",
    "13.5",
@@ -21415,7 +21412,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
+   "7.5",
    "8",
+   "9.5",
    "10.5",
    "11"
   ],
@@ -21744,6 +21743,7 @@ var ZAPATOS = [
    "5.5",
    "6",
    "6.5",
+   "7",
    "8.5",
    "9",
    "9.5",
@@ -21869,8 +21869,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "JET '23 — Green",
   "genero": "Mujer",
-  "precio": 78.37,
-  "precio_c": 2882,
+  "precio": 90.05,
+  "precio_c": 3311,
   "fotos": [
    "https://m.media-amazon.com/images/I/61F-p7FRy2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/618MeSCwtgL._AC_SX1024_.jpg",
@@ -21886,6 +21886,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
+   "11",
    "11.5",
    "12",
    "12.5",
@@ -22756,7 +22757,6 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "6",
    "6.5",
    "7",
    "7.5",
@@ -25402,8 +25402,8 @@ var ZAPATOS = [
   "marca": "Blowfish Malibu",
   "nombre": "Martina Too Lace-Up Shoes — White",
   "genero": "Mujer",
-  "precio": 74.34,
-  "precio_c": 2734,
+  "precio": 69.24,
+  "precio_c": 2546,
   "fotos": [
    "https://m.media-amazon.com/images/I/61MIYqHBVLL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/615EMQEdWRL._AC_SX1024_.jpg",
@@ -26998,8 +26998,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Finery Black Pu Metal Toe Capped Zip Up Knee High Stiletto Boots",
   "genero": "Mujer",
-  "precio": 36.04,
-  "precio_c": 1325,
+  "precio": 34.67,
+  "precio_c": 1275,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FINERYBLACK-1.jpg?v=1760384345",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FINERYBLACK-2.jpg?v=1760384345",
@@ -27023,8 +27023,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Pose Black Pu Zip Up Knee High Slim Block Heeled Boots",
   "genero": "Mujer",
-  "precio": 41.4,
-  "precio_c": 1522,
+  "precio": 42.17,
+  "precio_c": 1551,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/POSEBLACK-1.jpg?v=1758031885",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/POSEBLACK-2.jpg?v=1758031885",
@@ -27049,8 +27049,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Witchcraft Black Lace Up Knee High Boots",
   "genero": "Mujer",
-  "precio": 41.4,
-  "precio_c": 1522,
+  "precio": 42.17,
+  "precio_c": 1551,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/WITCHCRAFT-1.jpg?v=1760394162",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/WITCHCRAFT-2.jpg?v=1760394162",
@@ -27074,8 +27074,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Scorpion Burgundy Mid Heel Sock Knee High Boots",
   "genero": "Mujer",
-  "precio": 41.4,
-  "precio_c": 1522,
+  "precio": 42.17,
+  "precio_c": 1551,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SCORPIANBURGUNDY-1.jpg?v=1761211626",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SCORPIANBURGUNDY-2.jpg?v=1761209952",
@@ -27099,8 +27099,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Jessie Wide Fit White Pu Western Pointed Toe Block Heeled Ankle Boots",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JESSIEWHITE-1_7c7a3a61-555e-4e3e-a3a6-23689b79e32e.jpg?v=1760105641",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JESSIEWHITE-2_87487708-b583-498a-8d83-3348dfe3245e.jpg?v=1760105641",
@@ -27129,8 +27129,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Jessie White Pu Western Black Contrast Sole Block Heeled Ankle Boots",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JESSIEWHITE-1.jpg?v=1760105610",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JESSIEWHITE-2.jpg?v=1760105610",
@@ -27158,8 +27158,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Wild One Black Diamante Western Cowboy Pointed Toe Block Heel Ankle Boots",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/WildOne1.jpg?v=1695815415",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/WildOne.jpg?v=1695815415",
@@ -27187,8 +27187,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Ines Black Patent Buckle Detail Knee High Heeled Boots",
   "genero": "Mujer",
-  "precio": 52.12,
-  "precio_c": 1917,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/INESBLACKPATENT-1.jpg?v=1758721380",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/INESBLACKPATENT-2.jpg?v=1758721381",
@@ -27216,8 +27216,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Scorpion Chocolate Mid Heel Sock Knee High Boots",
   "genero": "Mujer",
-  "precio": 57.48,
-  "precio_c": 2114,
+  "precio": 66.84,
+  "precio_c": 2458,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SCORPIANCHOCOLATE-1.jpg?v=1760394626",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SCORPIANCHOCOLATE-3.jpg?v=1760394626",
@@ -27406,8 +27406,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Crusader Cream Fur Trim Western Inspired Pointed Toe Boots",
   "genero": "Mujer",
-  "precio": 62.84,
-  "precio_c": 2311,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CRUSADER.jpg?v=1731494951",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CRUSADER_2.jpg?v=1731494951",
@@ -27432,8 +27432,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Amped Chocolate Patent Pointed Toe Mid Heel Knee High Boots",
   "genero": "Mujer",
-  "precio": 62.84,
-  "precio_c": 2311,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/AMPEDCHOCOLATEPATENT_1.jpg?v=1760381703",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/AMPEDCHOCOLATEPATENT_2.jpg?v=1760381703",
@@ -27460,8 +27460,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Christina Nude Pu Pointed Toe Block Heel Knee High Boots",
   "genero": "Mujer",
-  "precio": 62.84,
-  "precio_c": 2311,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CHIRSTINANUDEPU-1.jpg?v=1760383967",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CHIRSTINANUDEPU-2.jpg?v=1760383967",
@@ -27486,8 +27486,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Tucker Beige Faux Suede Knee High Tassle Detail Western Boots",
   "genero": "Mujer",
-  "precio": 62.85,
-  "precio_c": 2311,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TUCKERBEIGE-1.jpg?v=1756978903",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TUCKERBEIGE-2.jpg?v=1756978903",
@@ -27515,8 +27515,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Dixie Tan Fold Over Studded Western Ankle Boots",
   "genero": "Mujer",
-  "precio": 62.85,
-  "precio_c": 2311,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DIXIE-1.jpg?v=1756979453",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DIXIE-2.jpg?v=1756979453",
@@ -27542,8 +27542,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Dixie Black Fold Over Studded Western Ankle Boots",
   "genero": "Mujer",
-  "precio": 62.85,
-  "precio_c": 2311,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DIXIEBLACK-1.jpg?v=1756979330",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DIXIEBLACK-2.jpg?v=1756979330",
@@ -27584,14 +27584,11 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "5.5",
    "6",
    "6.5",
    "7",
    "7.5",
-   "8",
    "8.5",
-   "9",
    "10"
   ],
   "categoria": "Botines"
@@ -27601,8 +27598,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Pose Burgundy Patent Zip Knee High Slim Block Heeled Boots",
   "genero": "Mujer",
-  "precio": 66.06,
-  "precio_c": 2429,
+  "precio": 79.71,
+  "precio_c": 2931,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/POSE0242.jpg?v=1795520618",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/POSE0244.jpg?v=1795179769",
@@ -27630,8 +27627,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Dusty Black Chunky Sole Faux Suede Fold Over Boots",
   "genero": "Mujer",
-  "precio": 66.07,
-  "precio_c": 2430,
+  "precio": 79.71,
+  "precio_c": 2931,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DUSTYBLACK-1.jpg?v=1756981153",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DUSTYBLACK-2.jpg?v=1756981154",
@@ -27655,8 +27652,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Dusty Beige Chunky Sole Faux Suede Fold Over Boots",
   "genero": "Mujer",
-  "precio": 66.07,
-  "precio_c": 2430,
+  "precio": 79.71,
+  "precio_c": 2931,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DUSTYBEIGE-1.jpg?v=1756980471",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DUSTYBEIGE-2.jpg?v=1756980471",
@@ -29446,8 +29443,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Marigold Black Satin Cream Rose Detail Lace Up Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MARIGOLDBLACK-1.jpg?v=1760386123",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MARIGOLDBLACK-2.jpg?v=1760386123",
@@ -29474,8 +29471,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Leighton Black Satin Slant Toe Block Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LEIGHTONBLACK_1.jpg?v=1715088845",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LEIGHTONBLACK_2.jpg?v=1715088845",
@@ -29499,8 +29496,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Confession Lime Metallic Diamante Broach Detail Slingback Court Shoes",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CONFESSION1_63bb15a6-ddf4-4a85-9fcc-5949aa4d4cd1.jpg?v=1699623040",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CONFESSION_36e111ce-58de-4e12-8ffc-02f321c39cf7.jpg?v=1699627260",
@@ -29524,8 +29521,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Holly Wide Fit Blue Metallic Strappy Tie Up Square Toe Stiletto Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A5447.jpg?v=1692020519",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A5445.jpg?v=1692020521",
@@ -29550,8 +29547,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Pearl Wide Fit Clear Perspex Wrap Around Party Stiletto Court Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/products/771A0291_f3eddea3-030c-427e-ab82-9e07c8a430d4.jpg?v=1663345838",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/products/771A0293_933280f3-7b7d-45e0-bc89-3e8936f6d765.jpg?v=1663345838",
@@ -29574,8 +29571,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Goldie Grey Faux Fur Lined Mules",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EmptyName_159.jpg?v=1734007770",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EmptyName_158_b4b095af-5e81-4b03-ae97-18285463a014.jpg?v=1734007770",
@@ -29600,8 +29597,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Delphini Black Extreme Lace Up Square Toe Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DELPHINIBLACK_e0dd679e-a067-480f-b53a-987d57bcec22.jpg?v=1723469134",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DELPHINIBLACK_1_e822106f-4ff3-4997-b623-c025f1bd260f.jpg?v=1723469134",
@@ -29625,8 +29622,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Cassidy Black Double Strap Jute Platform Block Heel",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CASSIDYBLACK1.jpg?v=1718985837",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CASSIDYBLACK2.jpg?v=1718985837",
@@ -29654,8 +29651,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Miley Purple Mirror Strappy Square Toe Block Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MILEY-PURPLE_1.jpg?v=1712761013",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MILEY-PURPLE_2.jpg?v=1712761013",
@@ -29679,8 +29676,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Nectar Cream Wooden Stack Knitted Square Toe Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/NECTAR-CREAM_1.jpg?v=1712658042",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/NECTAR-CREAM_2.jpg?v=1712658042",
@@ -29705,8 +29702,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Frosted Silver Diamante Knot Detail Block Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FROSTEDSILVER_1.jpg?v=1711466724",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FROSTEDSILVER_2.jpg?v=1711466724",
@@ -29730,8 +29727,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Stefania Hot Pink Studded Cage Platform Round Toe Block Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/StefaniaHotPink3.jpg?v=1695311364",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/StefaniaHotPink.jpg?v=1695311364",
@@ -29757,8 +29754,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Espresso Wide Fit Black Bow Studded Slingback Court Stiletto Heel",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ESPRESSOBLACK_1.jpg?v=1707140473",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ESPRESSOBLACK_2.jpg?v=1707140473",
@@ -29782,8 +29779,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Crete Raffia Diamante Twist Strap Lace Up Platform Block Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A3545_b7bb1e5f-8cbc-453c-bed7-e4c9738197e8.jpg?v=1687449517",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A3544_2823bfce-2772-4b78-ad2f-a217174db0c0.jpg?v=1687449517",
@@ -29812,8 +29809,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Duet Neon Pink Knot Strappy Lace Up Square Toe Mid Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A2669.jpg?v=1683731197",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A2668.jpg?v=1683731197",
@@ -29840,8 +29837,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Glimmer Nude Wrap Around Diamante Bow Square Toe Heels",
   "genero": "Mujer",
-  "precio": 25.31,
-  "precio_c": 931,
+  "precio": 18.58,
+  "precio_c": 683,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GLIMMERNUDEPATENT-1.jpg?v=1761211380",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GLIMMERNUDEPATENT-2.jpg?v=1761209251",
@@ -29867,8 +29864,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Mario Leopard Mid Heel Mules",
   "genero": "Mujer",
-  "precio": 28.53,
-  "precio_c": 1049,
+  "precio": 22.87,
+  "precio_c": 841,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MARIOLEO.jpg?v=1724423968",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MARIOLEO_1.jpg?v=1724423968",
@@ -29892,8 +29889,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Smitten Ivory Satin Lily Flower Barely There High Heels",
   "genero": "Mujer",
-  "precio": 29.6,
-  "precio_c": 1089,
+  "precio": 25.02,
+  "precio_c": 920,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SMITTENIVORY_1.jpg?v=1746023046",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SMITTENIVORY_2.jpg?v=1746023046",
@@ -29917,8 +29914,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Leighton Pink Satin Slant Toe Block Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LEIGHTONPINK_1.jpg?v=1715089747",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LEIGHTONPINK_2.jpg?v=1715089747",
@@ -29943,8 +29940,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Meant to Be Red Satin Diamante Heart Court Stiletto Heel",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MEANTTOBERED-1.jpg?v=1760386511",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MEANTTOBERED-2.jpg?v=1760386511",
@@ -29972,8 +29969,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Unapologetic White Satin Barely There Gold Pointed Toe Stiletto Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A5359.jpg?v=1692005746",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A5357.jpg?v=1692005750",
@@ -29997,8 +29994,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Glimmer White Wide Fit Wrap Around Pearl Square Toe Cake Stand Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GLIMMERWHITEPEARL-1_28704283-d2c2-4916-bc66-6e85d7ea02ba.jpg?v=1762864873",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GLIMMERWHITEPEARL-2_455059a2-67ea-4885-bfa3-3a1490603969.jpg?v=1762864873",
@@ -30022,8 +30019,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Ultra Chic Black Diamante Strappy Square Toe Slim Block Illusion Heel",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ULTRACHICKBLACKDIAMONTE-1.jpg?v=1760389892",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ULTRACHICKBLACKDIAMONTE-2.jpg?v=1760389892",
@@ -30052,8 +30049,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Rai Chocolate Bow Detail Slingback Court Mid Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RONNIELACK.jpg?v=1724423388",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RONNIELACK_1.jpg?v=1724423388",
@@ -30077,8 +30074,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Rai Black Wide Fit Bow Detail Slingback Court Mid Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RAI-black_1.jpg?v=1714143231",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RAI-black_2.jpg?v=1714143231",
@@ -30102,8 +30099,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Macchiato Taupe Western Buckle Detail Mid Heel Mules",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MACCHIATO-TAUPE_1.jpg?v=1712760107",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MACCHIATO-TAUPE_2.jpg?v=1712760106",
@@ -30130,8 +30127,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Dax Gold PU Barely There Lace Up Square Toe Stiletto Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DAX7.jpg?v=1698412522",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DAX17.jpg?v=1698412556",
@@ -30156,8 +30153,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Loved Up Pink Heart Embellished Strappy Round Toe Stiletto Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LOVERUPPINK_1.jpg?v=1710257438",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LOVERUPPINK_2.jpg?v=1710257439",
@@ -30182,8 +30179,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Euphoria White Pu Square Toe Lace Up Mid Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A5023.jpg?v=1690283173",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A5022.jpg?v=1690283173",
@@ -30209,8 +30206,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Aspen Hot Pink Knot Strap Lace Up Square Toe Stiletto Heels",
   "genero": "Mujer",
-  "precio": 30.68,
-  "precio_c": 1128,
+  "precio": 26.09,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A2799.jpg?v=1685007077",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A2802.jpg?v=1685007077",
@@ -30238,8 +30235,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Midnight Sage Satin Wrap Around Diamante Bow Pointed Toe High Heels",
   "genero": "Mujer",
-  "precio": 32.82,
-  "precio_c": 1207,
+  "precio": 29.3,
+  "precio_c": 1077,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A4663_24292b26-4c85-4ab8-a227-5b564d5ee8ad.jpg?v=1688568080",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A4662_dd224728-f264-4207-8c33-b54534afd60a.jpg?v=1688568080",
@@ -30263,8 +30260,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Tatianna Red Strappy Square Toe Patent High Heels",
   "genero": "Mujer",
-  "precio": 32.82,
-  "precio_c": 1207,
+  "precio": 29.3,
+  "precio_c": 1077,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TATAINA-1.jpg?v=1752484837",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TATAINA-2.jpg?v=1752484837",
@@ -30288,8 +30285,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Ultimate Black Lace Up Diamante Encrusted Pointed Toe Stiletto Heels",
   "genero": "Mujer",
-  "precio": 32.82,
-  "precio_c": 1207,
+  "precio": 29.3,
+  "precio_c": 1077,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ULTIMATEBLACK_1.jpg?v=1711466204",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ULTIMATEBLACK_2.jpg?v=1711466203",
@@ -30313,8 +30310,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Dream Silver Mirror Strappy Diamante Heel Detail Pointed Toe Stiletto",
   "genero": "Mujer",
-  "precio": 32.82,
-  "precio_c": 1207,
+  "precio": 29.3,
+  "precio_c": 1077,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/DREAM1.jpg?v=1706700986",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/AboutLastNight03488.jpg?v=1706700986",
@@ -30339,8 +30336,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Midnight Wide Fit Black Wrap Around Diamante Bow Pointed Toe High Heel",
   "genero": "Mujer",
-  "precio": 32.82,
-  "precio_c": 1207,
+  "precio": 29.3,
+  "precio_c": 1077,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MIDNIGHTBLACK3.jpg?v=1699623806",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MIDNIGHTBLACK.jpg?v=1699623806",
@@ -30382,7 +30379,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6",
    "6.5",
    "7",
    "7.5",
@@ -30490,8 +30486,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Recap Black Bow Detail Heeled Mule",
   "genero": "Mujer",
-  "precio": 51.04,
-  "precio_c": 1877,
+  "precio": 57.19,
+  "precio_c": 2103,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RecapBlack-1.jpg?v=1791383052",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RecapBlack-2.jpg?v=1791383053",
@@ -30520,8 +30516,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Louis Off White Patent Ankle Strap Court Mid Heel",
   "genero": "Mujer",
-  "precio": 51.04,
-  "precio_c": 1877,
+  "precio": 57.19,
+  "precio_c": 2103,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LouisOffWhite-1.jpg?v=1791382519",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LouisOffWhite-2.jpg?v=1791382519",
@@ -30546,8 +30542,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Louis Chocolate Suedette Ankle Strap Court Mid Heels",
   "genero": "Mujer",
-  "precio": 51.04,
-  "precio_c": 1877,
+  "precio": 57.19,
+  "precio_c": 2103,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/Louischoc-1.jpg?v=1791382412",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/Louischoc-2.jpg?v=1791382412",
@@ -30576,8 +30572,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Chiara Chocolate Patent Ankle Strap Peep Toe Heels",
   "genero": "Mujer",
-  "precio": 51.04,
-  "precio_c": 1877,
+  "precio": 57.19,
+  "precio_c": 2103,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ChiaraChocPatent-1_cedca57e-f362-4462-abde-8e429a77f445.jpg?v=1791381756",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ChiaraChocPatent-2_4aa5a63c-a85c-4a15-8a7a-cbecf5d5dcbe.jpg?v=1791381756",
@@ -30639,8 +30635,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Twinkle Pink Satin Embellished Bow Detail Slingback Court",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TWINKLEPINK-1.jpg?v=1791384904",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TWINKLEPINK-2.jpg?v=1791384903",
@@ -30669,8 +30665,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Twinkle Black Satin Embellished Bow Detail Slingback Court",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TWINKLEBLACK-1.jpg?v=1791384906",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TWINKLEBLACK-2.jpg?v=1791384906",
@@ -30699,8 +30695,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Allure Black Satin High Heeled Court Slingback",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/AllureBlacksatin-1.jpg?v=1791381559",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/AllureBlacksatin-2.jpg?v=1791381559",
@@ -30727,8 +30723,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Allure Brown Satin High Heeled Court Slingback",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ALLUREBROWNSATIN-1.jpg?v=1791383789",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ALLUREBROWNSATIN-2.jpg?v=1791383788",
@@ -30757,8 +30753,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Grove Gold Metallic Round Toe Block Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GROVEGOLD-1.jpg?v=1769769601",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GroveGold-3_34f1d80b-10e5-43b8-900f-efe5f6822f36.jpg?v=1769769601",
@@ -30788,8 +30784,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Clover Gold Metallic Square Toe Wrap Around Mid Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GOLDCLOVER-1.jpg?v=1769769611",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CloverGold-2.jpg?v=1769769611",
@@ -30817,8 +30813,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Fructose Black Satin Beaded Cherry Charm Cross Over Mule Mid Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FRUCTOSE-5.jpg?v=1744291009",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FRUCTOSE.jpg?v=1744291009",
@@ -30843,8 +30839,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Nara Black Satin White Orchid Flower Square Toe Stiletto Mid Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/NARABLACKSATINWHITEORCHIDFLOWERSQUARETOESTILETTOMIDHEELS-1.jpg?v=1747386823",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/NARABLACKSATINWHITEORCHIDFLOWERSQUARETOESTILETTOMIDHEELS-2.jpg?v=1747386823",
@@ -30868,8 +30864,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Resist Pewter Metallic Peep Toe Barley There Platform Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RESISTPEWTERMETALIC-1.jpg?v=1760394465",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RESISTPEWTERMETALIC-2.jpg?v=1760394465",
@@ -30897,8 +30893,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Floss Black Satin Diamante Embellished Sling Back Court Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FLOSSBLACK-1.jpg?v=1760384406",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FLOSSBLACK-2.jpg?v=1760384406",
@@ -30922,8 +30918,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Aphrodite Cream Satin Bow Perspex Court Stiletto Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/APHRODITECREAM_75c78c40-7d0b-4c5a-b4e5-5526ed8d981d.jpg?v=1720705593",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/APHRODITECREAM_1_9dc6ec2f-8b52-43a8-b3f7-482a5f080c93.jpg?v=1720705593",
@@ -30947,8 +30943,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Brightside Metallic Gold Strappy Tie Up Square Toe Flared Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BRIGHTSIDEGOLD_1.jpg?v=1716465523",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BRIGHTSIDEGOLD_2.jpg?v=1716465523",
@@ -30972,8 +30968,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Soho Gold Metallic Barely There Strappy Stiletto Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SOHOGOLD-1.jpg?v=1760450853",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SOHOGOLD-2.jpg?v=1760388469",
@@ -30988,9 +30984,7 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
-   "7",
    "8",
-   "9",
    "10"
   ],
   "categoria": "Elegantes"
@@ -31000,8 +30994,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Soho Pewter Metallic Barely There Strappy Stiletto Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SOHOPEWTRMET-1.jpg?v=1760388609",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SOHOPEWTRMET-2.jpg?v=1760388609",
@@ -31031,8 +31025,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Flora Wide Fit Cream Pearl Encrusted Slingback Court Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FLORACREAM_1_82e5942d-0369-49e3-a136-9c59b20790c7.jpg?v=1710768772",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FLORACREAM_2_0c115348-e7a2-4cba-baed-13a6ce473a50.jpg?v=1710768772",
@@ -31057,8 +31051,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Glossy Burgundy Court High Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GLOSSYBURG.jpg?v=1791380988",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GLOSSYBURG_1.jpg?v=1791380988",
@@ -31087,8 +31081,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Alice Chocolate Brown Suedette Wedge Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ALICEBROWN-1.jpg?v=1791380429",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ALICEBROWN-2.jpg?v=1791380430",
@@ -31117,8 +31111,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Allegedly Gold Cut Out Detail Ankle Strap Court Shoes",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ALLEGEDLYGOLD-1.jpg?v=1783430110",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ALLEGEDLYGOLD-2.jpg?v=1783430111",
@@ -31144,8 +31138,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Classique Burgundy Broach Embellishment Mid Heels Mule",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CLASSIQUEBURGUNDY-1.jpg?v=1763725042",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/Classique-2.jpg?v=1765290896",
@@ -31170,8 +31164,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Sedona Brown Patent Court High Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SEDONABROWN-1.jpg?v=1761209973",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SEDONABROWNPATENT.jpg?v=1762177386",
@@ -31199,8 +31193,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK J'adore Burgundy Mule Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JADOREBURGUNDY-1.jpg?v=1761209288",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JADOREBURGUNDY-1_c588a8da-4da6-42d0-ae7b-f00da676d643.jpg?v=1762175962",
@@ -31224,8 +31218,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Tatti Burgundy Slingback Court Heel",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TATTIBURGUNDY-1.jpg?v=1762514097",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TATTIBURGUNDY-2.jpg?v=1762514097",
@@ -31251,8 +31245,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Slow Burn Amber Tortoise Sling Back Court Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SLOWBURNAMBERTORTOISE-1.jpg?v=1758721078",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SLOWBURNAMBERTORTOISE-1_c18d20a1-bf6b-4f99-87f7-8c5f9b392c05.jpg?v=1762177556",
@@ -31276,8 +31270,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Sushi Brown Patent Buckle Detail Slingback Court Shoes",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SUSHIBROWNPATENT-1.jpg?v=1757601247",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/c-1.jpg?v=1762177643",
@@ -31301,8 +31295,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Stessy Red Peep Toe Curved Mid Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/STESSYRED-1.jpg?v=1756977749",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/STESSYRED-1_a4ea3251-67ce-403d-985c-7d9f0e958436.jpg?v=1762177585",
@@ -31327,8 +31321,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Kalisto Gold Snake Pu Lace Up Round Toe Mid Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/KALISTOGOLDSNAKE-1.jpg?v=1754475238",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/KALISTOGOLDSNAKE-2.jpg?v=1754475238",
@@ -31355,8 +31349,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Eilish Gold Mirror Lace Up Strappy Platform Block High Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EILISHGOLDMIRROR-1.jpg?v=1749206756",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EILISHGOLDMIRROR-2.jpg?v=1749206756",
@@ -31381,8 +31375,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Kelisa Lemon Pu Pointed Toe Barely There Stiletto High Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/KELISALEMON-1.jpg?v=1761209395",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/KELISALEMON-2.jpg?v=1761209395",
@@ -31407,8 +31401,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Resist Cream Pu Peep Toe Barley There Platform Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RESISTCREAM_1.jpg?v=1738658346",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RESISTCREAM_2.jpg?v=1738658346",
@@ -31432,8 +31426,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Rochie Black Mesh Embellished Sling Back Court Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ROCHIEBLACK-1.jpg?v=1762868972",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ROCHIEBLACK-2.jpg?v=1762868972",
@@ -31461,8 +31455,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Forget Me Not Burgundy Embellished Buckle Detail Sling Back Court Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FORGETMENOTBURGUNDY-1.jpg?v=1762864747",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FORGETMENOTBURGUNDY-2.jpg?v=1762864747",
@@ -31491,8 +31485,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Ginni Red Bow Detail Sling Back Court Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GINNIRED.jpg?v=1724337502",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GINNIRED_1.jpg?v=1724337501",
@@ -31516,8 +31510,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Idol Nude Patent Buckle Strappy Detail Stiletto Court High Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/IDOLNUDE-1.jpg?v=1762864910",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/IDOLNUDE-2.jpg?v=1762864910",
@@ -31543,8 +31537,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Prancy Wide Fit Lilac PU Feather Square Toe Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/products/771A1116_47d2e8d7-7332-4c6c-bd96-2c85376508df.jpg?v=1668181409",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/products/771A1114.jpg?v=1668181411",
@@ -31831,8 +31825,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Samba OG Mule Shoes",
   "genero": "Mujer",
-  "precio": 101.11,
-  "precio_c": 3718,
+  "precio": 127.92,
+  "precio_c": 4704,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-HP5054_1l.jpg?v=1796125883",
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-HP5054_2l.jpg?v=1796125883",
@@ -31847,12 +31841,15 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
-   "5.5",
+   "5",
    "6",
    "6.5",
    "7",
+   "7.5",
    "8",
-   "10"
+   "8.5",
+   "10",
+   "10.5"
   ],
   "categoria": "Elegantes"
  },
@@ -41736,7 +41733,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4Y",
-   "4.5Y",
    "5.5Y",
    "6Y",
    "6.5Y",
@@ -43972,7 +43968,6 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "7",
    "8",
    "10"
   ],
@@ -44277,6 +44272,7 @@ var ZAPATOS = [
    "4.5",
    "8.5",
    "9",
+   "9.5",
    "10"
   ],
   "categoria": "Formales",
@@ -44847,17 +44843,7 @@ var ZAPATOS = [
    "Suela formal con buena presentación"
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10"
+   "7"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -45159,7 +45145,6 @@ var ZAPATOS = [
    "5",
    "6",
    "7",
-   "9",
    "10"
   ],
   "categoria": "Formales",
@@ -45355,7 +45340,11 @@ var ZAPATOS = [
   "tallas": [
    "4.5",
    "5",
-   "8.5"
+   "5.5",
+   "6.5",
+   "7.5",
+   "8.5",
+   "9.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -45458,8 +45447,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Faux Suede (Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 81.78,
-  "precio_c": 3007,
+  "precio": 84.0,
+  "precio_c": 3089,
   "fotos": [
    "https://m.media-amazon.com/images/I/61-6FnmpyLL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61-6FnmpyLL._AC_SX1024_.jpg",
@@ -45553,7 +45542,6 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "12.5",
    "13",
    "13.5",
    "1",
@@ -46277,6 +46265,7 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
+   "5C",
    "6C",
    "7C",
    "8C",
@@ -46475,8 +46464,7 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "4C",
-   "7C"
+   "4C"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -47081,7 +47069,8 @@ var ZAPATOS = [
    "6",
    "7",
    "8",
-   "9"
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -48086,8 +48075,7 @@ var ZAPATOS = [
    "Ideales para playa, alberca y casa"
   ],
   "tallas": [
-   "4C",
-   "5C"
+   "4C"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -49003,8 +48991,8 @@ var ZAPATOS = [
   "marca": "Character",
   "nombre": "Spiderman Lighted Clog - Kids",
   "genero": "Niños",
-  "precio": 41.42,
-  "precio_c": 1523,
+  "precio": 26.08,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/F24BSR050A_1.jpg?v=1786570699",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/F24BSR050A_2.jpg?v=1786570699",
@@ -49495,6 +49483,7 @@ var ZAPATOS = [
    "Ideales para playa, alberca y casa"
   ],
   "tallas": [
+   "11C",
    "12C",
    "13C",
    "1Y",
@@ -50812,8 +50801,8 @@ var ZAPATOS = [
   "marca": "STARTER",
   "nombre": "Fast Break Low X - Kids",
   "genero": "Niños",
-  "precio": 41.42,
-  "precio_c": 1523,
+  "precio": 26.08,
+  "precio_c": 959,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/45010467_1.jpg?v=1790978706",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/45010467_2.jpg?v=1790978706",
@@ -50876,8 +50865,8 @@ var ZAPATOS = [
   "marca": "REEBOK",
   "nombre": "Rush Runner 6.0 - Kids",
   "genero": "Niños",
-  "precio": 41.42,
-  "precio_c": 1523,
+  "precio": 35.73,
+  "precio_c": 1314,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100271857_1.jpg?v=1789422064",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100271857_2.jpg?v=1789422064",
@@ -51098,8 +51087,8 @@ var ZAPATOS = [
   "marca": "STARTER",
   "nombre": "Fast Break Low X - Kids",
   "genero": "Niños",
-  "precio": 41.43,
-  "precio_c": 1524,
+  "precio": 35.73,
+  "precio_c": 1314,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/45010342_1.jpg?v=1780955376",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/45010342_2.jpg?v=1780955376",
@@ -51442,8 +51431,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "FlexFocus Lite - Toddler",
   "genero": "Niños",
-  "precio": 46.79,
-  "precio_c": 1721,
+  "precio": 38.95,
+  "precio_c": 1432,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/31206305_1_3aa51356-1a73-451e-8ca1-6673e33f3ca6.jpg?v=1796342242",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/31206305_2_e16f5077-da45-44bd-a719-08d9d1ae6731.jpg?v=1796342242",
@@ -51563,8 +51552,8 @@ var ZAPATOS = [
   "marca": "CONVERSE",
   "nombre": "Chuck Taylor All Star Maddison - Toddler",
   "genero": "Niños",
-  "precio": 47.84,
-  "precio_c": 1759,
+  "precio": 31.45,
+  "precio_c": 1157,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A11802F_1.jpg?v=1746574307",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A11802F_2.jpg?v=1746574308",
@@ -52061,8 +52050,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "Rebound Slam - Toddler",
   "genero": "Niños",
-  "precio": 36.8,
-  "precio_c": 1353,
+  "precio": 38.95,
+  "precio_c": 1432,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/40746902_1.jpg?v=1793997875",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/40746902_2.jpg?v=1793997875",
@@ -52093,8 +52082,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "FlexFocus Lite - Kids",
   "genero": "Niños",
-  "precio": 36.8,
-  "precio_c": 1353,
+  "precio": 42.16,
+  "precio_c": 1550,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/31206205_1.jpg?v=1774908030",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/31206205_2.jpg?v=1774908030",
@@ -52383,32 +52372,6 @@ var ZAPATOS = [
    "01.0",
    "02.0",
    "03.0"
-  ],
-  "categoria": "Deportivos",
-  "subcat": "niña"
- },
- {
-  "codigo": "DOM-25535",
-  "marca": "ADIDAS",
-  "nombre": "X_PLR PATH - Kids",
-  "genero": "Niños",
-  "precio": 55.35,
-  "precio_c": 2035,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JQ9600_1.jpg?v=1751578032",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JQ9600_2.jpg?v=1751578032",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JQ9600_3.jpg?v=1751578032",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JQ9600_4.jpg?v=1751578032"
-  ],
-  "descripcion": "Tenis deportivo para niña de ADIDAS. Diseño pensado para niñas, cómodo y fácil de combinar.",
-  "detalles": [
-   "Marca: ADIDAS",
-   "Categoría: Deportivos de niña",
-   "Tallas ofrecidas: 13.0 / Halo Blue/Silver Met/Glow Blue",
-   "Precio y disponibilidad verificados el 2026-12-07"
-  ],
-  "tallas": [
-   "13.0"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -52747,8 +52710,8 @@ var ZAPATOS = [
   "marca": "SAUCONY",
   "nombre": "Trainer 80 - Kids",
   "genero": "Niños",
-  "precio": 57.5,
-  "precio_c": 2115,
+  "precio": 45.38,
+  "precio_c": 1669,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SY126E03_1.jpg?v=1781818830",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SY126E03_2.jpg?v=1781818830",
@@ -52810,8 +52773,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "Rebound Slam - Kids",
   "genero": "Niños",
-  "precio": 57.51,
-  "precio_c": 2115,
+  "precio": 42.16,
+  "precio_c": 1550,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/40905103_1.jpg?v=1783979334",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/40905103_2.jpg?v=1783979335",
@@ -52841,8 +52804,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "Uno Lite - Kids",
   "genero": "Niños",
-  "precio": 57.51,
-  "precio_c": 2115,
+  "precio": 40.23,
+  "precio_c": 1479,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/310423LWSL_1.jpg?v=1789594247",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/310423LWSL_2.jpg?v=1789594247",
@@ -52869,8 +52832,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "Rebound Slam - Kids",
   "genero": "Niños",
-  "precio": 57.51,
-  "precio_c": 2115,
+  "precio": 42.16,
+  "precio_c": 1550,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/40746802_1.jpg?v=1793997875",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/40746802_2.jpg?v=1793997876",
@@ -54336,7 +54299,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12",
    "13",
    "1",
    "2",
@@ -54669,7 +54631,9 @@ var ZAPATOS = [
    "5",
    "6",
    "7",
-   "8"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -54965,8 +54929,8 @@ var ZAPATOS = [
   "marca": "Nina",
   "nombre": "Nina Seeley (Little Kid/Big Kid) — Black Patent",
   "genero": "Niños",
-  "precio": 68.98,
-  "precio_c": 2537,
+  "precio": 63.08,
+  "precio_c": 2320,
   "fotos": [
    "https://m.media-amazon.com/images/I/81puCD6Jz6L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71AiW1JdZPL._AC_SX1024_.jpg"
@@ -58127,8 +58091,8 @@ var ZAPATOS = [
   "marca": "Cienta",
   "nombre": "Cienta 500-075 (Toddler/Little Kid/Big Kid) — Navy",
   "genero": "Niños",
-  "precio": 63.57,
-  "precio_c": 2338,
+  "precio": 58.21,
+  "precio_c": 2141,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Vb2SLJ-8L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/51XPoGUpulL._AC_SX1024_.jpg",
@@ -58403,8 +58367,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "1",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -58458,6 +58421,11 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
    "10"
   ],
   "categoria": "Formales",
@@ -58856,6 +58824,9 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
+   "7",
+   "8",
+   "9",
    "10"
   ],
   "categoria": "Formales",
@@ -62315,8 +62286,8 @@ var ZAPATOS = [
   "marca": "CROCS",
   "nombre": "Classic Clog - Kids",
   "genero": "Niños",
-  "precio": 47.84,
-  "precio_c": 1759,
+  "precio": 38.95,
+  "precio_c": 1432,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/2107185CP_1.jpg?v=1778109596",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/2107185CP_2.jpg?v=1778109596",
@@ -62346,8 +62317,8 @@ var ZAPATOS = [
   "marca": "CROCS",
   "nombre": "Classic Clog - Youth",
   "genero": "Niños",
-  "precio": 47.84,
-  "precio_c": 1759,
+  "precio": 38.95,
+  "precio_c": 1432,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/2107185CPY_1.jpg?v=1778109596",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/2107185CPY_2.jpg?v=1778109596",
@@ -63860,8 +63831,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Zootopia Classic Clogs (Little Kid/Big Kid) — Zootopia",
   "genero": "Niños",
-  "precio": 54.2,
-  "precio_c": 1993,
+  "precio": 52.89,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/71-nL82k3mL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61M2puXiY4L._AC_SX1024_.jpg",
@@ -65321,9 +65292,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "1 Little Kid",
-   "12 Little Kid",
-   "13 Little Kid"
+   "4"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -65576,8 +65545,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport H2 (Toddler/Little Kid) — Legion Blue/Hot Pink",
   "genero": "Niños",
-  "precio": 61.34,
-  "precio_c": 2256,
+  "precio": 63.96,
+  "precio_c": 2352,
   "fotos": [
    "https://m.media-amazon.com/images/I/81BXDnbmJyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81b6H-kko9L._AC_SX1024_.jpg"
@@ -66998,8 +66967,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
+   "5",
+   "6",
    "7",
-   "9"
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -69077,5 +69050,37 @@ var ZAPATOS = [
   ],
   "categoria": "Deportivos",
   "subcat": "mujer"
+ },
+ {
+  "codigo": "DOM-26110",
+  "marca": "SKECHERS",
+  "nombre": "Skechers Kids Glide-Step Flow 303677L (Little Kid/Big Kid) — Rosa Claro",
+  "genero": "Niños",
+  "precio": 46.41,
+  "precio_c": 1707,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/61+BmiIu+EL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/614+Xn-zQjL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/61QsBgL0pbL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/716HelX6KrL._SX700_.jpg"
+  ],
+  "descripcion": "Tenis deportivo para niña de SKECHERS: slip-on con malla, cordones elásticos y entresuela Glide-Step con amortiguación, cómodo para la escuela y el juego diario.",
+  "detalles": [
+   "Marca: SKECHERS",
+   "Categoría: Deportivos de niña",
+   "Tallas ofrecidas: 10.5 / 13.5 / 1 / 1.5 / 2 / 2.5 / 3",
+   "Precio y disponibilidad verificados el 2026-12-10"
+  ],
+  "tallas": [
+   "10.5",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
  }
 ];

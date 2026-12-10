@@ -62305,6 +62305,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Keen Targhee III Waterproof Hiking Boots — Brown"
  },
  {
+  "codigo": "DOM-25535",
+  "nombre": "X_PLR PATH - Kids"
+ },
+ {
   "codigo": "DOM-2554",
   "nombre": "TOMS Alpine Winter Booties — Pink"
  },
