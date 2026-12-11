@@ -114,6 +114,30 @@ button.login-cta-h{font-family:inherit;cursor:pointer;border:0}
   .sec.sell-box{grid-column:1/-1;min-height:0;display:block;padding:20px 22px;text-align:center}
 }
 </style>
+
+<style>
+/* ===== TEMA OSCURO tipo secciones de categorias + pastillas solidas + campos grandes (orden Sergio 2026-12-11, PUBLICADO) ===== */
+:root{--bg:#17171c;--card:#1e1e24;--line:rgba(255,255,255,.16);--txt:#f5f5f7;--mut:#a7adb8;--acc:#e8e8ec}
+body{background:radial-gradient(120% 60% at 15% 0%, rgba(255,176,102,.10), rgba(255,176,102,0) 60%),radial-gradient(100% 55% at 90% 100%, rgba(120,140,180,.10), rgba(120,140,180,0) 60%),linear-gradient(to bottom, #1d1d21, #101013 55%, #0b0b0d);color:#f5f5f7}
+header.top{background:#17171a;border-bottom-color:rgba(255,255,255,.12)}
+.logo{color:#f5f5f7!important}
+.hl,.logo em{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;color:#ffffff!important}
+.btn:not(.btn-ghost):not(.btn-wa),.buy,.hero-search button{background:#e8e8ec!important;color:#0a0c10!important;border:0!important}
+.login-cta-h{background:#e8e8ec!important}
+.avatar{background:#43434b}
+.aj-group,.dir-card,.dir-check{background:rgba(255,255,255,.05)}
+.dir-opt{background:#26262c;color:#f5f5f7}
+.dir-opt.sel{background:#3a3a44;border-color:#e8e8ec}
+.dir-op{background:transparent;color:#f5f5f7}
+.dir-badge{background:#e8e8ec;color:#111111}
+.menu a{color:#f5f5f7}
+.err{color:#ff9d97}
+footer{border-top-color:rgba(255,255,255,.12)}
+main input:not([type=checkbox]):not([type=radio]),main textarea,main select{width:100%;font-size:17px!important;padding:16px!important;min-height:56px;border-radius:14px!important;background:rgba(255,255,255,.06)!important;border:1.5px solid rgba(255,255,255,.28)!important;color:#ffffff!important}
+main input::placeholder,main textarea::placeholder{color:rgba(255,255,255,.45)}
+.passwrap input{padding-right:78px!important}
+.eye{color:#a7adb8}
+</style>
 </head>
 <body>
 <header class="top">
@@ -686,7 +710,7 @@ function render(){
   var total = fees.total;
   var html = '<div class="welcome"><div><h1>Hola, <span class="hl">' + esc(name) + '</span></h1>'
     + '<small style="color:var(--mut);font-size:13px">' + esc(session.user.email) + '</small></div>'
-    + '<a class="wall-link" href="../index.html">Explorar productos</a></div>'
+    + '</div>' /* Sergio 2026-12-11: boton Explorar productos ELIMINADO del encabezado */
     + '<div class="sec"><h2>Direcciones</h2>'
     + '<div id="ship-form"><p class="empty">Cargando…</p></div></div>'
     + '<div class="sec"><h2>Mi carrito (' + cart.length + ')</h2><div id="cart-list">';
