@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "11 de diciembre de 2026";
+var ZAP_VERIFICADO = "26 de octubre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -70655,6 +70655,16035 @@ var ZAPATOS = [
    "10"
   ],
   "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26146",
+  "marca": "Nike",
+  "nombre": "Nike Mind 001 Hemp / Pale Ivory - Sanddrift HQ4307-200 Men's — beige",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/108447153691851c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2a78c7fca250dae9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e019c03220c7ca0c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5997665e57c9c15f.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mind 001 Hemp / Pale Ivory - Sanddrift HQ4307-200 Men's en beige, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: beige",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26147",
+  "marca": "Ys",
+  "nombre": "Ys 01 Slide Sandals In White — white",
+  "genero": "Hombre",
+  "precio": 130.78,
+  "precio_c": 4809,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/af914b48edf6464fb50762041f23876c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9f17b11d39b540ebabd1424831335da9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9a672781d2de4a6388507c2f4e7065bc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aa9a134cd9b64f738e16fd39780fbd67.jpg"
+  ],
+  "descripcion": "El modelo de Ys en tendencia mundial: Ys 01 Slide Sandals In White en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "4",
+   "12",
+   "11",
+   "8",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26148",
+  "marca": "Nike",
+  "nombre": "Nike Mens Ja Morant Ja 3 Animal Pack — black/university red/safety orange",
+  "genero": "Hombre",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6a16cb12e49a47f1b6a38be3053c9e9a_712b8df3-af49-488e-a243-2d22ead7c3db.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Ja Morant Ja 3 Animal Pack en black/university red/safety orange, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/university red/safety orange",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "10",
+   "9.5",
+   "12",
+   "10.5",
+   "9",
+   "11.5",
+   "11",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26149",
+  "marca": "adidas",
+  "nombre": "adidas Samba OG Shoes",
+  "genero": "Hombre",
+  "precio": 149.37,
+  "precio_c": 5493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IH9052_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IH9052_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IH9052_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IH9052_4l.jpg"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "15"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26150",
+  "marca": "1906R",
+  "nombre": "1906R Sneakers — grey/white",
+  "genero": "Hombre",
+  "precio": 186.54,
+  "precio_c": 6860,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fe3f8b43830b43389341d19a198dfe75.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5e4b1d9a037447afabd077f5de41d5c6.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/047b7c3a188741709139c780f053ac25.webp"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "6",
+   "5.5",
+   "7",
+   "8",
+   "13",
+   "4",
+   "12",
+   "5",
+   "6.5",
+   "9",
+   "10",
+   "14",
+   "11.5",
+   "9.5",
+   "15",
+   "10.5",
+   "8.5",
+   "4.5",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26151",
+  "marca": "Hybrid",
+  "nombre": "Hybrid RN Training Shoes — white",
+  "genero": "Hombre",
+  "precio": 170.46,
+  "precio_c": 6268,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/55f9db1b0df74d63ad51dce41746567f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3d2d05cc091143a3b1e8a163ef8e8ca2.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d4098fd4e2444386bbfa476ea14215a8.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/49994247f8ec45eca1271a8b55ced668.png"
+  ],
+  "descripcion": "El modelo de Hybrid en tendencia mundial: Hybrid RN Training Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12.5",
+   "14",
+   "10",
+   "6.5",
+   "11.5",
+   "8",
+   "7.5",
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26152",
+  "marca": "Air",
+  "nombre": "Air Force 1 Mid '07 Shoes — black",
+  "genero": "Hombre",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7c9465134d1349fdbafe70f8e6090776.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9c6abf08b2a84d3c8dea739081c4810c.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/779f2d661f67486ab737938a6fe8309d.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5a907b8ecd9a40aaab3ee050b88ceb83.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "10.5",
+   "7.5",
+   "8",
+   "11.5",
+   "6",
+   "10",
+   "7",
+   "8.5",
+   "13",
+   "12.5",
+   "9",
+   "12",
+   "14",
+   "6.5",
+   "11",
+   "15",
+   "17",
+   "18",
+   "16"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26153",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 4 RM Sneakers in Black/Cement Grey/Varsity Red | Men Low-Top — black/cement grey/varsity red/summit white",
+  "genero": "Hombre",
+  "precio": 165.1,
+  "precio_c": 6071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e30c7152bb7a42aab25068a12f81292c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d318d1a4a06a4d65b117675ef84aea83.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 4 RM Sneakers in Black/Cement Grey/Varsity Red | Men Low-Top en black/cement grey/varsity red/summit white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/cement grey/varsity red/summit white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "10.5",
+   "11.5",
+   "8.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26154",
+  "marca": "Timberland",
+  "nombre": "Timberland 6 Inch Lace Waterproof Boot Wheat TB110061713 Men's — brown",
+  "genero": "Hombre",
+  "precio": 202.64,
+  "precio_c": 7452,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b80afe1a46634e5a93acafb54ba92d1b_0cbd61ca-0765-4c25-bd39-54fe9bb0d4ec.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a38d40f72f6f419f91a0b44addc6b09e_7e83b1f4-2edc-4e80-b7ad-81f0d805292f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/59983667103e4bb6b5b4d09d0c6e8b07_837178c7-a329-4401-b399-a701acc7f681.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f12027aadec2402daff4b28ea2110e4f_2afcbdd9-b914-483b-865c-5683eb557a6b.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland 6 Inch Lace Waterproof Boot Wheat TB110061713 Men's en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "12",
+   "11.5",
+   "11",
+   "13",
+   "9",
+   "8",
+   "8.5"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26155",
+  "marca": "Air",
+  "nombre": "Air Foamposite Pro \"LSU\" Shoes — yellow",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/219cbf46b6e241a4a91c2e79046345a4.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/db5c16f1860146f780f7e603c89f1e79.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1858be5f1fea42599fdb581557164fa1.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d30bfe902b354c7989df6728fb6b93da.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite Pro \"LSU\" Shoes en yellow, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: yellow",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "14",
+   "8",
+   "11",
+   "7.5",
+   "6.5",
+   "12.5",
+   "7",
+   "10.5",
+   "12",
+   "9.5",
+   "9",
+   "10",
+   "15",
+   "11.5",
+   "8.5",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26156",
+  "marca": "Classic",
+  "nombre": "Classic Clog — atmosphere",
+  "genero": "Hombre",
+  "precio": 52.48,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/04b4796f2c5642b9a9d8e8a25b6705f7.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/67b328921a9242a9a5afa65962626851.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7ba09df2f977462e89ebf571e55727bd.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8d99f1f16db044b7af2eb6ee6cacf048.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: atmosphere",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "8",
+   "11",
+   "6",
+   "4",
+   "15",
+   "5",
+   "12",
+   "14",
+   "13",
+   "7",
+   "9",
+   "17",
+   "3",
+   "2",
+   "16"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26157",
+  "marca": "Jordan",
+  "nombre": "Air Jordans Black Nubuck Leather Jordan 5 Lace Up Sneakers Size 40 — black",
+  "genero": "Hombre",
+  "precio": 275.57,
+  "precio_c": 10134,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/jqkupysirtszo5kavagc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/wm3otnsunls5x3szdao4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/jd3kkgu8eaqehypzfuna.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/jvju52ejjht4mwara28u.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordans Black Nubuck Leather Jordan 5 Lace Up Sneakers Size 40 en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 40"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26158",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Retro Low OG Banned — white",
+  "genero": "Hombre",
+  "precio": 156.54,
+  "precio_c": 5757,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6a034b2bb683400ba102d318f88e22ec.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bb70fb1f0feb4aef9e52992d12b3de1d.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4a6dc4a7478a4dfa8d80ca6c7149f553.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cbbbff92ac9f48e394e24d2a958a3c46.png"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Retro Low OG Banned en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "10.5",
+   "10",
+   "8",
+   "12",
+   "9.5",
+   "11",
+   "11.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26159",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 11 Retro Space Jam Size 39 Black Canvas and Patent Leather Lace Up Sneakers — black",
+  "genero": "Hombre",
+  "precio": 287.37,
+  "precio_c": 10568,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9d807c92b036cc4d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2965415f2069bb33.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/07e09f19d9595e8d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cd394badaee82744.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 11 Retro Space Jam Size 39 Black Canvas and Patent Leather Lace Up Sneakers en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 39"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26160",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low Retro — black/brown/white",
+  "genero": "Hombre",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/829ab0962f7947f0acf098dd259e3b06.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7edfbd6964504a628cef235b1f07e547.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/brown/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "13",
+   "10.5",
+   "11",
+   "8",
+   "8.5",
+   "11.5",
+   "9.5",
+   "7.5",
+   "9",
+   "12",
+   "15",
+   "14"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26161",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 — silver/black",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1b7cce38573a44d9b257b23e870dd5d5.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 en silver/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "11.5",
+   "13",
+   "8",
+   "9",
+   "14",
+   "10.5",
+   "8.5",
+   "10",
+   "12",
+   "7.5",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26162",
+  "marca": "Salomon",
+  "nombre": "Salomon Mens XT-6 Steel Streets — white/black/brown",
+  "genero": "Hombre",
+  "precio": 213.36,
+  "precio_c": 7846,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1f69b42170914bc2a365eefcce63cf92.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/37589312526f48109ebb2fd0b285a3d3.png"
+  ],
+  "descripcion": "El modelo de Salomon en tendencia mundial: Salomon Mens XT-6 Steel Streets en white/black/brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26163",
+  "marca": "Vans",
+  "nombre": "Vans Old Skool — (Dodgers) Blue/White",
+  "genero": "Hombre",
+  "precio": 116.5,
+  "precio_c": 4284,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN0015DS45K_1_6b9c405f-49ed-437a-ab8b-ceb19c8190df.jpg",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN0015DS45K_2_85e275f5-3e40-4446-b50b-2a8122bafb09.jpg",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN0015DS45K_3_c852ce8b-19b9-45b9-a6b4-dca00b3b3651.jpg",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN0015DS45K_4_4a6c482a-b690-451a-97d8-81260802c456.jpg"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Old Skool en (Dodgers) Blue/White, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: (Dodgers) Blue/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26164",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Max 270 — black/black/black",
+  "genero": "Hombre",
+  "precio": 197.27,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f6e0dbcaa7314dd3805f33c90594fe89.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Max 270 en black/black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "15",
+   "13",
+   "10.5",
+   "9",
+   "12",
+   "8.5",
+   "11",
+   "11.5",
+   "7.5",
+   "10",
+   "14",
+   "9.5",
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26165",
+  "marca": "Jordan",
+  "nombre": "Jordan Mens Retro 4 Hydro — yellow/black",
+  "genero": "Hombre",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/20778e3d2a334f7382dc19251643d409_f1626420-7799-46c6-823a-18410ed96d19.png"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan Mens Retro 4 Hydro en yellow/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: yellow/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "14",
+   "11",
+   "10",
+   "12",
+   "9",
+   "8",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26166",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Hairy Suede Premium Waterproof Boot - Shoes — wheat/black",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d4a0b011dce34774a7a485a0d351f352.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Hairy Suede Premium Waterproof Boot - Shoes en wheat/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8",
+   "8.5",
+   "9.5",
+   "10.5",
+   "11.5",
+   "12",
+   "13",
+   "10",
+   "11",
+   "9",
+   "14"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26167",
+  "marca": "Jordan",
+  "nombre": "Jordan Mens Retro 5 Hydro - Shoes — white/blue/black",
+  "genero": "Hombre",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9385c8d57fa34564af3828fd8f0e92f9_7fc559b2-0f51-4e13-a921-cfba25bc9d3c.png"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan Mens Retro 5 Hydro - Shoes en white/blue/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/blue/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "13",
+   "12",
+   "9",
+   "11",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26168",
+  "marca": "Melson",
+  "nombre": "Melson Medford Slip-Ins Shoes In Light Gray — light gray",
+  "genero": "Hombre",
+  "precio": 61.07,
+  "precio_c": 2246,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9f727158984a49509c11b0ef67fdfddc_0d53895e-9c3b-4a04-89bf-4aafd468f578.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/947e78b16bd1430487772e205ab7e144_08430aae-35f2-4645-b85f-8940b1d21b54.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/faf01f8527684f38bf1d24117065e942_e542bb55-cdae-417d-85fd-9d84e4fa891a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d720a96f4e3d4f9f8a2f85dac6af229c_142de919-9df6-4df9-a9ce-1fb68e64386d.jpg"
+  ],
+  "descripcion": "El modelo de Melson en tendencia mundial: Melson Medford Slip-Ins Shoes In Light Gray en light gray, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: light gray",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26169",
+  "marca": "Air",
+  "nombre": "Air Rift 2 Summit White Swan — summit white",
+  "genero": "Mujer",
+  "precio": 169.77,
+  "precio_c": 6243,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7fe1defe37594de9a69cf3af70aface8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7493b9c58ae64186a70495530f29b2df.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/79a84760f7f34f21812e7fcb3077ecdb.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b439408e725a4ce19f600ca8a90106cf.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift 2 Summit White Swan en summit white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: summit white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "11.5",
+   "8",
+   "6",
+   "11",
+   "10.5",
+   "9.5",
+   "10",
+   "7",
+   "7.5",
+   "5",
+   "12",
+   "8.5"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26170",
+  "marca": "adidas",
+  "nombre": "Adidas Womens Originals Samba OG — crystal white/core white",
+  "genero": "Mujer",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5678170d0fdd4856ae49d0e14e23daed_1215cce1-aa98-460e-8634-3b445cf95c6d.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: crystal white/core white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "5",
+   "10.5",
+   "7.5",
+   "10",
+   "11",
+   "6.5",
+   "8.5",
+   "6",
+   "9.5",
+   "7",
+   "8",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26171",
+  "marca": "TC",
+  "nombre": "TC 7900 Shoes — grey",
+  "genero": "Mujer",
+  "precio": 123.24,
+  "precio_c": 4532,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f59d5d8cf2ff49ef85f8f23653329aa8.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7b4f486371bc460b8370fc8dc43bf287.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/af05180270ae45ec8e77c82e291826bc.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0c996aa43baa4f9489c115d71dfc6a8e.png"
+  ],
+  "descripcion": "El modelo de TC en tendencia mundial: TC 7900 Shoes en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "11",
+   "12",
+   "10.5",
+   "10",
+   "11.5",
+   "7.5",
+   "5",
+   "8",
+   "6.5",
+   "5.5",
+   "9",
+   "6",
+   "7",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26172",
+  "marca": "Caitlin",
+  "nombre": "Caitlin 1 \"Caitlin Blue\" Basketball Shoes — white",
+  "genero": "Mujer",
+  "precio": 165.1,
+  "precio_c": 6071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b51e7fdf89564b88a5d9e170e1c9ef29.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9f6b01e157634ae7a8016c00839e75e3.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2712675b02ee44e182492827c0393f53.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b87e6f7758714b01b05eb0940a5677e0.png"
+  ],
+  "descripcion": "El modelo de Caitlin en tendencia mundial: Caitlin 1 \"Caitlin Blue\" Basketball Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "15.5",
+   "16.5",
+   "13.5",
+   "13",
+   "12.5",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26173",
+  "marca": "adidas",
+  "nombre": "adidas Pokémon Superstar II Shoes",
+  "genero": "Mujer",
+  "precio": 111.83,
+  "precio_c": 4112,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI2855_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI2855_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI2855_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI2855_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Pokémon Superstar II Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5W / 4M",
+   "5.5W / 4.5M",
+   "6W / 5M",
+   "6.5W / 5.5M",
+   "7W / 6M",
+   "7.5W / 6.5M",
+   "8W / 7M",
+   "8.5W / 7.5M",
+   "9W / 8M",
+   "9.5W / 8.5M",
+   "10W / 9M",
+   "10.5W / 9.5M",
+   "11W / 10M",
+   "11.5W / 10.5M",
+   "12W / 11M",
+   "12.5W / 11.5M",
+   "13W / 12M",
+   "13.5W / 12.5M"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26174",
+  "marca": "Sabrina",
+  "nombre": "Sabrina 4 \"Limelight Glow\" Basketball Shoes — green",
+  "genero": "Mujer",
+  "precio": 138.26,
+  "precio_c": 5084,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b6bd1c22ca0d4a7d9fce943f884e8f98.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/56dbf7bb69744aa99832d0a13c25146b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/21dcf11397ea4c5ea1025516c40996f0.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9614e1e764d4483783005111fd23499b.png"
+  ],
+  "descripcion": "El modelo de Sabrina en tendencia mundial: Sabrina 4 \"Limelight Glow\" Basketball Shoes en green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "11.5",
+   "13",
+   "5",
+   "16.5",
+   "7.5",
+   "9",
+   "8",
+   "13.5",
+   "10.5",
+   "9.5",
+   "14",
+   "14.5",
+   "5.5",
+   "10",
+   "6",
+   "12.5",
+   "15",
+   "12",
+   "15.5",
+   "7",
+   "6.5",
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26175",
+  "marca": "Nike",
+  "nombre": "Nike Womens Dunk Low Ess - Basketball Shoes — white/pink",
+  "genero": "Mujer",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c28f8351fd9a4ae98899626407126140_4299ef9c-0ed9-40ba-9dfe-3a4a62846ec6.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "8",
+   "7",
+   "7.5",
+   "8.5",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26176",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 1 Sneaker In Sport Red/dune Red-Black-Sail — sport red/dune red-black-sail",
+  "genero": "Mujer",
+  "precio": 139.36,
+  "precio_c": 5125,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/792e8d964901426cbf5bae8cefe4595a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/474d0d498cf64ded89ed7008cda3e028.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/154454c02a6c47c68b38b63c7a272b54.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/71889eaf616d4240b6ceb40977e7fa7e.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 1 Sneaker In Sport Red/dune Red-Black-Sail en sport red/dune red-black-sail, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: sport red/dune red-black-sail",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "12",
+   "10.5",
+   "9.5",
+   "8",
+   "10",
+   "7",
+   "6",
+   "11",
+   "6.5",
+   "11.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26177",
+  "marca": "Jordan",
+  "nombre": "Jordan 4 Retro Valentine's Day Sierra Red — red",
+  "genero": "Mujer",
+  "precio": 289.97,
+  "precio_c": 10663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9739f9107a624440ac360aaa4f6c26b8_51eaa842-020b-4538-a297-9b1aa7f56ca1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4c122b8427ab45fe94eb2c8c08ba1bd5_eb9325e2-c004-4c7b-8f00-7ead8e8b0fe5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4583c064ed4b4b34a460fd5a7a3472c9_d4f5f401-8b9b-4897-a042-5796e2bc4dc9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/76fdeceabe134fb2b9e4131d30cc1ddf_6b7d493a-c413-4da4-a6d1-347d63e1dfc9.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 4 Retro Valentine's Day Sierra Red en red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "12",
+   "6",
+   "5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26178",
+  "marca": "Crocs",
+  "nombre": "Crocs Womens Classic Clogs - Shoes — bubble ice/pink",
+  "genero": "Mujer",
+  "precio": 59.18,
+  "precio_c": 2176,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b6665fe60e2b402fb89238de1e79b3b8_7c3c80a9-0eed-453f-9f7a-2215d44499fc.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: bubble ice/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "8",
+   "5",
+   "6",
+   "4",
+   "9"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26179",
+  "marca": "Classic",
+  "nombre": "Classic Mini Deconstructed — sand",
+  "genero": "Mujer",
+  "precio": 143.64,
+  "precio_c": 5282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c1dd377b43dd4a3eabb40e4956225dce.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/25eb3d47306548ca9d8541d6d403b226.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3cf726f0ff77463ebe7c58a2d7cb08f8.jpg"
+  ],
+  "descripcion": "El modelo de Classic en tendencia mundial: Classic Mini Deconstructed en sand, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: sand",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "8",
+   "7.5",
+   "10",
+   "7",
+   "11",
+   "8.5",
+   "9",
+   "9.5",
+   "5",
+   "6",
+   "12",
+   "5.5"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26180",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Oiled Leather Clog",
+  "genero": "Mujer",
+  "precio": 176.18,
+  "precio_c": 6479,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/960811_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/960811_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/960811_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/960811_4l.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Oiled Leather Clog, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26181",
+  "marca": "327",
+  "nombre": "327 Sneakers In Sea Salt/white/black — sea salt/white/black",
+  "genero": "Mujer",
+  "precio": 136.14,
+  "precio_c": 5006,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/57fe45019e8c4a0f8b27ff94addea0fb.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2f3b300712934d13ac35e6520a87d5a4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f0e41b2e9dd74f0f8f0aa6c68dbca170.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d59140fecc1b4ce8a5c210ead29d855d.jpg"
+  ],
+  "descripcion": "El retro setentero de New Balance con suela dentada envolvente: el favorito de la moda urbana.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: sea salt/white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9.5",
+   "9",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26182",
+  "marca": "Arahi",
+  "nombre": "Arahi SR Shoes — white/white",
+  "genero": "Mujer",
+  "precio": 191.91,
+  "precio_c": 7057,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/45f616d395fc4e2aa3187ce4c74da3af.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ff7bc28c70394a5481ba8f941738cd08.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/25090d76e6344002a7eb806c6137424a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b464e148d65b4e3aa6114de9597d9ce9.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi SR Shoes en white/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "10",
+   "9.5",
+   "10.5",
+   "7",
+   "6.5",
+   "8.5",
+   "5",
+   "5.5",
+   "8",
+   "9",
+   "11",
+   "7.5",
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26183",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat OG Lace Up Sneakers",
+  "genero": "Mujer",
+  "precio": 117.2,
+  "precio_c": 4310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/39884602_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/39884602_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/39884602_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/39884602_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat OG Lace Up Sneakers, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26184",
+  "marca": "530",
+  "nombre": "530 Sneakers In Shoreline Blue Green — shoreline blue green",
+  "genero": "Mujer",
+  "precio": 114.69,
+  "precio_c": 4218,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3d5ee31b750a496db0ea0a5c4094a5ab.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0e0f3641b6cf4c94a71daa524f05ce8b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/eaefe0951c1f43c2bbaa56684131ff06.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b0063b5ead9947ea8020ad4b7f89a9ce.jpg"
+  ],
+  "descripcion": "El runner de los 90 con mediasuela ABZORB: retro, limpio y facilísimo de combinar.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: shoreline blue green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7.5",
+   "6.5",
+   "6",
+   "7",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26185",
+  "marca": "Chuck",
+  "nombre": "Chuck Taylor All Star Low Top Unisex Shoes — black",
+  "genero": "Mujer",
+  "precio": 79.3,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8398c5bfbd5c494b8239f94ecc1dd8ab.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4b27d840b2864235b714c857fd56373f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b71c9dddbf594e9792f5e143fd18c4ca.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/521473959e6d4514ba1e5e42d29b4ee1.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4",
+   "3",
+   "14",
+   "9",
+   "7.5",
+   "6",
+   "11.5",
+   "7",
+   "11",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26186",
+  "marca": "Timberland",
+  "nombre": "Timberland Womens 6\" Premium Waterproof Boots — black",
+  "genero": "Mujer",
+  "precio": 208.0,
+  "precio_c": 7649,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fe3df48033f34275be0496df5c418a5e.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Womens 6\" Premium Waterproof Boots en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "9.5",
+   "10",
+   "7",
+   "8",
+   "8.5",
+   "7.5",
+   "9",
+   "6",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26187",
+  "marca": "Glide",
+  "nombre": "Glide Step Slip In Shoes In Light Gray / Black — light gray / black",
+  "genero": "Mujer",
+  "precio": 77.16,
+  "precio_c": 2837,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c687892a04aa49aba66c3639f6695447.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/370f3bd2d808432f8d171cd0fa19a223.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1a6c6b6a410d41958241be8f64f90a61.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f4c7e839473540b68b1896f4f20f30cc.jpg"
+  ],
+  "descripcion": "El modelo de Glide en tendencia mundial: Glide Step Slip In Shoes In Light Gray / Black en light gray / black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: light gray / black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "8",
+   "10.5",
+   "11.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26188",
+  "marca": "Crocs",
+  "nombre": "Crocs Boys Classic Clogs — black/black",
+  "genero": "Niños",
+  "precio": 52.49,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/333350b925304867ac4228b2bd12a69d_b496cd67-3f2d-4db8-9888-bcbbface0c1b.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "10",
+   "5",
+   "9",
+   "6",
+   "4",
+   "7"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26189",
+  "marca": "PUMA",
+  "nombre": "PUMA Girls Speedcat Ballet — puma white/metallic ash grey",
+  "genero": "Niños",
+  "precio": 84.66,
+  "precio_c": 3113,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1ed8b061c8af45b0af2f5734a041d663_0abd7ff3-522b-4936-8cba-235b02041220.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Girls Speedcat Ballet en puma white/metallic ash grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: puma white/metallic ash grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "7",
+   "6.5",
+   "5",
+   "4.5",
+   "4"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26190",
+  "marca": "Skechers",
+  "nombre": "Preschool Skechers Skech-O-Saurus Lights 2.0 — red/navy",
+  "genero": "Niños",
+  "precio": 79.3,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/77a0d55241604bd2bbf96a027d87ce85.png"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Preschool Skechers Skech-O-Saurus Lights 2.0 en red/navy, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red/navy",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "3",
+   "13",
+   "11",
+   "1.5",
+   "12",
+   "13.5",
+   "2.5",
+   "undefined"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26191",
+  "marca": "Under Armour",
+  "nombre": "Under Armour Surge 5 Running Shoes",
+  "genero": "Niños",
+  "precio": 79.66,
+  "precio_c": 2929,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/6010459-026_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/6010459-026_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/6010459-026_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/6010459-026_4l.jpg"
+  ],
+  "descripcion": "El modelo de Under Armour en tendencia mundial: Under Armour Surge 5 Running Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26192",
+  "marca": "Kids'",
+  "nombre": "Kids' Rave Run v2 Bungee Lace with Top Strap Running Shoes — pink",
+  "genero": "Niños",
+  "precio": 73.93,
+  "precio_c": 2719,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9a5575cc424f4ca1834aef5456e62bb4.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8a47a7a0f0ba461981cb7356a29785c1.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bfc26af1666c43dcaa23583aadd7cf6e.webp"
+  ],
+  "descripcion": "El modelo de Kids' en tendencia mundial: Kids' Rave Run v2 Bungee Lace with Top Strap Running Shoes en pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13 Little Kid",
+   "2.5 Little Kid",
+   "1.5 Little Kid",
+   "3 Little Kid",
+   "1 Little Kid",
+   "2 Little Kid",
+   "12.5 Little Kid",
+   "10.5 Little Kid",
+   "5.5 Big Kid",
+   "6.5 Toddler",
+   "6 Big Kid",
+   "11.5 Little Kid",
+   "3.5 Big Kid",
+   "12 Little Kid",
+   "13.5 Little Kid",
+   "11 Little Kid",
+   "4.5 Big Kid",
+   "4 Big Kid",
+   "5 Big Kid",
+   "7 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26193",
+  "marca": "Wind",
+  "nombre": "Wind 2.0 Lace Sneaker In Blue/green — blue/green",
+  "genero": "Niños",
+  "precio": 64.28,
+  "precio_c": 2364,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/88fd46197b9d42da85f6c9bf996ea459.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ff14b0c1ba2844b2865c4fea9f19fe55.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/de232c28fe6544f48ed4cb9c2d4cc99b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1e39bc7ce9c0413188169cd8c381d1c2.jpg"
+  ],
+  "descripcion": "El modelo de Wind en tendencia mundial: Wind 2.0 Lace Sneaker In Blue/green en blue/green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3.0 Toddler",
+   "1.5 Little Kid",
+   "3.5 Big Kid",
+   "4 Big Kid",
+   "7 Big Kid",
+   "4.5 Big Kid",
+   "1 Little Kid",
+   "2 Little Kid",
+   "6.5 Big Kid",
+   "6 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26194",
+  "marca": "Nike",
+  "nombre": "Nike Revolution 7 Running Shoes in Black/White/White | Toddler (TD) — black/white/white",
+  "genero": "Niños",
+  "precio": 60.0,
+  "precio_c": 2206,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/00f528d3ce1142fbb753360ce56c6969.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1cbef9898f4842cebc60cff407a87720.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Revolution 7 Running Shoes in Black/White/White | Toddler (TD) en black/white/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2.0 Toddler",
+   "3.0 Toddler"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26195",
+  "marca": "Nike",
+  "nombre": "Nike Air Jordan 1 Mid White / Deep Royal Blue DQ8423-102 Grade-School — white",
+  "genero": "Niños",
+  "precio": 73.94,
+  "precio_c": 2719,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f4dafce572cda513.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/826f5d995cc04654.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/41563466b2f553ec.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bb3118033842e591.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Jordan 1 Mid White / Deep Royal Blue DQ8423-102 Grade-School en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5 Big Kid",
+   "6 Big Kid",
+   "5 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26196",
+  "marca": "Nike",
+  "nombre": "Nike Boys Air Force 1 Low Lace — black/black",
+  "genero": "Niños",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cd0d6d1d5a0c4b0199e05378dcfc83bc_0b2819cd-3e19-45cc-8397-4e19daac8672.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "11",
+   "12.5",
+   "11.5",
+   "undefined",
+   "12",
+   "3",
+   "2.5",
+   "2",
+   "1.5",
+   "13.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26197",
+  "marca": "Nike",
+  "nombre": "Nike Boys Dunk Low — celestine/green abyss",
+  "genero": "Niños",
+  "precio": 102.9,
+  "precio_c": 3784,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6553c33085de4928a9d5da1b6041433c_e627c080-ffd1-4b5a-925e-400b914d784c.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: celestine/green abyss",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "3",
+   "13",
+   "undefined",
+   "13.5",
+   "12",
+   "1.5",
+   "2.5",
+   "12.5",
+   "11"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26198",
+  "marca": "adidas",
+  "nombre": "adidas Kaptir 4.0 Shoes",
+  "genero": "Niños",
+  "precio": 95.75,
+  "precio_c": 3521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR8529_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR8529_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR8529_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR8529_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Kaptir 4.0 Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "14"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26199",
+  "marca": "Converse",
+  "nombre": "Converse Boys Chuck Taylor All Star Minion — multi/white/black",
+  "genero": "Niños",
+  "precio": 57.84,
+  "precio_c": 2127,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f1dee48a6cb147af9eff2ca9f7082f92_d6bc931a-55f4-449d-8258-39b3302ed7df.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: multi/white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "undefined",
+   "3",
+   "2",
+   "11",
+   "13",
+   "1.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26200",
+  "marca": "Vans",
+  "nombre": "Vans Kids Knu Skool — black/black",
+  "genero": "Niños",
+  "precio": 52.49,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c9de28ddab5f4392ba8795df0ab26336.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Kids Knu Skool en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "12",
+   "1.5",
+   "undefined",
+   "3",
+   "11",
+   "2.5",
+   "13"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26201",
+  "marca": "adidas",
+  "nombre": "Kids' adidas SUPERSTAR LED LIGHTS COMFORT CLOSURE ELASTIC LACE SHOES — beige / cloud white / wonder white",
+  "genero": "Niños",
+  "precio": 92.17,
+  "precio_c": 3389,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cc206168a3a3421bab2ee3fa9b790aa0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/10361eca31274843888fc75b840fe4cf.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/982c2bb802a542888bffce32c582d3b5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cb889c8075234afe938ea3b13b079272.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: Kids' adidas SUPERSTAR LED LIGHTS COMFORT CLOSURE ELASTIC LACE SHOES en beige / cloud white / wonder white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: beige / cloud white / wonder white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1.5 Little Kid",
+   "12 Little Kid",
+   "2 Little Kid",
+   "11.5 Little Kid",
+   "3 Little Kid",
+   "13 Little Kid",
+   "12.5 Little Kid",
+   "2.5 Little Kid",
+   "1 Little Kid",
+   "13.5 Little Kid",
+   "11 Little Kid",
+   "10.5 Little Kid"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26202",
+  "marca": "Kids'",
+  "nombre": "Kids' FuelCell 990v6 Lace Sneakers — grey",
+  "genero": "Niños",
+  "precio": 132.91,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f9550153a1e14a4a9a83d5f7e91f59cb.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8dfa41fc97a64c2e872e11a271f9ec87.webp"
+  ],
+  "descripcion": "El modelo de Kids' en tendencia mundial: Kids' FuelCell 990v6 Lace Sneakers en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1.5 Little Kid",
+   "12 Little Kid",
+   "12.5 Little Kid",
+   "13.5 Little Kid",
+   "3 Little Kid",
+   "11 Little Kid",
+   "13 Little Kid",
+   "2.5 Little Kid",
+   "1 Little Kid",
+   "2 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26203",
+  "marca": "Saucony",
+  "nombre": "Saucony Boys Omni 9 — beige/gradient brown",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/373552e3cea4437d85941b944dbbd932.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Boys Omni 9 en beige/gradient brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: beige/gradient brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4",
+   "6.5",
+   "5",
+   "3.5",
+   "6",
+   "4.5",
+   "7",
+   "5.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26204",
+  "marca": "Tasman",
+  "nombre": "Tasman II Slippers — chestnut",
+  "genero": "Niños",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0e1ffede247b478db31787eaea95f470.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b33f10afeb414847a28e6b574a364223.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5b347969d5e443cdbac624841dbd803c.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/effd287774324d558210091155e392d6.webp"
+  ],
+  "descripcion": "El modelo de Tasman en tendencia mundial: Tasman II Slippers en chestnut, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: chestnut",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "6",
+   "10",
+   "9",
+   "8",
+   "5"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26205",
+  "marca": "Reebok",
+  "nombre": "Reebok Zig Dynamica 6 Running Big Kid's Shoes — dark indigo/midnight tide/new grey 1",
+  "genero": "Niños",
+  "precio": 47.11,
+  "precio_c": 1732,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0a12cb61b21248f5bc71f92c8dbc4230.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/128e9e7ce469472ba9c2d124afdae10d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0ffa25e8373a4e53988e183efcead38d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7e1b091e116342de94d7d460260ab74b.jpg"
+  ],
+  "descripcion": "El modelo de Reebok en tendencia mundial: Reebok Zig Dynamica 6 Running Big Kid's Shoes en dark indigo/midnight tide/new grey 1, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dark indigo/midnight tide/new grey 1",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4",
+   "5.5",
+   "4.5",
+   "5",
+   "3.5",
+   "6",
+   "6.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26206",
+  "marca": "Jordan",
+  "nombre": "Jordan Retro 4 — Black/Multi Color",
+  "genero": "Niños",
+  "precio": 196.94,
+  "precio_c": 7242,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/IX4857001_1.jpg",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/IX4857001_2.jpg",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/IX4857001_3.jpg",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/IX4857001_4.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan Retro 4 en Black/Multi Color, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Black/Multi Color",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "7"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26207",
+  "marca": "Timberland",
+  "nombre": "Timberland Boys Waterproof 6\" Boots — black/black",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/98763a28028b495bbc31a06e77ff3c19.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Boys Waterproof 6\" Boots en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "11",
+   "4",
+   "6",
+   "9",
+   "7",
+   "10",
+   "5",
+   "8"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26208",
+  "marca": "Skechers",
+  "nombre": "Preschool Skechers John Deere Lighted Sneaker — green/black",
+  "genero": "Niños",
+  "precio": 47.11,
+  "precio_c": 1732,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2b707c501045448fae938d15e98b7bef.png"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Preschool Skechers John Deere Lighted Sneaker en green/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: green/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13.5",
+   "2.5",
+   "12",
+   "3",
+   "1.5",
+   "undefined",
+   "11",
+   "2",
+   "13"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26209",
+  "marca": "Ys",
+  "nombre": "Ys 01 Slide Sandals In Black — black",
+  "genero": "Hombre",
+  "precio": 146.87,
+  "precio_c": 5401,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1430afecb616415688fd342d0055ea92.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/49a9894ff8f84b0b9c6ec3bb1c71252d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/07961f0802e54b5782ef4b2e6ddaed95.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/19c22e9113604bb285ad5032d458714b.jpg"
+  ],
+  "descripcion": "El modelo de Ys en tendencia mundial: Ys 01 Slide Sandals In Black en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "11",
+   "14",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26210",
+  "marca": "Nike",
+  "nombre": "Nike Mens Ja Morant Ja 3 Animal Pack - Basketball Shoes — black/university red/safety orange",
+  "genero": "Hombre",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6a16cb12e49a47f1b6a38be3053c9e9a_26adc5ae-bf59-480d-ab66-601190bb1e00.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Ja Morant Ja 3 Animal Pack - Basketball Shoes en black/university red/safety orange, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/university red/safety orange",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "8.5",
+   "9.5",
+   "8",
+   "11.5",
+   "12",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26211",
+  "marca": "adidas",
+  "nombre": "Adidas Mens Originals Samba — brown/brown/white",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a57daac899624dd28a16528efd471a90.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/brown/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "9",
+   "8.5",
+   "9.5",
+   "7.5",
+   "8",
+   "10",
+   "11",
+   "10.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26212",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R — grey/black",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/76cdf76489064235b6558582f945a4e4.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "8.5",
+   "10",
+   "9.5",
+   "11.5",
+   "14",
+   "12",
+   "8",
+   "13",
+   "7.5",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26213",
+  "marca": "Air",
+  "nombre": "Air Force 1 '07 Shoes — black",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/197565ae4d74436db3d0b529d50fe4da.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b0559ed2d05948aa9e6ccf15b184c0d9.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/643192649b4a4d0191e50dcb16ffdd53.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0b859aea3dc841b5bdc08a8f008f2ce7.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "9",
+   "7.5",
+   "8",
+   "11.5",
+   "10.5",
+   "12.5",
+   "13",
+   "11",
+   "6.5",
+   "15",
+   "6",
+   "9.5",
+   "14",
+   "8.5",
+   "18",
+   "12",
+   "7",
+   "17"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26214",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 4 RM Tan Sneakers in Sail/Light Armory Blue/Light Bone | Men Low-Top — sail/light armory blue/light bone/ironstone",
+  "genero": "Hombre",
+  "precio": 108.26,
+  "precio_c": 3981,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/513fb48225b4413e806a885daa2b25f7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9fe9b746fefb434a95a79f652432cbc7.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 4 RM Tan Sneakers in Sail/Light Armory Blue/Light Bone | Men Low-Top en sail/light armory blue/light bone/ironstone, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: sail/light armory blue/light bone/ironstone",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26215",
+  "marca": "Timberland",
+  "nombre": "Timberland 6-Inch Boots in Black/Black | Men — black/black",
+  "genero": "Hombre",
+  "precio": 129.71,
+  "precio_c": 4770,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/eb768cc216134db897ad4e4b9e0adab9.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3546e6a383064d42b4d0f714e6c64bc0.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland 6-Inch Boots in Black/Black | Men en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "6",
+   "5.5",
+   "3.5",
+   "4",
+   "4.5",
+   "5"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26216",
+  "marca": "Air",
+  "nombre": "Air Foamposite Pro Shoes — blue",
+  "genero": "Hombre",
+  "precio": 201.53,
+  "precio_c": 7411,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/33c9653b141145688cd2b8b721bfd22a.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5a79f4d0449e402598e36ce18a6d338e.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/475b20e29679476fa4d854487c348d6f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/61cdf1431a724a639943fad399495272.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite Pro Shoes en blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "11.5",
+   "7.5",
+   "9.5",
+   "13",
+   "7",
+   "8",
+   "11",
+   "9",
+   "10",
+   "14",
+   "6",
+   "8.5",
+   "6.5",
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26217",
+  "marca": "Classic",
+  "nombre": "Classic Clog — pink milk",
+  "genero": "Hombre",
+  "precio": 52.48,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7e2cc2f9daaa4ee7a3251c5fc1daa2dc_637d2757-a344-4119-af0d-0e5e80ad8276.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/40349a59ec6345f9b6862850f3c71d92.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/90ab32ce28fd4dd7b8ccfc5cc6197d7b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b69b26dc2fc64d8eba3f825b0cdb4212_641e67da-e779-4513-9686-d9759ed9e538.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink milk",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "4",
+   "10",
+   "6",
+   "9",
+   "12",
+   "11",
+   "8",
+   "7"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26218",
+  "marca": "Nike",
+  "nombre": "Nike Air Jordan 1 Mid SE Team Red / White - Black IQ5493-600 Men's — red",
+  "genero": "Hombre",
+  "precio": 127.56,
+  "precio_c": 4691,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d3531f375f09bba0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0a77d357b100f5e4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f36cdd3ea55188a5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dcbae68f3b3c6d86.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Jordan 1 Mid SE Team Red / White - Black IQ5493-600 Men's en red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "9",
+   "7.5",
+   "11",
+   "8.5",
+   "12",
+   "10.5",
+   "10",
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26219",
+  "marca": "Jordan",
+  "nombre": "Air Jordans Jordan 11 Retro Citrus Size 38.5 White Leather and Patent Low Top Sneakers — white",
+  "genero": "Hombre",
+  "precio": 287.37,
+  "precio_c": 10568,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a0podhlwknqobmrqfjfe.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/jelqwxu4gqmgffjw010h.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/zniqhav5s33pykak7s4r.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/npujhp56h0thskbksexe.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordans Jordan 11 Retro Citrus Size 38.5 White Leather and Patent Low Top Sneakers en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 38.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26220",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low Retro — black/campfire orange/campfire orange",
+  "genero": "Hombre",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/99de73171d6f4fc797cd887945218f85.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/campfire orange/campfire orange",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "8",
+   "8.5",
+   "10",
+   "10.5",
+   "9",
+   "12",
+   "7.5",
+   "11",
+   "14",
+   "13",
+   "11.5",
+   "12.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26221",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Pro Grid Omni 9 — silver/shadow",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0bd0bf6d2f994fd2a649c48246c8aa4b.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Pro Grid Omni 9 en silver/shadow, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/shadow",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "10.5",
+   "9",
+   "10",
+   "11.5",
+   "8.5",
+   "12",
+   "13",
+   "9.5",
+   "11",
+   "14"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26222",
+  "marca": "Vans",
+  "nombre": "Vans Mens Old Skool — black/black",
+  "genero": "Hombre",
+  "precio": 71.26,
+  "precio_c": 2621,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/90f0748ad56f469990a82b9c71e9888f.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens Old Skool en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "9.5",
+   "9",
+   "12",
+   "8",
+   "10",
+   "10.5",
+   "13",
+   "8.5",
+   "11.5",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26223",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Max 270 Premium - Running Shoes — black/metallic silver/anthracite",
+  "genero": "Hombre",
+  "precio": 208.0,
+  "precio_c": 7649,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/663df008de5546678870f2485977f60a.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Max 270 Premium - Running Shoes en black/metallic silver/anthracite, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/metallic silver/anthracite",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "8.5",
+   "13",
+   "12",
+   "10.5",
+   "11.5",
+   "10",
+   "9",
+   "11",
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26224",
+  "marca": "Jordan",
+  "nombre": "Jordan Mens Retro 4 Hydro — fire red/white/black",
+  "genero": "Hombre",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d43029ec54d74a48b5f53df8f328e09e_ad625e72-b83e-43cc-927b-6e5522602e28.png"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan Mens Retro 4 Hydro en fire red/white/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: fire red/white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26225",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Hairy Suede Premium Waterproof Boot — wheat/black",
+  "genero": "Hombre",
+  "precio": 197.26,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3e39b7e414204b3fa15d64c11c7bf81b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/926297783517442f8b8240bd80f53253.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Hairy Suede Premium Waterproof Boot en wheat/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "8.5",
+   "14",
+   "11",
+   "8",
+   "9",
+   "10",
+   "9.5",
+   "7.5",
+   "13",
+   "11.5",
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26226",
+  "marca": "Skechers",
+  "nombre": "Skechers GO Golf Flight 214131-WGY Sneakers Men's White Spikeless Shoes — white",
+  "genero": "Hombre",
+  "precio": 116.84,
+  "precio_c": 4297,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/94c903dff5f34ac095a89b6c54f80949.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/072b1ff07c9b4e8b924451f5cbfdfef7.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8168c28d79a54a348477852560e7407d.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9185146a24ba4295b4a741695e3a5b18.webp"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Skechers GO Golf Flight 214131-WGY Sneakers Men's White Spikeless Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26227",
+  "marca": "Air",
+  "nombre": "Air Rift Breathe Shoes — black",
+  "genero": "Mujer",
+  "precio": 136.11,
+  "precio_c": 5005,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ed13714c7a5e4847ab8c2aa92d75b552.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9a06330b56b34d1eaf179cc9586232f0.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c3266876bbe94140b8c87df49fc4ec7a.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/530ab11a2c2540d7ae9ced930243a841.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Breathe Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "12",
+   "6",
+   "5",
+   "11",
+   "9",
+   "8",
+   "10",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26228",
+  "marca": "adidas",
+  "nombre": "Adidas Womens Originals Samba OG — white/black",
+  "genero": "Mujer",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c027959a84194dbba49119df52d21ea0_cebb2a6f-a94f-45c0-9b48-10b447970560.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "9.5",
+   "5",
+   "6.5",
+   "8.5",
+   "10",
+   "8",
+   "6",
+   "9",
+   "5.5",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26229",
+  "marca": "Tc",
+  "nombre": "Tc 7900 Running Sneaker In Platinum Violet/ashen Slate/summit White/grey — platinum violet/ashen slate/summit white/grey",
+  "genero": "Mujer",
+  "precio": 80.37,
+  "precio_c": 2956,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/200c3a3297ab4ffa8d2c6a5d306e0886_50b999ba-e1e6-4be8-8cb8-c6fe4584a4c7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/483738be980a49c3b77c1ca6cfd0f86b_4d742e7d-1fc9-4424-87d9-2486030ae871.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/730dd9af9b20490eb88bb299910573e2_04ca7f6f-f858-46d2-9bf6-de92b8fedd73.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d4823507c54f42258dc40b3eb60535bb_24dc2ac1-cf21-4a92-ae6f-cea5437a0fc1.jpg"
+  ],
+  "descripcion": "El modelo de Tc en tendencia mundial: Tc 7900 Running Sneaker In Platinum Violet/ashen Slate/summit White/grey en platinum violet/ashen slate/summit white/grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: platinum violet/ashen slate/summit white/grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26230",
+  "marca": "Caitlin",
+  "nombre": "Caitlin Sandal In Nude — nude",
+  "genero": "Mujer",
+  "precio": 157.59,
+  "precio_c": 5795,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d567807f52804c6f97981c373077bca5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/07022569747b4ba0b911f53f95d7c23f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c89d9726df944205ad8a97b08d8cc3b5_936c2a59-d7f6-4331-8ab6-495482e8b501.jpg"
+  ],
+  "descripcion": "El modelo de Caitlin en tendencia mundial: Caitlin Sandal In Nude en nude, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: nude",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "7",
+   "6.5",
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26231",
+  "marca": "adidas",
+  "nombre": "adidas Superstar II Shoes",
+  "genero": "Mujer",
+  "precio": 63.57,
+  "precio_c": 2338,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR7313_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR7313_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR7313_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR7313_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Superstar II Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5W / 10.5M",
+   "12.5W / 11.5M",
+   "6.5W / 5.5M",
+   "7.5W / 6.5M",
+   "8.5W / 7.5M",
+   "9.5W / 8.5M",
+   "10.5W / 9.5M",
+   "5W / 4M",
+   "5.5W / 4.5M",
+   "6W / 5M",
+   "7W / 6M",
+   "8W / 7M",
+   "9W / 8M",
+   "10W / 9M",
+   "11W / 10M",
+   "12W / 11M",
+   "13W / 12M",
+   "14W / 13M"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26232",
+  "marca": "PUMA",
+  "nombre": "PUMA Softride Sabrina Femme Running Shoes",
+  "genero": "Mujer",
+  "precio": 90.38,
+  "precio_c": 3324,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/31432801_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/31432801_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/31432801_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/31432801_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Softride Sabrina Femme Running Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26233",
+  "marca": "Nike",
+  "nombre": "Nike Dunk Low Cacao Wow (Women's) — brown",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7d22ddbbeed74750994f77feb8ab94f3.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bac80c314c4d4a468de263a6d3fb20bd.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1bcb0b2c3aa644f1ace25bf201ebdde1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ce43d403577644189a163bd095980ca3.jpg"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26234",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 1 Sneaker In Anthracite/neutral Grey-Sail — anthracite/neutral grey-sail",
+  "genero": "Mujer",
+  "precio": 146.87,
+  "precio_c": 5401,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/986ed8c6aaf04950854608fe2e8cd981.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9b80cd6b982f47319842a534dcce0638.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b83b9f47b3454e36aff41dc7059b2f7b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/467af146c1834529a271645337b4c829.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 1 Sneaker In Anthracite/neutral Grey-Sail en anthracite/neutral grey-sail, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: anthracite/neutral grey-sail",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "7",
+   "5.5",
+   "6.5",
+   "9",
+   "7.5",
+   "9.5",
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26235",
+  "marca": "Nike",
+  "nombre": "Nike Air Jordan 4 RM Sneaker in Oxidized Green | Women Mid-Top — oxidized green",
+  "genero": "Mujer",
+  "precio": 96.46,
+  "precio_c": 3547,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ee9d213105d8488fbef3599319e2f8fd.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a1786ab3c1b44509b8fb7faa74f69063.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Jordan 4 RM Sneaker in Oxidized Green | Women Mid-Top en oxidized green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: oxidized green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26236",
+  "marca": "Crocs",
+  "nombre": "Crocs Womens Classic Clogs — brown/tan",
+  "genero": "Mujer",
+  "precio": 73.94,
+  "precio_c": 2719,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/933b8e767bbe417794706603115a8008.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/tan",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "8",
+   "9",
+   "5",
+   "7"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26237",
+  "marca": "Classic",
+  "nombre": "Classic Mini Heritage — chestnut",
+  "genero": "Mujer",
+  "precio": 234.81,
+  "precio_c": 8635,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c80abe856df74789ba25526dfeb9f371.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d2b2b04f67ab4dd7931122509afc1252.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5a236a0417044c03b4f80505b2047ee9.jpg"
+  ],
+  "descripcion": "El modelo de Classic en tendencia mundial: Classic Mini Heritage en chestnut, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: chestnut",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "11",
+   "5",
+   "9",
+   "8",
+   "6",
+   "10",
+   "12"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26238",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Soft Footbed Oiled Leather Clog",
+  "genero": "Mujer",
+  "precio": 192.27,
+  "precio_c": 7071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/159711_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/159711_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/159711_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/159711_4l.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Soft Footbed Oiled Leather Clog, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26239",
+  "marca": "327",
+  "nombre": "327 Lace-Up Sneakers In White / Brown — white / brown",
+  "genero": "Mujer",
+  "precio": 152.23,
+  "precio_c": 5598,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8ebf240972e84f619d8b6fe514f4441f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/890811ba3eae455f89bb5ce1d169d3d4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4bc95f444f6f4f87a69236f401b41934.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c3238bbf63d746ee84babf6ff5667997.jpg"
+  ],
+  "descripcion": "El retro setentero de New Balance con suela dentada envolvente: el favorito de la moda urbana.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white / brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26240",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes In Oyster Mushroom/truffle Salt — oyster mushroom/truffle salt",
+  "genero": "Mujer",
+  "precio": 151.16,
+  "precio_c": 5559,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a9929dd1839942beb92828fc8a5265ac.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/792cbdbd875b40fe9519eec4fa0eb240.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2bf51dacec254cd69f051804fa79a504.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b3d1a06846484f268709d0f6ae6f5ccb_6f3a98e4-d94b-49df-aa97-a80bca8bb521.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes In Oyster Mushroom/truffle Salt en oyster mushroom/truffle salt, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: oyster mushroom/truffle salt",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8.5",
+   "9",
+   "6.5",
+   "7",
+   "6",
+   "10.5",
+   "11",
+   "10",
+   "8",
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26241",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Ballet Suede Sneakers",
+  "genero": "Mujer",
+  "precio": 106.47,
+  "precio_c": 3915,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40128706_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40128706_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40128706_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40128706_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Ballet Suede Sneakers, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26242",
+  "marca": "New Balance",
+  "nombre": "New Balance 530 Pink Sugar Women's — pink",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2cf2ab1999a64d0da0f37910f8e44ff2.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cb4312b4edc44f7ab25f2af85bf60da9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c03d81d91beb49668ea4d90b4d02dc43.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/74beb4c1554d46f98544189becabc7ea.jpg"
+  ],
+  "descripcion": "El runner de los 90 con mediasuela ABZORB: retro, limpio y facilísimo de combinar.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "7.5",
+   "8.5",
+   "6",
+   "7",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26243",
+  "marca": "Converse",
+  "nombre": "Converse Womens Chuck Taylor All Star — icy demeanor/vintage white/black",
+  "genero": "Mujer",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e39e23b4c0fc4ec5ae0b315fd13f6c0c.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: icy demeanor/vintage white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "10",
+   "7",
+   "9",
+   "9.5",
+   "6.5",
+   "8.5",
+   "7.5",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26244",
+  "marca": "Timberland",
+  "nombre": "Timberland Womens Premium Convertible Clog - Shoes — wheat/wheat/wheat",
+  "genero": "Mujer",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e7d260ca376b443b93ed246d98491eda_dded35f6-7f78-470d-bc3b-2b9a3d09ca6f.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Womens Premium Convertible Clog - Shoes en wheat/wheat/wheat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat/wheat/wheat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "7",
+   "6.5",
+   "6",
+   "8",
+   "9.5",
+   "7.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26245",
+  "marca": "Go",
+  "nombre": "Go Walk Arch Fit Cosmic Lights Sneakers In Gray Multi — gray multi",
+  "genero": "Mujer",
+  "precio": 85.73,
+  "precio_c": 3153,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/36198865073448a6add508969c6e3390.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c584dcdd26db444b8e66db89c65e3b46.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/805d9a59790e4a0abdbb58d957abc856.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dbc11f81870e49b1b533d5dc5867fc47.jpg"
+  ],
+  "descripcion": "El modelo de Go en tendencia mundial: Go Walk Arch Fit Cosmic Lights Sneakers In Gray Multi en gray multi, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: gray multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26246",
+  "marca": "Crocs",
+  "nombre": "Crocs Boys Classic Clogs — purple/purple",
+  "genero": "Niños",
+  "precio": 52.49,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2cdd00761d48491c8ef97c5863199c1e_b2af71e4-b352-4096-989d-393c28fb0510.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: purple/purple",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "5",
+   "4",
+   "6",
+   "8",
+   "10",
+   "9"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26247",
+  "marca": "PUMA",
+  "nombre": "PUMA Kids Speedcat Go — white/black",
+  "genero": "Niños",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fa145ed1eb64480c933c0e6ce0c2f4a7.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Kids Speedcat Go en white/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "5.5",
+   "5",
+   "6",
+   "4",
+   "4.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26248",
+  "marca": "Skechers",
+  "nombre": "Preschool Skechers Skech-O-Saurus Lights 3.0 — black/multi",
+  "genero": "Niños",
+  "precio": 79.3,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b6a6df48260c425e8f6e08e07350cbd9.png"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Preschool Skechers Skech-O-Saurus Lights 3.0 en black/multi, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "undefined",
+   "3",
+   "13.5",
+   "1.5",
+   "2.5",
+   "12",
+   "11",
+   "13",
+   "2"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26249",
+  "marca": "Under Armour",
+  "nombre": "Under Armour Surge 5 Boys' Pre-School Running Shoes — black",
+  "genero": "Niños",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ad25ca66da61f067.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/66986514bed3b41d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/14317de11eec1c86.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a4923a6dde717608.jpg"
+  ],
+  "descripcion": "El modelo de Under Armour en tendencia mundial: Under Armour Surge 5 Boys' Pre-School Running Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1.5 Little Kid",
+   "3 Little Kid",
+   "1 Little Kid",
+   "2 Little Kid",
+   "2.5 Little Kid",
+   "One Size"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26250",
+  "marca": "Kids'",
+  "nombre": "Kids' Rave Run v2 Bungee Lace with Top Strap Running Shoes — blue/yellow",
+  "genero": "Niños",
+  "precio": 68.56,
+  "precio_c": 2521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/83c49f9185ba4cd89b5bbcd903dc9aa9.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c7b05205e8b84485b6e9cccaa2c531ad.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/737da03947034273891713aa9af42fb5.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9a1578c7b4fd4f22a2a40d1b14843dd0.webp"
+  ],
+  "descripcion": "El modelo de Kids' en tendencia mundial: Kids' Rave Run v2 Bungee Lace with Top Strap Running Shoes en blue/yellow, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/yellow",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10 Toddler",
+   "6 Big Kid",
+   "8 Toddler",
+   "4 Big Kid",
+   "5.5 Big Kid",
+   "7.5 Toddler",
+   "9.5 Toddler",
+   "6.5 Toddler",
+   "3 Little Kid",
+   "5 Big Kid",
+   "2 Little Kid",
+   "8.5 Toddler",
+   "7 Big Kid",
+   "9 Toddler"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26251",
+  "marca": "Kid's",
+  "nombre": "Kid's Wind Sneakers In Shield Navy/pink — shield navy/pink",
+  "genero": "Niños",
+  "precio": 67.5,
+  "precio_c": 2482,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/29cbcc83c6784af98ea8c2f85878d68f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4df4898622464ee594f844ee67942a1a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8963adcd7cf642bb94d57b3d6559d5c1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b25ec264fbaa465f8c5ba8ee1a5cf243.jpg"
+  ],
+  "descripcion": "El modelo de Kid's en tendencia mundial: Kid's Wind Sneakers In Shield Navy/pink en shield navy/pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: shield navy/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4 Big Kid",
+   "4.5 Big Kid",
+   "5 Big Kid",
+   "6 Big Kid",
+   "5.5 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26252",
+  "marca": "Nike",
+  "nombre": "Nike Revolution DD1095-101 Sneakers Kids White Running Shoes RHS9161 — white",
+  "genero": "Niños",
+  "precio": 68.56,
+  "precio_c": 2521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a0453a9b64504ef2b546488ae3eda521.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d728ea1f8f6d47f19e1cfd4a48b3c6ac.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d41e7d92114848fa83f454659ed521b8.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ae2e1d8acdb54a9e999dee9f2148b41d.webp"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Revolution DD1095-101 Sneakers Kids White Running Shoes RHS9161 en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13.5 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26253",
+  "marca": "Nike",
+  "nombre": "Nike Jordan 1 Retro Low OG Varisty Red / Black - Summit White HQ6999-600 Grade-School — red",
+  "genero": "Niños",
+  "precio": 95.39,
+  "precio_c": 3508,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/02b95598dcf7479c979db3dc581f1d8b_ff55d00f-273c-422d-a673-2aa2d98514f3.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/97b93acf3c764b0a84e4faab164c737b_111e2c23-4981-4463-97d5-eab1fb98f94b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fafdd886f29c45c9b8559545715690c0_d925805f-3a69-44d6-a9c0-2ad188ac3279.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/148e7d6d2aa84995b0de3e7bb6e24350_068598a2-0c35-40e0-a6f3-10c783af6efb.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Jordan 1 Retro Low OG Varisty Red / Black - Summit White HQ6999-600 Grade-School en red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5 Big Kid",
+   "6.5 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26254",
+  "marca": "Nike",
+  "nombre": "Nike Boys Air Force 1 — yellow pulse/pink foam/emerald rise",
+  "genero": "Niños",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b07bfa7b7f284618987d7ad0e80950d6.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: yellow pulse/pink foam/emerald rise",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "5",
+   "6.5",
+   "4",
+   "5.5",
+   "4.5",
+   "7"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26255",
+  "marca": "Nike",
+  "nombre": "Nike Boys Dunk Low — white/hyper blue",
+  "genero": "Niños",
+  "precio": 72.86,
+  "precio_c": 2679,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b585bc823e594f69bccfd54d56d68218_4fb702af-0a01-4d5f-b2e6-dde842f6ff37.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/hyper blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "3",
+   "1.5",
+   "12",
+   "2.5",
+   "11",
+   "undefined",
+   "13.5",
+   "2"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26256",
+  "marca": "adidas",
+  "nombre": "adidas Kaptir Flow 2.0 Shoes",
+  "genero": "Niños",
+  "precio": 68.93,
+  "precio_c": 2535,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR8502_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR8502_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR8502_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JR8502_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Kaptir Flow 2.0 Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7.5",
+   "8",
+   "9.5",
+   "10",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26257",
+  "marca": "Converse",
+  "nombre": "Preschool Converse Chuck Taylor All Star Minion — multi/white/black",
+  "genero": "Niños",
+  "precio": 57.84,
+  "precio_c": 2127,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f1dee48a6cb147af9eff2ca9f7082f92.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: multi/white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3",
+   "2",
+   "11",
+   "undefined",
+   "12",
+   "13",
+   "1.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26258",
+  "marca": "Vans",
+  "nombre": "Vans Kids Knu Skool — true white/black",
+  "genero": "Niños",
+  "precio": 52.49,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3ef0dd398b234d02993d7b0d26b02b62.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Kids Knu Skool en true white/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: true white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "1.5",
+   "2.5",
+   "13",
+   "11",
+   "3",
+   "undefined",
+   "12"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26259",
+  "marca": "adidas",
+  "nombre": "Adidas Kids Originals Superstar — white/black",
+  "genero": "Niños",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ff49096ca41146d39f23da04c6bbca5e_58849734-7a1b-4511-b135-a9f0c4e2db95.png"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: Adidas Kids Originals Superstar en white/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "3",
+   "12",
+   "11",
+   "2.5",
+   "2",
+   "undefined",
+   "1.5",
+   "13.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26260",
+  "marca": "New Balance",
+  "nombre": "New Balance 990v6 Sneakers in Sunrise | Youth (GS) Low-Top — sunrise",
+  "genero": "Niños",
+  "precio": 84.66,
+  "precio_c": 3113,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f7f478a53d9e4622987b4ab068ec812d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/48c303cc995347fb889aad6d334eb303.jpg"
+  ],
+  "descripcion": "El modelo de New Balance en tendencia mundial: New Balance 990v6 Sneakers in Sunrise | Youth (GS) Low-Top en sunrise, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: sunrise",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6 Big Kid",
+   "7 Big Kid",
+   "5.5 Big Kid",
+   "4 Big Kid",
+   "4.5 Big Kid",
+   "3.5 Big Kid",
+   "6.5 Big Kid",
+   "5 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26261",
+  "marca": "Saucony",
+  "nombre": "Saucony Boys Omni 9 — black/black",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a9f56262d71442bfad59036faa9246e5.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Boys Omni 9 en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "4.5",
+   "6",
+   "4",
+   "3.5",
+   "5",
+   "6.5",
+   "7"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26262",
+  "marca": "UGG",
+  "nombre": "Preschool UGG Tasman — black/black",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/38faecc9789a4aabb6b13f385347080d.png"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: Preschool UGG Tasman en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "undefined",
+   "3",
+   "2",
+   "13"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26263",
+  "marca": "Reebok",
+  "nombre": "Reebok Zig Dynamica 6 Running Little Kid's Shoes — dark indigo/midnight tide/new grey 1",
+  "genero": "Niños",
+  "precio": 47.11,
+  "precio_c": 1732,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/379a5be3fab7455e8a277f3653507c3c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/839d6cfc0e1347d480b6e2d3f425f0b5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5f00fb80862e4e94a70c0e3717853e73.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f1490bc402fc40f180f03882f7e36ee8.jpg"
+  ],
+  "descripcion": "El modelo de Reebok en tendencia mundial: Reebok Zig Dynamica 6 Running Little Kid's Shoes en dark indigo/midnight tide/new grey 1, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dark indigo/midnight tide/new grey 1",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3",
+   "13",
+   "12",
+   "11.5",
+   "11",
+   "10.5",
+   "12.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26264",
+  "marca": "Boy's",
+  "nombre": "Boy's Retro 4 Lakers Sneakers In Imperial Purple/multi-Color/multi-Color — imperial purple/multi-color/multi-color",
+  "genero": "Niños",
+  "precio": 233.74,
+  "precio_c": 8596,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/441ad80fae13481591eeb768e032a3fd.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dda552a8bc884b03aa1a00fdb9aa1b05.jpg"
+  ],
+  "descripcion": "El modelo de Boy's en tendencia mundial: Boy's Retro 4 Lakers Sneakers In Imperial Purple/multi-Color/multi-Color en imperial purple/multi-color/multi-color, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: imperial purple/multi-color/multi-color",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5 Big Kid",
+   "6 Big Kid",
+   "UK 7 Big Kid",
+   "5 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26265",
+  "marca": "Timberland",
+  "nombre": "Timberland Waterproof 6\" Boots — black/black",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/98763a28028b495bbc31a06e77ff3c19_96b2c46d-a4cd-446f-8b92-fc6aa1dc9ba8.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Waterproof 6\" Boots en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "7",
+   "9",
+   "12",
+   "6",
+   "11",
+   "5",
+   "8",
+   "4"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26266",
+  "marca": "Skechers",
+  "nombre": "Preschool Skechers Lightweight Gore & Strap Sneaker — yellow/black",
+  "genero": "Niños",
+  "precio": 47.11,
+  "precio_c": 1732,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ba000f31077c43008e27889936b78000.png"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Preschool Skechers Lightweight Gore & Strap Sneaker en yellow/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: yellow/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "undefined",
+   "12",
+   "2",
+   "3",
+   "1.5",
+   "2.5",
+   "13.5",
+   "11",
+   "13"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26267",
+  "marca": "Ys-01",
+  "nombre": "Ys-01 Slides In Caramel — caramel",
+  "genero": "Hombre",
+  "precio": 167.24,
+  "precio_c": 6150,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9e3a2f8e75c642698541696d55c2f94e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5066e5c0d7a04a0a99b0afa212b26376.jpg"
+  ],
+  "descripcion": "El modelo de Ys-01 en tendencia mundial: Ys-01 Slides In Caramel en caramel, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: caramel",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26268",
+  "marca": "Ja",
+  "nombre": "Ja 3 \"Explorer\" Basketball Shoes — grey",
+  "genero": "Hombre",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ec5195c91994653af24495cb8814586.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f9b56f6b4dc64fe3aad29d1e6efd6674.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9cdf7487c4f14f0db4de72ae436f4b44.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/76c1850eb5ad495ca375844d08ca5b4c.png"
+  ],
+  "descripcion": "El modelo de Ja en tendencia mundial: Ja 3 \"Explorer\" Basketball Shoes en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26269",
+  "marca": "adidas",
+  "nombre": "Adidas Mens Originals Samba — brown/tan",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/19ef4ac60c9745c1988a6926e0d1ce00.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4902be1e455f4026ae470279287ebf1c.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/tan",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "8.5",
+   "12",
+   "10",
+   "11",
+   "9.5",
+   "10.5",
+   "8",
+   "7.5",
+   "13",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26270",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R — black/black/mushroom",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a3b5767d17a34aa1926aa16e57debd04_8c680d35-5c0e-4a3b-bf41-588f86a829ca.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black/mushroom",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "8.5",
+   "9",
+   "9.5",
+   "12",
+   "10",
+   "14",
+   "10.5",
+   "8",
+   "13",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26271",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 '07 — black/black",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ab209d5e03e44f998e3161d4d3abeed8_607bdc19-45be-40e6-9f71-76f4919563b8.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8",
+   "8.5",
+   "13",
+   "10",
+   "10.5",
+   "11.5",
+   "9.5",
+   "11",
+   "12",
+   "9",
+   "14",
+   "15"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26272",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 4 Trainer Sneakers In Black/gym Red/sail — black/gym red/sail",
+  "genero": "Hombre",
+  "precio": 245.54,
+  "precio_c": 9029,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c74e6ad6b9d341bb8a4d0e836d62086d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/28ec41dc00a94dc79d8ed41b9d2e0198.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7d98b84583014aaaae8634cd96e1af49_d837881b-97d6-400f-a483-66a82e5f9a6e.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 4 Trainer Sneakers In Black/gym Red/sail en black/gym red/sail, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/gym red/sail",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26273",
+  "marca": "Timberland",
+  "nombre": "Timberland Heritage 6-Inch Waterproof Boots in Medium Greyout | Men — medium greyout",
+  "genero": "Hombre",
+  "precio": 214.44,
+  "precio_c": 7886,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4d4e1c55418849efad757ee06c36015b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/708323b74dca44518149bc20af6018b5.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Heritage 6-Inch Waterproof Boots in Medium Greyout | Men en medium greyout, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: medium greyout",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "9.5",
+   "11.5",
+   "9",
+   "10.5",
+   "8.5",
+   "8"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26274",
+  "marca": "Air",
+  "nombre": "Air Foamposite Pro Premium Shoes — black",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/782db0f6d2a04523846bc8e7dad178dc.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/14b84d113138444e91799f91f72a1b58.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e78fd9208ddf45688c0b0aa80fd0990a.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/63e4ecabdd0d4d428621cfbf5303aa92.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite Pro Premium Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "7.5",
+   "9",
+   "6",
+   "8",
+   "10",
+   "8.5",
+   "9.5",
+   "10.5",
+   "13",
+   "11.5",
+   "12",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26275",
+  "marca": "Coca",
+  "nombre": "Coca Cola Classic Clog — white",
+  "genero": "Hombre",
+  "precio": 95.38,
+  "precio_c": 3508,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7c591733a53e466aaa7eb0047b80111e.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f0b3ddb24c7646b7805d1eca7f48f71b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/977e1cba77c4446783805d7c8f6472c5.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/01c44fe3b86040aab842ad20693b2995.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "10",
+   "4",
+   "9",
+   "11",
+   "7",
+   "6",
+   "12",
+   "8"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26276",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 1 Zoom Air Cmft 2 Sneaker In Sail/terra Blush-Burnt Sunrise — sail/terra blush-burnt sunrise",
+  "genero": "Hombre",
+  "precio": 140.43,
+  "precio_c": 5164,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8af64d1248a040b1911f0a1597a55734.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4f057a80cd964ec5940230df8c93fc21.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/88cecc3823114195a76b3e5f46202280.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/00237e831c32413bbecbec083efd2ec4.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 1 Zoom Air Cmft 2 Sneaker In Sail/terra Blush-Burnt Sunrise en sail/terra blush-burnt sunrise, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: sail/terra blush-burnt sunrise",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "12",
+   "10",
+   "11.5",
+   "9.5",
+   "10.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26277",
+  "marca": "Jordan",
+  "nombre": "Air Jordans Jordan 11 Size 42.5 Black PVC and Suede Low Barons Lace Up Sneakers — black",
+  "genero": "Hombre",
+  "precio": 268.06,
+  "precio_c": 9858,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/sv3kfv1gnfehvkoasspn.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/rlau0d8lfjdwhqgdc8hv.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/miolinroin59lxgfdpln.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/jtmxpsdytvaeb5ebhfna.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordans Jordan 11 Size 42.5 Black PVC and Suede Low Barons Lace Up Sneakers en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 42.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26278",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low Retro — coconut milk/shadow brown/shadow brown",
+  "genero": "Hombre",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c91f4a8738f04200a2341d5d20bfa395_597b0231-6dbb-4e3b-96a7-e4f047d1cdb1.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: coconut milk/shadow brown/shadow brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "11",
+   "10",
+   "9.5",
+   "11.5",
+   "13",
+   "8.5",
+   "8",
+   "14",
+   "12",
+   "7.5",
+   "10.5",
+   "12.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26279",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 — grey/red/black",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/33fdbf14f3aa458abf5f40001d579f76.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 en grey/red/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey/red/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "11.5",
+   "8.5",
+   "14",
+   "11",
+   "12",
+   "10.5",
+   "13",
+   "9.5",
+   "9",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26280",
+  "marca": "Vans",
+  "nombre": "Vans Mens Old Skool — black/white",
+  "genero": "Hombre",
+  "precio": 75.01,
+  "precio_c": 2758,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2510dc49e5f545e9a880c34fd1322c17.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens Old Skool en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "11.5",
+   "10.5",
+   "7.5",
+   "13",
+   "9.5",
+   "10",
+   "11",
+   "8.5",
+   "9",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26281",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Max 270 Premium - Running Shoes — silver/grey/grey",
+  "genero": "Hombre",
+  "precio": 208.0,
+  "precio_c": 7649,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/10bd877977eb4e82ad54c02a98848964.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Max 270 Premium - Running Shoes en silver/grey/grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/grey/grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "10.5",
+   "9",
+   "11",
+   "12",
+   "8",
+   "9.5",
+   "10",
+   "8.5",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26282",
+  "marca": "Jordan",
+  "nombre": "Jordan Mens Retro 4 Hydro — black/red/grey",
+  "genero": "Hombre",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dfdf84e9d00745bd9fb892a4ba45f24b.png"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan Mens Retro 4 Hydro en black/red/grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/red/grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26283",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot - Shoes — black",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2aff8b6c38cf48f1b91ff19c9bda9722_25f3524a-145d-47e2-9144-32e088a13210.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Premium Waterproof Boot - Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "8",
+   "7.5",
+   "8.5",
+   "11",
+   "10",
+   "12",
+   "13",
+   "9",
+   "11.5",
+   "14",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26284",
+  "marca": "Air",
+  "nombre": "Air Rift Shoes — grey",
+  "genero": "Mujer",
+  "precio": 130.75,
+  "precio_c": 4808,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6e4f937cd9034b3a886081fef3875188.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3c1de2b24d434c4c80410da8f30d774d.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/17da0f20f6b744a5955d95955e3bea16.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a8a8730f3db04b5b9ce3c27b56f10357.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Shoes en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "7",
+   "10",
+   "8",
+   "12",
+   "9",
+   "6",
+   "11",
+   "13",
+   "15",
+   "16",
+   "14"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26285",
+  "marca": "adidas",
+  "nombre": "Adidas Womens Originals Samba OG — beige/black",
+  "genero": "Mujer",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3192a1e36c594f739c81dc43559890bf_8a7b40d0-f54f-47ec-8836-6275fe3039cf.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: beige/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "6",
+   "7",
+   "8.5",
+   "10",
+   "9",
+   "8",
+   "6.5",
+   "9.5",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26286",
+  "marca": "Caitlin",
+  "nombre": "Caitlin Shoe — tobacco",
+  "genero": "Mujer",
+  "precio": 136.14,
+  "precio_c": 5006,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/33293981e33e41efa4d6486a98945d60.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/696582bae3394441afb2a14ecab01976.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/38284d556c084978ab98547ced746610.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/48051b3616664aa4a3521d616490aeba.jpg"
+  ],
+  "descripcion": "El modelo de Caitlin en tendencia mundial: Caitlin Shoe en tobacco, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: tobacco",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 41",
+   "EU 38",
+   "EU 39",
+   "EU 40"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26287",
+  "marca": "adidas",
+  "nombre": "adidas X Coca-Cola Superstar II Shoes",
+  "genero": "Mujer",
+  "precio": 90.38,
+  "precio_c": 3324,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KH6892_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KH6892_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KH6892_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KH6892_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas X Coca-Cola Superstar II Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5W / 10.5M",
+   "12.5W / 11.5M",
+   "13.5W / 12.5M",
+   "6.5W / 5.5M",
+   "7.5W / 6.5M",
+   "8.5W / 7.5M",
+   "9.5W / 8.5M",
+   "7W / 6M",
+   "8W / 7M",
+   "9W / 8M",
+   "10W / 9M",
+   "10.5W / 9.5M",
+   "11W / 10M",
+   "12W / 11M",
+   "13W / 12M"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26288",
+  "marca": "Nike",
+  "nombre": "Nike Sabrina 4 — green/gray",
+  "genero": "Mujer",
+  "precio": 129.71,
+  "precio_c": 4770,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6c3fe5b67d6e491d8e47afe66df1e226.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Sabrina 4 en green/gray, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: green/gray",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3.5",
+   "5.5",
+   "6.5",
+   "5",
+   "7",
+   "6",
+   "4.5",
+   "4"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26289",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Low Wolf Grey (Women's) — grey",
+  "genero": "Mujer",
+  "precio": 165.1,
+  "precio_c": 6071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4f59c7e3a24f4cf580169f160c8a4087.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dba3bcfe5104481883acf9fd992ecdac.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7c27ac4d1a524a65bd65faf6035463f5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b6ff7840e89d4875bc226c79133a0188.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Low Wolf Grey (Women's) en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "6",
+   "7",
+   "10",
+   "7.5",
+   "5.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26290",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 4 RM FQ7940-202 Sneaker Brown Lifestyle Shoes DWA3461 — brown",
+  "genero": "Mujer",
+  "precio": 143.64,
+  "precio_c": 5282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5329e99bec534458b8dfd1bc16a2d4c5.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c46736c9aafd4dc3ae735ba5280e4727.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/25c85950000e4ed5a994056cea637edb.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/638c01cd548c41da929299e56d43a564.webp"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 4 RM FQ7940-202 Sneaker Brown Lifestyle Shoes DWA3461 en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26291",
+  "marca": "Classic",
+  "nombre": "Classic Mini II Boots — dusty orchid",
+  "genero": "Mujer",
+  "precio": 202.64,
+  "precio_c": 7452,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b31455e129ee4f179a34eaaa2ab14997.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6dfa1ae16db447b4ae39cec663a9ca34.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a25e8c6728f94c92a119e9dd6ab5f7cb.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3320f3d5ee3243dcaa461917c08378a8.webp"
+  ],
+  "descripcion": "El modelo de Classic en tendencia mundial: Classic Mini II Boots en dusty orchid, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dusty orchid",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "10",
+   "8",
+   "9",
+   "6"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26292",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Soft Footbed Suede Leather Clog",
+  "genero": "Mujer",
+  "precio": 192.27,
+  "precio_c": 7071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/560771_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/560771_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/560771_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/560771_4l.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Soft Footbed Suede Leather Clog, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26293",
+  "marca": "327",
+  "nombre": "327 Retro Style Sneakers In White/green — white/green",
+  "genero": "Mujer",
+  "precio": 141.5,
+  "precio_c": 5204,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bb84cefe78614090afadcfe4b40ffc64.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/74d3765c50a943278dfc18219d619c3c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a4b19aee60464b4e91511dcef26a4c87.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b14d5dd011ea4923b3a36f8fd4b8a3d8.jpg"
+  ],
+  "descripcion": "El retro setentero de New Balance con suela dentada envolvente: el favorito de la moda urbana.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26294",
+  "marca": "HOKA",
+  "nombre": "HOKA Arahi 8 - Running Shoes — blue/pink/pink",
+  "genero": "Mujer",
+  "precio": 175.82,
+  "precio_c": 6466,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f9fa6345070447cf8ed7b89751afd5d6_1f919ff3-5369-4b52-9ad5-2400f4483921.png"
+  ],
+  "descripcion": "El modelo de HOKA en tendencia mundial: HOKA Arahi 8 - Running Shoes en blue/pink/pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/pink/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7.5",
+   "6.5",
+   "6",
+   "8.5",
+   "7",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26295",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Wedge OG Lace Up Sneakers",
+  "genero": "Mujer",
+  "precio": 138.65,
+  "precio_c": 5099,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40811901_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40811901_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40811901_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40811901_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Wedge OG Lace Up Sneakers, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26296",
+  "marca": "530",
+  "nombre": "530 White Natural Indigo — natural",
+  "genero": "Mujer",
+  "precio": 125.86,
+  "precio_c": 4628,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/03052a927c1649dc8b55b5b55d203249.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2da9d6e2e604422ea9d672a4283bfdd9.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/56c001f81c8c400f809d23dd6fb32579.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/854ed22afc2a4cd5a0e893701a756028.png"
+  ],
+  "descripcion": "El runner de los 90 con mediasuela ABZORB: retro, limpio y facilísimo de combinar.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: natural",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26297",
+  "marca": "Converse",
+  "nombre": "Comme Des Garcons X Converse Chuck Taylor Sneakers — black",
+  "genero": "Mujer",
+  "precio": 209.79,
+  "precio_c": 7715,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ef382ef6ad74a879ad7e07dd6462949.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ef1254b6a7434f93ab7ecd2859bf042f.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "8",
+   "9.5",
+   "7",
+   "6.5",
+   "6",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26298",
+  "marca": "Timberland",
+  "nombre": "Timberland Womens 6\" Premium Waterproof Boots — wheat",
+  "genero": "Mujer",
+  "precio": 208.0,
+  "precio_c": 7649,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/deb5845fb639494fb231489761255d32_b073d9dd-a4df-44c4-bc99-6a3ef58a7fa5.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Womens 6\" Premium Waterproof Boots en wheat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "8",
+   "6.5",
+   "7",
+   "7.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26299",
+  "marca": "Fannter",
+  "nombre": "Fannter Lizal Composite Toe Work Sneakers In Gray/light Blue — gray/light blue",
+  "genero": "Mujer",
+  "precio": 103.97,
+  "precio_c": 3823,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/072be944ab66410ea6e08af44faaf329.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a3e94d0d1e734868b8f6d68ff64cec29.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/db401c86ece1434caec6f29d151aec36.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/56a0aaa30be842a3802316b20c0e2220.jpg"
+  ],
+  "descripcion": "El modelo de Fannter en tendencia mundial: Fannter Lizal Composite Toe Work Sneakers In Gray/light Blue en gray/light blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: gray/light blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "6.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26300",
+  "marca": "Crocs",
+  "nombre": "Crocs Boys Classic Clogs — white/white",
+  "genero": "Niños",
+  "precio": 52.49,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6cd0c918e64341c096f2e7a5f477a89e_3f805ac7-6c59-458a-b48b-335cab2e7323.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "5",
+   "7",
+   "10",
+   "6",
+   "4",
+   "8"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26301",
+  "marca": "PUMA",
+  "nombre": "PUMA Kids Speedcat — light blue/white",
+  "genero": "Niños",
+  "precio": 95.39,
+  "precio_c": 3508,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/db71ca13c97a464f89a0cf583589aee3.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Kids Speedcat en light blue/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: light blue/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "4.5",
+   "6",
+   "5",
+   "7",
+   "4",
+   "6.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26302",
+  "marca": "Skechers",
+  "nombre": "Skechers S Lights - Light Storm 2.0 - Bolt Brights Navy / Orange 400149L-NVOR Pre-School — multi",
+  "genero": "Niños",
+  "precio": 87.88,
+  "precio_c": 3232,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/xaiustorum22u7wlaiaf.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/nvjjswgo8rpnddkpxwmm.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/btfdfrey9fjlh4ejmtlw.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/iwplvappv9etczdak3mv.jpg"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Skechers S Lights - Light Storm 2.0 - Bolt Brights Navy / Orange 400149L-NVOR Pre-School en multi, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1.5 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26303",
+  "marca": "Under Armour",
+  "nombre": "Under Armour Charged Surge 4 Running Shoes",
+  "genero": "Niños",
+  "precio": 58.23,
+  "precio_c": 2141,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/3027000-106_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/3027000-106_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/3027000-106_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/3027000-106_4l.jpg"
+  ],
+  "descripcion": "El modelo de Under Armour en tendencia mundial: Under Armour Charged Surge 4 Running Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "10",
+   "10.5",
+   "11",
+   "13"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26304",
+  "marca": "Kids'",
+  "nombre": "Kids' Rave Run v2 Running Shoes — pink",
+  "genero": "Niños",
+  "precio": 73.93,
+  "precio_c": 2719,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a327175b1476475b9a521a275da43508.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/72b1f8479c81405095fcce5cbd8f9d09.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/221dbf9ad0f9440f8178abba28accb28.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b487f1dcad574cb2a76c3099dc599b23.webp"
+  ],
+  "descripcion": "El modelo de Kids' en tendencia mundial: Kids' Rave Run v2 Running Shoes en pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12 Little Kid",
+   "10.5 Little Kid",
+   "11.5 Little Kid",
+   "13.5 Little Kid",
+   "1.5 Little Kid",
+   "13 Little Kid",
+   "12.5 Little Kid",
+   "11 Little Kid",
+   "3 Little Kid",
+   "1 Little Kid",
+   "2.5 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26305",
+  "marca": "Toddler's",
+  "nombre": "Toddler's Wind Fst Sneakers In Silver/blue/pink — silver/blue/pink",
+  "genero": "Niños",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9c904d51477a4931820c27113720f8ab.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/04454376bad44f78ab4363908b37935d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/082666f6dbfe488a8664f1fdd7479385.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/222a8b7dcb454ee785af85c271f8c2b6.jpg"
+  ],
+  "descripcion": "El modelo de Toddler's en tendencia mundial: Toddler's Wind Fst Sneakers In Silver/blue/pink en silver/blue/pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/blue/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5 Big Kid",
+   "5 Big Kid",
+   "4.5 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26306",
+  "marca": "Nike",
+  "nombre": "Nike Boys Kobe Air Force 1 — grey/green",
+  "genero": "Niños",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c0ff0a80816642d094d6cef58726f2c4.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey/green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "4.5",
+   "7",
+   "6.5",
+   "5",
+   "4"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26307",
+  "marca": "Nike",
+  "nombre": "Nike Boys Dunk Low N — black/black",
+  "genero": "Niños",
+  "precio": 88.95,
+  "precio_c": 3271,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/01e42cc5540a4c27804d84fd9605578e_0fbf060d-26ed-41af-a31f-42110edffda1.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "4",
+   "5",
+   "5.5",
+   "4.5",
+   "6.5",
+   "7",
+   "3.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26308",
+  "marca": "adidas",
+  "nombre": "adidas Kaptir 3.0 Shoes",
+  "genero": "Niños",
+  "precio": 79.66,
+  "precio_c": 2929,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IF7316_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IF7316_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IF7316_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/IF7316_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Kaptir 3.0 Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "7.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26309",
+  "marca": "Converse",
+  "nombre": "Converse Boys Chuck Taylor All Star Minion — white/yellow/white",
+  "genero": "Niños",
+  "precio": 57.84,
+  "precio_c": 2127,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4da49b99c8584c269dd19351d3e7e318_d6b2189a-7190-4538-bdce-7cca4e3574f3.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/yellow/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "2",
+   "undefined",
+   "12",
+   "13",
+   "3"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26310",
+  "marca": "Vans",
+  "nombre": "Vans Kids Knu Skool — white/black",
+  "genero": "Niños",
+  "precio": 60.0,
+  "precio_c": 2206,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6a5ebe43e01b4c3487bb60a0b907907c.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Kids Knu Skool en white/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "6",
+   "5.5",
+   "3.5",
+   "4",
+   "5",
+   "4.5",
+   "7"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26311",
+  "marca": "adidas",
+  "nombre": "Kids' adidas SUPERSTAR II SHOES — sand strata / core black / cloud white",
+  "genero": "Niños",
+  "precio": 75.01,
+  "precio_c": 2758,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f1d0f350515d43be89603df52e44032e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/38d500574f0e4edfa340cacd416d626c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fb1bde6f6faa442d878f3e143448a722.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/072fd77aa26343378cd05052becf50c2.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: Kids' adidas SUPERSTAR II SHOES en sand strata / core black / cloud white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: sand strata / core black / cloud white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3 Little Kid",
+   "1.5 Little Kid",
+   "10.5 Little Kid",
+   "2 Little Kid",
+   "1 Little Kid",
+   "11 Little Kid",
+   "13.5 Little Kid",
+   "13 Little Kid",
+   "12 Little Kid"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26312",
+  "marca": "New Balance",
+  "nombre": "New Balance 990v6 Sneakers in Grey/Silver/White | Preschool (PS) Low-Top — grey/silver/white",
+  "genero": "Niños",
+  "precio": 109.33,
+  "precio_c": 4021,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cf5ba8b23056470b9863e5afb9155c9c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8c0332c35a5441a49b769c7a7067d31d.jpg"
+  ],
+  "descripcion": "El modelo de New Balance en tendencia mundial: New Balance 990v6 Sneakers in Grey/Silver/White | Preschool (PS) Low-Top en grey/silver/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey/silver/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1 Little Kid",
+   "13 Little Kid",
+   "11 Little Kid",
+   "3 Little Kid",
+   "12 Little Kid",
+   "1.5 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26313",
+  "marca": "Saucony",
+  "nombre": "Saucony Boys Omni 9 — black/silver",
+  "genero": "Niños",
+  "precio": 100.75,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3e641bc375204c79b4a87c56bef7e646_08b78e46-11d2-429a-9c02-af5c719ead54.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Boys Omni 9 en black/silver, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "3",
+   "2.5",
+   "12",
+   "13",
+   "2",
+   "undefined",
+   "1.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26314",
+  "marca": "UGG",
+  "nombre": "Preschool UGG Tasman — dusted cocoa",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/95367f37252d43099533ba489c2039c7.png"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: Preschool UGG Tasman en dusted cocoa, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dusted cocoa",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3",
+   "2",
+   "undefined",
+   "13"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26315",
+  "marca": "Reebok",
+  "nombre": "Reebok Zig Dynamica 6 Running Big Girl's Shoes — legacy blue/tranquil blue/expressive pink",
+  "genero": "Niños",
+  "precio": 47.11,
+  "precio_c": 1732,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a2ff7b5c19484254a4328078df666236.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c93140d6958d4231b456c6799c3a637a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/22c6f03e5c3640e493e2dbe0dfe0119c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8a158a9f53324dfe99f993dcad39c832.jpg"
+  ],
+  "descripcion": "El modelo de Reebok en tendencia mundial: Reebok Zig Dynamica 6 Running Big Girl's Shoes en legacy blue/tranquil blue/expressive pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: legacy blue/tranquil blue/expressive pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "4"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26316",
+  "marca": "Timberland",
+  "nombre": "Timberland Boys Heritage Stitch 6\" Premium Waterproof Boot - Boys' Grade School Shoes — wheat/wheat",
+  "genero": "Niños",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/304d47168e484f48bb07f63365c2e635_ba863506-2af2-439a-8096-a4bc0c95d955.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Boys Heritage Stitch 6\" Premium Waterproof Boot - Boys' Grade School Shoes en wheat/wheat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat/wheat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4",
+   "4.5",
+   "6",
+   "5.5",
+   "5",
+   "7",
+   "6.5",
+   "3.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26317",
+  "marca": "Skechers",
+  "nombre": "Preschool Skechers Twinkle Charms Removable Bracelets Lighted High — pink/white",
+  "genero": "Niños",
+  "precio": 68.56,
+  "precio_c": 2521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/29d91160c397438ab606ae2b9d8f0ea3.png"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Preschool Skechers Twinkle Charms Removable Bracelets Lighted High en pink/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13.5",
+   "3",
+   "2",
+   "1.5",
+   "2.5",
+   "11",
+   "13",
+   "undefined",
+   "12"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26318",
+  "marca": "Ys",
+  "nombre": "Ys 01 Slide Sandals In Fudge — fudge",
+  "genero": "Hombre",
+  "precio": 130.78,
+  "precio_c": 4809,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/27b1be481528431bbb723d652b1fc5a7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a6e3a04b2c9b4355a8e0bdda24c52d64.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bb2839f7a532431998c043176f1e263b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/afc36190351744799c4103037ee1a962.jpg"
+  ],
+  "descripcion": "El modelo de Ys en tendencia mundial: Ys 01 Slide Sandals In Fudge en fudge, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: fudge",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26319",
+  "marca": "Ja",
+  "nombre": "Ja 3 \"Uncle Phil\" Basketball Shoes — blue",
+  "genero": "Hombre",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4dfe09ee4296470688dc711197eb35c8.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1529b41cf86541df8958b4de28e9981c.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/53e7c5b2b69844f1880c6832e2f18bb8.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/78b1c1bbac7c40f1883e39f8c34cef9d.png"
+  ],
+  "descripcion": "El modelo de Ja en tendencia mundial: Ja 3 \"Uncle Phil\" Basketball Shoes en blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26320",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — blue/brown/yellow",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7742140ab33144a894e1032466a0cb68_59be9dac-5611-4323-ac73-af20ff4fa43e.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/brown/yellow",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "11.5",
+   "9",
+   "10",
+   "7.5",
+   "9.5",
+   "12",
+   "10.5",
+   "8",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26321",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R — lt silver metallic/alkaline",
+  "genero": "Hombre",
+  "precio": 98.07,
+  "precio_c": 3606,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5fe851f3ac4f4ef5a0f032b3a72526d1.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: lt silver metallic/alkaline",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9.5",
+   "12",
+   "13",
+   "8",
+   "9",
+   "10.5",
+   "11.5",
+   "10",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26322",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 Low '07 - Running Shoes — white/black",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2b5627dbfdd34cad9ce5126d59d614a5_d28a0239-390b-4abb-83cb-6a17c11cea24.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "10.5",
+   "9.5",
+   "11.5",
+   "7.5",
+   "14",
+   "11",
+   "9",
+   "12",
+   "10",
+   "13",
+   "15"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26323",
+  "marca": "Jordan",
+  "nombre": "Air Jordans Black Denim and Rubber Jordan 4 High Top Sneakers Size 38 — black",
+  "genero": "Hombre",
+  "precio": 274.5,
+  "precio_c": 10094,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/reepnvkm8lg1e3ahodbp.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/zpmgaqzrc27z6iwbkof2.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/sx2xn89tp0otiwarrnjz.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/mg63rpm1sj0fktuac9us.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordans Black Denim and Rubber Jordan 4 High Top Sneakers Size 38 en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 38"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26324",
+  "marca": "Timberland",
+  "nombre": "Timberland 6-Inch Waterproof Field Boot in Black Leather | Men — black",
+  "genero": "Hombre",
+  "precio": 201.56,
+  "precio_c": 7412,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/88f113d205fe472eba9a3aeee4d574bb.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c6c81c041e6f4ac29c29ad846047f2f4.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland 6-Inch Waterproof Field Boot in Black Leather | Men en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "10.5",
+   "11",
+   "9.5"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26325",
+  "marca": "Air",
+  "nombre": "Air Foamposite One Shoes — grey",
+  "genero": "Hombre",
+  "precio": 272.35,
+  "precio_c": 10015,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7854aa1f57e54957a8353dde4185fd79.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9cadabe4c18a4ad096e4322d6c34119a.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ba804b97d3404595aeb701a03534432f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/188b5b1fcf6e48e3adcdc3b5edd8c60f.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite One Shoes en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "8",
+   "10.5",
+   "12",
+   "7",
+   "9",
+   "9.5",
+   "8.5",
+   "13",
+   "11",
+   "7.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26326",
+  "marca": "Crocs",
+  "nombre": "Crocs Mens Classic Clogs — white/white",
+  "genero": "Hombre",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0cae2ca941954f94aeb1963990581294_666419fa-7ba1-4a25-908c-abc02af811be.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "14",
+   "8",
+   "9",
+   "12",
+   "10",
+   "11",
+   "13",
+   "7"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26327",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 1 Mid Special Edition Diamond Sneakers In Black White — black white",
+  "genero": "Hombre",
+  "precio": 172.61,
+  "precio_c": 6348,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/df424600d25e4e4f8259e77a86d1bcf4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/22b45527d5b847a0ac2811a40ba43f77.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/34cca5bbeaa94ff0a541b83922578c75.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/281c3c169bf24547966565232c9ea6e2.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 1 Mid Special Edition Diamond Sneakers In Black White en black white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "11.5",
+   "8",
+   "9.5",
+   "13",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26328",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low — brown/white/black",
+  "genero": "Hombre",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c006f348c69a47258bc4d52595586b2b.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "10.5",
+   "8.5",
+   "12",
+   "8",
+   "7.5",
+   "9",
+   "15",
+   "13",
+   "14",
+   "11",
+   "10",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26329",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 — multi/orange",
+  "genero": "Hombre",
+  "precio": 138.28,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a4325a7866644863b2f20540f0b73a65_427629c3-0703-4f6c-86ff-90171e879f8f.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 en multi/orange, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: multi/orange",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "8.5",
+   "10",
+   "9.5",
+   "13",
+   "12",
+   "11.5",
+   "11",
+   "10.5",
+   "7.5",
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26330",
+  "marca": "Vans",
+  "nombre": "Vans Mens LX Old Skool 36 Rivets — black/multi",
+  "genero": "Hombre",
+  "precio": 165.1,
+  "precio_c": 6071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e18cb5f29012434f9a6cef068eb5165d.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b2aafa0d583541f5bc5f963096cc7b07.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens LX Old Skool 36 Rivets en black/multi, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "11.5",
+   "10",
+   "10.5",
+   "12",
+   "11",
+   "9.5",
+   "9",
+   "8",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26331",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Max 270 Premium - Running Shoes — white/metallic silver",
+  "genero": "Hombre",
+  "precio": 208.0,
+  "precio_c": 7649,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/003cbb44a4ca446f8b81a895a61780b1.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Max 270 Premium - Running Shoes en white/metallic silver, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/metallic silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9.5",
+   "8",
+   "11.5",
+   "10.5",
+   "12",
+   "13",
+   "11",
+   "9",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26332",
+  "marca": "Retro",
+  "nombre": "Retro 4 Lakers Sneakers In Imperial Purple/multi-Color/multi-Color — imperial purple/multi-color/multi-color",
+  "genero": "Hombre",
+  "precio": 313.11,
+  "precio_c": 11514,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4bdec2c2d3674a9a8594531f60867652.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2f0d121b6cc3410e8ec7c97cb446a04b.jpg"
+  ],
+  "descripcion": "El modelo de Retro en tendencia mundial: Retro 4 Lakers Sneakers In Imperial Purple/multi-Color/multi-Color en imperial purple/multi-color/multi-color, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: imperial purple/multi-color/multi-color",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26333",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot — gold/brown nubuck",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b74ac79dd6c948a7a43c02dd2270634d_b41ec115-2ddb-4173-82f0-f88e7d031426.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Premium Waterproof Boot en gold/brown nubuck, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: gold/brown nubuck",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "12",
+   "11.5",
+   "11",
+   "13",
+   "10",
+   "7.5",
+   "8",
+   "8.5",
+   "14",
+   "9.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26334",
+  "marca": "Air",
+  "nombre": "Air Rift Shoes — brown",
+  "genero": "Mujer",
+  "precio": 133.97,
+  "precio_c": 4927,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7ce7257a1aae41068214e91cce8dfbc7.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a8e96e672c7a4143b67e394813dd62bd.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6387ca008468400bbdf5232c2204baf3.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8699dd911fea4e488f38f32f502a3538.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Shoes en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "8",
+   "7",
+   "11",
+   "10",
+   "9",
+   "12",
+   "5"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26335",
+  "marca": "adidas",
+  "nombre": "Adidas Womens Originals Samba — footwear white/coffee metallic/gum",
+  "genero": "Mujer",
+  "precio": 79.29,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ef9cca7c24164b5abec14ecf8503386e.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: footwear white/coffee metallic/gum",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "6.5",
+   "6",
+   "9.5",
+   "7",
+   "10",
+   "8.5",
+   "7.5",
+   "11",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26336",
+  "marca": "Caitlin",
+  "nombre": "Caitlin Shoe In Dark Blue — dark blue",
+  "genero": "Mujer",
+  "precio": 136.14,
+  "precio_c": 5006,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/45dc92a3578e497b9d9817cc5b586842.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/44e22299dffa4c6f9bb4d61eb0f3f354.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e1d6d61a189f43fc985f51c1d91f0173.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c804d929c1044ff4b42ef89215487d27.jpg"
+  ],
+  "descripcion": "El modelo de Caitlin en tendencia mundial: Caitlin Shoe In Dark Blue en dark blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dark blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 38",
+   "EU 40",
+   "EU 39"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26337",
+  "marca": "adidas",
+  "nombre": "Adidas Womens Originals Superstar II — core black/better scarlet/silver metallic",
+  "genero": "Mujer",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ce34b81c8ee04e65963984647c922bbf_35dc21f0-d68e-4792-ad63-c2da552a6caf.png"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: Adidas Womens Originals Superstar II en core black/better scarlet/silver metallic, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: core black/better scarlet/silver metallic",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "9.5",
+   "10",
+   "8",
+   "7.5",
+   "5.5",
+   "9",
+   "6.5",
+   "11",
+   "7",
+   "5",
+   "6",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26338",
+  "marca": "PUMA",
+  "nombre": "PUMA Softride Sabrina Running Shoes",
+  "genero": "Mujer",
+  "precio": 90.38,
+  "precio_c": 3324,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/31350304_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/31350304_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/31350304_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/31350304_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Softride Sabrina Running Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26339",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Low Panda (2023) (Women's) — white",
+  "genero": "Mujer",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ced1a38ab98642bc9c08050bffc6241e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b79c1194d1e9445e97b8413bf28b71c6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c1759416f501489698b1305c26d2c4ef.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/16166758b9754d1894f321d45bd380a3.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Low Panda (2023) (Women's) en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26340",
+  "marca": "Jordan",
+  "nombre": "Jordan 4 Retro Black Canvas — black canvas",
+  "genero": "Mujer",
+  "precio": 411.01,
+  "precio_c": 15114,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/262b36c9b4444bf89d8054b245440db6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8b149955874d4e65b59c40c4d82145cb.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a22c8c14ba8041bf9733a26e8ed6441e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c62bea33e3674d5c9dfa0fe836f7b8c0.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 4 Retro Black Canvas en black canvas, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black canvas",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26341",
+  "marca": "UGG",
+  "nombre": "UGG Women's Classic Mini Enwrap Suede Boot — brown",
+  "genero": "Mujer",
+  "precio": 154.35,
+  "precio_c": 5676,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/00e59ab75c004b8ebc3e14a1419c81f5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bf9ba74ed7ad4b3cb089bfcdaee6185b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b841f1d971a14126a5b91c2f6ee08fc1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ff56282237dc43eeb421a395c0cdb815.jpg"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: UGG Women's Classic Mini Enwrap Suede Boot en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3 Little Kid",
+   "13 Little Kid",
+   "4 Toddler"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26342",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Rivets Suede Leather Clog",
+  "genero": "Mujer",
+  "precio": 197.63,
+  "precio_c": 7268,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1030418_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1030418_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1030418_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1030418_4l.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Rivets Suede Leather Clog, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26343",
+  "marca": "327",
+  "nombre": "327 Shifted Sneakers In Rosewood Candied Violet — rosewood candied violet",
+  "genero": "Mujer",
+  "precio": 109.33,
+  "precio_c": 4021,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/06e274791d0e460a81a2250c36909075.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/71ca2c25701645e38ddd55fa1e12890a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b8d0661102f64802b53d2a419200bb4b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7e6a03e8e9454e3695bbbb596d82cc75.jpg"
+  ],
+  "descripcion": "El retro setentero de New Balance con suela dentada envolvente: el favorito de la moda urbana.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: rosewood candied violet",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26344",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes In Black/white — black/white",
+  "genero": "Mujer",
+  "precio": 151.16,
+  "precio_c": 5559,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/30b9d51cd5664edc8084f090f441785e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4fcecd0a3e924c86a931009bf54dd7b7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e9b75c0a6108430d83cecb15208c59d7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/25316ba57eb24ed6b9030ab8d01ad96f.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes In Black/white en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "11",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26345",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Ballet Metallic Sneakers",
+  "genero": "Mujer",
+  "precio": 106.47,
+  "precio_c": 3915,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40158101_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40158101_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40158101_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40158101_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Ballet Metallic Sneakers, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26346",
+  "marca": "New Balance",
+  "nombre": "New Balance 530 U530APL Sneakers s Silver Green Lifestyle Shoes SHOP173 — white",
+  "genero": "Mujer",
+  "precio": 132.91,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/01a051b772d247188b10610092855cc1.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/42a702c020074c1396fd0a7e8c1d8820.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b29d471b94624514ae60c20b4937ca66.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/44e434327d7b4546a1743e66ffe8abab.webp"
+  ],
+  "descripcion": "El runner de los 90 con mediasuela ABZORB: retro, limpio y facilísimo de combinar.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26347",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Alt Star Canvas High-Top Sneaker — red",
+  "genero": "Mujer",
+  "precio": 72.84,
+  "precio_c": 2679,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2584129a656845ad92eff4be7c47eb93.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dc6e0c1e198d4ae58324bbfc23fd3f8c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/48b0db96f7594679a418c66effd09f8c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9501e9a229e84c6dac48081f1c404cc4.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5 Toddler",
+   "6 Toddler",
+   "7 Toddler",
+   "4 Toddler",
+   "4.5 Toddler",
+   "7",
+   "5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26348",
+  "marca": "Timberland",
+  "nombre": "Timberland Womens Premium 6\" Lace Boots — green",
+  "genero": "Mujer",
+  "precio": 208.0,
+  "precio_c": 7649,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/65293a0a1630452cb6c47b8dbd9e458e.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Womens Premium 6\" Lace Boots en green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7.5",
+   "9",
+   "8.5",
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26349",
+  "marca": "Go",
+  "nombre": "Go Walk Arch Fit Imagined Slip On Shoes In White/light Pink — white/light pink",
+  "genero": "Mujer",
+  "precio": 73.94,
+  "precio_c": 2719,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2eba4a9faabd40dcade4292a6ae8b2de.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b6209684aef44228b4a3f12d9fa279d8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/195a930ac9dd4d7cb1e31b2cd575fe1e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ea2ce36e90aa4aa6a56c1ae5b8f2e2a7.jpg"
+  ],
+  "descripcion": "El modelo de Go en tendencia mundial: Go Walk Arch Fit Imagined Slip On Shoes In White/light Pink en white/light pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/light pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26350",
+  "marca": "Crocs",
+  "nombre": "Crocs Classic Clogs — black/black",
+  "genero": "Niños",
+  "precio": 52.49,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/333350b925304867ac4228b2bd12a69d.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "4",
+   "10",
+   "8",
+   "6",
+   "7",
+   "9"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26351",
+  "marca": "PUMA",
+  "nombre": "PUMA Kids Speedcat — pink/white",
+  "genero": "Niños",
+  "precio": 100.75,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0ddb43eb396349cc8f8fcb6b7a9b04d1.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Kids Speedcat en pink/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4.5",
+   "5.5",
+   "6.5",
+   "6",
+   "7",
+   "5",
+   "4"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26352",
+  "marca": "Skechers",
+  "nombre": "Skechers S-Lights Unicorn Dreams Wishful Magic 02299L-PKTQ Shoes HTAT299 — pink",
+  "genero": "Niños",
+  "precio": 79.29,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d50886b7cda340969561726f9dfb5a38.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cf1e00e1088a492ba2b4f947ab49fd54.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/960090c441e741b2b7e63d4f04b93e4e.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a6566dec04084c12986f16a0e771b5fa.webp"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Skechers S-Lights Unicorn Dreams Wishful Magic 02299L-PKTQ Shoes HTAT299 en pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26353",
+  "marca": "Under Armour",
+  "nombre": "Under Armour BGS Surge 3 Grey / White 3024989-101 Grade-School — grey",
+  "genero": "Niños",
+  "precio": 66.43,
+  "precio_c": 2443,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aqxbcctced7riamnnnul.jpg"
+  ],
+  "descripcion": "El modelo de Under Armour en tendencia mundial: Under Armour BGS Surge 3 Grey / White 3024989-101 Grade-School en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6 Big Kid",
+   "4 Big Kid",
+   "5 Big Kid",
+   "3.5 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26354",
+  "marca": "New Balance",
+  "nombre": "New Balance Boys Rave Run — red",
+  "genero": "Niños",
+  "precio": 79.3,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7aa0515c9ddf4a2cb7d05cf53de33fb8.png"
+  ],
+  "descripcion": "El modelo de New Balance en tendencia mundial: New Balance Boys Rave Run en red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1.5",
+   "undefined",
+   "11",
+   "3",
+   "12",
+   "2.5",
+   "2",
+   "13",
+   "13.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26355",
+  "marca": "Toddler's",
+  "nombre": "Toddler's Wind Sneakers In Shield A/c Navy/pink — shield a/c navy/pink",
+  "genero": "Niños",
+  "precio": 65.36,
+  "precio_c": 2404,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c68d42cd079b424db70b5a9c73f57347.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f998860b67fd438fb50ead70dd080a33.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8e84d9ab22d34ac1acfca6c044c408f7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e31d386a46be44c5bf2bb595874b1048.jpg"
+  ],
+  "descripcion": "El modelo de Toddler's en tendencia mundial: Toddler's Wind Sneakers In Shield A/c Navy/pink en shield a/c navy/pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: shield a/c navy/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5 Big Kid",
+   "6 Big Kid",
+   "7 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26356",
+  "marca": "Nike",
+  "nombre": "Nike Kobe Air Force 1 — white/blue",
+  "genero": "Niños",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bdcea504df5e46288690149a75421812.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "5",
+   "4",
+   "4.5",
+   "6",
+   "6.5",
+   "5.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26357",
+  "marca": "Nike",
+  "nombre": "Nike Boys Dunk Low N — smoke grey/white",
+  "genero": "Niños",
+  "precio": 88.95,
+  "precio_c": 3271,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b7bad93985ee45d3965a7396ccdb62c4_80d53e1a-e845-40f5-b081-203034236dd0.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: smoke grey/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "4",
+   "7",
+   "4.5",
+   "5.5",
+   "5",
+   "3.5",
+   "6.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26358",
+  "marca": "adidas",
+  "nombre": "adidas Kaptir 3S Lace Up Sneakers (Youth)",
+  "genero": "Niños",
+  "precio": 42.12,
+  "precio_c": 1549,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JQ7335_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JQ7335_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JQ7335_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JQ7335_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Kaptir 3S Lace Up Sneakers (Youth), cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26359",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star EVA Lift Sneakers in White | Youth (GS) Platform High-Top — white/garnet/navy",
+  "genero": "Niños",
+  "precio": 61.07,
+  "precio_c": 2246,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/548f6d7078ea43038a19c513769ea9c0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b2b10ad56b234e8ba0a6d6cd22a80d71.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/garnet/navy",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7 Big Kid",
+   "6 Big Kid"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26360",
+  "marca": "Vans",
+  "nombre": "Vans Kids Knu Skool Leopard — brown/black",
+  "genero": "Niños",
+  "precio": 47.11,
+  "precio_c": 1732,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/10e75dcb068e4e02a1cadb40ef6464aa.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Kids Knu Skool Leopard en brown/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "7",
+   "5.5",
+   "5",
+   "6.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26361",
+  "marca": "adidas",
+  "nombre": "Adidas Kids Originals Superstar II — black/white",
+  "genero": "Niños",
+  "precio": 100.75,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1997410919d74dac9056d3b3c3a12ce3.png"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: Adidas Kids Originals Superstar II en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3.5",
+   "6.5",
+   "4",
+   "5.5",
+   "4.5",
+   "5",
+   "6",
+   "7"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26362",
+  "marca": "New Balance",
+  "nombre": "New Balance Made in USA 990v6 M990GL6 Sneakers Gray White Lifestyle Shoes — grey/white",
+  "genero": "Niños",
+  "precio": 215.51,
+  "precio_c": 7925,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8df3b8c3b4a24bd09db7896be7e765a1.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aab2330cb1e54de5a2967ee1654723be_c9a62199-fac8-4890-88ce-40be1e184fd0.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2c98b7cd2c514eb6b3d44ab7841e093c_8751a7e0-6e47-45a9-85cd-07f56d94d37d.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dfc3ea25502c47fe995a921598e0aadd_00903538-1076-4535-8682-cfeab2ddf94a.webp"
+  ],
+  "descripcion": "El modelo de New Balance en tendencia mundial: New Balance Made in USA 990v6 M990GL6 Sneakers Gray White Lifestyle Shoes en grey/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "9.5",
+   "8"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26363",
+  "marca": "Saucony",
+  "nombre": "Saucony Boys Omni 9 — black/silver/burgundy",
+  "genero": "Niños",
+  "precio": 84.65,
+  "precio_c": 3113,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a1e304b562134ba7969a986e1bf4704e_0cfc3ff4-56be-4209-bb4d-8d3d0e751e88.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Boys Omni 9 en black/silver/burgundy, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/silver/burgundy",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "5.5",
+   "6.5",
+   "4",
+   "4.5",
+   "3.5",
+   "6",
+   "5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26364",
+  "marca": "UGG",
+  "nombre": "UGG Boys Tasman — black/black",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/38faecc9789a4aabb6b13f385347080d_b519b6cf-8a21-433f-8b19-a452352eea86.png"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: UGG Boys Tasman en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "undefined",
+   "3",
+   "2",
+   "13"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26365",
+  "marca": "Timberland",
+  "nombre": "Timberland Boys Heritage Stitch 6\" Premium Waterproof Boot — wheat/wheat",
+  "genero": "Niños",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/304d47168e484f48bb07f63365c2e635.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Boys Heritage Stitch 6\" Premium Waterproof Boot en wheat/wheat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat/wheat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3.5",
+   "6.5",
+   "7",
+   "4.5",
+   "5.5",
+   "5",
+   "6",
+   "4"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26366",
+  "marca": "Skechers",
+  "nombre": "Skechers Girls Twinkle Charms Removable Bracelets Lighted High — pink/white",
+  "genero": "Niños",
+  "precio": 68.56,
+  "precio_c": 2521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/29d91160c397438ab606ae2b9d8f0ea3_173ea1f6-6f45-437c-81d5-d42ba111aef3.png"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Skechers Girls Twinkle Charms Removable Bracelets Lighted High en pink/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "2",
+   "2.5",
+   "3",
+   "undefined",
+   "11",
+   "13.5",
+   "1.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26367",
+  "marca": "Ys-01",
+  "nombre": "Ys-01 Slides In Grey — grey",
+  "genero": "Hombre",
+  "precio": 167.24,
+  "precio_c": 6150,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/43250d2a480249958c73464a6d4e0134.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b4804b8fac6d464a8a8364bb56261bad.jpg"
+  ],
+  "descripcion": "El modelo de Ys-01 en tendencia mundial: Ys-01 Slides In Grey en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26368",
+  "marca": "Ja",
+  "nombre": "Ja 3 Basketball Shoes — white",
+  "genero": "Hombre",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/edfefd44d9e34d7788799c726bb0e6a9.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/293ad80d5d9c43d79ac57661c4d634e1.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/509a92a789084c989fb2843862ad430c.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cb50eafb19064f92ac1128ad6eb250e0.png"
+  ],
+  "descripcion": "El modelo de Ja en tendencia mundial: Ja 3 Basketball Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "18"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26369",
+  "marca": "adidas",
+  "nombre": "Adidas Mens Originals Samba — blue/brown/yellow",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7742140ab33144a894e1032466a0cb68_8a1f172d-78d3-43d9-a11c-237b3a2e7ce9.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/brown/yellow",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "10",
+   "11.5",
+   "10.5",
+   "9.5",
+   "12",
+   "9",
+   "8.5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26370",
+  "marca": "1906E",
+  "nombre": "1906E Sneakers — blue/black",
+  "genero": "Hombre",
+  "precio": 186.54,
+  "precio_c": 6860,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/748896ff592d451caf38e10d97a204af.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3d5e277cbacd47f48143cf3fbd6700ac.webp"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "4.5",
+   "4",
+   "5.5",
+   "14",
+   "5",
+   "10",
+   "6",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26371",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 Low '07 — black/red/black",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/36d0b4e1827d48c68dd7e6ffd87fde17_4f68141d-a794-4726-81cb-82c329994c29.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/red/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "14",
+   "12",
+   "10",
+   "15",
+   "11.5",
+   "8",
+   "8.5",
+   "11",
+   "10.5",
+   "9",
+   "13",
+   "9.5",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26372",
+  "marca": "Jordan",
+  "nombre": "Air Jordans White Leather Jordan 4 Retro Metallic Red Sneakers Size 45 — white",
+  "genero": "Hombre",
+  "precio": 441.81,
+  "precio_c": 16247,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/mzhu9wxblxnfsgwm8rpf.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bnjy70swgn1vn7rqabxi.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/lvz4ziozpfov7gcxnuup.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/blyshrxrjqavcs89v9oh.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordans White Leather Jordan 4 Retro Metallic Red Sneakers Size 45 en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 45"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26373",
+  "marca": "Timberland",
+  "nombre": "Timberland Premium 6-INCH Waterproof Boot in Wheat | Men — wheat",
+  "genero": "Hombre",
+  "precio": 235.88,
+  "precio_c": 8674,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4bc727fd3d59415cb49612fd2436db85.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b55b1ae7b243453f8098c44d1bba93ef.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Premium 6-INCH Waterproof Boot in Wheat | Men en wheat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "7.5",
+   "9",
+   "8"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26374",
+  "marca": "Air",
+  "nombre": "Air Foamposite Pro \"TCU\" Shoes — purple",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/63c8452cebbb497985e9d1cdb071d0f7.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3287c0621bc54f76acdf964df37d1a56.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6a50141a7f6b44d18910a0fd67578c46.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1e0685c46ad149da93157fa26ca1ebe1.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite Pro \"TCU\" Shoes en purple, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: purple",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "8",
+   "7",
+   "6.5",
+   "7.5",
+   "12",
+   "8.5",
+   "11",
+   "10.5",
+   "9.5",
+   "11.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26375",
+  "marca": "Crocs",
+  "nombre": "Crocs Mens Classic Clogs — atmosphere/atmosphere",
+  "genero": "Hombre",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0201ae1cca4546a7ac0f2d070049295b_bc858794-4384-4561-ba7c-12514806b2b1.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: atmosphere/atmosphere",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7",
+   "12",
+   "11",
+   "10",
+   "9",
+   "13"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26376",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Low SE Concord — black",
+  "genero": "Hombre",
+  "precio": 186.55,
+  "precio_c": 6860,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1913bc55c5fd436a8f12a8d035d5efde.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b11c9871f1384c308fbc54b12d679b76.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c2433b9fd87344aa927e6971abdcb57e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8e348a1b0a114844922ea80e94691966.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Low SE Concord en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "9.5",
+   "11.5",
+   "11",
+   "10",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26377",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low - Basketball Shoes — hydrogen blue/flash crimson/white",
+  "genero": "Hombre",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c3aef7a85cb44679828231c95e08982e_eff5bc5d-cf94-41c3-8b77-a4bf742656a1.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: hydrogen blue/flash crimson/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "10.5",
+   "7.5",
+   "9.5",
+   "8",
+   "11.5",
+   "12",
+   "13",
+   "10",
+   "11",
+   "14",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26378",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 — white/brown",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aefb4a76627c4b1483b8f1008ed33c8b.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 en white/brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "13",
+   "9",
+   "7.5",
+   "8",
+   "11",
+   "12",
+   "9.5",
+   "8.5",
+   "11.5",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26379",
+  "marca": "Vans",
+  "nombre": "Vans Mens LX Old Skool 36 — combat black/white",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/63655ef0c99f4a909e5512577039ecd0.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens LX Old Skool 36 en combat black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: combat black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "10.5",
+   "11",
+   "13",
+   "12",
+   "8",
+   "10",
+   "9",
+   "8.5",
+   "11.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26380",
+  "marca": "Nike",
+  "nombre": "Nike Air Max 270 Black / Black - Black AH8050-005 Men's — black",
+  "genero": "Hombre",
+  "precio": 169.39,
+  "precio_c": 6229,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ppmzyxo8ajcvxdteilny.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bjjdwbf3rjavbmewsps7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/rlhiqtdrzdhyk4ydulf6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/djm9ousqmthiergngxep.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Max 270 Black / Black - Black AH8050-005 Men's en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "11.5",
+   "9.5",
+   "11",
+   "8",
+   "7.5",
+   "7",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26381",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot — black",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9ff91cebd1a24f109171d34cdd681907.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "8.5",
+   "7.5",
+   "10",
+   "11",
+   "14",
+   "9",
+   "13",
+   "8",
+   "10.5",
+   "11.5",
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26382",
+  "marca": "Air",
+  "nombre": "Air Rift Shoes — purple",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/47e657f686e84e519dd9ebe4698b045b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6d737bb8b55e4053a3d712068e13c803.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0a47b8507b544364b658d2b272b129f0.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/24ccd7958ee64e2088b02c235ba2e01e.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Shoes en purple, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: purple",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7",
+   "5",
+   "11",
+   "12",
+   "6",
+   "9",
+   "10"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26383",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba - Soccer Shoes — gum/wonder quartz/off white",
+  "genero": "Mujer",
+  "precio": 79.29,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/863a2826139e4ae0b44868dc20e8844f_e6800811-d6ba-4109-843c-4b48ce6d3b10.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: gum/wonder quartz/off white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "8.5",
+   "8",
+   "7.5",
+   "6",
+   "9.5",
+   "11",
+   "6.5",
+   "10",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26384",
+  "marca": "Caitlin",
+  "nombre": "Caitlin Midrise Jogger In Auburn — auburn",
+  "genero": "Mujer",
+  "precio": 65.36,
+  "precio_c": 2404,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bc2b8bb4efc74698813e1632f1f8bbc6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dc4f859ebb0b44ca89b58e7ef98200e6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5ebb279f69bd477f954cf0da633712d6_f2334976-3e79-4867-ae72-16a1ff21c49c.jpg"
+  ],
+  "descripcion": "El modelo de Caitlin en tendencia mundial: Caitlin Midrise Jogger In Auburn en auburn, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: auburn",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "XSmall"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26385",
+  "marca": "adidas",
+  "nombre": "Adidas Womens Originals Superstar II — grey/off white/off white",
+  "genero": "Mujer",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e2d71f89b68a445c93548b3924dab54e_aa215e17-e01a-44ba-b81a-8203b03b6495.png"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: Adidas Womens Originals Superstar II en grey/off white/off white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey/off white/off white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "10",
+   "10.5",
+   "7.5",
+   "8.5",
+   "9",
+   "11",
+   "9.5",
+   "8",
+   "7",
+   "5.5",
+   "6",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26386",
+  "marca": "Nike",
+  "nombre": "Nike Sabrina 3 'WNBA 30th' — sail/midnight navy/wnba 30th",
+  "genero": "Mujer",
+  "precio": 135.07,
+  "precio_c": 4967,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d756323e60704e8e96268bcafbe88750.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Sabrina 3 'WNBA 30th' en sail/midnight navy/wnba 30th, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: sail/midnight navy/wnba 30th",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4",
+   "7",
+   "6.5",
+   "4.5",
+   "5.5",
+   "6",
+   "5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26387",
+  "marca": "Nike",
+  "nombre": "Nike Air Jordan 1 Retro Hi OG Pale Ivory / Psychic Blue FD2596-102 Women's — beige",
+  "genero": "Mujer",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2fd94dbf0e8b42fe8ddb7ab1def3d468_ef4fb338-0d7e-4f0b-9392-6efbfe9d4b37.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1b6e92673c474673abebd4bf74b5d8b0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fceef18435df48fa983bd5e75b84c7d4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ece4eeb12ec459799e955763897c07a.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Jordan 1 Retro Hi OG Pale Ivory / Psychic Blue FD2596-102 Women's en beige, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: beige",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26388",
+  "marca": "Nike",
+  "nombre": "Nike Air Jordan 4 RM Sneaker in Legend Light Brown | Women Mid-Top — legend light brown",
+  "genero": "Mujer",
+  "precio": 81.45,
+  "precio_c": 2995,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c1b3c5f1622a47d6bd07de05eb12864e.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5e6eb191fc164d9ab3ded9241fc186f4.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Jordan 4 RM Sneaker in Legend Light Brown | Women Mid-Top en legend light brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: legend light brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26389",
+  "marca": "UGG",
+  "nombre": "UGG Classic Mini Sheepskin Boot — black",
+  "genero": "Mujer",
+  "precio": 159.73,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5a8c1a23db134a81ba9803d154a70df9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/18db2c37c0d8485db332d6eb718b0ab0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0d96a476d32d4c5e97e880242f98d113.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ae860cfb1e254e018e1427d0052d4c24.jpg"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: UGG Classic Mini Sheepskin Boot en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "14",
+   "13"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26390",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Braided Shoes — taupe",
+  "genero": "Mujer",
+  "precio": 191.91,
+  "precio_c": 7057,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e1326c86251f487a92b5db2045a776eb.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/26a9085f012d47999e7bcf778caacccc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4c3bfc7229024641ba1932df0e33ba47.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Braided Shoes en taupe, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: taupe",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 40",
+   "EU 37",
+   "EU 39",
+   "EU 42",
+   "EU 38",
+   "EU 41"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26391",
+  "marca": "New Balance",
+  "nombre": "New Balance 327 Sneakers Women's Size 5.5 Pink White Suede Low Top Shoes TF3552 — pink",
+  "genero": "Mujer",
+  "precio": 207.96,
+  "precio_c": 7648,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ccc00df006e147118b8bfae507d09802.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4e7e79fe3d7d4306bc1b518dd56e25e6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/256a11d85b48422a90e6fbce6ef5e2e5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b9017d69d1ec45049d15ce716fee98dd.jpg"
+  ],
+  "descripcion": "El retro setentero de New Balance con suela dentada envolvente: el favorito de la moda urbana.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26392",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Shoes — white/white",
+  "genero": "Mujer",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bd8a7e5d5f2746f2bca29fee373cb1cc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e54b9b6c17214ce5b073288da56d22d7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f49e2e4a817c4cde9fbdb34e9fc0e019.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/67fa61b3c0874b54b5929cccae864f79.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Shoes en white/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "9.5",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26393",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Go Bejewelled - Basketball Shoes — alpine snow/gum",
+  "genero": "Mujer",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1f6f39503bd44f819899066ca179ff5a_b7bc25b2-0648-4428-b3f4-ddb9fb1f09bb.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Go Bejewelled - Basketball Shoes en alpine snow/gum, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: alpine snow/gum",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "9.5",
+   "8.5",
+   "7.5",
+   "8",
+   "6",
+   "7",
+   "9",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26394",
+  "marca": "New Balance",
+  "nombre": "New Balance 530 Washed Pink (Women's) — pink",
+  "genero": "Mujer",
+  "precio": 116.84,
+  "precio_c": 4297,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/34d1eb0b9aa048fd868c50a62f31beb1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/373b645aa16d4e28af54910c71578eac.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/556ee9b5597d4945a1511eeaaba352fd.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/22d58fb0690e4ce9b4978fa3cb5926a7.jpg"
+  ],
+  "descripcion": "El runner de los 90 con mediasuela ABZORB: retro, limpio y facilísimo de combinar.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26395",
+  "marca": "Converse",
+  "nombre": "Comme Des Garcons X Converse Chuck Taylor Sneakers — multi",
+  "genero": "Mujer",
+  "precio": 172.16,
+  "precio_c": 6331,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b7e68c77144f403db6a7312e77646b40.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/66c7e9a97fef43438d77c144471f0ec6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ad349495edd3467696c238d1d7383613.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "8",
+   "10",
+   "7",
+   "9.5",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26396",
+  "marca": "Ultra",
+  "nombre": "Ultra Flex 3.0 Daylight Shoes In Black — black",
+  "genero": "Mujer",
+  "precio": 108.26,
+  "precio_c": 3981,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/20321015e2f54f3eacf4e83403da1525.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4444395a663944f2b6351e6b103fd33b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dd59b7b3967b42e4a9cf075c8071c745.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1312fcd3916d47e2835cd5175909addf.jpg"
+  ],
+  "descripcion": "El modelo de Ultra en tendencia mundial: Ultra Flex 3.0 Daylight Shoes In Black en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26397",
+  "marca": "Crocs",
+  "nombre": "Crocs Classic Clogs — purple/purple",
+  "genero": "Niños",
+  "precio": 52.49,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2cdd00761d48491c8ef97c5863199c1e.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: purple/purple",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "6",
+   "10",
+   "8",
+   "5",
+   "9",
+   "4"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26398",
+  "marca": "PUMA",
+  "nombre": "PUMA Kids Speedcat — yellow/black",
+  "genero": "Niños",
+  "precio": 100.75,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/064d171b94c84afba710611995663eef.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Kids Speedcat en yellow/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: yellow/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "5",
+   "7",
+   "5.5",
+   "6.5",
+   "4.5",
+   "4"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26399",
+  "marca": "Under Armour",
+  "nombre": "Under Armour Surge 5 Boys' Pre-School Running Shoes — anthem red",
+  "genero": "Niños",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0b89892fac30ab1b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7b56781aa36cebe0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/284e76b8024dfc34.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1daf46d16884d46f.jpg"
+  ],
+  "descripcion": "El modelo de Under Armour en tendencia mundial: Under Armour Surge 5 Boys' Pre-School Running Shoes en anthem red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: anthem red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1 Little Kid",
+   "2.5 Little Kid",
+   "2 Little Kid",
+   "3 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26400",
+  "marca": "Kids'",
+  "nombre": "Kids' Rave Run v2 LACE Running Shoes — blue/pink",
+  "genero": "Niños",
+  "precio": 79.29,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/edf3a64bbfe347969811f1ed664995a2.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b3fa577f17df4577baa523c29f577315.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0ad65489bded4daaa80eb1d6f5606a8a.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cf10da4fff954de0889333710b936690.webp"
+  ],
+  "descripcion": "El modelo de Kids' en tendencia mundial: Kids' Rave Run v2 LACE Running Shoes en blue/pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7 Big Kid",
+   "3.5 Big Kid",
+   "6 Big Kid",
+   "4.5 Big Kid",
+   "4 Big Kid",
+   "5 Big Kid",
+   "6.5 Toddler",
+   "5.5 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26401",
+  "marca": "Kid's",
+  "nombre": "Kid's Wind Sneakers In Purple/grey — purple/grey",
+  "genero": "Niños",
+  "precio": 67.5,
+  "precio_c": 2482,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/843dcc3a0309467b989ae1a9dab05abf.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/72fddf35abd74f55ac7b2924e10a48a8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6d2f3675b6534bbabfa6bbdc07702dbc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ce2dc5124e241ac9a285221d4e73664.jpg"
+  ],
+  "descripcion": "El modelo de Kid's en tendencia mundial: Kid's Wind Sneakers In Purple/grey en purple/grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: purple/grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5 Big Kid",
+   "6 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26402",
+  "marca": "Nike",
+  "nombre": "Nike Kids Air Force 1 Low — racer blue/gray fog/evergreen",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b85888854f984ac6b1962101fc7b9b1c.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: racer blue/gray fog/evergreen",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "6",
+   "6.5",
+   "5.5",
+   "7"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26403",
+  "marca": "Nike",
+  "nombre": "Nike Boys Dunk Low RP — off white/black/malachite",
+  "genero": "Niños",
+  "precio": 68.56,
+  "precio_c": 2521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ce6be91f895b41fe89bf86a72ad6f938_9494d85b-ab1c-4478-9b67-de449f419763.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: off white/black/malachite",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1.5",
+   "3",
+   "undefined",
+   "13",
+   "12",
+   "11",
+   "2",
+   "2.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26404",
+  "marca": "adidas",
+  "nombre": "adidas Kaptir 4.0 Wide Shoes",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR0340_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR0340_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR0340_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-JR0340_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Kaptir 4.0 Wide Shoes, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "9.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26405",
+  "marca": "Converse",
+  "nombre": "Converse Boys Chuck Taylor All Star High — black/black",
+  "genero": "Niños",
+  "precio": 73.94,
+  "precio_c": 2719,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/129c517a3a64430e92541898b4166ddf_a4daaeae-918e-4019-817a-cddf116c7fa5.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26406",
+  "marca": "Knu",
+  "nombre": "Knu Skool Suede Sneakers In Pewter — pewter",
+  "genero": "Niños",
+  "precio": 72.86,
+  "precio_c": 2679,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/838981e095ec4a53a9e9cef77a5ff289.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d4ca163923804aa7a30d56084c1699e4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/af66a936ed5d419cb0d7f0b6fc2e0685.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/08329badc62746a8b084c714f733b05d.jpg"
+  ],
+  "descripcion": "El modelo de Knu en tendencia mundial: Knu Skool Suede Sneakers In Pewter en pewter, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pewter",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "8"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26407",
+  "marca": "adidas",
+  "nombre": "Adidas Kids Originals Superstar II — core black/silver metallic/silver metallic",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/98ce0ffaf0dc4e23b263d2857478ef7c_c42c7a0c-b34b-4bfc-a4a9-61fa0601f190.png"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: Adidas Kids Originals Superstar II en core black/silver metallic/silver metallic, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: core black/silver metallic/silver metallic",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "4",
+   "6",
+   "3.5",
+   "6.5",
+   "5",
+   "4.5",
+   "5.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26408",
+  "marca": "New Balance",
+  "nombre": "New Balance 990v GC990LT Sneakers Blue Gray Lifestyle Shoes HAWK10 — blue",
+  "genero": "Niños",
+  "precio": 154.36,
+  "precio_c": 5676,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/23eed57f1b1c4b17b65c09bd2305aa22.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e0e45240240d49afb28451dbd5d3b581.webp"
+  ],
+  "descripcion": "El modelo de New Balance en tendencia mundial: New Balance 990v GC990LT Sneakers Blue Gray Lifestyle Shoes HAWK10 en blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6 Big Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26409",
+  "marca": "Saucony",
+  "nombre": "Saucony Boys Omni 9 — blue/blue",
+  "genero": "Niños",
+  "precio": 79.29,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3c1e02e01e254649862740c0ef382a8c.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Boys Omni 9 en blue/blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3",
+   "2",
+   "12",
+   "13",
+   "1.5",
+   "undefined",
+   "11",
+   "2.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26410",
+  "marca": "UGG",
+  "nombre": "UGG Boys Tasman — chestnut/beige/tan",
+  "genero": "Niños",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f0fc1deb857f4bcd826d5f47b486bbed_b0fc61e8-a7b8-4f19-8317-ccc1c9f82a31.png"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: UGG Boys Tasman en chestnut/beige/tan, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: chestnut/beige/tan",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3",
+   "undefined",
+   "2",
+   "13"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26411",
+  "marca": "Timberland",
+  "nombre": "Timberland Waterproof 6\" Boots — wheat/wheat",
+  "genero": "Niños",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/70cb33d338c44078840faa43e342d790.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Waterproof 6\" Boots en wheat/wheat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat/wheat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "5",
+   "4.5",
+   "3.5",
+   "4",
+   "6.5",
+   "6",
+   "7"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26412",
+  "marca": "Skechers",
+  "nombre": "Preschool Skechers Lighted Butterfly Sandals — pink/silver",
+  "genero": "Niños",
+  "precio": 41.75,
+  "precio_c": 1535,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/198a2399a13b450ba8e04cec12ac2322.png"
+  ],
+  "descripcion": "El modelo de Skechers en tendencia mundial: Preschool Skechers Lighted Butterfly Sandals en pink/silver, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pink/silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3",
+   "2",
+   "undefined",
+   "13",
+   "11",
+   "12"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26413",
+  "marca": "adidas",
+  "nombre": "Adidas Mens Samba Coca Cola — black/silver",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a53c19ddb0a44e4daf593a21fb460d37_5330eea0-3d9f-42bb-9beb-0bac8770166f.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9.5",
+   "10",
+   "10.5",
+   "7.5",
+   "9",
+   "11",
+   "11.5",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26414",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R - Running Shoes — gray/navy/white",
+  "genero": "Hombre",
+  "precio": 132.91,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/99024d81a39246b18b0a8ec43cfb7eda_3f04542f-902c-4dbd-a013-99d00fdd14f2.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: gray/navy/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "11.5",
+   "8",
+   "9.5",
+   "10.5",
+   "10",
+   "9",
+   "12",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26415",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 Low '07 — summit white/summit white/strata gray",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/281174087ec14c7b935c83677f5191c0.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: summit white/summit white/strata gray",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "9",
+   "7.5",
+   "10",
+   "8.5",
+   "15",
+   "14",
+   "12",
+   "9.5",
+   "10.5",
+   "8",
+   "11.5",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26416",
+  "marca": "Jordan",
+  "nombre": "Jordan 4 Retro OG Flight Club — white",
+  "genero": "Hombre",
+  "precio": 266.37,
+  "precio_c": 9795,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/022c81363e17420da18388fc0082fbe6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/40887c1de24d489f9ee89570bd21d8d8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3c7b7200f2e24c36991289beb0042e08.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f147deae193b420b8a9d82f86226509a.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 4 Retro OG Flight Club en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26417",
+  "marca": "Timberland",
+  "nombre": "Timberland 6 Inch Premium Vibram GTX Lace Boot Dark Grey Suede TB0A6F8FEEP Men's — grey",
+  "genero": "Hombre",
+  "precio": 202.64,
+  "precio_c": 7452,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c754585183e844299838a33d9f2d881b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7a81f46d9e1940d9bf9f0001ca8968cc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7003ecb0623f45d8bdd3b184880323ca_8d3971da-9aba-46ba-8092-359e48d065e8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b7c394ddc8144cb1b73720eee7eac95c_f5e137a3-c346-45b2-829b-7a137e81a42f.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland 6 Inch Premium Vibram GTX Lace Boot Dark Grey Suede TB0A6F8FEEP Men's en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "8"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26418",
+  "marca": "Book",
+  "nombre": "Book 2 PRM \"Eggplant Foamposite\" Basketball Shoes — purple",
+  "genero": "Hombre",
+  "precio": 125.39,
+  "precio_c": 4611,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/adb9d668e40b4bbbb2c9612d54b979c9.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b70d0a7cf78543acb697ce94281a893a.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4c6f5decef0a4b168bd3456c2cab9ab7.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3c7836b2944d45d0910c9bbbfcc7340a.png"
+  ],
+  "descripcion": "El modelo de Book en tendencia mundial: Book 2 PRM \"Eggplant Foamposite\" Basketball Shoes en purple, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: purple",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "10",
+   "11",
+   "9.5",
+   "7",
+   "8.5",
+   "8",
+   "12",
+   "13",
+   "10.5",
+   "11.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26419",
+  "marca": "Crocs",
+  "nombre": "Crocs Mens Classic Clogs — black/black",
+  "genero": "Hombre",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e502b7adf0724311ab27a3545d7edd2b.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "11",
+   "9",
+   "7",
+   "12",
+   "13",
+   "8"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26420",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Mid SE Olive Grey — olive",
+  "genero": "Hombre",
+  "precio": 162.08,
+  "precio_c": 5960,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/51d7089b6f214848ad7f039331e150c3.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ebcbae3565404fb190b1568495aa97e5.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1265661395c542d4be6efb7432fbf671.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e304f2e58acf4a04ac7b9b59efdf8c89.png"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Mid SE Olive Grey en olive, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: olive",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9.5",
+   "8.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26421",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low Retro — tawny/sesame/flax",
+  "genero": "Hombre",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/97303a5ac56a47a1bf13a19ef4e7f165_ebd05e09-22a6-4082-8cc9-0045cc191d8b.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: tawny/sesame/flax",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "14",
+   "9.5",
+   "10.5",
+   "7.5",
+   "11",
+   "8.5",
+   "11.5",
+   "12",
+   "8",
+   "9",
+   "13",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26422",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Pro Grid Omni 9 - Running Shoes — blue/white/red",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/065258d7b30e4fe2b5229dfba9fd8e29_b4dabebb-41dc-4c3e-bfb3-cf0a98185007.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Pro Grid Omni 9 - Running Shoes en blue/white/red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/white/red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9.5",
+   "11",
+   "8",
+   "9",
+   "12",
+   "13",
+   "11.5",
+   "10",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26423",
+  "marca": "Vans",
+  "nombre": "Vans Mens LX Old Skool 36 — white/white",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/88266473ea4341b3aed86edec27e76ba.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens LX Old Skool 36 en white/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "9",
+   "8.5",
+   "11.5",
+   "13",
+   "8",
+   "9.5",
+   "10.5",
+   "12",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26424",
+  "marca": "Air",
+  "nombre": "Air Max 270 Shoes — white",
+  "genero": "Hombre",
+  "precio": 170.43,
+  "precio_c": 6267,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/64099a62ecd54cad8290266e3c9c0599.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ad1d0802c8384f1cac4736cdf268fb9f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1da8fb0c5c5e4bad858dfc3c76df2585.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/470886c321fa439993799c4842381660.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Max 270 Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "7.5",
+   "6.5",
+   "6"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26425",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot — wheat",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e6b2b016621446b586b53b0dd6d35cdb.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot en wheat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "9.5",
+   "8",
+   "13",
+   "11",
+   "14",
+   "8.5",
+   "10.5",
+   "10",
+   "9",
+   "12",
+   "11.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26426",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift - Running Shoes — white/black/black",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cab355e5e328471c9034b0354052c134_44dc12be-3b80-461e-995c-c95673dd176c.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift - Running Shoes en white/black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "8",
+   "7",
+   "5",
+   "12",
+   "9",
+   "11",
+   "10"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26427",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — brown/warm vanilla/maroon",
+  "genero": "Mujer",
+  "precio": 111.46,
+  "precio_c": 4099,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/46b9b6c09d9b43639c2bbce72ac636a3_4aa775b7-63e1-463c-926a-53cf44983e87.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/warm vanilla/maroon",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7.5",
+   "9.5",
+   "6.5",
+   "8.5",
+   "7",
+   "6",
+   "10",
+   "11",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26428",
+  "marca": "Caitlin",
+  "nombre": "Caitlin Twofer Dress In Emerald — emerald",
+  "genero": "Mujer",
+  "precio": 211.22,
+  "precio_c": 7767,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a11505838a6d444ba13a10534950145e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2c660739af1a4adabd53f0d05ccd2fd3.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0e1f0322516e4a2d8d4406d66365adcd_786f4eb6-d586-44e2-8896-6811ac02a8ac.jpg"
+  ],
+  "descripcion": "El modelo de Caitlin en tendencia mundial: Caitlin Twofer Dress In Emerald en emerald, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: emerald",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "Small"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26429",
+  "marca": "adidas",
+  "nombre": "adidas SUPERSTAR II SHOES — core black / better scarlet / silver met",
+  "genero": "Mujer",
+  "precio": 137.21,
+  "precio_c": 5046,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5ecc87a6e7844c4ebbf5f30b9f6dd73d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0691266514e14fc1abdd35bd6b6954dc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e046a1eb593b42c2a9c229d9abd1ebe1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/32373ef7b40a44ae92f5643ec8291e86.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas SUPERSTAR II SHOES en core black / better scarlet / silver met, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: core black / better scarlet / silver met",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8",
+   "9",
+   "10",
+   "5.5",
+   "9.5",
+   "7",
+   "11",
+   "6",
+   "8.5",
+   "5",
+   "6.5",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26430",
+  "marca": "Nike",
+  "nombre": "Nike Womens Sabrina SS Tee — dusty cactus",
+  "genero": "Mujer",
+  "precio": 60.0,
+  "precio_c": 2206,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aa6200f63e104a82a6aea18e053b374f.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Sabrina SS Tee en dusty cactus, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dusty cactus",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "Medium",
+   "Large",
+   "XXLarge",
+   "XSmall",
+   "XLarge",
+   "Small"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26431",
+  "marca": "UGG",
+  "nombre": "UGG Classic Klamath Short Suede Classic Mini Boot — brown",
+  "genero": "Mujer",
+  "precio": 169.37,
+  "precio_c": 6228,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d5fd867c14634ff9a0c1607bbc232962.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/35d12b9dac9a4131b8f527b447f5d282.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8b1a965552344fc69b75439b92b5c941.jpg"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: UGG Classic Klamath Short Suede Classic Mini Boot en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26432",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Suede Clog — brown",
+  "genero": "Mujer",
+  "precio": 218.7,
+  "precio_c": 8042,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a62118eb6b56426d9b9195c5136831cf.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/87c54aaf28ff49d2a42c5b20fdd38be0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9dc3ea8113db46f3962b9278cdc45254.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5f5f56ba180147f5a7501cdc8d77cfee.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Suede Clog en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 44",
+   "EU 43",
+   "EU 45",
+   "EU 41",
+   "EU 42",
+   "EU 46"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26433",
+  "marca": "New Balance",
+  "nombre": "New Balance 327 Sneakers Women's White Blue Low Top Lifestyle Shoes — white",
+  "genero": "Mujer",
+  "precio": 169.38,
+  "precio_c": 6229,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7b373bb3820a4f899b411eadf9cfacb9.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7d2ccadce3524b68a49fc251690e2e71.webp"
+  ],
+  "descripcion": "El retro setentero de New Balance con suela dentada envolvente: el favorito de la moda urbana.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26434",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes In Black White — black white",
+  "genero": "Mujer",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8a9eafbed6594d4cbe110ba5e45be216_de743050-c9a0-42a0-8665-0bfb00517da4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/55f1cc89b77349159d1b326ac12efeea.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/47e7c437cb5943d48a03c11cb0558f2d_8b4d549e-bd90-444a-ab71-3af64522c0dc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/00db28ef65e749edbe6f7e118802c936.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes In Black White en black white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "6"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26435",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Nova Speedcat Ballet — silver/black",
+  "genero": "Mujer",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5cb56372d94949c4afddda260d3ef3da.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Nova Speedcat Ballet en silver/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "7.5",
+   "8.5",
+   "10",
+   "8",
+   "9",
+   "6.5",
+   "7",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26436",
+  "marca": "Converse",
+  "nombre": "Converse Womens Chuck Taylor All Star High — decade pink/black/egret",
+  "genero": "Mujer",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a5088d5aac94498ca9f67e73aa512e9f.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: decade pink/black/egret",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8",
+   "6",
+   "7",
+   "6.5",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26437",
+  "marca": "Crocs",
+  "nombre": "Crocs Classic Clogs — white/white",
+  "genero": "Niños",
+  "precio": 52.49,
+  "precio_c": 1930,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6cd0c918e64341c096f2e7a5f477a89e.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "6",
+   "7",
+   "4",
+   "8",
+   "10",
+   "9"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26438",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat - Boys' Grade School Basketball Shoes — black/white",
+  "genero": "Niños",
+  "precio": 100.75,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/873b4de8aa4e4e7596504a325ba84686_ede5df13-9557-43b5-8a55-9ac93c32c8de.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat - Boys' Grade School Basketball Shoes en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "4.5",
+   "5.5",
+   "7",
+   "6.5",
+   "4",
+   "6"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26439",
+  "marca": "Under Armour",
+  "nombre": "Under Armour Surge 5 Boys' Pre-School Running Shoes — academy",
+  "genero": "Niños",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bab4235d4f2e8302.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8ce8417494b9de2d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a042d0acc9d84ac9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8efdcaf877736a07.jpg"
+  ],
+  "descripcion": "El modelo de Under Armour en tendencia mundial: Under Armour Surge 5 Boys' Pre-School Running Shoes en academy, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: academy",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "One Size",
+   "1 Little Kid",
+   "1.5 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26440",
+  "marca": "New Balance",
+  "nombre": "Preschool New Balance Rave Run — black/white",
+  "genero": "Niños",
+  "precio": 57.84,
+  "precio_c": 2127,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/180bd91498b143b59764cef69188161d.png"
+  ],
+  "descripcion": "El modelo de New Balance en tendencia mundial: Preschool New Balance Rave Run en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "3",
+   "12",
+   "undefined",
+   "1.5",
+   "13.5",
+   "2.5",
+   "11"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26441",
+  "marca": "Wind",
+  "nombre": "Wind Shield Athletic Running Shoe In Navy/green/pink — navy/green/pink",
+  "genero": "Niños",
+  "precio": 56.78,
+  "precio_c": 2088,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2b75a7056f4b48ce9b0be2f7753fad91.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b292c65969054ba687577d890d334d96.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f1cea94609fb422eb37008caf9999af6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/27a45c033d1a4b0db0c81098cf6863fb.jpg"
+  ],
+  "descripcion": "El modelo de Wind en tendencia mundial: Wind Shield Athletic Running Shoe In Navy/green/pink en navy/green/pink, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: navy/green/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1.5 Little Kid",
+   "2 Little Kid"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26442",
+  "marca": "Nike",
+  "nombre": "Nike Kids Air Force 1 Low — white/white",
+  "genero": "Niños",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3196d307f12448f991fe7ef110335766_e71e7b10-ffbb-4967-8abb-f014144dda5e.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "4",
+   "6.5",
+   "7"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26443",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — white/core black/gum",
+  "genero": "Hombre",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/197c726b5892407dbcd43a1ab00f8e98.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/core black/gum",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3",
+   "2.5",
+   "undefined",
+   "13.5",
+   "12",
+   "11",
+   "1.5",
+   "2",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26444",
+  "marca": "New Balance",
+  "nombre": "New Balance 1906R Sneakers in Silver Metallic/Dragon Berry/Gold | Men Low-Top — silver metallic/dragon berry/gold",
+  "genero": "Hombre",
+  "precio": 96.46,
+  "precio_c": 3547,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6d5e9a7738404a54810fa1cc4a06db72.jpg"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver metallic/dragon berry/gold",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4",
+   "5.5",
+   "6.5",
+   "5",
+   "6",
+   "7.5",
+   "7",
+   "4.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26445",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 Low '07 — white/black",
+  "genero": "Hombre",
+  "precio": 107.45,
+  "precio_c": 3951,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2b5627dbfdd34cad9ce5126d59d614a5_23bac1f0-6aab-491b-a341-830899495368.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "14",
+   "9.5",
+   "7.5",
+   "11",
+   "8.5",
+   "12",
+   "13",
+   "9",
+   "11.5",
+   "10.5",
+   "10",
+   "15"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26446",
+  "marca": "Nike",
+  "nombre": "Nike Air Jordan 4 Retro Zen Master High Top Sneakers in Amethyst Canvas Size EU 45 — multi",
+  "genero": "Hombre",
+  "precio": 535.11,
+  "precio_c": 19678,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/01fcba9a96dc4eb0a8b54aea7c8fe781.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f868e2afd544432999d51f5a58c2f8a6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/08f540346669406b8a42a32964a174ed.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3fe82690d0554f57a29aef4265b1e61b.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Jordan 4 Retro Zen Master High Top Sneakers in Amethyst Canvas Size EU 45 en multi, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26447",
+  "marca": "Timberland",
+  "nombre": "Timberland 6-Inch Waterproof Field Boot Boots in Brown/Green | Men — brown/green",
+  "genero": "Hombre",
+  "precio": 192.98,
+  "precio_c": 7097,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2d17c158a8864eb4aa265b71c2f48996.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b568bb4ff6014afb90d3fe404c84ece9.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland 6-Inch Waterproof Field Boot Boots in Brown/Green | Men en brown/green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26448",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Foamposite Pro NCAA — purple/gold",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d8125194cb3b4966a5c139d3deab51e3.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Foamposite Pro NCAA en purple/gold, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: purple/gold",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "8.5",
+   "7.5",
+   "9",
+   "11",
+   "7",
+   "11.5",
+   "14",
+   "8",
+   "10.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26449",
+  "marca": "Crocs",
+  "nombre": "Crocs Mens Classic Clogs — espresso/espresso",
+  "genero": "Hombre",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/85b8fd37bc024a3382705a30260803f8_c8c2b7e2-29e8-49ad-8380-e34638c9c252.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: espresso/espresso",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "10",
+   "13",
+   "9",
+   "12",
+   "11"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26450",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Low SE Black Sail Light British Tan — black",
+  "genero": "Hombre",
+  "precio": 161.79,
+  "precio_c": 5950,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3fbcdda2545e4cfc86b67a35946d11a3.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2f4610e8b6304df29940aec8b8abcb3f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d728412c088a4c9e97570c9d4f7da273.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/057bdba4d60b4092b1d1abea48dc7875.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Low SE Black Sail Light British Tan en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "10",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26451",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low Retro — yellow ochre/summit white/cargo khaki",
+  "genero": "Hombre",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9814e0284b88451889bd1826d3ed77c3.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: yellow ochre/summit white/cargo khaki",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "9.5",
+   "7.5",
+   "9",
+   "10",
+   "8",
+   "11",
+   "8.5",
+   "14",
+   "11.5",
+   "10.5",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26452",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Pro Grid Omni 9 - Running Shoes — white/black/silver",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3313fd1f9b894754b427f8cb61564faf_25c1b04a-07ed-42f0-9526-f5ca3637daf9.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Pro Grid Omni 9 - Running Shoes en white/black/silver, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9.5",
+   "10",
+   "9",
+   "11.5",
+   "11",
+   "10.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26453",
+  "marca": "Vans",
+  "nombre": "Vans Mens Old Skool — olive/purple",
+  "genero": "Hombre",
+  "precio": 100.75,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ea75bd4303e54a8eb7c8cbe227d9823b.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens Old Skool en olive/purple, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: olive/purple",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "10.5",
+   "12",
+   "11.5",
+   "11",
+   "8.5",
+   "9.5",
+   "9",
+   "13",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26454",
+  "marca": "Nike",
+  "nombre": "Nike Air Max 270 White Black — white",
+  "genero": "Hombre",
+  "precio": 186.55,
+  "precio_c": 6860,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/803cc1c6728e402e8afb4f6d76c000db.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f0b48113e69d4278b35a9c24788a9310.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0e511e22cfe44a2eb18d0360d97d53bd.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0e0447da42b842a1b9dd7e9d110c9cb0.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Max 270 White Black en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26455",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Hairy Suede Premium Waterproof Boot — black/black",
+  "genero": "Hombre",
+  "precio": 197.26,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/702305b745f64d7c8bacde897b587028.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Hairy Suede Premium Waterproof Boot en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "13",
+   "8",
+   "11",
+   "7.5",
+   "9.5",
+   "10",
+   "10.5",
+   "12",
+   "8.5",
+   "11.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26456",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift - Running Shoes — white/pure platinum",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/04e0550b9c7e4367a31950020d7bfc04_b95d21ba-19ef-44cd-80f1-9d2fd8a4c1a2.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift - Running Shoes en white/pure platinum, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/pure platinum",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "8",
+   "6",
+   "5",
+   "12",
+   "9"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26457",
+  "marca": "adidas",
+  "nombre": "Adidas Womens Originals Samba OG — off white/off white/crystal linen",
+  "genero": "Mujer",
+  "precio": 100.74,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6b0251c6da0d483e8851f1aa4ea1e927.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: off white/off white/crystal linen",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "7.5",
+   "6.5",
+   "6",
+   "9",
+   "8",
+   "9.5",
+   "10",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26458",
+  "marca": "adidas",
+  "nombre": "adidas SUPERSTAR II SHOES — halo green / cream white / supplier colo",
+  "genero": "Mujer",
+  "precio": 97.53,
+  "precio_c": 3587,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/07e02acfa9dd42bbafe27c9cc1e336ff.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fb997d52017444df96eaf612bcdf9924.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5faa0b832a9043d881edf3822aa32d04.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/61f3305e43334588a8f838e99547bbd0.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas SUPERSTAR II SHOES en halo green / cream white / supplier colo, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: halo green / cream white / supplier colo",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "11",
+   "5",
+   "7.5",
+   "9.5",
+   "7",
+   "8.5",
+   "9",
+   "6",
+   "10",
+   "6.5",
+   "10.5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26459",
+  "marca": "Nike",
+  "nombre": "Nike Womens Sabrina SS Tee — mint foam",
+  "genero": "Mujer",
+  "precio": 65.36,
+  "precio_c": 2404,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cd5004e1397c4ad2ac37c332628d029b.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Sabrina SS Tee en mint foam, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: mint foam",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "XXLarge",
+   "XLarge",
+   "Small",
+   "XSmall",
+   "Large",
+   "Medium"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26460",
+  "marca": "UGG",
+  "nombre": "UGG Classic Mini II Suede & Shearling Boot — brown",
+  "genero": "Mujer",
+  "precio": 165.08,
+  "precio_c": 6071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b6b5e00c052b40108465257f49d110a2.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/320e70a1c38d4a7fa1e01f4dee105b8f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/178f0001083e4466b110975b3e8f8b49.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ef9ddb72225c4569a0728d54d36e8221.jpg"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: UGG Classic Mini II Suede & Shearling Boot en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26461",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Suede Leather Footbed Clog",
+  "genero": "Mujer",
+  "precio": 176.18,
+  "precio_c": 6479,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1024714_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1024714_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1024714_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1024714_4l.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Suede Leather Footbed Clog, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26462",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes Wide D In White — white",
+  "genero": "Mujer",
+  "precio": 197.27,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3845b2aca8744ca48e78aaffd2074a1f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8691735b000948179e0c59aad563c92e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/867c0bc2e0a343368ee76facaf3e1e08.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4b270be3e9fa4e929deaab743b1f484a.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes Wide D In White en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "6.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26463",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Go — black/white",
+  "genero": "Mujer",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b423e326b49b44a788e3d4dfb505b883_647e1b75-aa06-4863-bb7e-05a530862aab.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Go en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "7.5",
+   "8.5",
+   "7",
+   "6",
+   "9",
+   "10",
+   "9.5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26464",
+  "marca": "Chuck",
+  "nombre": "Chuck Taylor All Star 70 Hi Sky High Farm Workwear Sneaker In Black / White — black / white",
+  "genero": "Mujer",
+  "precio": 65.36,
+  "precio_c": 2404,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/eacb20b30c254481aba8180b17804e0b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5f5af6da17f04ab595b15f214e471c1f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b6a4bf11cdb24644b373d03eec7a92e7.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black / white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "9",
+   "7",
+   "9.5",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26465",
+  "marca": "adidas",
+  "nombre": "adidas Samba Coca Cola - Shoes — silver/black",
+  "genero": "Hombre",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2b9c4187029f48459772022d37f3621d.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/67d9edd30a794c7da2d2f2d6b0928cb9.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a53c19ddb0a44e4daf593a21fb460d37.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "7.5",
+   "10.5",
+   "9.5",
+   "8",
+   "9",
+   "11",
+   "10",
+   "11.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26466",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R - Running Shoes — black/black/mushroom",
+  "genero": "Hombre",
+  "precio": 143.64,
+  "precio_c": 5282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a3b5767d17a34aa1926aa16e57debd04_769938cc-64d0-41ef-822c-bcd132967904.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black/mushroom",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "11.5",
+   "10.5",
+   "8",
+   "8.5",
+   "11",
+   "10",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26467",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 '07 — white/white/brown",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d081f94bb42a47559555194a0b3c06da_2aee0465-aa10-4ac3-80f7-8c516064eaf2.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/white/brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "8",
+   "8.5",
+   "7.5",
+   "11.5",
+   "9.5",
+   "11",
+   "14",
+   "10",
+   "9",
+   "13",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26468",
+  "marca": "Timberland",
+  "nombre": "Timberland Classic 6 Inch Lace Waterproof Leather Boot — black",
+  "genero": "Hombre",
+  "precio": 175.8,
+  "precio_c": 6465,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/22db1b25440d4f94b80913d3b14345a9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fa87bcc762674ef58d54c568bd5df9a1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aacf1872691a4296a29027026cd5d19b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fff2bcf7933e4edea71ca7a531d3684c.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Classic 6 Inch Lace Waterproof Leather Boot en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26469",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Foamposite Pro — white/black/summit",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3a3440e2e1e74093881e44355e17db30.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Foamposite Pro en white/black/summit, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/summit",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7.5",
+   "8.5",
+   "10.5",
+   "9.5",
+   "12",
+   "11.5",
+   "13",
+   "11",
+   "9",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26470",
+  "marca": "Crocs",
+  "nombre": "Crocs Mens Classic Clogs — multi",
+  "genero": "Hombre",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/869386ff4d334b14a2e1d552f3f452bc.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "13",
+   "10",
+   "11",
+   "9",
+   "12"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26471",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Low Triple White — white",
+  "genero": "Hombre",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/713055e936e64466ba60d4e6dbb10c39.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d49c0ee9100d40d5a31ee1a9d495519b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/16ab5053004b47a5a7a9b6c2ae0b0da6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3d03221b0e6449f182f1b091b6a5b8fa.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Low Triple White en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "8",
+   "7.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26472",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low — black/silver/red",
+  "genero": "Hombre",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e978cd3813594f1f828e0cf9b0992955_74b4967e-ef9c-41b3-8079-6d0dd8e0612d.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/silver/red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "10",
+   "8.5",
+   "9",
+   "12",
+   "8",
+   "14",
+   "11",
+   "13",
+   "11.5",
+   "9.5",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26473",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Pro Grid Omni 9 — naval/multi",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c23e5b899100475bb93531d491243864_9acc5829-5346-4e6c-9229-4ffbc4920dbb.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Pro Grid Omni 9 en naval/multi, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: naval/multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "11",
+   "12",
+   "8.5",
+   "10",
+   "8",
+   "11.5",
+   "9.5",
+   "10.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26474",
+  "marca": "Vans",
+  "nombre": "Vans Mens Old Skool — white/black",
+  "genero": "Hombre",
+  "precio": 71.26,
+  "precio_c": 2621,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e83a6f4e69f74becbcbc48564845b799_88907634-7ae9-4ddd-99b3-9f6cc14e1509.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens Old Skool en white/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "11.5",
+   "9",
+   "8.5",
+   "11",
+   "10",
+   "9.5",
+   "7.5",
+   "8",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26475",
+  "marca": "Nike",
+  "nombre": "Nike Air Max 270 AH8050-032 Sneakers Men's Gray Black Running Shoes MEW1501 — grey",
+  "genero": "Hombre",
+  "precio": 197.27,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a7d0ddf1b6a146f2abd4bf1ee8738772.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a5207f2a7335468fba8c1b3fbe3e1e27.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e07b0be776534e35919e918a047c9b5a.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ad055c827e4f4c7284e4f4349931c5d5.webp"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Max 270 AH8050-032 Sneakers Men's Gray Black Running Shoes MEW1501 en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26476",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot — black",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2aff8b6c38cf48f1b91ff19c9bda9722_de8b58e0-8c75-4253-a322-f42061d6f167.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Premium Waterproof Boot en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "7.5",
+   "13",
+   "11",
+   "8",
+   "8.5",
+   "10",
+   "14",
+   "11.5",
+   "9",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26477",
+  "marca": "Air",
+  "nombre": "Air Rift Bleached Lilac Flowers — lilac",
+  "genero": "Mujer",
+  "precio": 155.4,
+  "precio_c": 5715,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0dbc535f97bb4519966e446f24071afd.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b9c9119df1c54352a82aab5093795a6a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f113e258280541478ac2a898ba69a611.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/94dc1a358bb440e89b7355bc65c72442.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Bleached Lilac Flowers en lilac, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: lilac",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "8",
+   "6",
+   "7",
+   "9"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26478",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba OG — tan/white/brown",
+  "genero": "Mujer",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c6d12cff02b74e73ad84390a9e3505c9_c02e361b-580d-419e-85da-db8a3cd8aba3.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: tan/white/brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "7",
+   "8.5",
+   "7.5",
+   "6.5",
+   "9.5",
+   "8",
+   "9",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26479",
+  "marca": "adidas",
+  "nombre": "adidas Superstar Lo Pro Shoes — cloud white / core black / gold metallic",
+  "genero": "Mujer",
+  "precio": 97.53,
+  "precio_c": 3587,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a258554f9aa34ff78a58a129e7d01177.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9be889dd1e254b5d9abe4d74054cacab.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/38c40cbf63074c08943d326cc6e2f4fd.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/970127d4204b4c6886e5dec2da08875f.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Superstar Lo Pro Shoes en cloud white / core black / gold metallic, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: cloud white / core black / gold metallic",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "9",
+   "5",
+   "8",
+   "10.5",
+   "10",
+   "5.5",
+   "9.5",
+   "7",
+   "6.5",
+   "8.5",
+   "11",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26480",
+  "marca": "Nike",
+  "nombre": "Nike Sabrina 3 HF2881-002 Sneakers Women's Iron Gray Basketball Shoes MEW2382 — grey",
+  "genero": "Mujer",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/52640c722223486eb8c6747312599731.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5fc8cf0d39994eb59d250986f58924fa.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/046ddee2c6024e47b286205edc129202.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f07ba7f1b9e14a98b250ade75b3cc450.webp"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Sabrina 3 HF2881-002 Sneakers Women's Iron Gray Basketball Shoes MEW2382 en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26481",
+  "marca": "UGG",
+  "nombre": "UGG Womens Classic Mini — black",
+  "genero": "Mujer",
+  "precio": 202.64,
+  "precio_c": 7452,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0268713204ec40ca87cf15fa6ace1405.png"
+  ],
+  "descripcion": "El modelo de UGG en tendencia mundial: UGG Womens Classic Mini en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26482",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston Shearling — tan/tan",
+  "genero": "Mujer",
+  "precio": 207.95,
+  "precio_c": 7647,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6dd10c36a625441c8148c8980267a781.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/27813275c9284ca7a20b7a0fe0e9683a.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston Shearling en tan/tan, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: tan/tan",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7",
+   "5",
+   "6",
+   "10",
+   "9"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26483",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Shoe In Alabaster/rose Gold — alabaster/rose gold",
+  "genero": "Mujer",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a7a73fc1770c454db7c44108899a7093.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b6162de3131840c58c4a920ee5a86074.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ad1133c325424002b38aca10af1a2560.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/911748f6065246d6a402d7bffd2e05b3.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Shoe In Alabaster/rose Gold en alabaster/rose gold, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: alabaster/rose gold",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "5.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26484",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Go — chocolate brown/alpine snow",
+  "genero": "Mujer",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8527df23aa6f4fb7a52e135d79c14c23_734d95a6-5d2c-4861-86bf-2cc6dc1a203f.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Go en chocolate brown/alpine snow, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: chocolate brown/alpine snow",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "9",
+   "7.5",
+   "8.5",
+   "9.5",
+   "6",
+   "8",
+   "6.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26485",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Ox Sneakers in Coastal Dune/Natural Ivory | Women Low-Top — coastal dune/natural ivory",
+  "genero": "Mujer",
+  "precio": 61.07,
+  "precio_c": 2246,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5997640503144ac987608d10da219961.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e7c45c53ece34f578adb20648f82f949.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: coastal dune/natural ivory",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "12",
+   "11",
+   "9",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26486",
+  "marca": "adidas",
+  "nombre": "Adidas Mens Originals Samba — core black/core black/gum",
+  "genero": "Hombre",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/658fc54c0032472da5b25ab8cf54f6f7.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/42e19070dffd42f49114b99a8d2fd92b.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: core black/core black/gum",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8",
+   "10",
+   "12",
+   "9",
+   "9.5",
+   "10.5",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26487",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R — white/silver/black",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f887e1e579e2412d9fe26bde5b72a152_1f717d09-db1d-4f3d-96e9-92a12edd599b.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/silver/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "11.5",
+   "13",
+   "12",
+   "10.5",
+   "8.5",
+   "11",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26488",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 NYvNY — white/black/volt",
+  "genero": "Hombre",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1d54367844c04bbebabfbccfcb782df6.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/volt",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "9.5",
+   "10.5",
+   "10",
+   "7",
+   "8",
+   "8.5",
+   "12",
+   "11.5",
+   "9",
+   "13",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26489",
+  "marca": "Timberland",
+  "nombre": "Timberland Classic 6 Inch Lace Waterproof Leather Boot — brown",
+  "genero": "Hombre",
+  "precio": 175.8,
+  "precio_c": 6465,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8516cca8fe59443a9471e80413df9d93.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c165fcde6d84421d9c065e09f8f87317.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6d94e9b4985643799eddb87e989b1862.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2966516f7b5f49d685be91cd1ede7a28.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Classic 6 Inch Lace Waterproof Leather Boot en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26490",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Foamposite Pro NCAA — white/purple/tcu",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a6b874289d9443a4ae9a6e43da03c070.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/047d0476698c46b5ac7ad888f147b136.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Foamposite Pro NCAA en white/purple/tcu, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/purple/tcu",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "10.5",
+   "11",
+   "10",
+   "7.5",
+   "9.5",
+   "9",
+   "11.5",
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26491",
+  "marca": "Crocs",
+  "nombre": "Crocs Mens Classic Clogs — turbo teal",
+  "genero": "Hombre",
+  "precio": 68.58,
+  "precio_c": 2522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ee7b9215d29c44d4b765715ace63713a_8d5d1187-be17-439f-91ff-149feaac1a23.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: turbo teal",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "11",
+   "10",
+   "9"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26492",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 1 Mid Se Sneakers In Neutral Gray/sail/smoke Gray — neutral gray/sail/smoke gray",
+  "genero": "Hombre",
+  "precio": 203.71,
+  "precio_c": 7491,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/231ac77243104e5e80d759067e60e8da.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a7ec058766d2466fa6477fffd174d456.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dbedc6f28220425fa732d5fefc05f997.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fbabdf88231d4443a6638d8b449cf04b.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordan 1 Mid Se Sneakers In Neutral Gray/sail/smoke Gray en neutral gray/sail/smoke gray, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: neutral gray/sail/smoke gray",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26493",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low — brown/white/pink",
+  "genero": "Hombre",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cdc3155d2a3a41d8b76daf6394c267c8_c1073170-6efb-453e-87fe-de1dfbb5f1e1.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/white/pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "10",
+   "14",
+   "11",
+   "9",
+   "10.5",
+   "9.5",
+   "12",
+   "8.5",
+   "7.5",
+   "8",
+   "11.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26494",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 - Running Shoes — grey/red/black",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/33fdbf14f3aa458abf5f40001d579f76_b6943c1a-510f-4d83-8668-7efc11629682.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 - Running Shoes en grey/red/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey/red/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "12",
+   "8.5",
+   "8",
+   "9",
+   "13",
+   "9.5",
+   "10.5",
+   "11",
+   "11.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26495",
+  "marca": "Vans",
+  "nombre": "Vans Mens LX Old Skool 36 Gems — brown/white",
+  "genero": "Hombre",
+  "precio": 175.82,
+  "precio_c": 6466,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/26fc71c446734a3c95befd9d401be34f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8427de5337f646219f94e2b100e66bfc.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens LX Old Skool 36 Gems en brown/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "11",
+   "9",
+   "8.5",
+   "9.5",
+   "12",
+   "11.5",
+   "8",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26496",
+  "marca": "Nike",
+  "nombre": "Nike Air Max 270 AH8050-107 Sneakers Men's White Black Lifestyle Shoes MEW762 — white",
+  "genero": "Hombre",
+  "precio": 186.55,
+  "precio_c": 6860,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/601520042c004646963674525af9252c.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/da5392f4a2bc458299045696e61d8e16.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f7a8868c7a1b47a2902c5956a94a87e8.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/267596ee2436424582e438e70116790a.webp"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Max 270 AH8050-107 Sneakers Men's White Black Lifestyle Shoes MEW762 en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26497",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot — duffel bag",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fd59bd3ae4dc47bf9458555d51a1d30a_887afdcb-af6d-4501-9bc4-8df7084f0238.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Premium Waterproof Boot en duffel bag, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: duffel bag",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "10.5",
+   "8",
+   "7.5",
+   "9",
+   "11.5",
+   "8.5",
+   "13",
+   "12",
+   "11",
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26498",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift - Basketball Shoes — black/brown",
+  "genero": "Mujer",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fcaf978c8f0c41e28184e1d342610843.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f5f034f789b94a349113079c888a92ae.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift - Basketball Shoes en black/brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "10",
+   "7",
+   "9",
+   "6"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26499",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — brown desert/warm vanilla/wonder mauve",
+  "genero": "Mujer",
+  "precio": 111.46,
+  "precio_c": 4099,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/62a051a6da4343449f489d71c43550ed_39629553-c08c-4f63-a8c3-fbf0cca8aa8d.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown desert/warm vanilla/wonder mauve",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "6",
+   "7",
+   "9.5",
+   "6.5",
+   "7.5",
+   "8",
+   "10",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26500",
+  "marca": "adidas",
+  "nombre": "adidas Superstar Lo Pro Shoes — core black / cloud white / gold metallic",
+  "genero": "Mujer",
+  "precio": 97.53,
+  "precio_c": 3587,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ba3386fe7eb64e85a7ac92209491c80f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2e532dc0210f4c569245c7e6ee631632.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4515fdfd534440d88b21aa8894332406.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/33d796b412514252b8a566d3bdd812e0.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Superstar Lo Pro Shoes en core black / cloud white / gold metallic, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: core black / cloud white / gold metallic",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "9",
+   "9.5",
+   "6",
+   "7",
+   "5.5",
+   "7.5",
+   "10",
+   "6.5",
+   "5",
+   "10.5",
+   "8",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26501",
+  "marca": "Sabrina",
+  "nombre": "Sabrina 3 \"Me Vs. Me\" Basketball Shoes — white",
+  "genero": "Mujer",
+  "precio": 138.26,
+  "precio_c": 5084,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/22622f22980f4803ad465445964a153b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/37dcc1f2fb83429d9c861e5226d47325.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0a69b87e825b40ad8cdf15841fea0cc1.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/95fe0711c5874330bac44a37eec7bbf5.png"
+  ],
+  "descripcion": "El modelo de Sabrina en tendencia mundial: Sabrina 3 \"Me Vs. Me\" Basketball Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26502",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston Soft Footbed — mocha",
+  "genero": "Mujer",
+  "precio": 197.27,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2dd346bac19145c583362d298df7e774.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston Soft Footbed en mocha, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: mocha",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "8",
+   "7",
+   "6",
+   "10",
+   "9"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26503",
+  "marca": "Arahi",
+  "nombre": "Arahi 5 Sneakers In Dazzling Blue/black — dazzling blue/black",
+  "genero": "Mujer",
+  "precio": 160.81,
+  "precio_c": 5914,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/19d4fb305a604226b63c05f0276c3b39.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f1d17adece4b4c55bec1d7981357127c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9bc3384930fa4310949a1f57b58ccaaf.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b3d1a06846484f268709d0f6ae6f5ccb_ae79aa51-7ec5-4d51-b94f-69d4178db45b.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 5 Sneakers In Dazzling Blue/black en dazzling blue/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dazzling blue/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26504",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Go — poised pink/warm white",
+  "genero": "Mujer",
+  "precio": 84.65,
+  "precio_c": 3113,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/17a5da4e90234ff99262702c797c27ec_71717199-32c8-4d74-91c5-ea6c4639db84.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Go en poised pink/warm white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: poised pink/warm white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "10",
+   "6",
+   "8.5",
+   "8",
+   "7",
+   "7.5",
+   "9.5",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26505",
+  "marca": "Converse",
+  "nombre": "Converse Womens Chuck Taylor All Star High — black/egret/sage smoke",
+  "genero": "Mujer",
+  "precio": 68.56,
+  "precio_c": 2521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7573f675ac354a798222e9f47e35f9ac.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/egret/sage smoke",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "6",
+   "7.5",
+   "7",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26506",
+  "marca": "adidas",
+  "nombre": "Adidas Mens Originals Samba — gum/clay/shadow olive",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1ab51e370a9a460a94002a9d1cf91711_55f6800f-aa39-4349-a21d-89f025d28971.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: gum/clay/shadow olive",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "5.5",
+   "4.5",
+   "6",
+   "7",
+   "6.5",
+   "5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26507",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R - Running Shoes — black/silver",
+  "genero": "Hombre",
+  "precio": 143.64,
+  "precio_c": 5282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f4bb7b1568954df488bba9a5dbf77505_771793d9-e356-400c-9a0d-849c97898515.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "8",
+   "10.5",
+   "13",
+   "11",
+   "12",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26508",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 '07 — white/black/flash crimson",
+  "genero": "Hombre",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3d4325c3d17b4cff9ed17cf2d5d4cbd0_3e0e588e-7cd5-4279-ab27-a3a13b386f0d.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/flash crimson",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "13",
+   "11.5",
+   "10",
+   "8.5",
+   "8",
+   "7.5",
+   "9",
+   "9.5",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26509",
+  "marca": "Timberland",
+  "nombre": "Timberland Earthkeepers 6-Inch Original Boots in Red Brown | Men — red brown",
+  "genero": "Hombre",
+  "precio": 152.23,
+  "precio_c": 5598,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2e704656f1044ecd85668e861d154810.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/03f1354604ca49fba52a9654792d3846.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Earthkeepers 6-Inch Original Boots in Red Brown | Men en red brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26510",
+  "marca": "Air",
+  "nombre": "Air Foamposite Pro \"Mummy Duck\" Shoes — black",
+  "genero": "Hombre",
+  "precio": 261.62,
+  "precio_c": 9621,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/43af448e59c24c0ea402c03766e2b0a9.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/09028219aaa94293b568312b521c3055.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3e4237adfd7a4663ae4a145d4101274f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cdaa96c000a14e679ea434338db1ac3d.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite Pro \"Mummy Duck\" Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "10",
+   "8",
+   "9.5",
+   "6",
+   "7",
+   "7.5",
+   "6.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26511",
+  "marca": "Classic",
+  "nombre": "Classic Clog In White — white",
+  "genero": "Hombre",
+  "precio": 69.65,
+  "precio_c": 2561,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ceb9e33f85ad416baae7016e887dd537.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/57a86874383d4a1b9e1edd1712b42099.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/145af410dfc846a88619b3ac4ef51b42.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a623459c2b484bc2ac8b159891ea4419.jpg"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "13",
+   "6"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26512",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Low SE Sail Deep Pewter Elephent Print — pewter",
+  "genero": "Hombre",
+  "precio": 155.4,
+  "precio_c": 5715,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d1db445592194f00b639f9182eada8b1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/074f0e9cf57946228e215fe60e645d92.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/48bc760e1e614ea5b2545998054d84cc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/11282a99ec60462794961a18967d7f9c.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Low SE Sail Deep Pewter Elephent Print en pewter, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pewter",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26513",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low — hydrogen blue/flash crimson/white",
+  "genero": "Hombre",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c3aef7a85cb44679828231c95e08982e_dcbb53cb-098e-4ef8-b0b9-0a4a431ff64f.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: hydrogen blue/flash crimson/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "12",
+   "13",
+   "7.5",
+   "14",
+   "8",
+   "11",
+   "8.5",
+   "9.5",
+   "11.5",
+   "10",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26514",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 - Running Shoes — multi/orange",
+  "genero": "Hombre",
+  "precio": 143.64,
+  "precio_c": 5282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a4325a7866644863b2f20540f0b73a65_783f4273-efc6-44ad-ba33-9ecf25a38d02.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 - Running Shoes en multi/orange, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: multi/orange",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "11",
+   "8.5",
+   "12",
+   "11.5",
+   "9.5",
+   "10",
+   "13",
+   "9",
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26515",
+  "marca": "Vans",
+  "nombre": "Vans Mens LX Old Skool 36 — black/black",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fe7465bd21dd424b88f57867ac668d59.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens LX Old Skool 36 en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "11",
+   "10",
+   "8",
+   "9",
+   "9.5",
+   "8.5",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26516",
+  "marca": "Nike",
+  "nombre": "Nike Air Max 270 DZ4396-200 Sneakers Men's Cream Lifestyle Shoes RHS9867 — white",
+  "genero": "Hombre",
+  "precio": 175.82,
+  "precio_c": 6466,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d527c990f2e241bf99365b2e96fa935e.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8718c14217e945b2b0679c259a1b50d3.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3c0da4c74fcd47919dcff0f725a214bb.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/71b0250b48454230ac398dbd2b13288d.webp"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Max 270 DZ4396-200 Sneakers Men's Cream Lifestyle Shoes RHS9867 en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26517",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot - Shoes — black",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9ff91cebd1a24f109171d34cdd681907_194bb9d3-970e-4f6e-ad14-8193b555b397.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot - Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "13",
+   "9.5",
+   "10.5",
+   "9",
+   "11",
+   "11.5",
+   "8",
+   "12",
+   "10",
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26518",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift Neo — black/lt magenta",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bd666c45a3a54b299c5d974b13133532_c92c44f6-9a08-41b3-ba6c-93f7fb7707fb.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift Neo en black/lt magenta, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/lt magenta",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "7",
+   "8",
+   "5",
+   "11"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26519",
+  "marca": "adidas",
+  "nombre": "Adidas Womens Originals Samba Long Tongue — wonder white/clear sky/off white",
+  "genero": "Mujer",
+  "precio": 100.74,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d4d1a210c0bd4f9bb2c235e5913de28d_fcab36f1-fff4-43b3-89ac-75efdb16ec69.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wonder white/clear sky/off white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "9.5",
+   "7.5",
+   "8.5",
+   "7",
+   "8",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26520",
+  "marca": "adidas",
+  "nombre": "adidas SUPERSTAR II SHOES — cloud white / core black / off white",
+  "genero": "Mujer",
+  "precio": 97.53,
+  "precio_c": 3587,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/51caaeb884c64a85980127c4cc09a3e9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a9c2c8c630974ac2aac2f7597e94f689.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/42f63b7c72d244d08714e329750c471d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f5be58b7a1f8404ea22801cb204fe444.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas SUPERSTAR II SHOES en cloud white / core black / off white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: cloud white / core black / off white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "7.5",
+   "8.5",
+   "6",
+   "9",
+   "6.5",
+   "9.5",
+   "10",
+   "10.5",
+   "5.5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26521",
+  "marca": "Nike",
+  "nombre": "Nike Sabrina 2 FQ2174-801 Sneakers Women's Apricot Basketball Shoes — orange",
+  "genero": "Mujer",
+  "precio": 175.82,
+  "precio_c": 6466,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b98d71e4dac24c26997798a913e1a137.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3a175ea3ad864129a3fd76e0832eb937.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bd3987bb372f4304adb5118eaff742c7.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b8616cbedd9147d4a4bd6fb22d6482b7.webp"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Sabrina 2 FQ2174-801 Sneakers Women's Apricot Basketball Shoes en orange, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: orange",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26522",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston — snake oyster/black",
+  "genero": "Mujer",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0c99031156184781b23fb1be95069857.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston en snake oyster/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: snake oyster/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "9",
+   "5",
+   "8",
+   "10",
+   "6"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26523",
+  "marca": "Arahi",
+  "nombre": "Arahi 6 Sneakers In Nimbus Cloud/blanc De Blanc — nimbus cloud/blanc de blanc",
+  "genero": "Mujer",
+  "precio": 160.81,
+  "precio_c": 5914,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dbbd4097120042b3af7f52b2530b5ef0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e19e06ed40664e6f95d33908f0ac0e4c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cdf75105ca174567a6752eafacd1d268.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b3d1a06846484f268709d0f6ae6f5ccb_23435e54-dd7a-4bfe-bda3-41626f93fe2d.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 6 Sneakers In Nimbus Cloud/blanc De Blanc en nimbus cloud/blanc de blanc, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: nimbus cloud/blanc de blanc",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26524",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Go — purple/white",
+  "genero": "Mujer",
+  "precio": 95.38,
+  "precio_c": 3508,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/17f7e8fa052e434798d2951d333a3649.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Go en purple/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: purple/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "9.5",
+   "8",
+   "6",
+   "10",
+   "8.5",
+   "7",
+   "9",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26525",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Eva Lift Canvas High-Top Sneaker — black",
+  "genero": "Mujer",
+  "precio": 64.26,
+  "precio_c": 2363,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f210ecd59ee7472f9bad0c6471ca2073.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/df5b5de3991b452497000c41339fe0f1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f4cbfab7ef3947f6b200007e350e7de0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/592112c0f10f4715a00130b390c82229.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4 Toddler",
+   "5 Toddler",
+   "4.5 Toddler",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26526",
+  "marca": "adidas",
+  "nombre": "Adidas Mens Originals Samba — white/core black",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/21e25ed8eedd42058a1debb12c9e9b9a.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/core black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "10.5",
+   "9",
+   "9.5",
+   "8.5",
+   "8",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26527",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R — black/grey",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6acb7ae136e847cda89d79b0b434386d.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "8",
+   "14",
+   "13",
+   "11",
+   "7.5",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26528",
+  "marca": "Nike",
+  "nombre": "Nike Air Force 1 — black/black",
+  "genero": "Hombre",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d68a36d908054749a62b552a79454f7a.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "13.5",
+   "2.5",
+   "11",
+   "undefined",
+   "3",
+   "11.5",
+   "12.5",
+   "13",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26529",
+  "marca": "Timberland",
+  "nombre": "Timberland Premium 6 Inch Lace Waterproof Boot Black Full Grain TB0A2P6WA3L Men's — black",
+  "genero": "Hombre",
+  "precio": 202.64,
+  "precio_c": 7452,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/797da40d2f49c6a7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/292a65a09c54cdd5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/79763284409b5154.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/80a12eafad1dafad.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Premium 6 Inch Lace Waterproof Boot Black Full Grain TB0A2P6WA3L Men's en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26530",
+  "marca": "Air",
+  "nombre": "Air Foamposite One x Stranger Things Shoes — black",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f6f1c972c7d944aaaf9b8288455b9d6b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4b4a1934b3b54875ba980ca714de0c26.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/69a0452bf19144649483caa3423e8278.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4868c445823240a7b6aed5bffbb91cbb.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite One x Stranger Things Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "9",
+   "8.5",
+   "8",
+   "11.5",
+   "9.5",
+   "10",
+   "7.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26531",
+  "marca": "Classic",
+  "nombre": "Classic Clogs In Black — black",
+  "genero": "Hombre",
+  "precio": 69.65,
+  "precio_c": 2561,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/baec69d23eff4127a09571259d509a01.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0f3bd44ff1b5456b80215dc6abd5db54.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/295f056037e240e0a940957ead8b195e.jpg"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "6"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26532",
+  "marca": "Jordan",
+  "nombre": "Jordan 1 Retro High OG Rare Air — blue",
+  "genero": "Hombre",
+  "precio": 186.55,
+  "precio_c": 6860,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1a9e7903366d4197a323e8c832ef921b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1e32069e3fc84be4b1c81cefc57bc8b1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/80250a488047452f974f5ca0c498aced.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b789479f481c4ed68928b88a82f44555.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan 1 Retro High OG Rare Air en blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26533",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low — yellow/red/sail",
+  "genero": "Hombre",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9152f041af81409bbc9b7348f3b82f56_ea2d1df4-ed3a-40dd-8714-27eace9132a5.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: yellow/red/sail",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "11",
+   "9",
+   "11.5",
+   "12",
+   "10.5",
+   "13",
+   "8.5",
+   "7.5",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26534",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 — silver/black/citron",
+  "genero": "Hombre",
+  "precio": 138.28,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/65ec8de086f24f8ebc0e80f7f1e5750d.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 en silver/black/citron, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/black/citron",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "12",
+   "8.5",
+   "11",
+   "9",
+   "10.5",
+   "8",
+   "13",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26535",
+  "marca": "Vans",
+  "nombre": "Vans Old Skool Black / White VN000D3HY28 Men's Size 12 — black",
+  "genero": "Hombre",
+  "precio": 85.73,
+  "precio_c": 3153,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fc6ppjiusppadxt3husl.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/tcvxnwqhixvu5rzkj6vb.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/hlqlokix6mbb3zhuleei.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bmpsjzforumqmidptpdn.jpg"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Old Skool Black / White VN000D3HY28 Men's Size 12 en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "10",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26536",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot - Shoes — wheat",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e6b2b016621446b586b53b0dd6d35cdb_9a7d4b03-1a19-4473-bf6c-efa641ee1589.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot - Shoes en wheat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wheat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "13",
+   "12",
+   "9",
+   "8",
+   "10",
+   "8.5",
+   "10.5",
+   "11",
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26537",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift — black/brown",
+  "genero": "Mujer",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ceebc94ae32493a9571c33d4fa44885.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift en black/brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "6",
+   "8",
+   "7",
+   "9"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26538",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba OG — earth strata/gold metallic/earth strata",
+  "genero": "Mujer",
+  "precio": 100.74,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b91a878a262047a5a70cfd05cee88240_89a21f94-dd70-44ea-84e9-e951eb751005.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: earth strata/gold metallic/earth strata",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26539",
+  "marca": "adidas",
+  "nombre": "adidas SUPERSTAR II SHOES — violet / off white / supplier colour",
+  "genero": "Mujer",
+  "precio": 97.53,
+  "precio_c": 3587,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ae803148ce3542f7821d5ca8f843a758.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b0833c6849144353ae650ab368e93e41.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fe103e7ab6204c208a8f94d96b9124e4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a31f35b6e91c4889996b2a1a668b50a5.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas SUPERSTAR II SHOES en violet / off white / supplier colour, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: violet / off white / supplier colour",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "9.5",
+   "7",
+   "5.5",
+   "8",
+   "6",
+   "10",
+   "5",
+   "7.5",
+   "8.5",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26540",
+  "marca": "Nike",
+  "nombre": "Nike Sabrina 3 Equity HF2881-003 Women's Ivory Black Basketball Shoes — white",
+  "genero": "Mujer",
+  "precio": 187.59,
+  "precio_c": 6898,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fda93a526af849ef8c6abf57c03ce4e9_942fdef6-6ccc-4b3f-b6e8-20bc704a0513.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f704f1bf2616435e9e94cc204bf3b92b_13a7c962-b430-4da3-acbf-bab59bdc255a.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b86bf850fd594e9480d48141342fbb26_094e0744-b0dd-4766-8fcd-9cc39ef10f8c.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/31df8244f8014611b84d556e78b10145_9938778e-7590-4a59-9f00-1a71becbc604.webp"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Sabrina 3 Equity HF2881-003 Women's Ivory Black Basketball Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26541",
+  "marca": "Boston",
+  "nombre": "Boston Rivets Clogs — black",
+  "genero": "Mujer",
+  "precio": 202.64,
+  "precio_c": 7452,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/11f7f988b7334cb3894348134b7e4539.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e31753ed9a2743469735f46cf790a6d3.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/facc1117047441e3b04bad47bcd78830.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bd56113a14c24938856486416bdc4bcc.jpg"
+  ],
+  "descripcion": "El modelo de Boston en tendencia mundial: Boston Rivets Clogs en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 37",
+   "EU 38",
+   "EU 39",
+   "EU 41",
+   "EU 40",
+   "EU 36"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26542",
+  "marca": "Arahi",
+  "nombre": "Arahi 7 Sneakers In Papaya/coral — papaya/coral",
+  "genero": "Mujer",
+  "precio": 160.81,
+  "precio_c": 5914,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2eff5de4521249d493fbf5dae69ad14b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c60b4dbd578345c2bed403bb8e3c0c39.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/defdc9296d57458180e479977cb1a74a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/583a425dff8b4e2da6f70801f65018cc.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 7 Sneakers In Papaya/coral en papaya/coral, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: papaya/coral",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26543",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Go — white/gray/blue",
+  "genero": "Mujer",
+  "precio": 79.29,
+  "precio_c": 2916,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/064a8cbeaa154899842537dc3fc05c77.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Go en white/gray/blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/gray/blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "9",
+   "6",
+   "7.5",
+   "7",
+   "9.5",
+   "8",
+   "8.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26544",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Eva Lift Canvas High-Top Sneaker — blue",
+  "genero": "Mujer",
+  "precio": 64.26,
+  "precio_c": 2363,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dd09998d685846c9be7818cb9aa7f451.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fa92fd74e21b40ed93fbe77425ed9767.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/af43e09fbd4941a9a9ac3f5ebca726c1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/174f3eec80714c18ad6e6fdd1f63ae4f.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5 Toddler",
+   "6 Toddler",
+   "5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26545",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — blue/multi",
+  "genero": "Hombre",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5035b02797a54acfbfdc415e7aeb53d2.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "5.5",
+   "6.5",
+   "7",
+   "4.5",
+   "5",
+   "4"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26546",
+  "marca": "1906R",
+  "nombre": "1906R Shoes In White Red — white red",
+  "genero": "Hombre",
+  "precio": 152.23,
+  "precio_c": 5598,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/401470599fb14313945e50fc711a2851.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b22de70eb00a491496c794b2d0613996.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f4e0619944f14153a6a54b4fcb155f5a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/858f0bad272f4e919f784109e385212c.jpg"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "9.5",
+   "12",
+   "10.5",
+   "10",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26547",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 '07 LV8 - Running Shoes — summit white/black/metallic silver",
+  "genero": "Hombre",
+  "precio": 100.74,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/def18a3df3fc4794b99c3312148e10eb_843fe621-b5d0-4faa-80b3-97d8993b4929.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: summit white/black/metallic silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "10.5",
+   "9.5",
+   "11.5",
+   "13",
+   "10",
+   "9",
+   "12",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26548",
+  "marca": "Timberland",
+  "nombre": "Timberland TB0A17KC001 Men's Black 6-Inch Waterproof Field Boot MEW210 — black",
+  "genero": "Hombre",
+  "precio": 186.54,
+  "precio_c": 6860,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/81285adc562442c087a9df694ff3c5f2.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9ec446a0dc7c49c3b1bf5fb7ee9c494a.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2e64e65550bf4b0485ac8b7b0954024c.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fa3904842a3c4a1fa4e9e8cdab0729ee.webp"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland TB0A17KC001 Men's Black 6-Inch Waterproof Field Boot MEW210 en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26549",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Foamposite Pro — black/green",
+  "genero": "Hombre",
+  "precio": 250.89,
+  "precio_c": 9226,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a110d8b56b3843f5bfeaa1088b609bed.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Foamposite Pro en black/green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "9.5",
+   "10.5",
+   "11",
+   "10",
+   "8.5",
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26550",
+  "marca": "Crocs",
+  "nombre": "Crocs Mens Classic Clogs — field green",
+  "genero": "Hombre",
+  "precio": 55.16,
+  "precio_c": 2028,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4471f42cceb34440a37083af6635af95_97bf7e16-bdc0-4282-b055-a7de97ee0c13.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: field green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "10"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26551",
+  "marca": "Jordan",
+  "nombre": "Men’s Air Jordan 1 Retro High Sneakers In Vivid Orange/black-Iced Lilac — vivid orange/black-iced lilac",
+  "genero": "Hombre",
+  "precio": 262.7,
+  "precio_c": 9661,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6343d40946b44e509cac46de4428cf61.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7b3f53fdee63494c980422ec18cebe52.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e4e13a14d046468eb7bb9a150bc4946f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4f8a0a314e7f4fab9499522b7e977f06.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Men’s Air Jordan 1 Retro High Sneakers In Vivid Orange/black-Iced Lilac en vivid orange/black-iced lilac, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: vivid orange/black-iced lilac",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26552",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low Retro — emerald rise/yellow pulse/hydrangeas",
+  "genero": "Hombre",
+  "precio": 116.83,
+  "precio_c": 4296,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5de29e17cf594c7fa2994729a75c2e79.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: emerald rise/yellow pulse/hydrangeas",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "8",
+   "14",
+   "9",
+   "12",
+   "8.5",
+   "13",
+   "10.5",
+   "9.5",
+   "11.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26553",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 — white/black/viz red",
+  "genero": "Hombre",
+  "precio": 111.46,
+  "precio_c": 4099,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6106e3170aef4aeca4942f4cc249eccd_74baca20-2a01-4226-81bf-f493b797b3c2.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 en white/black/viz red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/viz red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "9",
+   "9.5",
+   "8",
+   "13",
+   "8.5",
+   "11.5",
+   "7.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26554",
+  "marca": "Vans",
+  "nombre": "Vans Old Skool Mono Classic Sneaker in Dark Teal | Men Low-Top — dark teal",
+  "genero": "Hombre",
+  "precio": 76.08,
+  "precio_c": 2798,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/04d27983fc26443dbab48b2353ae094d.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/960ee228908c49619b18daa8ecac0eea.jpg"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Old Skool Mono Classic Sneaker in Dark Teal | Men Low-Top en dark teal, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dark teal",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4.5",
+   "4",
+   "5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26555",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot - Shoes — duffel bag",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fd59bd3ae4dc47bf9458555d51a1d30a.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Premium Waterproof Boot - Shoes en duffel bag, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: duffel bag",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "8",
+   "7.5",
+   "9.5",
+   "8.5",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26556",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift — white/black/black",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cab355e5e328471c9034b0354052c134_49450599-9f39-4aff-a4b5-50fb0bc0c999.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift en white/black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "10",
+   "8",
+   "9",
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26557",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba OG — white/silver",
+  "genero": "Mujer",
+  "precio": 100.74,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d4cd2e47b6c44d60a9d5cbd2876bb463_771f386b-6608-4550-ae9c-421a9ec616e4.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26558",
+  "marca": "adidas",
+  "nombre": "adidas SUPERSTAR II SHOES — off white / wonder mauve / supplier colo",
+  "genero": "Mujer",
+  "precio": 97.53,
+  "precio_c": 3587,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6c0dfa8d47044032a6d0ee5c26baf4d0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7d33d3ebb2454bc5aa379720f0dc6e9c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ad03a07057624cee83d9f2b5ca693fec.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b98bac6fb03f43288d42b69ede6e3b0e.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas SUPERSTAR II SHOES en off white / wonder mauve / supplier colo, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: off white / wonder mauve / supplier colo",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "11",
+   "7",
+   "6.5",
+   "9.5",
+   "8.5",
+   "10",
+   "7.5",
+   "9",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26559",
+  "marca": "Sabrina",
+  "nombre": "Sabrina 4 \" Women's Nights\" Basketball Shoes — black",
+  "genero": "Mujer",
+  "precio": 122.17,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/58035f23ab3a4c9bb637fd0ed2463b52.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/145a2bfec72546f09f6bdcd1526c313c.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6b0a5670cfaa4f939ef93224e442b09e.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1d0c9ac5a9514628830d4bb8c47d400a.png"
+  ],
+  "descripcion": "El modelo de Sabrina en tendencia mundial: Sabrina 4 \" Women's Nights\" Basketball Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26560",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston Chunky — dark tea",
+  "genero": "Mujer",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6f9b7d1259e349f28c48e638fa59f628.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston Chunky en dark tea, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dark tea",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "9",
+   "8",
+   "5",
+   "10"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26561",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoe - Medium In Black/white — black/white",
+  "genero": "Mujer",
+  "precio": 153.3,
+  "precio_c": 5637,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/414dd30d98604e41859ed1ac2edb7653.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/647261657a854e6fb38b5c5d32187f58.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c7b115f4687749fea70fba88a7026fca.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2e5055bed4ac46608b1844aaf37875e9.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoe - Medium In Black/white en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26562",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat OG — black/white",
+  "genero": "Mujer",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b1c463e6f14c49e3a036e6984fad5bcc_7936951b-966e-4b14-ac4a-302578d8ae69.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat OG en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "7",
+   "8.5",
+   "7.5",
+   "9.5",
+   "6",
+   "10",
+   "8",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26563",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Canvas High-Top Sneaker — black",
+  "genero": "Mujer",
+  "precio": 57.83,
+  "precio_c": 2127,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b999bfaf6c9c4c3d8a52a5d1f22397b8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b2d2a9b10c5a42dd9a302d216e848713.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4079200c0ad746b0b4e07f6fda861122.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6f236cf7423b44bdb68e894db3ba5192.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6 Toddler",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26564",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — metallic blue/footwear white",
+  "genero": "Hombre",
+  "precio": 84.65,
+  "precio_c": 3113,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dfa713e03f884b1bb63537177237ed08.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: metallic blue/footwear white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "5.5",
+   "6",
+   "4",
+   "5",
+   "6.5",
+   "4.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26565",
+  "marca": "1906R",
+  "nombre": "1906R Silver Blue — silver",
+  "genero": "Hombre",
+  "precio": 153.89,
+  "precio_c": 5659,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3443128fe1474dd3a9ca9efaa01a85ee.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5e2eea240ab340b58a47e57a0a1898b2.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b06d64a8a45449108d78491d7caace3f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a3a99e95a4054cfd9be8959e403ec013.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "12",
+   "8.5",
+   "11.5",
+   "13",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26566",
+  "marca": "Air",
+  "nombre": "Air Force 1 '07 Edge Shoes — black",
+  "genero": "Hombre",
+  "precio": 118.95,
+  "precio_c": 4374,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1faf65818af2406d96d1d83b5137bbf7.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b740990cd1cd4161ae90d77229431f4a.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/21808aafa1a843aea517f70b5e71f95d.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8f3908f87f8c42f1b07c793d60b74383.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "11.5",
+   "11",
+   "9.5",
+   "12",
+   "9",
+   "10",
+   "10.5",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26567",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Foamposite Pro NCAA — red/gray",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5e582969ffe848bf89954959a6be2b72.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Mens Air Foamposite Pro NCAA en red/gray, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red/gray",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "9.5",
+   "8",
+   "9",
+   "7.5",
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26568",
+  "marca": "Classic",
+  "nombre": "Classic Clogs In Moss — moss",
+  "genero": "Hombre",
+  "precio": 69.65,
+  "precio_c": 2561,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2c11096cb3cc451d92fedf213b5c4265.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/daa3a8035beb4c8ea85fec907febb654.jpg"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: moss",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "12"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26569",
+  "marca": "Nike",
+  "nombre": "Nike Air Jordan 1 High OG Black / Game Royal - White IQ5495-005 Men's — black",
+  "genero": "Hombre",
+  "precio": 175.82,
+  "precio_c": 6466,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bfd6031b61c7852b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aa316a7b1d169212.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/429485b5a28c79ed.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/43916bd5d8fe665a.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Jordan 1 High OG Black / Game Royal - White IQ5495-005 Men's en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26570",
+  "marca": "Nike",
+  "nombre": "Nike Mens Dunk Low Retro Se Nubuck — wolf grey/wolf grey",
+  "genero": "Hombre",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/db31cf124e81456fbd0a0939e9ceaa5e_7027fd0d-598b-4e4b-bdbc-c78818ac13b6.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: wolf grey/wolf grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "11",
+   "13",
+   "10.5",
+   "8",
+   "10",
+   "9",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26571",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 — white/multi",
+  "genero": "Hombre",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5ef3a124db9947cf8d05de6ddd028759.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 en white/multi, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "9",
+   "13",
+   "11",
+   "8",
+   "11.5",
+   "8.5",
+   "10",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26572",
+  "marca": "Vans",
+  "nombre": "Vans Old Skool Sneakers in True White | Men Low-Top — true white",
+  "genero": "Hombre",
+  "precio": 84.66,
+  "precio_c": 3113,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d24259a0f4674cdf9421d9b875b22b5c.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9c045a72987941e3a9364419b638d2b4.jpg"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Old Skool Sneakers in True White | Men Low-Top en true white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: true white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26573",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot - Shoes — gold/brown nubuck",
+  "genero": "Hombre",
+  "precio": 250.9,
+  "precio_c": 9227,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b74ac79dd6c948a7a43c02dd2270634d.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Premium Waterproof Boot - Shoes en gold/brown nubuck, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: gold/brown nubuck",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "7.5",
+   "8",
+   "9.5",
+   "10.5",
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26574",
+  "marca": "Air",
+  "nombre": "Air Rift 2 Kenya — white",
+  "genero": "Mujer",
+  "precio": 169.77,
+  "precio_c": 6243,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2a786114c4a94cd9af657141efc8f587.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/db448d3f50e4401cacce6b3b7c966601.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/af223326b7194eccb9fef490c6fd932c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/06d8e90f24f54c0886cd2eee4c354bad.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift 2 Kenya en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "10",
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26575",
+  "marca": "adidas",
+  "nombre": "adidas SAMBA SHOES — semi screaming green / core black / gold",
+  "genero": "Mujer",
+  "precio": 116.84,
+  "precio_c": 4297,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/21e729c450ff4eddaa7ed25f2551bffc.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/86ded79bd8f54eab8d177e31b77c46b9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d37fb3af5be84c9a90a14eb89c1cfe4f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d7c734c8781d4204b8857290cc465b01.jpg"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: semi screaming green / core black / gold",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26576",
+  "marca": "adidas",
+  "nombre": "adidas Superstar II Sneaker",
+  "genero": "Mujer",
+  "precio": 79.66,
+  "precio_c": 2929,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI2028_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI2028_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI2028_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/SB1158-KI2028_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Superstar II Sneaker, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12.5W / 11.5M",
+   "8.5W / 7.5M",
+   "7.5W / 6.5M",
+   "8W / 7M",
+   "9W / 8M",
+   "10W / 9M",
+   "11W / 10M",
+   "12W / 11M",
+   "13.5W / 12.5M",
+   "14W / 13M"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26577",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston — blue/blue",
+  "genero": "Mujer",
+  "precio": 181.13,
+  "precio_c": 6661,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fddf5e373b2f4b3b994a293b664a31f0.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/88e5959750694b4b91165216ba27e441.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston en blue/blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "5",
+   "6",
+   "8",
+   "7"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26578",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoe In Rose Cream/alabaster — rose cream/alabaster",
+  "genero": "Mujer",
+  "precio": 136.14,
+  "precio_c": 5006,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/89c1b9f138bf428c9dab0f1f13d8182d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3f4b9490d8674740b4141efa3580079a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/48b8f8aeb70b437394dc0f59328d5194.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5e7070d84d014b2686f0d066c3bfbe27.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoe In Rose Cream/alabaster en rose cream/alabaster, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: rose cream/alabaster",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26579",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat OG — glowing red/pink pixel",
+  "genero": "Mujer",
+  "precio": 100.74,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ff22730b84840b6bd5ba2ec23c979bf_c6019587-393c-4a5b-a59d-885c54703926.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat OG en glowing red/pink pixel, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: glowing red/pink pixel",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "7",
+   "8",
+   "9",
+   "6",
+   "6.5",
+   "10",
+   "8.5",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26580",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Cruise OX Sneakers in Slacker Blue/Egret/Black | Women Low-Top — slacker blue/egret/black",
+  "genero": "Mujer",
+  "precio": 64.28,
+  "precio_c": 2364,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/101387db815e44c8b36e522bd0c986d8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/28ebc6b01283425a9e6c54ffa59d4e67.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: slacker blue/egret/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26581",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — silver/white",
+  "genero": "Hombre",
+  "precio": 111.48,
+  "precio_c": 4100,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3bd419e613164b8b8016b6a19eaaca33.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4.5",
+   "7",
+   "5.5",
+   "5",
+   "4",
+   "6.5",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26582",
+  "marca": "1906R",
+  "nombre": "1906R Shoes In Black With Hot Tomato — black with hot tomato",
+  "genero": "Hombre",
+  "precio": 152.23,
+  "precio_c": 5598,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/138b8ccec05647ceb202ec173e975ae2.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/132d1684e63c4e49a9bb293fb1f182aa.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/775efc348be54d078ee0e1cc83672620.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d3942e7d21e64e939c69e83d34f0b46e.jpg"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black with hot tomato",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "10.5",
+   "9.5",
+   "10",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26583",
+  "marca": "Air",
+  "nombre": "Air Force 1 '07 Shoes — white",
+  "genero": "Hombre",
+  "precio": 138.29,
+  "precio_c": 5085,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/88060960525b4734a6af08080446d9aa.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/de65bbe5315843eb99049848637b6a8b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fea54a74bf744f14ac8cf3ae48fbe98c.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/220af7b0932443a4bdbccaa705b536a4.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "11.5",
+   "10",
+   "11",
+   "12.5",
+   "18",
+   "6",
+   "13",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26584",
+  "marca": "Air",
+  "nombre": "Air Foamposite Pro \"FSU\" Shoes — red",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0e8a2c9cdb394646b499b38a002e2884.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c3690749674047d6afd92828bd548c14.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ede5fdb276c64bea92b8434ac6915818.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c638589035b741b1af444f49dda80ce4.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite Pro \"FSU\" Shoes en red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "8",
+   "7.5",
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26585",
+  "marca": "Classic",
+  "nombre": "Classic Clog In Bijou Blue — bijou blue",
+  "genero": "Hombre",
+  "precio": 69.65,
+  "precio_c": 2561,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/034e6c7f50b14e0c9bf2d2b7fbaca6b5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d2a1c6f7e1cc4d88b5674413124707a7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5724da37ee8946109242050477cf7cf3.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dc027f870d2140b9a28d38f66610cea7.jpg"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: bijou blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26586",
+  "marca": "Nike",
+  "nombre": "Nike Air Jordan 1 Retro Low OG Phantom / Pine Green - Black IR2283-030 Men's — white",
+  "genero": "Hombre",
+  "precio": 127.56,
+  "precio_c": 4691,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7baa09cb6037e784.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/18a1bda370bb6093.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9c49d396a50c58a8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bf8702de6e04657d.jpg"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Jordan 1 Retro Low OG Phantom / Pine Green - Black IR2283-030 Men's en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26587",
+  "marca": "Nike",
+  "nombre": "Nike Dunk Low — black/black",
+  "genero": "Hombre",
+  "precio": 63.2,
+  "precio_c": 2324,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ca70ce4d1e47440bb1745a4b751abfb1_9d61af63-71ff-4303-96d3-a3bc130dcb65.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "8",
+   "6",
+   "9",
+   "5",
+   "7",
+   "4"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26588",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 - Running Shoes — silver/black",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1b7cce38573a44d9b257b23e870dd5d5_f18384f0-0b41-4601-97cd-6bb132487287.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 - Running Shoes en silver/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "8.5",
+   "8",
+   "12",
+   "13",
+   "11.5",
+   "10",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26589",
+  "marca": "Skate",
+  "nombre": "Skate Old Skool Wafflecup Shoes In Willow Green — willow green",
+  "genero": "Hombre",
+  "precio": 100.75,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c3d7f41666bd4a11a81a895203cf2064.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/219d84bcb1044eff8fd68fe6aa9dafda.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e04b3941366649689b72d071d91542de.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a0fed1fa4831441caf981238277b0ec0.jpg"
+  ],
+  "descripcion": "El modelo de Skate en tendencia mundial: Skate Old Skool Wafflecup Shoes In Willow Green en willow green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: willow green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26590",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot - Shoes — dark red/red",
+  "genero": "Hombre",
+  "precio": 213.35,
+  "precio_c": 7846,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7d99e6b5f0e44b43892e05f24b0f4ed8_ae8e0b14-9499-4154-be4a-67a21b8b04f0.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Premium Waterproof Boot - Shoes en dark red/red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dark red/red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26591",
+  "marca": "Air",
+  "nombre": "Air Rift Breathe Triple Black — triple black",
+  "genero": "Mujer",
+  "precio": 167.31,
+  "precio_c": 6153,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2306996665844d60b3e237ac31530bc0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9786c5037ef04c2daa21dcf105855aa8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9326c4c3f42f451a9d199fbaf03ebcfd.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d9533170ad5c43c0935f184fc7e577a9.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Breathe Triple Black en triple black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: triple black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "5",
+   "11",
+   "6"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26592",
+  "marca": "adidas",
+  "nombre": "adidas SUPERSTAR LO PRO SHOES — cream white / aurora coffee / gold metal",
+  "genero": "Mujer",
+  "precio": 85.73,
+  "precio_c": 3153,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ac0ec7c95d994544b3f1e4ed97d88fa0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aa242c3c13d74be1a5cea8aec1648194.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7188a4134e1f472d8b364bb13c731e30.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f020eaee934748529c5193be64c1bb91.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas SUPERSTAR LO PRO SHOES en cream white / aurora coffee / gold metal, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: cream white / aurora coffee / gold metal",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "8",
+   "8.5",
+   "7.5",
+   "5.5",
+   "6",
+   "6.5",
+   "9",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26593",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Chunky Shearling Suede Clog — black",
+  "genero": "Mujer",
+  "precio": 169.38,
+  "precio_c": 6229,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7f1a0459e2a547058566614ef61017c2.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/605f49066d774a5d920712ce9cf28fd6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f3c2a216574f4bdb85b18b8edea4346f.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Chunky Shearling Suede Clog en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 39",
+   "EU 36",
+   "EU 40",
+   "EU 41"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26594",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes - Wide In Birch / Alabaster — birch alabaster",
+  "genero": "Mujer",
+  "precio": 197.27,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c1bfa2e3427d4627ab6844b4c7593835.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/91902ae33d7646ed9c2fbd3c7de053f9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8aef827d1f2843409547c33a44d1e3a4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c428fdb58c5242cdba84a041b812c286.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes - Wide In Birch / Alabaster en birch alabaster, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: birch alabaster",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26595",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat OG — haute coffee/frosted ivory",
+  "genero": "Mujer",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2825988b4d824980abf5127fdb0e9ebe_6fd37684-b585-4b42-832d-18339ea38ddb.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat OG en haute coffee/frosted ivory, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: haute coffee/frosted ivory",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "7",
+   "9",
+   "7.5",
+   "9.5",
+   "6.5",
+   "6",
+   "8",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26596",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Lift Women's Black Platform Shoes — black",
+  "genero": "Mujer",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/26b8219864da4b81bb25f72c51dd414e.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cebb96a4c78a42ec8c76d0797d97670b.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c146203833d546de852bec6a992e9e93.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4cb8f2e342804b4f8a3d0d28eceb2e62.webp"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "5.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26597",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — white/core black",
+  "genero": "Hombre",
+  "precio": 73.94,
+  "precio_c": 2719,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/252a7c014fb245b5aa5961168ec84c71.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/core black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "7",
+   "10",
+   "8",
+   "9",
+   "6",
+   "4"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26598",
+  "marca": "New Balance",
+  "nombre": "New Balance Mens 1906R — black/silver",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f4bb7b1568954df488bba9a5dbf77505_3870a9b6-d667-4f90-afe7-2db187df02da.png"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "11",
+   "11.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26599",
+  "marca": "Nike",
+  "nombre": "Nike Air Force 1 Low '07 Black White — white",
+  "genero": "Hombre",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f7baef31dee1448da755e0446adf6d0a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6e927b25473d430d814177d3fdc6b882.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6320e7c177d34bacab2584fc5ef754e0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/72b74416fbc1462daf41dd5dec850877.jpg"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "8.5",
+   "11.5",
+   "10",
+   "9.5",
+   "11",
+   "10.5",
+   "9",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26600",
+  "marca": "Air",
+  "nombre": "Air Foamposite Pro \"Ohio State\" Shoes — white",
+  "genero": "Hombre",
+  "precio": 283.07,
+  "precio_c": 10410,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e6ec6effc02941b488c36c26cdb086d8.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d2f9b67f4d214c1b9845e17aa317587b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b2c52abaabb34caa9420d34d2c8a6fb6.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/611e5fd42ddc4f0b9f245fc92c57740c.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite Pro \"Ohio State\" Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26601",
+  "marca": "Classic",
+  "nombre": "Classic Clog In Dark Iris — dark iris",
+  "genero": "Hombre",
+  "precio": 69.65,
+  "precio_c": 2561,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/50e38811aa49426bb2a5b7fd2ae98e1d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cc268911339840518615d5e4fd53764c.jpg"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: dark iris",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26602",
+  "marca": "Jordan",
+  "nombre": "Air Jordans Black Leather and Fabric Jordan 1 Retro High OG GS Sneakers Size 36.5 — black",
+  "genero": "Hombre",
+  "precio": 325.97,
+  "precio_c": 11987,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/sp5zsphchhmipfdvlt2h.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cuhv9qqsbzueepulpvbx.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ylvmwxtf96o9ddcoz1es.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/i6vj0wgw35rncvjldvyd.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordans Black Leather and Fabric Jordan 1 Retro High OG GS Sneakers Size 36.5 en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 36.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26603",
+  "marca": "Nike",
+  "nombre": "Nike Dunk Low — blue/red",
+  "genero": "Hombre",
+  "precio": 68.84,
+  "precio_c": 2532,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/280446aab198436f9a21cdc399db78c5_8b4b17b4-e3ba-4805-800f-7d61f27e8ec2.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "7",
+   "10",
+   "6",
+   "5",
+   "4"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26604",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Progrid Omni 9 - Running Shoes — white/black/viz red",
+  "genero": "Hombre",
+  "precio": 143.64,
+  "precio_c": 5282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6106e3170aef4aeca4942f4cc249eccd_d1b62394-122f-403d-90f6-32388f20b45d.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Progrid Omni 9 - Running Shoes en white/black/viz red, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black/viz red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11.5",
+   "8",
+   "10.5",
+   "8.5",
+   "9.5",
+   "10",
+   "9",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26605",
+  "marca": "Vans",
+  "nombre": "Vans Mens LX Old Skool 36 FM — pine forrest",
+  "genero": "Hombre",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4e30a48dd4b0464ca8f7945b7be273ed.png"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Mens LX Old Skool 36 FM en pine forrest, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pine forrest",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26606",
+  "marca": "Timberland",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot — peacoat",
+  "genero": "Hombre",
+  "precio": 240.17,
+  "precio_c": 8832,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ded02bd45f7b4a96a42596b7a93f66d3.png"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Mens 6\" Premium Waterproof Boot en peacoat, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: peacoat",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26607",
+  "marca": "Air",
+  "nombre": "Air Rift Shoes — black",
+  "genero": "Mujer",
+  "precio": 124.31,
+  "precio_c": 4571,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c59b22cf4cc34dc5a795806b918694a0.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0a26be91002c431891fec47c86574699.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/77054012ad914a0ab968d77511317720.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a9a7d45911f3409ca0c084920e08934f.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "16",
+   "6",
+   "5",
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26608",
+  "marca": "adidas",
+  "nombre": "adidas SUPERSTAR II SHOES — core black / cloud white / gold metallic",
+  "genero": "Mujer",
+  "precio": 105.04,
+  "precio_c": 3863,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/eedffced28434812b22c647c4f4ba41e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6cf5a15458fc4fbb842583fb3a5158e0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4128d1ed5b7f4299a741d369d322eb37.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a8426c87e32c4d09911b1075bbe3dd99.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas SUPERSTAR II SHOES en core black / cloud white / gold metallic, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: core black / cloud white / gold metallic",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "8",
+   "7.5",
+   "5.5",
+   "6",
+   "8.5",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26609",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Chunky Suede Clog — brown",
+  "genero": "Mujer",
+  "precio": 140.42,
+  "precio_c": 5164,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/39a737669cff48088aa1fd97873c75d0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f8ed96776fbf4e359afacc709d4c4682.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4c2f53f990a64546bf4200c0424abdcb.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Chunky Suede Clog en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 41",
+   "EU 38",
+   "EU 40",
+   "EU 39"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26610",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes In Rose Cream/alabaster — rose cream/alabaster",
+  "genero": "Mujer",
+  "precio": 179.04,
+  "precio_c": 6584,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9984f2a3b16d4ca7a82e54d59765f28f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/26338c6aca0248f6ace01d845db97f4f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5ec595f9904a4424a526fc4400dbe413.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b0dc8f9c7d094f8596502d06aedff76f.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes In Rose Cream/alabaster en rose cream/alabaster, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: rose cream/alabaster",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26611",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat OG — red/white",
+  "genero": "Mujer",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ca9cfdb636854eaaa52dc3ddbd7415d4_ecc8c284-cad3-4e2a-a2a0-fffb6a1ab2d8.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat OG en red/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: red/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "10",
+   "6.5",
+   "6",
+   "8",
+   "9",
+   "7.5",
+   "8.5",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26612",
+  "marca": "Converse",
+  "nombre": "Converse Womens Chuck Taylor All Star High — brown/black",
+  "genero": "Mujer",
+  "precio": 73.93,
+  "precio_c": 2719,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/953277912e1c438a817f08ec348fdc61.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26613",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — brown/tan",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4d97d878bd3949cda08e20662553631c.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/tan",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "10.5",
+   "11.5",
+   "8",
+   "8.5",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26614",
+  "marca": "1906R",
+  "nombre": "1906R Shoes In Navy Raincloud — navy raincloud",
+  "genero": "Hombre",
+  "precio": 167.24,
+  "precio_c": 6150,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/502b632d711a4530a997092b7523b0d9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2cc3faf4d6bb4b5885bc35e1ec713ada.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/be32fd4b7470471a95d86e081c5493f3.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e9660e61f2fc4ec5a7c2880eee825e77.jpg"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: navy raincloud",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "11",
+   "11.5",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26615",
+  "marca": "Nike",
+  "nombre": "Nike Air Force 1 Mid '07 White — white",
+  "genero": "Hombre",
+  "precio": 165.1,
+  "precio_c": 6071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/998e4923029642a6b961dc002d5e8a80.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9dd01b8d12d542208b11718c4dd176c4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/56aba7c2650149fb91711e97fb8b003b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5d38ba71a8194984991ac9c4a6b27490.jpg"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "7.5",
+   "9.5",
+   "8",
+   "13",
+   "9",
+   "10.5",
+   "14"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26616",
+  "marca": "Air",
+  "nombre": "Air Foamposite Pro Pine Green — pine green",
+  "genero": "Hombre",
+  "precio": 302.73,
+  "precio_c": 11133,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/387bdf228c3e4011945e158f973ae1f8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8aed7d63d41d42bc99459eb9c72d249e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/25ab59c163174a67ad649fa6ccc90cf4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4757b5d14f614f9bb1e03fd666f0ec81.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite Pro Pine Green en pine green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: pine green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26617",
+  "marca": "Classic",
+  "nombre": "Classic Clogs In Grey — grey",
+  "genero": "Hombre",
+  "precio": 69.65,
+  "precio_c": 2561,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/133f46df173f4448bdff655f5799a55c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5b4d02e3020a41e7831206618e686cd9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/26f9dcfe6ccf49ef91801407fd099bf1.jpg"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26618",
+  "marca": "Jordan",
+  "nombre": "Air Jordans Jordan 1 Retro OG Heirloom Size 44 Beige/Black Leather and Canvas High Top Sneakers — beige",
+  "genero": "Hombre",
+  "precio": 268.06,
+  "precio_c": 9858,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/etkdfeeuqwpxzclvowt5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/foarfiklitd47xhj6rbr.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/hflpk70s6uo98rpw4k3h.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/rktheqcxktuuo60mba3l.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordans Jordan 1 Retro OG Heirloom Size 44 Beige/Black Leather and Canvas High Top Sneakers en beige, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: beige",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 44"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26619",
+  "marca": "Nike",
+  "nombre": "Nike Dunk Low — white/blue",
+  "genero": "Hombre",
+  "precio": 76.08,
+  "precio_c": 2798,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bf02c24e94b14154bfe67115dd6d334f_c7df08f5-2b63-4459-a6e9-6575ff0811a3.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "7",
+   "10",
+   "9",
+   "4",
+   "5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26620",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Pro Grid Omni 9 - Running Shoes — silver/shadow",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/da6029d342cc4d0a9340795a0e56241b.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ece8835e53ec4550b31d302f83db890a.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Pro Grid Omni 9 - Running Shoes en silver/shadow, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/shadow",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9.5",
+   "10.5",
+   "11.5",
+   "14"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26621",
+  "marca": "Vans",
+  "nombre": "Vans Old Skool Sneakers in Black/Black | Men Low-Top — black/black",
+  "genero": "Hombre",
+  "precio": 84.66,
+  "precio_c": 3113,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1c95ccb3031b4ab59285499e12ee7892.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c7a83687ba754661b31e95ba7f748e79.jpg"
+  ],
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Old Skool Sneakers in Black/Black | Men Low-Top en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "4.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26622",
+  "marca": "Timberland",
+  "nombre": "Timberland Waterproof Field Boots in Black | Men — black",
+  "genero": "Hombre",
+  "precio": 161.88,
+  "precio_c": 5953,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6235d1d1246b43c4b8a55e423d7a60d9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f2869d009c6b4e829a08925d22206617.jpg"
+  ],
+  "descripcion": "El modelo de Timberland en tendencia mundial: Timberland Waterproof Field Boots in Black | Men en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26623",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift - Shoes — black /dk driftwood",
+  "genero": "Mujer",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/eb3e489e1cce4866b6e6230f32304472.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift - Shoes en black /dk driftwood, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black /dk driftwood",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "5",
+   "6",
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26624",
+  "marca": "adidas",
+  "nombre": "adidas SUPERSTAR II SHOES — yellow / core black / gold metallic",
+  "genero": "Mujer",
+  "precio": 82.52,
+  "precio_c": 3035,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ebbec3d05ca94c08bea8da03652aebc8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2e902693fd1145bea2ce020b2c6feab6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/268eb7cdbb0040ce9b2c69fdb80f5884.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5e2e724ed05144f1926cf39b270fcdbc.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas SUPERSTAR II SHOES en yellow / core black / gold metallic, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: yellow / core black / gold metallic",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6.5",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26625",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Chunky Suede Clog — grey",
+  "genero": "Mujer",
+  "precio": 154.35,
+  "precio_c": 5676,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d09fd38321784ca7abb60924b70cdaeb.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1acab012f79740d5a3d680350614e345.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6fa61e59793446648166a4b973c74a6a.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Chunky Suede Clog en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 36",
+   "EU 40",
+   "EU 38",
+   "EU 37"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26626",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes In Starlight Flow/midnight Blue — starlight flow/midnight blue",
+  "genero": "Mujer",
+  "precio": 179.04,
+  "precio_c": 6584,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ca16412097d14ccb8d8b68814e09f2b5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b90bd6cefbbb404d9a99dcb8f78d1c54.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b431a0b0ed5049fb929f1bb88db33ff8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bc4167d36f9f416a80d9aa06a5ddc2bc.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes In Starlight Flow/midnight Blue en starlight flow/midnight blue, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: starlight flow/midnight blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26627",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Wedge — brown/tan",
+  "genero": "Mujer",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/258f56e1e82b49379aaab8e9dde00d6f_af7fa34b-0c64-43cb-95b8-1be8df9970e7.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Wedge en brown/tan, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown/tan",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "8",
+   "9",
+   "8.5",
+   "6.5",
+   "7",
+   "7.5",
+   "9.5",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26628",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Cruise Unisex White Casual Shoes — white",
+  "genero": "Mujer",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2f08c2141594411e9a362e56f6243c48.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fb7d51fa32c247e393153ccaf8d1421e.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/108447c487774dc49f014b397094a3f8.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/358eb4204e9544cfbed32e0190148651.webp"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26629",
+  "marca": "adidas",
+  "nombre": "adidas Originals Samba — tan/black/brown",
+  "genero": "Hombre",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/06f42c6cc6ac44acac0cbab1f042662a.png"
+  ],
+  "descripcion": "El clásico de fútbol sala de los años 50 convertido en el zapato de moda: cuero suave, puntera en T de ante y suela de goma natural.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: tan/black/brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9.5",
+   "10.5",
+   "7.5",
+   "8.5",
+   "11.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26630",
+  "marca": "New Balance",
+  "nombre": "New Balance 1906R Sneakers in Black/Multi-Color | Men Low-Top — black/multi-color",
+  "genero": "Hombre",
+  "precio": 113.62,
+  "precio_c": 4178,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c325faf5136c4bf4a385c1aa5e25b55f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/36ca6da9a30147de85ec61635bfb2d39.jpg"
+  ],
+  "descripcion": "El runner técnico de 2009 reinventado: malla y capas sintéticas con amortiguación ABZORB, el buque insignia fashion de New Balance.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/multi-color",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4.5",
+   "5",
+   "5.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26631",
+  "marca": "Nike",
+  "nombre": "Nike Mens Air Force 1 '07 — black/white/orange peel",
+  "genero": "Hombre",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1ecbdf6eebd1452da4c2466381bb300d_6a7af003-2983-47dd-8217-0e60c3982b5d.png"
+  ],
+  "descripcion": "El ícono de 1982: cuero premium, puntera perforada y unidad Air encapsulada. El par blanco (y en cada color) que combina con todo.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white/orange peel",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "8",
+   "9",
+   "10",
+   "10.5",
+   "8.5",
+   "11.5",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26632",
+  "marca": "Air",
+  "nombre": "Air Foamposite One Cough Drop — white",
+  "genero": "Hombre",
+  "precio": 244.8,
+  "precio_c": 9002,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ec760729af034d9c9bc7a0299478c94a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/44cd7f840bca414bac22c1527e864b47.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0c876c881b584febb40a3077f827a4c1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/82f319ee6897411c920a89d748b63048.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Foamposite One Cough Drop en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26633",
+  "marca": "Crocs",
+  "nombre": "Crocs Mens Classic Clogs — white/blue",
+  "genero": "Hombre",
+  "precio": 100.75,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cecf2f6803834a5eb1d15d6d8a24faad.png"
+  ],
+  "descripcion": "El zueco original de Croslite: ultraligero, se lava con agua y es el favorito mundial para estar cómodo en casa y en la calle.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26634",
+  "marca": "Jordan",
+  "nombre": "Air Jordans Jordan 1 Retro OG Seafoam Size 44.5 Green/White Nubuck and Leather High Top Sneakers — green",
+  "genero": "Hombre",
+  "precio": 268.06,
+  "precio_c": 9858,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c8gvdawy1cwcac0okk08.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/gnjsfr7skyiiaoambxg7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/jhg1ikdv5p46pn9eybqb.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/jgmnjldbcurnaxpvfnmn.jpg"
+  ],
+  "descripcion": "El modelo de Jordan en tendencia mundial: Air Jordans Jordan 1 Retro OG Seafoam Size 44.5 Green/White Nubuck and Leather High Top Sneakers en green, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: green",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 44.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26635",
+  "marca": "Nike",
+  "nombre": "Nike Dunk Low — white/silver",
+  "genero": "Hombre",
+  "precio": 57.84,
+  "precio_c": 2127,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/92e71f09912945d0bd0d10ea58476672_2f0c2c15-52a6-4555-a7fd-8cf168a5214a.png"
+  ],
+  "descripcion": "El icono del baloncesto de 1985 en versión baja: bloques de color que combinan con todo y cuello acolchado cómodo todo el día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "5",
+   "10",
+   "9",
+   "6",
+   "8",
+   "4"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26636",
+  "marca": "Saucony",
+  "nombre": "Saucony Mens Pro Grid Omni 9 - Running Shoes — naval/multi",
+  "genero": "Hombre",
+  "precio": 181.19,
+  "precio_c": 6663,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c23e5b899100475bb93531d491243864.png"
+  ],
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Mens Pro Grid Omni 9 - Running Shoes en naval/multi, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: naval/multi",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "8",
+   "11.5",
+   "9.5",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26637",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift — white/pure platinum",
+  "genero": "Mujer",
+  "precio": 122.19,
+  "precio_c": 4493,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/04e0550b9c7e4367a31950020d7bfc04_c558fff0-1937-43dc-b5c0-c2c39cfaaa62.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift en white/pure platinum, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/pure platinum",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "6",
+   "8",
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26638",
+  "marca": "adidas",
+  "nombre": "adidas Superstar by Avavav",
+  "genero": "Mujer",
+  "precio": 85.02,
+  "precio_c": 3127,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI4585_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI4585_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI4585_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI4585_4l.jpg"
+  ],
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Superstar by Avavav, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26639",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston Soft Footbed — taupe suede",
+  "genero": "Mujer",
+  "precio": 197.27,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d30413a3adc34708a2b614abc3673754.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston Soft Footbed en taupe suede, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: taupe suede",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "8",
+   "10",
+   "5"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26640",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes Wide D In Black White — black white",
+  "genero": "Mujer",
+  "precio": 197.27,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bde70f12068f4c3885f61b0341708c91_0a9ead1c-b2f2-4ccf-9ad3-0a3ab2656c82.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6a326280448746e782956ccbbeb7e311_2ab27ac7-ce59-418a-bce1-cb13d20f8fbf.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ed6bdfdf02c1445dbfc74c66dfb2ba43_d1e9824a-9c0d-4ce6-8e5a-ebad8653abfe.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8b794188166b4b1d9c92080c4e95b5c3_8700d54e-92d4-4f92-89e0-b57609383943.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes Wide D In Black White en black white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26641",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Wedge — white/black",
+  "genero": "Mujer",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e9bae12219434ccfb3709e0a02db25fe.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Wedge en white/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "7.5",
+   "6.5",
+   "6",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26642",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Hi Stripe Dolphin Sneaker in Black | Women — black",
+  "genero": "Mujer",
+  "precio": 55.71,
+  "precio_c": 2049,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1d6dc7e43805425b981f44608d9fae76.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8143aaf1ffad4f88876fd96d0b93b7d3.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26643",
+  "marca": "Air",
+  "nombre": "Air Rift Dark Hazel — white",
+  "genero": "Mujer",
+  "precio": 161.79,
+  "precio_c": 5950,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fc40657969cf4f0a9a96dbb2f1f50234.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b7f0cd5b5478423d84b185c0d20ac988.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/30999359177145ab9c1e80a08110ec30.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0f48b1da78664db6ad4b8719a65f42e5.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Dark Hazel en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "7",
+   "6"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26644",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Big Buckle Shearling Clog — grey",
+  "genero": "Mujer",
+  "precio": 179.03,
+  "precio_c": 6584,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e3f4ee09158f411f94a9d8a1da6eacbd.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/44655cc6be774c09a19289bbf98158c9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2354bc04b8be478ebff411987a7e7e12.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Big Buckle Shearling Clog en grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 40",
+   "EU 41",
+   "EU 39"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26645",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Running Shoes X-Wide 2E In Black Rose Gold — black rose gold",
+  "genero": "Mujer",
+  "precio": 197.27,
+  "precio_c": 7254,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/022caffdd33a4d44b7c0739841672dd6_7011f95f-abb3-4640-9005-813e81118eaf.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1375eed256364f5f8e6d95be1bdcc4ff_316975a0-d908-44d6-9d18-f290fc8248a5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/78273663bafa4392bc92671030800c1c_50773b4b-dc70-4452-87b4-d17138045715.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7dfadc4a5bf249d293a79db66605febc_66b6540b-d20e-47de-b61a-2dcd9d4dd2bb.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Running Shoes X-Wide 2E In Black Rose Gold en black rose gold, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black rose gold",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26646",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Etoile - Tennis Shoes — mint/gum/gum mint",
+  "genero": "Mujer",
+  "precio": 100.74,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/248f4a2844df4a57a20b822ab4762d58_e66dc3a0-22cb-4b2e-a68d-345cac0bcd92.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Etoile - Tennis Shoes en mint/gum/gum mint, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: mint/gum/gum mint",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "7.5",
+   "8",
+   "9.5",
+   "8.5",
+   "9",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26647",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star High Unisex M4-W6 Blue Lifestyle Shoes — blue",
+  "genero": "Mujer",
+  "precio": 79.27,
+  "precio_c": 2915,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/97747b7566354f36923c03360b3b9616_16f0ea1b-f88e-4ddf-96a4-90fa849e6f62.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3493ccd0efda43a7a46c05a6598b20a0_dd90907c-4452-4519-bc50-eb2b4d2743c0.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a9e9ff938a6e488fb52d210833ce817b_52384363-b310-4f75-b002-8a13c4d413fe.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/29a4ad9967404c09a87a0c9ef707d653_8cd66049-ae6d-4554-a5e9-37370047cdd8.webp"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26648",
+  "marca": "Air",
+  "nombre": "Air Rift Mesh Black — black",
+  "genero": "Mujer",
+  "precio": 161.79,
+  "precio_c": 5950,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/74cdbaded95644298eba99a0be77a3f2.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/87560b958ce54f919f64396fd35e8af4.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0bc62dd491b94079a98cfe95d58913c9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a94b895ab3c74e63a0616d6433f18edf.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Mesh Black en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "7",
+   "12"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26649",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Narrow Super Grip Leather Clog — black",
+  "genero": "Mujer",
+  "precio": 160.79,
+  "precio_c": 5913,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d5e0e752857d4bac8b1e229b3a01376f.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bfd8d25fcd7744bd9c7f66349807f08d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0ddb4bf400f24fd0947eec9b4c725474.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Narrow Super Grip Leather Clog en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 37",
+   "EU 38",
+   "EU 40"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26650",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Shoe In Blush/rose Latte — blush/rose latte",
+  "genero": "Mujer",
+  "precio": 143.65,
+  "precio_c": 5283,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a1714ca90a474aceb88782426ce69048.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b41765befda94823bc4e40e4c250ec29.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/73b6be460ffa4967a1e8e63fba7fdfe9.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b3d1a06846484f268709d0f6ae6f5ccb_5d9f603e-a0a5-4a5e-b87c-12553ffe2523.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Shoe In Blush/rose Latte en blush/rose latte, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blush/rose latte",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26651",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat OG Sneaker in Mauve Suede | Women — mauve",
+  "genero": "Mujer",
+  "precio": 107.19,
+  "precio_c": 3942,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/00f689d033134f5c8da484b3c5864409.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b20700e35ea9470d80981a5118cf5b25.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat OG Sneaker in Mauve Suede | Women en mauve, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: mauve",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9",
+   "7",
+   "6.5",
+   "9.5",
+   "6",
+   "8",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26652",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Madison Sneaker Silver Shoes ZAP1423 — silver",
+  "genero": "Mujer",
+  "precio": 132.88,
+  "precio_c": 4887,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7506be5e585948bda9ecaef1e2c50858.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8f0f0387710c45a9b55f3946d3a638a2.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1e73c0762217449b860c302847ea4da4.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0491c854df89465481dec31002ff9284.webp"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26653",
+  "marca": "Air",
+  "nombre": "Air Rift Polka Dots Light Magenta Crimson — crimson",
+  "genero": "Mujer",
+  "precio": 161.16,
+  "precio_c": 5926,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c901f0ed513c4b898c0eac1fc6f6486e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8084b9cce4264192b35f4ff6b5e10e5d.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4056f1f64fe546c789f0e4d0dfcf8989.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/de8115bba89a4b16b70ccfddcfcac981.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Polka Dots Light Magenta Crimson en crimson, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: crimson",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6",
+   "7",
+   "5"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26654",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston Shearling — black/black",
+  "genero": "Mujer",
+  "precio": 208.0,
+  "precio_c": 7649,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2fb358fd0ad74c62966bcdbfacf60206.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston Shearling en black/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "5",
+   "6"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26655",
+  "marca": "Arahi",
+  "nombre": "Arahi 8 Stability Shoe In Black/white — black/white",
+  "genero": "Mujer",
+  "precio": 179.04,
+  "precio_c": 6584,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9876753671c54ca397e9e05e94564f54.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/97e97d026a544b1aa6df73f1b0756474.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f46ebefb520944bf82cd625aa096843a.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b3d1a06846484f268709d0f6ae6f5ccb_3c0764be-6ffc-4160-8420-a6ba93c12b17.jpg"
+  ],
+  "descripcion": "El modelo de Arahi en tendencia mundial: Arahi 8 Stability Shoe In Black/white en black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26656",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Wedge Lace Up Sneakers",
+  "genero": "Mujer",
+  "precio": 138.65,
+  "precio_c": 5099,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40787801_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40787801_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40787801_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40787801_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Wedge Lace Up Sneakers, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26657",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Move Leather High-Top Sneaker — brown",
+  "genero": "Mujer",
+  "precio": 68.55,
+  "precio_c": 2521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/add15a92d3054967b66c4770435d0dac.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0f4659954e6140a8955f2f7fccc083e5.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/478c732bb35d4b158ae3823547f7532b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c9119e91ba934dd69b38d1791e9832b2.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12.5 Little Kid"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26658",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift - Running Shoes — black/cool grey/white",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5dacf7d9dc544bbdabb1e88a8975ce6f.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/30bee193936a4c67b5b1f9cc3f291a68.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b48de3235d1d4877b74af8ad569c9aae.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e0a1bb56e1b248638b010dae06d12eaa.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift - Running Shoes en black/cool grey/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/cool grey/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7",
+   "9"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26659",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston Shearling — tan/brown",
+  "genero": "Mujer",
+  "precio": 207.95,
+  "precio_c": 7647,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ac85afac86874be88be528b2fa043797.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston Shearling en tan/brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: tan/brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10",
+   "7",
+   "9"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26660",
+  "marca": "HOKA",
+  "nombre": "Hoka One Arahi 7 Black / White 1147851-BWHT Women's — black",
+  "genero": "Mujer",
+  "precio": 126.49,
+  "precio_c": 4652,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/p66ph3rfr5agfscbgupx.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/euql0bwthtkcq3msfclp.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/nseqne0rutuvtoz3gkw3.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/rtbbjhhtydkzvh980pps.jpg"
+  ],
+  "descripcion": "El modelo de HOKA en tendencia mundial: Hoka One Arahi 7 Black / White 1147851-BWHT Women's en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26661",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Ballet Dress-Up — black/garnet glow",
+  "genero": "Mujer",
+  "precio": 122.2,
+  "precio_c": 4494,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/98e9b3b1b2604b3daf555f907f86ac84.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Ballet Dress-Up en black/garnet glow, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/garnet glow",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9.5",
+   "6.5",
+   "7",
+   "8.5",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26662",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Sneaker Womens Black White Platform Shoes — black",
+  "genero": "Mujer",
+  "precio": 90.03,
+  "precio_c": 3311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6e55cd392b6a4c0e87e1703da027f916.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/517e278575a641858c3b48712fa2da83.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c0fdb5061b294032a427614b257bd92d.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3b920b8a88834a3b9e5d39fafe8d9c38.webp"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26663",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift Neo - Running Shoes — black/lt magenta",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bd666c45a3a54b299c5d974b13133532.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift Neo - Running Shoes en black/lt magenta, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/lt magenta",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "5",
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26664",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Womens Boston Shearling — taupe",
+  "genero": "Mujer",
+  "precio": 208.0,
+  "precio_c": 7649,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9c1d886699494da5a28cb5e22067f9d5.png"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Womens Boston Shearling en taupe, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: taupe",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "7",
+   "6"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26665",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Go - Tennis Shoes — silver/gum/black",
+  "genero": "Mujer",
+  "precio": 90.01,
+  "precio_c": 3310,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7cfd7d1055864e6a9bb5fef41156f1ec.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Go - Tennis Shoes en silver/gum/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: silver/gum/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "6.5",
+   "8",
+   "6",
+   "7",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26666",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Sneakers Black Lifestyle Shoes HAWK257 — black",
+  "genero": "Mujer",
+  "precio": 100.74,
+  "precio_c": 3705,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/083dc64421f448f78a2f7c41a2af9d30.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/05c6c99511574a04a72be77c6a15693c.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2d5a49ddc0be4ff8b6df827d107fa33d.webp",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7665ed0a8faa45c7b187ad32ce54983d.webp"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26667",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift Lace — off noir/off noir",
+  "genero": "Mujer",
+  "precio": 149.01,
+  "precio_c": 5480,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/33385f2323e048a28ce1c6d3c3952d53.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift Lace en off noir/off noir, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: off noir/off noir",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "6"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26668",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Black Boston LEOI Sandals — black",
+  "genero": "Mujer",
+  "precio": 147.94,
+  "precio_c": 5440,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7d5bfba7701843b0b5fafda5e44155f7.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/be5c3a6d0544407ca5ce53c81d3daa66.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Black Boston LEOI Sandals en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 38",
+   "EU 36"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26669",
+  "marca": "PUMA",
+  "nombre": "PUMA F1 Speedcat Vegas Lace Up Sneakers",
+  "genero": "Mujer",
+  "precio": 79.66,
+  "precio_c": 2929,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/30931101_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/30931101_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/30931101_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/30931101_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA F1 Speedcat Vegas Lace Up Sneakers, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4",
+   "4.5",
+   "5",
+   "6.5",
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26670",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Street Canvas Sneaker — grey",
+  "genero": "Mujer",
+  "precio": 58.9,
+  "precio_c": 2166,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3d57101f1d0f4522bf4e69fdfa0a4e9d.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0a34f83f7c98415dadd0464e03a14a63.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/70f1701e4a6348a2b0e29811ccedf487.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c69e054d38db42f2a2e27ffa1834b2dd.jpg"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2 Little Kid"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26671",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift Mesh - Running Shoes — black/black/white",
+  "genero": "Mujer",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1ea2eaddf8124f359f1731601b7841c0.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift Mesh - Running Shoes en black/black/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/black/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26672",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston BS Mocca 660463 Women's — brown",
+  "genero": "Mujer",
+  "precio": 165.1,
+  "precio_c": 6071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b92428dfd30940cbb289c509fc1d86e7_8a19cb92-27f9-425c-8830-0d73332fa264.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c5488da55a3b43ba95ea4cc5488a5059_c9d81b62-32c7-44d7-a43d-016d8af9b5e8.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cf8db869640d454598cb715013cd4977.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/657a953c7b5c4d4aa56210c48acb9b3c.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston BS Mocca 660463 Women's en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 39",
+   "EU 40"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26673",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Ballet Mixed Feel Sneakers",
+  "genero": "Mujer",
+  "precio": 95.75,
+  "precio_c": 3521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40785101_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40785101_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40785101_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40785101_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Ballet Mixed Feel Sneakers, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26674",
+  "marca": "Converse",
+  "nombre": "Converse Womens Chuck Taylor All Star High — golden view/gold palm/black",
+  "genero": "Mujer",
+  "precio": 84.66,
+  "precio_c": 3113,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aa504a39b72e4949923b143bcdb53c74.png"
+  ],
+  "descripcion": "La lona más famosa del mundo: el Chuck Taylor de siempre, en cada color y para cada día.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: golden view/gold palm/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26675",
+  "marca": "Air",
+  "nombre": "Air Rift Black Flowers — black",
+  "genero": "Mujer",
+  "precio": 161.79,
+  "precio_c": 5950,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e262a70852e8411dba09d0db1787aa13.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f7d84843014d4922b9e22ab9de3fb9a1.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/387db299e7fd4c42b6f09a6d522ccc2b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/11539aa9aa1143b8b3665245a8c1d952.jpg"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Black Flowers en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26676",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Chunky Shearling Clogs Shoes — black",
+  "genero": "Mujer",
+  "precio": 213.36,
+  "precio_c": 7846,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b2e32430482b402eb08415f3396dc60e.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3504d909975b4623b7985dc62c354ab9.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Chunky Shearling Clogs Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 38",
+   "EU 41"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26677",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat OG Sneaker in Team Royal/White Suede | Women Low-Top — puma team royal/puma white",
+  "genero": "Mujer",
+  "precio": 107.19,
+  "precio_c": 3942,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f5d0467d56e549f5816d890e168fd795.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/34a84e2362b54061a0bf5413edf06843.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat OG Sneaker in Team Royal/White Suede | Women Low-Top en puma team royal/puma white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: puma team royal/puma white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "7.5",
+   "7",
+   "6",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26678",
+  "marca": "Air",
+  "nombre": "Air Rift Breathe Shoes — white",
+  "genero": "Mujer",
+  "precio": 128.6,
+  "precio_c": 4729,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6825b89e02744c9e8b47a96f9f0083d5.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a31d459725b64df0acbbf7f97d671f62.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/42e2d205408d4b2fb8f878524b586a97.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ee7ff9f1490647529bb8779d9cad60c3.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Breathe Shoes en white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26679",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Chunky Suede Leather Clog",
+  "genero": "Mujer",
+  "precio": 133.31,
+  "precio_c": 4902,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1028317_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1028317_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1028317_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1028317_4l.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Chunky Suede Leather Clog, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "37",
+   "40"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26680",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Croc — black",
+  "genero": "Mujer",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1336e4e061464fb5aa2b10c6d3d789e9.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/14e36b86a5564c21bb3b1c24f4f89fbf.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Croc en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "6.5",
+   "9",
+   "8.5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26681",
+  "marca": "Air",
+  "nombre": "Air Rift Mesh Shoes — black",
+  "genero": "Mujer",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/18a5714c7cb54003888b9d39fefe5af5.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b53cc11d769b4763a134817bf38ab2be.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/86ae10e0534f4698b1afaf40f3085b08.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/687a0656c62946439e426c496baa19e9.png"
+  ],
+  "descripcion": "El modelo de Air en tendencia mundial: Air Rift Mesh Shoes en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26682",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Essentials EVA Clog",
+  "genero": "Mujer",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1002314_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1002314_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1002314_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1002314_4l.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Essentials EVA Clog, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "43",
+   "44"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26683",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Croco Leather — warm white",
+  "genero": "Mujer",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/01296ba7ddc84bc9b263b0b3c11c2f7b.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Croco Leather en warm white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: warm white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "8",
+   "7.5",
+   "8.5",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26684",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift - Basketball Shoes — black/cool grey",
+  "genero": "Mujer",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ffdfe8046794aa29a95c4411e74f1da.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift - Basketball Shoes en black/cool grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/cool grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26685",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Narrow Suede Clog — brown",
+  "genero": "Mujer",
+  "precio": 154.35,
+  "precio_c": 5676,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4d27d8908e0a45298b10264161c136e6.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/33ec7a559adb4013b346a26d5de6d28c.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d91117d3eede49c5aa56210969ff4914.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1114f49a5f994304b3035436b14644ce.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Narrow Suede Clog en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 37",
+   "EU 38"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26686",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Wedge — blue/black",
+  "genero": "Mujer",
+  "precio": 154.38,
+  "precio_c": 5677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/803dfb97baeb4b9e9a5efc9151223d18.png",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/88b788397e354abfb7d9f262b8949be6.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Wedge en blue/black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: blue/black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "7",
+   "7.5",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26687",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift — black/cool grey",
+  "genero": "Mujer",
+  "precio": 159.74,
+  "precio_c": 5874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ffdfe8046794aa29a95c4411e74f1da_57f7e12f-7674-4414-a3df-0118893cfd0c.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift en black/cool grey, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black/cool grey",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26688",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Boston Shearling Suede Leather Clog",
+  "genero": "Mujer",
+  "precio": 203.0,
+  "precio_c": 7465,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1028299_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1028299_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1028299_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/1028299_4l.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Boston Shearling Suede Leather Clog, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "40",
+   "42"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26689",
+  "marca": "PUMA",
+  "nombre": "PUMA Speedcat Ballet Croc Sneakers",
+  "genero": "Mujer",
+  "precio": 95.75,
+  "precio_c": 3521,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40768001_1l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40768001_2l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40768001_3l.jpg",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40768001_4l.jpg"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Speedcat Ballet Croc Sneakers, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway verificado en tienda",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "8",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26690",
+  "marca": "Nike",
+  "nombre": "Nike Womens Air Rift — white/pure platinum/white",
+  "genero": "Mujer",
+  "precio": 116.83,
+  "precio_c": 4296,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5b8416231afd44bfb247bd5a2e5fd966.png"
+  ],
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Womens Air Rift en white/pure platinum/white, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: white/pure platinum/white",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26691",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Habana Boston LEOI Sandals — brown",
+  "genero": "Mujer",
+  "precio": 147.94,
+  "precio_c": 5440,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fcb6f435dca24caebf8d26c31c7e0a99.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9c0b63dc493543b4a4fa37681e835faf.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Habana Boston LEOI Sandals en brown, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: brown",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 37",
+   "EU 38"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26692",
+  "marca": "PUMA",
+  "nombre": "PUMA Womens Speedcat Cat — gum/matte bronze",
+  "genero": "Mujer",
+  "precio": 132.92,
+  "precio_c": 4888,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8a80ff2419004d3b9217a353ac10c434_6aa24862-65b2-467c-b97e-1abca3ecf841.png"
+  ],
+  "descripcion": "El modelo de PUMA en tendencia mundial: PUMA Womens Speedcat Cat en gum/matte bronze, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: gum/matte bronze",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "6.5",
+   "7",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-26693",
+  "marca": "Birkenstock",
+  "nombre": "Birkenstock Professional Boston BS Leather Clog — black",
+  "genero": "Mujer",
+  "precio": 106.1,
+  "precio_c": 3902,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9a16a10ccba94289ad6d51ee62c38805.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/28ef69b3589446898adfaf024077408b.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b2a3f8b137464743afa781b0188e54a0.jpg",
+   "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/58f4b2b4ab5e42bbacfdb0b7931230eb.jpg"
+  ],
+  "descripcion": "El modelo de Birkenstock en tendencia mundial: Birkenstock Professional Boston BS Leather Clog en black, cómodo y versátil para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "EU 37",
+   "EU 38"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-26694",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 (Big Kid) — Nimbus Cloud/White",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71IlIrG1PTL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71ViGSQoIxL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/617irI0rKjL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71-EzAXrBKL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Nimbus Cloud/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6.5",
+   "7"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26695",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 Bungee Lace (Infant/Toddler) — Magic Blue/Oxford Blue",
+  "genero": "Niños",
+  "precio": 58.79,
+  "precio_c": 2162,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81F1isHOl5L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71EgYxrfnJL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71kNIOu8BOL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81rXahbylBL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Magic Blue/Oxford Blue",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "3",
+   "4"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26696",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 Bungee Lace (Infant/Toddler) — Neptune Grey/Taro",
+  "genero": "Niños",
+  "precio": 76.82,
+  "precio_c": 2825,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81n1Ot-3zWL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/717Gfi--SBL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71LN9MPMGbL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/817Du+RmD6L._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Neptune Grey/Taro",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "3",
+   "4"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26697",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 Core (Big Kid) — Grey/White",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71EAlryCkWL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71bf1KPeYAL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/610hDw645PL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71opstQArDL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Grey/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26698",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 Core Hook & Loop (Little Kid) — Nimbus Cloud/White",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/810+0aPf6DL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71V0o6Vl91L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81dsPcdmRnL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81OnW0sLzPL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Nimbus Cloud/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12.5",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26699",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 Core Hook & Loop (Little Kid) — Rain Cloud/Pink Haze 1",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71TDmkQfc7L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71ZnvTA0sAL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61WGsMNpsML._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71rBfLbGZoL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Rain Cloud/Pink Haze 1",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26700",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 Core (Little Kid) — Grey/White",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81WTIuhw5nL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71OCHO2PFML._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71nDgxPHCyL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81c+HHUBjeL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Grey/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26701",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 Lace (Big Kid) — Heron Blue/Sea Salt",
+  "genero": "Niños",
+  "precio": 89.14,
+  "precio_c": 3278,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81BUs86SYLL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71GR+-N42IL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81ojNqCO3+L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81lcAEbhZcL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Heron Blue/Sea Salt",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26702",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 Lace (Little Kid) — Atlantic Blue/Clementine",
+  "genero": "Niños",
+  "precio": 82.38,
+  "precio_c": 3029,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81rEpKPrr9L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/711ghOcwYeL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71uTG6-Jn+L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81EnWwkMyDL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Atlantic Blue/Clementine",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "2",
+   "2.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26703",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 (Little Kid) — Inkwell/White",
+  "genero": "Niños",
+  "precio": 78.01,
+  "precio_c": 2869,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71zrgmByO0L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71CM72mUUUL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71V8dhMgJ0L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71kFILHKzZL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Inkwell/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26704",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 (Little Kid) — Nimbus Cloud/White",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81J6yoOrUnL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71E9Q5YUeVL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81t0b++zKOL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81qclAovthL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Nimbus Cloud/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26705",
+  "marca": "New Balance",
+  "nombre": "New Balance 574 New-B Hook-and-Loop (Infant/Toddler) — Atlantic Blue/Clementine",
+  "genero": "Niños",
+  "precio": 74.24,
+  "precio_c": 2730,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71tO80JE6iL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/612ektEiYJL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61he4TehYcL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71Pnjod+mnL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Atlantic Blue/Clementine",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "2",
+   "3"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26706",
+  "marca": "New Balance",
+  "nombre": "New Balance 574v1 (Big Kid) — Twilight Haze/Sea Stone",
+  "genero": "Niños",
+  "precio": 95.79,
+  "precio_c": 3523,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71c2N6EJvYL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71bSgx5jsbL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71Rnwcvl20L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71szo8AKfhL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El clásico atemporal de New Balance: ante y malla con la mediasuela ENCAP, el retro más versátil de la marca.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Twilight Haze/Sea Stone",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26707",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids B. Racer (Infant/Toddler) — Royal/Red",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71iZnYdz3TL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71AJW8UxmlL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71mWXRB6t6L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71FUuKvx06L._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El B. Racer (Infant/Toddler) de Tsukihoshi Kids en Royal/Red: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Royal/Red",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26708",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids B. Racer (Infant/Toddler) — White/Pink",
+  "genero": "Niños",
+  "precio": 74.3,
+  "precio_c": 2732,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/61mNiA3oRTL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/616udaT+VbL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61BMj37X2hL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61WwkkGUO1L._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El B. Racer (Infant/Toddler) de Tsukihoshi Kids en White/Pink: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: White/Pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "3"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26709",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids B.Storm (Toddler) — Silver/Gray",
+  "genero": "Niños",
+  "precio": 90.38,
+  "precio_c": 3324,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/816QFPFTFvL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71ScETuY0RL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/718Bjif1JrL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71OgPN2mO0L._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El B.Storm (Toddler) de Tsukihoshi Kids en Silver/Gray: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Silver/Gray",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26710",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids B.Storm (Toddler) — Steel/Cobalt",
+  "genero": "Niños",
+  "precio": 90.38,
+  "precio_c": 3324,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71SN8HVoTJL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71heucJTWFL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61VOHMgFBtL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/715NjwYXBnL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El B.Storm (Toddler) de Tsukihoshi Kids en Steel/Cobalt: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Steel/Cobalt",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "5",
+   "5.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26711",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids Charge BTS (Little Kid/Big Kid) — White/White",
+  "genero": "Niños",
+  "precio": 90.38,
+  "precio_c": 3324,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/61vI1C81BPL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61sInbQ+y5L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61JViHu-JRL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61QixhxE3gL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El Charge BTS (Little Kid/Big Kid) de Tsukihoshi Kids en White/White: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: White/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "1.5",
+   "2",
+   "2.5",
+   "3"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26712",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids Charge BTS (Toddler/Little Kid) — Black/Black",
+  "genero": "Niños",
+  "precio": 85.02,
+  "precio_c": 3127,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71B6xWj6e9L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71rboiNd9TL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/61rsVQnElEL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71XTTRaNfkL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El Charge BTS (Toddler/Little Kid) de Tsukihoshi Kids en Black/Black: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Black/Black",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26713",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids Court (Toddler/Little Kid) — Gold/White",
+  "genero": "Niños",
+  "precio": 79.66,
+  "precio_c": 2929,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81fCJcxWTNL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71JSK28z07L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71X8jqf-uNL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71elWuibS7L._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El Court (Toddler/Little Kid) de Tsukihoshi Kids en Gold/White: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Gold/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "10"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26714",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids Court (Toddler/Little Kid) — Green/White",
+  "genero": "Niños",
+  "precio": 79.66,
+  "precio_c": 2929,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71xs3iiod+L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71YrGyY1f-L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71CEqzS3bgL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71YMIrIyO5L._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El Court (Toddler/Little Kid) de Tsukihoshi Kids en Green/White: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Green/White",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "10"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26715",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids Glitz (Toddler/Little Kid) — Rose/Lavender",
+  "genero": "Niños",
+  "precio": 95.75,
+  "precio_c": 3521,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81YQf6WoMfL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/818q+j3ZWzL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81dvCeeXoeL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/81KN1H2yLDL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El Glitz (Toddler/Little Kid) de Tsukihoshi Kids en Rose/Lavender: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Rose/Lavender",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26716",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids Jet (Toddler/Little Kid) — Charcoal/Sea",
+  "genero": "Niños",
+  "precio": 90.38,
+  "precio_c": 3324,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71O1SBn+PBL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/716ZHHKpUTL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71DizAfGpyL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71sxTtm7B3L._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El Jet (Toddler/Little Kid) de Tsukihoshi Kids en Charcoal/Sea: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Charcoal/Sea",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-26717",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids Jet (Toddler/Little Kid) — Pink/Pink",
+  "genero": "Niños",
+  "precio": 90.38,
+  "precio_c": 3324,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71K+RwOyWdL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71Zsx-AKnBL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71FRkoORQxL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71gonbUNZUL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El Jet (Toddler/Little Kid) de Tsukihoshi Kids en Pink/Pink: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Pink/Pink",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "7.5",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26718",
+  "marca": "Tsukihoshi Kids",
+  "nombre": "Tsukihoshi Kids Mako H&L 2 (Little Kid/Big Kid) — Orange/Navy",
+  "genero": "Niños",
+  "precio": 101.11,
+  "precio_c": 3718,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/716YSebx9kL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71F2Q9iKkpL._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71pb3Vgzf-L._AC_UY1000_.jpg",
+   "https://m.media-amazon.com/images/I/71S-Fa6JHiL._AC_UY1000_.jpg"
+  ],
+  "descripcion": "El Mako H&amp;L 2 (Little Kid/Big Kid) de Tsukihoshi Kids en Orange/Navy: el favorito de los niños, cómodo y resistente para todos los días.",
+  "detalles": [
+   "Modelo en tendencia según los tops de moda vigentes",
+   "Colorway: Orange/Navy",
+   "Tallas verificadas en la tienda"
+  ],
+  "tallas": [
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
+  ],
+  "categoria": "Deportivos",
   "subcat": "niño"
  }
 ];
