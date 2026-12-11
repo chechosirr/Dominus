@@ -2067,13 +2067,32 @@ function doLogout(){
   function go(){
    var v = inp.value.trim();
    document.getElementById('q').value = v;
-   document.getElementById('shop-h1').textContent = v ? ('Resultados: ' + v) : 'Zapatos';
    document.getElementById('q-btn').click();
+   document.getElementById('catlist').style.display = 'none';
+   document.body.classList.remove('en-cats'); document.body.classList.add('en-cat');
+   document.getElementById('shop-h1').textContent = v ? ('Resultados: ' + v) : 'Zapatos';
+   window.__busqActiva = true;
    window.scrollTo(0,0);
   }
   btn.addEventListener('click', go);
   inp.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); go(); } }); /* Sergio 2026-12-11: busca con el boton Buscar Y tambien al presionar Enter. */
  }
+ document.addEventListener('click', function(e){
+  if(!window.__busqActiva) return;
+  if(!e.target.closest || !e.target.closest('#shop-back')) return;
+  var cw = document.getElementById('cartwrap'), dt = document.getElementById('detail');
+  if((cw && cw.classList.contains('open')) || (dt && dt.classList.contains('open'))) return;
+  e.stopPropagation(); e.preventDefault();
+  window.__busqActiva = false;
+  document.getElementById('q').value = '';
+  document.getElementById('q-btn').click();
+  document.getElementById('catlist').style.display = '';
+  document.body.classList.remove('en-cat'); document.body.classList.add('en-cats');
+  window.scrollTo(0,0);
+ }, true);
+ document.addEventListener('click', function(e){
+  if(e.target.closest && (e.target.closest('[data-catname]') || e.target.closest('.cat-card'))) window.__busqActiva = false;
+ });
  var obs = new MutationObserver(function(){ inyectar(); });
  obs.observe(cl, { childList:true, subtree:true });
  inyectar();
