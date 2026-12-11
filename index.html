@@ -213,6 +213,23 @@ button.login-cta-h{font-family:inherit;cursor:pointer;border:0}
 </style>
 <link rel="prefetch" href="cuenta.html">
 <link rel="prefetch" href="zapatos.html">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== MENU DESPLEGABLE IGUAL AL DE RAGER (orden Sergio 2026-12-11, PUBLICADO): en telefono cajon desde la derecha con fondo atenuado; en PC pantalla completa con enlaces centrados; letra Copperplate/Cinzel; Cerrar sesion en rojo ===== */
+.menu{display:flex!important;position:fixed;inset:0;z-index:4000;background:rgba(0,0,0,.78);justify-content:flex-end;padding:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .32s ease,visibility 0s linear .32s;border:0!important;border-radius:0;box-shadow:none;min-width:0}
+.menu.open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .32s ease}
+.menu-panel{width:min(72vw,290px);min-height:100vh;min-height:100dvh;background:#030609;padding:78px 18px 38px;display:flex;flex-direction:column;gap:28px;align-content:start;box-sizing:border-box}
+.menu a{display:block;padding:0;border:0;border-bottom:0!important;font-family:Copperplate,"Copperplate Gothic Light","Copperplate Gothic",Cinzel,serif;font-size:clamp(22px,6vw,29px);font-weight:400;color:#f5f5f7!important;text-decoration:none;letter-spacing:.02em;line-height:1.2;text-align:left}
+.menu a:hover{opacity:.75}
+.menu a#menu-logout{color:#ff5252!important}
+.menu-close{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));width:42px;height:42px;border:1px solid #fff;background:transparent;color:#fff;font-size:28px;cursor:pointer;line-height:1;z-index:1}
+@media (min-width:761px){
+ .menu{background:rgba(2,4,7,.98);align-items:center;justify-content:center}
+ .menu-panel{width:auto;min-height:0;background:transparent;padding:30px;align-items:center;gap:30px}
+ .menu a{font-size:clamp(36px,6vw,78px);font-weight:900;text-align:center}
+ .menu-close{right:max(35px,env(safe-area-inset-right));top:max(35px,env(safe-area-inset-top));width:54px;height:54px;font-size:34px}
+}
+</style>
 </head>
 <body>
 <script>
@@ -248,6 +265,8 @@ button.login-cta-h{font-family:inherit;cursor:pointer;border:0}
  <div class="menu-wrap">
  <button id="menu-btn" aria-label="Menú">☰</button>
  <nav class="menu" id="menu">
+      <button class="menu-close" type="button" aria-label="Cerrar menú" onclick="this.parentElement.classList.remove('open')">✕</button>
+      <div class="menu-panel">
  <a href="index.html">Inicio</a>
  <a href="zapatos.html">Zapatos</a>
  <!-- OCULTO 2026-11-04 (orden de Sergio: Comercios Nacionales en pausa, recuperable): <a href="revendedores.html">Comercios Nacionales</a> -->
@@ -256,7 +275,8 @@ button.login-cta-h{font-family:inherit;cursor:pointer;border:0}
  <a href="#" onclick="return DominusChatOpen(event)">Ayuda</a>
  <a href="#" onclick="return DominusChatOpenHistory(event)">Mis chats</a>
  <a href="#" id="menu-logout" style="display:none;color:#ff7b7b" onclick="return doLogout()">Cerrar sesión</a>
- </nav>
+ </div>
+    </nav>
  </div>
 </header>
 <script>
@@ -696,5 +716,9 @@ document.addEventListener('click', function(e){ var m = document.getElementById(
 </script>
 <!-- ===== DOMINUS · BOT FLOTANTE IA «EMILIO» · fin ===== -->
 
+<script>
+/* El menu desplegable se muda al final del body: si el header crea un bloque contenedor (backdrop-filter/transform), un panel position:fixed dentro del header quedaria recortado a la altura del header. */
+(function(){ var m = document.getElementById('menu') || document.getElementById('ddnav'); if(m && m.parentElement && m.parentElement.tagName !== 'BODY'){ document.body.appendChild(m); } })();
+</script>
 </body>
 </html>
