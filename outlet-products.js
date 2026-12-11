@@ -69267,5 +69267,99 @@ var ZAPATOS = [
    "13"
   ],
   "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26116",
+  "marca": "Salomon",
+  "nombre": "Salomon Genesis — Black / French Blue / Cherry Tomato",
+  "genero": "Hombre",
+  "precio": 122.61,
+  "precio_c": 4509,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71a+IrlcAcL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "El Genesis de Salomon es un zapato de trail running con suela Contagrip y amortiguación para senderos técnicos. En oferta en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica transpirable",
+   "Amortiguación para terrenos irregulares"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11.5",
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26117",
+  "marca": "Salomon",
+  "nombre": "Salomon Aero Blaze — White / Black / Cyclamen",
+  "genero": "Mujer",
+  "precio": 115.11,
+  "precio_c": 4233,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/7139RQGMxOL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "El Aero Blaze de Salomon es un zapato de running ligero para asfalto, con retorno de energía para entrenamientos diarios. En oferta en Zappos en este color.",
+  "detalles": [
+   "Diseño ligero para running en asfalto",
+   "Amortiguación con retorno de energía",
+   "Capellada transpirable"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26118",
+  "marca": "Salomon",
+  "nombre": "Salomon X Ultra 360 Low — Green Milieu",
+  "genero": "Mujer",
+  "precio": 118.56,
+  "precio_c": 4360,
+  "fotos": [
+   "https://www.sportsmans.com/medias/salomon-womens-x-ultra-360-low-hiking-shoes-green-milieu-size-7-1890864-1.jpg?context=bWFzdGVyfGltYWdlc3w3NTk1N3xpbWFnZS9qcGVnfGFEY3lMMmd6TUM4eE1qWTVPVFV4TlRreE1qSXlNaTh4TWpBd0xXTnZiblpsY25OcGIyNUdiM0p0WVhSZlltRnpaUzFqYjI1MlpYSnphVzl1Um05eWJXRjBYM050ZHkweE9Ea3dPRFkwTFRFdWFuQm58YWQxZjQzMjllYmU0ZjYyYjI0ODkyYmMwZmY1YjZlZWI0ZmI4MWFjMDhiOWJkY2RlOGQ5ODU5NGQ2NjQ2MWQ0YQ"
+  ],
+  "descripcion": "El X Ultra 360 de Salomon es un zapato bajo de senderismo con suela Contagrip y ajuste seguro para caminatas y trail ligero. En liquidación en Sportsman's Warehouse, solo talla 7 en este color.",
+  "detalles": [
+   "Suela Contagrip para senderos mixtos",
+   "Sistema de ajuste rápido Quicklace",
+   "Solo talla 7 disponible en el color en liquidación"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26119",
+  "marca": "Salomon",
+  "nombre": "Salomon XA Pro 3D V9 — Grey Turquoise",
+  "genero": "Mujer",
+  "precio": 118.56,
+  "precio_c": 4360,
+  "fotos": [
+   "https://www.sportsmans.com/medias/salomon-womens-xa-pro-3d-v9-low-trail-running-shoes-grey-turquoise-size-10-1890870-1.jpg?context=bWFzdGVyfGltYWdlc3wxMjg3MzR8aW1hZ2UvanBlZ3xhR1k0TDJneE9TOHhNemcyT0RJMU1Ea3lNekF6T0M4eE1qQXdMV052Ym5abGNuTnBiMjVHYjNKdFlYUmZZbUZ6WlMxamIyNTJaWEp6YVc5dVJtOXliV0YwWDNOdGR5MHhPRGt3T0Rjd0xURXVhbkJufGI5NmEwZDE5ZTRmOWJjYTI5MWNjNzUzZmRiYWYwY2VhMGRhNDlhNTJlYjllZDI5NTJiM2Q4MzY3ZDRiMWFiOTQ"
+  ],
+  "descripcion": "El XA Pro 3D V9 de Salomon es un clásico del trail running: chasis 3D estable, suela Contagrip y protección integral. En liquidación en Sportsman's Warehouse, solo talla 10 en este color.",
+  "detalles": [
+   "Chasis 3D Advanced para estabilidad",
+   "Suela Contagrip todo terreno",
+   "Solo talla 10 disponible en el color en liquidación"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Deportivos"
  }
 ];
