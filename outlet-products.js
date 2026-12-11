@@ -86699,7 +86699,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a6e42a6a0fbb45259b479d20f9234b4f_af2ac0dd-617e-497c-b124-5713935ecc1b.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/52b77e06f8e947a39467949913e6ec54_20b3c102-10af-4ab4-87f2-734aaa2cab88.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Men's Dunk Low Se Splash Sneaker In Baltic Blue/deep Royal Blue-Total Orange, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Dunk Low Se Splash Sneaker In Baltic Blue/deep Royal Blue-Total Orange, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86723,7 +86723,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0ac4dc4eb94f482e9cbf49b99177cc7d.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b215134262674a559ea9acae839d84b1.png"
   ],
-  "descripcion": "El modelo de 2127 en tendencia mundial: Men's Air Force 1 '07 LX Vibram Shoes, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Air Force 1 '07 LX Vibram Shoes, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86759,7 +86759,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bfuabawztehaq0l95ayn.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/qfe9caecwebhgbvids1k.jpg"
   ],
-  "descripcion": "El modelo de R2348 en tendencia mundial: Nike Air Force 1 Low Retro PRM Bomber Grey / Bomber Grey - Black  IM3078-002 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Force 1 Low Retro PRM Bomber Grey / Bomber Grey - Black  IM3078-002 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86783,7 +86783,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/y1vmikj120qglezw9kmv.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/xeg2gduckskxzhkga1g2.jpg"
   ],
-  "descripcion": "El modelo de R2348 en tendencia mundial: Saucony Progrid Omni 9 Ivory / Pollen  S70832-4 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Saucony en tendencia mundial: Saucony Progrid Omni 9 Ivory / Pollen  S70832-4 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86808,7 +86808,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/06933b0e8a1c4378b21877599e34544a.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/93cc70e2797749d4a0ea37fc4e57197d.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Men's Dunk Low Sneakers In Black Amber Brown, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Dunk Low Sneakers In Black Amber Brown, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86832,7 +86832,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0976c30f8c4e42eaa6a10ad0ab0353b3.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9818cacd7c4945a0b1758cdeba012e4f.jpg"
   ],
-  "descripcion": "El modelo de R2808 en tendencia mundial: Nike Air Foamposite Pro Black / Voltage Yellow  HF0794-002 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Foamposite Pro Black / Voltage Yellow  HF0794-002 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86856,7 +86856,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/89d7708da922fdf9.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fc1b5ecef381436a.jpg"
   ],
-  "descripcion": "El modelo de R2808 en tendencia mundial: Nike Air Jordan 1 Mid White / Deep Royal Blue  DQ8426-102 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Jordan en tendencia mundial: Nike Air Jordan 1 Mid White / Deep Royal Blue  DQ8426-102 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86878,7 +86878,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a7e8e2b94de0481eb6fdac136b3c205d_2a7f0159-89ab-47d8-b2cb-d62f9fda26dc.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/320574c6f05b4919889e9d1643db1de6_b97d9748-4140-4cab-9565-018098000b2f.jpg"
   ],
-  "descripcion": "El modelo de 2735 en tendencia mundial: Vans Old Skool Classic Sneaker in Navy/Blue/White | Men Low-Top, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Old Skool Classic Sneaker in Navy/Blue/White | Men Low-Top, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86902,7 +86902,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/facec9c89b2e4df592705798ff08b34c.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f7acadda8a504cdca2abcfe398919f17.jpg"
   ],
-  "descripcion": "El modelo de 2735 en tendencia mundial: adidas Samba OG Sneakers in Grey/White/Gum | Men Low-Top, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Samba OG Sneakers in Grey/White/Gum | Men Low-Top, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86931,7 +86931,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6c9c26be4d6ce5a2.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/89f64a88207da3f4.jpg"
   ],
-  "descripcion": "El modelo de R2808 en tendencia mundial: Nike Air Force 1 '01 College Grey / College Grey  IV6999-001 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Force 1 '01 College Grey / College Grey  IV6999-001 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86964,7 +86964,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/48882c9992574a26ae5ea769f20da882.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/88de1c8e6d674fc690e56b5e3b8d4471.png"
   ],
-  "descripcion": "El modelo de 2937 en tendencia mundial: Men's ProGrid Omni 9 Fossil Splash, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Saucony en tendencia mundial: Men's ProGrid Omni 9 Fossil Splash, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -86988,7 +86988,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/66c2359931b745fb84525443914c9eed.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f721937e37274f18bc49394ebdcda52c.jpg"
   ],
-  "descripcion": "El modelo de 2735 en tendencia mundial: adidas Samba JP Sneakers in Glory Grey | Men Low-Top, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Samba JP Sneakers in Glory Grey | Men Low-Top, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87012,7 +87012,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/767cc08077a24a92a1412df8d792a7b9.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/361bccaa78004dcf8d5dc8f294ecd4cc.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Men's Progrid Omni 9 Sneakers In Brown Navy, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Saucony en tendencia mundial: Men's Progrid Omni 9 Sneakers In Brown Navy, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87037,7 +87037,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/795623a04e04bd05.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/836beae70785846c.jpg"
   ],
-  "descripcion": "El modelo de R2808 en tendencia mundial: Nike Air Jordan 1 Mid Black / Squadron Blue - Aura - White  DQ8426-002 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Jordan en tendencia mundial: Nike Air Jordan 1 Mid Black / Squadron Blue - Aura - White  DQ8426-002 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87061,7 +87061,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/69a73872702343e08cf9e75915872fac.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6f3b6c8f0d784d53864b72cf537d641a.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Men's Progrid Omni 9 Armor Sneakers In Brown / Wine, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Saucony en tendencia mundial: Men's Progrid Omni 9 Armor Sneakers In Brown / Wine, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87085,7 +87085,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/jaaje5nv6kw6epnq881g.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/kylf3knleomgfpxa3dne.jpg"
   ],
-  "descripcion": "El modelo de R2348 en tendencia mundial: Vans Old Skool Summer Linen Rainy Day  VN0005UFJ92 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Vans en tendencia mundial: Vans Old Skool Summer Linen Rainy Day  VN0005UFJ92 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87109,7 +87109,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/46be212bc5da6433.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d59e74b65e82f01e.jpg"
   ],
-  "descripcion": "El modelo de R2808 en tendencia mundial: Nike Air Force 1 '01 Light Army / Black - Sail  IV4501-300 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Nike Air Force 1 '01 Light Army / Black - Sail  IV4501-300 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87138,7 +87138,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3b21fefee1434622a4b12d1e47664d7f.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b29f60a7bd6a4f9d804b996ebfb25345.png"
   ],
-  "descripcion": "El modelo de 2127 en tendencia mundial: Men's Air Max 270 Shoes, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Air Max 270 Shoes, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87191,7 +87191,7 @@ var ZAPATOS = [
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d43029ec54d74a48b5f53df8f328e09e_975c38e6-c77b-432a-b361-8e5679f81ace.png"
   ],
-  "descripcion": "El modelo de 6457 en tendencia mundial: Jordan Mens Retro 4 Hydro, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan Mens Retro 4 Hydro, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87217,7 +87217,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c9fde251e7544177a8bf8d28f5cf94e0.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ef8a207eb1c64088b5f08b7324c42403.jpg"
   ],
-  "descripcion": "El modelo de 2937 en tendencia mundial: Men's Air Foamposite One Stranger Things, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Air Foamposite One Stranger Things, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87263,7 +87263,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2ce01bb4a39746c3917175b85cf42227.webp",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f2e6e136630d444f9f7d1a2070f15f50.webp"
   ],
-  "descripcion": "El modelo de 2718 en tendencia mundial: Men's Vans Old Skool Pig VN000CP5G0Z Sneakers Gray Suede Platform Shoes HTAT171, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Vans en tendencia mundial: Men's Vans Old Skool Pig VN000CP5G0Z Sneakers Gray Suede Platform Shoes HTAT171, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87287,7 +87287,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2fe6da59eb87466c93451ff751f6b24d.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8a9f1ed82b5c4ff0812333fd53109cef.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Men's Dunk Low Sneakers In Campfire Orange, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Dunk Low Sneakers In Campfire Orange, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87311,7 +87311,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/24b6371851f643838531c2242cea7c3a.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/87bced65256e4996912c92f13983e6e2.jpg"
   ],
-  "descripcion": "El modelo de 2735 en tendencia mundial: adidas Samba OG Sneakers in Navy/Off White/Gum | Men Low-Top, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de adidas en tendencia mundial: adidas Samba OG Sneakers in Navy/Off White/Gum | Men Low-Top, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87338,7 +87338,7 @@ var ZAPATOS = [
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/21ff198f67174c9b84c0ce04a99212de_1f5d3df0-6a2d-4547-a356-2ed72714e331.png"
   ],
-  "descripcion": "El modelo de 6458 en tendencia mundial: Jordan Mens Retro 11 Hydro, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Jordan en tendencia mundial: Jordan Mens Retro 11 Hydro, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87400,7 +87400,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0355721495714249b0d74a3822a92dbd.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9cb83680f3f241d881f2090fe0861cf1.jpg"
   ],
-  "descripcion": "El modelo de R2808 en tendencia mundial: Nike Air Jordan 1 Low SE Black / Olive Grey - Light Wild Mango  IB7109-005 Men's, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Jordan en tendencia mundial: Nike Air Jordan 1 Low SE Black / Olive Grey - Light Wild Mango  IB7109-005 Men's, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87424,7 +87424,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/27d59b4770c846829d0f171e1fb4f34c.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7abe2e9ffb3e4e86b5a8655eba301ad3.png"
   ],
-  "descripcion": "El modelo de 2937 en tendencia mundial: Men's Dunk Low Retro SE Deep Royal Blue Gum, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Dunk Low Retro SE Deep Royal Blue Gum, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87448,7 +87448,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3ddf120fd1334d8bb3f1363b68dcd394.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c8974c26b90d488bb80aef17d23c142d.jpg"
   ],
-  "descripcion": "El modelo de 2937 en tendencia mundial: Men's Dunk Low Psychic Blue, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Dunk Low Psychic Blue, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87472,7 +87472,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/de6e9246079d418c8fafbea9ffb624ca.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9ec6d209b85e4226b7f0d52d7709b352.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Men's Dunk Low Sneakers In Black White, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Dunk Low Sneakers In Black White, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87496,7 +87496,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/859ed6ad7a3148fab7cc5555b19e129f.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6912d1d7cc1f48d09dc2f4cbc55c307d.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Men's Skate Old Skool Shoe In Navy White, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Vans en tendencia mundial: Men's Skate Old Skool Shoe In Navy White, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87520,7 +87520,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bf103cab79494ec89d134c7974ca3f43.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e92d5121ddc54cdd84900a082c098368.jpg"
   ],
-  "descripcion": "El modelo de 2937 en tendencia mundial: Men's Air Force 1 Low '07 Light Bone Metallic Silver, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Men's Air Force 1 Low '07 Light Bone Metallic Silver, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87581,7 +87581,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/982e55514ed541b7904ac4978174683d.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1df60eddb2a3460b8d79a148bc16279d.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Women's Sambae Sneakers In White/black/gum, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de adidas en tendencia mundial: Women's Sambae Sneakers In White/black/gum, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87605,7 +87605,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/139a714e9396431eacf277de2cd25eca.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/39581dca8d9348d68d2ac85cdf5944e7.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Women's Sabrina 1 Sneakers In Blue/black/white, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Women's Sabrina 1 Sneakers In Blue/black/white, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87655,7 +87655,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7af9e89255a94e1b87a2357ba6bf12c4.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/202785f617a240888681da7380a2b340.png"
   ],
-  "descripcion": "El modelo de 2127 en tendencia mundial: Women's Dunk Low Shoes, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Women's Dunk Low Shoes, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87717,7 +87717,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/620d8afd44a4459f94672f2a85820e82.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5ce2807f6f9a4efe948ee6cd2dc1db26.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Women's Caitlin Wedge Sandals In Black, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Women's Caitlin Wedge Sandals In Black, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87742,7 +87742,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/12df8292ed2549759781920c1df3b75a.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f8208cbae5a04e1c8bb85bc9d579b7ed.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Women's Chuck Taylor All Star High Sneaker In Vintage White/red/egret, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Converse en tendencia mundial: Women's Chuck Taylor All Star High Sneaker In Vintage White/red/egret, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87787,7 +87787,7 @@ var ZAPATOS = [
   "fotos": [
    "https://m.media-amazon.com/images/I/61dk4rB562L._SX700_.jpg"
   ],
-  "descripcion": "El modelo de VIONIC en tendencia mundial: Caitlin, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Caitlin, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87813,7 +87813,7 @@ var ZAPATOS = [
   "fotos": [
    "https://m.media-amazon.com/images/I/71Fof4BMRQL._SX700_.jpg"
   ],
-  "descripcion": "El modelo de Sofft en tendencia mundial: Sabrina, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Sabrina, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87885,7 +87885,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0408/9909/files/AdidasxAvavavWomen_sDeconSuperstar-CoreBlack-Ivory-OffWhite-KI0733-12-GRAYBG_18b856a2-9001-4c52-aee4-15c2117422ad.jpg",
    "https://cdn.shopify.com/s/files/1/0408/9909/files/AdidasxAvavavWomen_sDeconSuperstar-CoreBlack-Ivory-OffWhite-KI0733-14-GRAYBG_c7380fec-2645-4c95-812a-0be006124154.jpg"
   ],
-  "descripcion": "El modelo de adidas Originals en tendencia mundial: Adidas Originals x Avavav Women's Superstar - Core Black/Ivory/Off White, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de adidas en tendencia mundial: Adidas Originals x Avavav Women's Superstar - Core Black/Ivory/Off White, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87910,7 +87910,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0408/9909/files/Women_sSpeedcatEtoile-Green-Gum-407673-01-11--GRAYBG_80f470ae-1466-4c16-96a6-85c57bba8dfb.jpg",
    "https://cdn.shopify.com/s/files/1/0408/9909/files/Women_sSpeedcatEtoile-Green-Gum-407673-01-10--GRAYBG_26fa0913-f7bb-4d57-a267-61f1b6e7b729.jpg"
   ],
-  "descripcion": "El modelo de Puma en tendencia mundial: Women's Speedcat Etoile - Green/Gum, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de PUMA en tendencia mundial: Women's Speedcat Etoile - Green/Gum, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87935,7 +87935,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0408/9909/files/Women_sSpeedcatBalletMixedFeel-PumaBlack-CashewBrown-LightLavender-407851-01-9-GRAYBG_c815c8c6-5b28-4143-9a43-b414b5149eac.jpg",
    "https://cdn.shopify.com/s/files/1/0408/9909/files/Women_sSpeedcatBalletMixedFeel-PumaBlack-CashewBrown-LightLavender-407851-01-11-GRAYBG_0100c261-d25b-4d9e-a58e-d2d332524e77.jpg"
   ],
-  "descripcion": "El modelo de Puma en tendencia mundial: Women's Speedcat Ballet Mixed Feel - PUMA Black/Cashew Brown/Light Lavender, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de PUMA en tendencia mundial: Women's Speedcat Ballet Mixed Feel - PUMA Black/Cashew Brown/Light Lavender, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87958,7 +87958,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2a645ad1578b422a97f1cf64cd34363d.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/73c1c23d765543a39db0b913dfed5837.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Women's Chuck Taylor All Star Madison Mid Sneaker In Blueberry Ice/white/black, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Converse en tendencia mundial: Women's Chuck Taylor All Star Madison Mid Sneaker In Blueberry Ice/white/black, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -87980,7 +87980,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bcfe99ce3ae148ccafbd3802e76f5537.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bfda55448b504ae3b72ece3be6b71641.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Women's Chuck Taylor All Star Low Sneaker In Black/red/egret, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Converse en tendencia mundial: Women's Chuck Taylor All Star Low Sneaker In Black/red/egret, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -88252,7 +88252,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/16345e68c86e4ae4b71cafc581e2c0ec.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1cf97b2e5bd54f949502b33c050c47cf_307f1ade-f68e-4e0f-a40a-5337ba35d050.jpg"
   ],
-  "descripcion": "El modelo de 2244 en tendencia mundial: Women's Dunk Low Shoes In Sail Metallic Silver, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Women's Dunk Low Shoes In Sail Metallic Silver, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -88276,7 +88276,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3a8f1064362248fab3015dfad9219941.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/06b1934061954f4e8bbe3c3305fd6457.png"
   ],
-  "descripcion": "El modelo de 2937 en tendencia mundial: Women's Jordan 1 Retro Low OG Banned, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Jordan en tendencia mundial: Women's Jordan 1 Retro Low OG Banned, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -88297,7 +88297,7 @@ var ZAPATOS = [
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/35ad4ec64cdc45fb970c67f400e23eef_d4b134bb-a002-4efd-a94b-ff500061e66b.png"
   ],
-  "descripcion": "El modelo de 6458 en tendencia mundial: Womens adidas Samba OG Cracked Metallic - Shoes, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de adidas en tendencia mundial: Womens adidas Samba OG Cracked Metallic - Shoes, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -88324,7 +88324,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/24d5bc219fa14e58a7fbd559ce27c858_d7ee08f6-56c0-4495-8b7c-f4d50eb631d7.webp",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7b5796f760574d7e95dee793dbc29cfa_08d57900-451b-4f19-9368-62cfac967890.webp"
   ],
-  "descripcion": "El modelo de 2718 en tendencia mundial: UGG Classic Mini 1130611-UMWH Boots Women's White Platform Bootie, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de UGG en tendencia mundial: UGG Classic Mini 1130611-UMWH Boots Women's White Platform Bootie, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -88550,7 +88550,7 @@ var ZAPATOS = [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/35a4c96bc78b45649d7b3488e1a31b40.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/604e7366a12c421baca3582de0229b5e.jpg"
   ],
-  "descripcion": "El modelo de 2000 en tendencia mundial: Golden Goose Kids Superstar Suede Sneaker, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de adidas en tendencia mundial: Golden Goose Kids Superstar Suede Sneaker, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -88655,7 +88655,7 @@ var ZAPATOS = [
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2a04e13e159c46b78ddf655dd7b1a037.png"
   ],
-  "descripcion": "El modelo de 6460 en tendencia mundial: Boys Nike Dunk Low, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Nike en tendencia mundial: Boys Nike Dunk Low, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -88874,7 +88874,7 @@ var ZAPATOS = [
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2092e568368b4ca4b88f5d05fd9b0aba.png"
   ],
-  "descripcion": "El modelo de 6460 en tendencia mundial: Girls Preschool New Balance Rave Run, cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de New Balance en tendencia mundial: Girls Preschool New Balance Rave Run, cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -89109,7 +89109,7 @@ var ZAPATOS = [
   "fotos": [
    "https://m.media-amazon.com/images/I/716t55t+7yL._SX700_.jpg"
   ],
-  "descripcion": "El modelo de SKECHERS en tendencia mundial: Twi-lites 2.0 - Bit Of Happiness, Lighted 314383L (Little Kid), cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Skechers en tendencia mundial: Twi-lites 2.0 - Bit Of Happiness, Lighted 314383L (Little Kid), cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -89133,7 +89133,7 @@ var ZAPATOS = [
   "fotos": [
    "https://m.media-amazon.com/images/I/814xMPrYoTL._SX700_.jpg"
   ],
-  "descripcion": "El modelo de SKECHERS en tendencia mundial: Flex-Glow Plus 400142L (Little Kid/Big Kid), cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Skechers en tendencia mundial: Flex-Glow Plus 400142L (Little Kid/Big Kid), cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
@@ -89196,7 +89196,7 @@ var ZAPATOS = [
   "fotos": [
    "https://m.media-amazon.com/images/I/71OJIHi0w6L._SX700_.jpg"
   ],
-  "descripcion": "El modelo de SKECHERS en tendencia mundial: Skech-O-Saurus Lights 2.0 400121L (Little Kid/Big Kid), cómodo y versátil para todos los días.",
+  "descripcion": "El modelo de Skechers en tendencia mundial: Skech-O-Saurus Lights 2.0 400121L (Little Kid/Big Kid), cómodo y versátil para todos los días.",
   "detalles": [
    "Modelo en tendencia según los tops de moda vigentes",
    "Tallas verificadas en la tienda",
