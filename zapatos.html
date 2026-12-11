@@ -494,6 +494,44 @@ html{background:#f2f2f4}
  #catview .cat-sub{color:#26262b;text-shadow:none}
 }
 </style>
+
+<style>
+/* ESCRITORIO (orden Sergio 2026-12-11, PUBLICADO): tarjetas de categorias MAS GRANDES (mas anchas, mas altas, letra mayor). El telefono NO se toca: todo va dentro de min-width:1024px. */
+@media (min-width:1024px){
+ .catcont{max-width:66.6vw}
+ .catbtn{height:138px;border-radius:20px;margin-top:16px}
+ .catbtn .nm{font-size:30px;left:24px}
+ .catbtn .chev{font-size:34px;right:20px}
+ .subbtn{height:170px}
+ .catsec{font-size:2.6rem}
+ .catsub{font-size:1.3rem}
+}
+</style>
+
+<style>
+/* ESCRITORIO (orden Sergio 2026-12-11, PUBLICADO): la vista de seccion se BAJA un poco y lleva BARRA DE BUSQUEDA arriba del titulo. El telefono NO se toca: todo va dentro de min-width:1024px. */
+@media (min-width:1024px){
+ body.en-cats .catcont{padding-top:18px}
+ }
+/* La barra de busqueda va en TODAS las pantallas (orden Sergio 2026-12-11: tambien en telefono, en cada seccion). */
+.catsearch{display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:6px 6px 6px 16px;margin-bottom:26px;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.catsearch input{flex:1;background:transparent;border:0;outline:0;color:#fff;font-size:16px;font-family:inherit;min-width:0}
+.catsearch input::placeholder{color:rgba(255,255,255,.75)}
+.catsearch button{background:#e8e8ec;color:#17171a;border:0;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+@media (min-width:1024px){
+ .catsearch{gap:10px;padding:8px 8px 8px 22px;margin-bottom:54px}
+ .catsearch input{font-size:19px}
+ .catsearch button{padding:12px 26px;font-size:17px}
+}
+</style>
+
+<style>
+/* TELEFONO (orden Sergio 2026-12-11, PUBLICADO): en la vista de seccion TODO sube, pegado al header: se oculta la tira .promo en esa vista y se recorta el padding superior. */
+@media (max-width:1023px){
+ body.en-cats .promo{display:none}
+ body.en-cats .catcont{padding-top:20px}
+}
+</style>
 </head>
 <body>
 <script>
@@ -1983,5 +2021,34 @@ function doLogout(){
 })();
 </script>
 <!-- ===== DOMINUS · BOT FLOTANTE IA «EMILIO» · fin ===== -->
+
+<script>
+/* PUBLICADO (2026-12-11): inyecta la barra de busqueda sobre el titulo en la vista de seccion (solo escritorio). Las funciones del sitio viven en un cierre, asi que se vigila #catlist con MutationObserver y la busqueda se dispara con el boton real #q-btn: busca SOLO dentro de la seccion abierta. */
+(function(){
+ var cl = document.getElementById('catlist');
+ if(!cl) return;
+ function inyectar(){
+  var cont = cl.querySelector('.catcont');
+  if(!cont || cont.querySelector('.catsearch')) return;
+  var bar = document.createElement('div'); bar.className = 'catsearch';
+  var inp = document.createElement('input'); inp.type = 'search'; inp.placeholder = 'Buscar en esta sección: marca, modelo, color\u2026'; inp.setAttribute('aria-label','Buscar en esta sección');
+  var btn = document.createElement('button'); btn.type = 'button'; btn.textContent = 'Buscar';
+  bar.appendChild(inp); bar.appendChild(btn);
+  cont.insertBefore(bar, cont.firstChild);
+  function go(){
+   var v = inp.value.trim();
+   document.getElementById('q').value = v;
+   document.getElementById('shop-h1').textContent = v ? ('Resultados: ' + v) : 'Zapatos';
+   document.getElementById('q-btn').click();
+   window.scrollTo(0,0);
+  }
+  btn.addEventListener('click', go);
+  inp.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); go(); } }); /* Sergio 2026-12-11: busca con el boton Buscar Y tambien al presionar Enter. */
+ }
+ var obs = new MutationObserver(function(){ inyectar(); });
+ obs.observe(cl, { childList:true, subtree:true });
+ inyectar();
+})();
+</script>
 </body>
 </html>
