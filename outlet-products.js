@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "26 de octubre de 2026";
+var ZAP_VERIFICADO = "11 de diciembre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -424,7 +424,13 @@ var ZAPATOS = [
    "Suela de goma con buen agarre"
   ],
   "tallas": [
-   "4.5"
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -894,7 +900,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
+   "6.5",
    "7.5",
+   "8",
    "9",
    "9.5",
    "10",
@@ -1908,6 +1916,7 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
+   "8",
    "9.5",
    "10"
   ],
@@ -1990,7 +1999,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "8",
-   "10",
    "11",
    "11.5",
    "13"
@@ -2017,7 +2025,8 @@ var ZAPATOS = [
   "tallas": [
    "11.5",
    "12",
-   "12.5"
+   "12.5",
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -2147,7 +2156,8 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "09.0"
+   "09.0",
+   "10.0"
   ],
   "categoria": "Deportivos"
  },
@@ -2316,6 +2326,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
+   "7",
    "8.5",
    "9.5",
    "10"
@@ -3685,6 +3696,7 @@ var ZAPATOS = [
    "06.5",
    "08.0",
    "09.0",
+   "10.0",
    "14.0"
   ],
   "categoria": "Deportivos"
@@ -3996,7 +4008,6 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "11.5",
    "14"
   ],
   "categoria": "Deportivos"
@@ -5008,8 +5019,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Vinson Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 72.74,
-  "precio_c": 2675,
+  "precio": 65.02,
+  "precio_c": 2391,
   "fotos": [
    "https://m.media-amazon.com/images/I/71OAgBXUGkL._AC_SX500_.jpg"
   ],
@@ -5030,8 +5041,7 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -5062,8 +5072,7 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -5118,8 +5127,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9.5",
-   "14"
+   "9.5"
   ],
   "categoria": "Formales"
  },
@@ -5339,7 +5347,6 @@ var ZAPATOS = [
    "8.5",
    "9",
    "10",
-   "10.5",
    "11",
    "11.5",
    "12"
@@ -5793,7 +5800,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "8",
-   "11",
    "11.5",
    "12",
    "13",
@@ -6057,7 +6063,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -6736,6 +6741,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
+   "10.5",
    "11.5"
   ],
   "categoria": "Formales"
@@ -8576,8 +8582,7 @@ var ZAPATOS = [
   "tallas": [
    "8",
    "10.5",
-   "11",
-   "11.5"
+   "11"
   ],
   "categoria": "Casuales"
  },
@@ -8600,9 +8605,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "5.5",
-   "6",
-   "9"
+   "6"
   ],
   "categoria": "Casuales"
  },
@@ -8887,7 +8890,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9.5",
@@ -8954,8 +8956,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "11",
-   "14"
+   "11"
   ],
   "categoria": "Elegantes"
  },
@@ -8994,8 +8995,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Gala Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 82.93,
-  "precio_c": 3050,
+  "precio": 73.81,
+  "precio_c": 2714,
   "fotos": [
    "https://m.media-amazon.com/images/I/71fNieIbv0L._AC_SX500_.jpg"
   ],
@@ -9414,8 +9415,8 @@ var ZAPATOS = [
   "marca": "Johnston & Murphy",
   "nombre": "Johnston & Murphy Landry Embossed Cap Toe",
   "genero": "Hombre",
-  "precio": 98.48,
-  "precio_c": 3622,
+  "precio": 80.78,
+  "precio_c": 2971,
   "fotos": [
    "https://m.media-amazon.com/images/I/61JSIvbd7ML._AC_SX500_.jpg"
   ],
@@ -9507,8 +9508,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Marligan Wingtip Oxford",
   "genero": "Hombre",
-  "precio": 100.63,
-  "precio_c": 3701,
+  "precio": 88.45,
+  "precio_c": 3253,
   "fotos": [
    "https://m.media-amazon.com/images/I/61nGjn4V2sL._AC_SX500_.jpg"
   ],
@@ -9747,8 +9748,8 @@ var ZAPATOS = [
   "marca": "JORDAN",
   "nombre": "JORDAN Air Jordan 1 Low Bred Patent Mens Lifestyle Shoes (Black/Vasity Red/White)",
   "genero": "Hombre",
-  "precio": 116.44,
-  "precio_c": 4282,
+  "precio": 117.22,
+  "precio_c": 4311,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0852/3376/files/1c389a9969b94e475b8c8bd95766bc63.jpg"
   ],
@@ -9794,7 +9795,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9.5",
-   "10",
    "10.5",
    "11",
    "11.5",
@@ -9887,8 +9887,7 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "14",
-   "16"
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -10112,8 +10111,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Synergy Wing Tip Oxford",
   "genero": "Hombre",
-  "precio": 119.39,
-  "precio_c": 4390,
+  "precio": 100.09,
+  "precio_c": 3681,
   "fotos": [
    "https://m.media-amazon.com/images/I/71t0aZPpIBL._AC_SX500_.jpg"
   ],
@@ -10269,8 +10268,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Sorrento Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 136.14,
-  "precio_c": 5006,
+  "precio": 131.72,
+  "precio_c": 4844,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Y6667fq2L._AC_SX500_.jpg"
   ],
@@ -10285,6 +10284,7 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
+   "8.5",
    "9",
    "10.5",
    "11",
@@ -10471,7 +10471,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "11.5",
    "12",
@@ -10504,7 +10503,6 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -10643,8 +10641,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Maddox Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 139.36,
-  "precio_c": 5125,
+  "precio": 107.6,
+  "precio_c": 3957,
   "fotos": [
    "https://m.media-amazon.com/images/I/61mtixz6ARL._AC_SX500_.jpg"
   ],
@@ -10769,8 +10767,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Pinch Tassel",
   "genero": "Hombre",
-  "precio": 145.13,
-  "precio_c": 5337,
+  "precio": 116.18,
+  "precio_c": 4272,
   "fotos": [
    "https://m.media-amazon.com/images/I/61ijTBXrffL._AC_SX500_.jpg"
   ],
@@ -10955,8 +10953,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Dayton - Wingtip",
   "genero": "Hombre",
-  "precio": 149.41,
-  "precio_c": 5494,
+  "precio": 111.08,
+  "precio_c": 4085,
   "fotos": [
    "https://m.media-amazon.com/images/I/710VBCLvldL._AC_SX500_.jpg"
   ],
@@ -10977,7 +10975,6 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
    "13",
    "14"
   ],
@@ -11012,8 +11009,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Tinsley Wingtip Oxford",
   "genero": "Hombre",
-  "precio": 151.89,
-  "precio_c": 5586,
+  "precio": 122.61,
+  "precio_c": 4509,
   "fotos": [
    "https://m.media-amazon.com/images/I/818f6fDSyKL._AC_SX500_.jpg"
   ],
@@ -11046,8 +11043,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Originalgrand Cityspectre Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 152.64,
-  "precio_c": 5613,
+  "precio": 173.02,
+  "precio_c": 6363,
   "fotos": [
    "https://m.media-amazon.com/images/I/713XBYMCZbL._AC_SX500_.jpg"
   ],
@@ -11150,8 +11147,8 @@ var ZAPATOS = [
   "marca": "Polo Ralph Lauren",
   "nombre": "Polo Ralph Lauren Owen Captoe Dress Shoes Derby",
   "genero": "Hombre",
-  "precio": 158.65,
-  "precio_c": 5834,
+  "precio": 179.88,
+  "precio_c": 6615,
   "fotos": [
    "https://m.media-amazon.com/images/I/6102lkzAkmL._AC_SX500_.jpg"
   ],
@@ -11428,8 +11425,8 @@ var ZAPATOS = [
   "marca": "Polo Ralph Lauren",
   "nombre": "Polo Ralph Lauren Owen Wing Tip Dress Shoes",
   "genero": "Hombre",
-  "precio": 181.17,
-  "precio_c": 6662,
+  "precio": 205.62,
+  "precio_c": 7561,
   "fotos": [
    "https://m.media-amazon.com/images/I/81H07+Qg+pL._AC_SX500_.jpg",
    "https://m.media-amazon.com/images/I/61YJE3jF1wL._AC_SX500_.jpg",
@@ -12960,7 +12957,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "8.5",
    "10",
    "10.5",
    "11",
@@ -13053,8 +13049,7 @@ var ZAPATOS = [
    "Interior acolchado y cómodo"
   ],
   "tallas": [
-   "7",
-   "13"
+   "7"
   ],
   "categoria": "Botas"
  },
@@ -14851,9 +14846,10 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
+   "8",
    "9",
-   "10",
    "11",
+   "13",
    "14",
    "18"
   ],
@@ -15890,7 +15886,6 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "8",
    "10",
    "12"
   ],
@@ -17146,8 +17141,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
-   "9"
+   "8"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -17457,6 +17451,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
+   "6",
    "7",
    "8",
    "8.5",
@@ -18627,6 +18622,7 @@ var ZAPATOS = [
    "9",
    "10",
    "10.5",
+   "11",
    "11.5",
    "12.5",
    "13.5"
@@ -18950,6 +18946,7 @@ var ZAPATOS = [
    "5",
    "7",
    "9.5",
+   "10",
    "10.5"
   ],
   "categoria": "Tacos para fútbol"
@@ -18972,7 +18969,6 @@ var ZAPATOS = [
    "Construidos para partidos exigentes"
   ],
   "tallas": [
-   "8",
    "8.5",
    "9.5"
   ],
@@ -19043,7 +19039,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8.5",
-   "9.5"
+   "9.5",
+   "11"
   ],
   "categoria": "Tacos para fútbol"
  },
@@ -19834,7 +19831,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "7.5"
+   "07.5"
   ],
   "categoria": "Casuales"
  },
@@ -19859,19 +19856,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Casuales"
  },
@@ -19896,19 +19893,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Casuales"
  },
@@ -19933,19 +19930,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Casuales"
  },
@@ -19954,8 +19951,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Ardell Slip Resistant Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 95.79,
-  "precio_c": 3523,
+  "precio": 77.57,
+  "precio_c": 2853,
   "fotos": [
    "https://m.media-amazon.com/images/I/81Q7vi6E71L._AC_SX500_.jpg",
    "https://m.media-amazon.com/images/I/716POJJTX8L._AC_SX500_.jpg",
@@ -20006,19 +20003,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Casuales"
  },
@@ -20043,19 +20040,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
+   "06.5",
+   "07.0",
+   "07.5",
+   "08.0",
+   "08.5",
+   "09.0",
+   "09.5",
+   "10.0",
    "10.5",
-   "11",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Casuales"
  },
@@ -20183,7 +20180,6 @@ var ZAPATOS = [
    "6.5",
    "8",
    "8.5",
-   "11.5",
    "12",
    "14"
   ],
@@ -20262,11 +20258,11 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "6",
-   "7",
-   "8",
-   "9",
-   "10"
+   "06.0",
+   "07.0",
+   "08.0",
+   "09.0",
+   "10.0"
   ],
   "categoria": "Chanclas"
  },
@@ -20348,7 +20344,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "7",
    "10"
   ],
   "categoria": "Chanclas"
@@ -20460,13 +20455,13 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "7",
-   "8",
-   "9",
-   "10",
-   "11",
-   "12",
-   "13"
+   "07.0",
+   "08.0",
+   "09.0",
+   "10.0",
+   "11.0",
+   "12.0",
+   "13.0"
   ],
   "categoria": "Chanclas"
  },
@@ -20491,7 +20486,6 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
    "8",
    "8.5",
    "9",
@@ -20526,13 +20520,14 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "8.5",
-   "9.5",
-   "10",
-   "11",
+   "06.5",
+   "08.5",
+   "09.5",
+   "10.0",
+   "11.0",
    "11.5",
-   "12",
-   "13"
+   "12.0",
+   "13.0"
   ],
   "categoria": "Casuales"
  },
@@ -20664,8 +20659,7 @@ var ZAPATOS = [
    "6",
    "6.5",
    "7",
-   "7.5",
-   "8"
+   "7.5"
   ],
   "categoria": "Deportivos"
  },
@@ -20674,8 +20668,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "H-Street Leather Shoes — Black",
   "genero": "Mujer",
-  "precio": 52.79,
-  "precio_c": 1941,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://m.media-amazon.com/images/I/71zUBDA4lvL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71CgMq3H2oL._AC_SX1024_.jpg",
@@ -21150,8 +21144,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "Tennis Shoe Hands Free Slip-ins Baseline Bully Sneaker — Coral",
   "genero": "Mujer",
-  "precio": 64.43,
-  "precio_c": 2369,
+  "precio": 56.65,
+  "precio_c": 2083,
   "fotos": [
    "https://m.media-amazon.com/images/I/71p9j8hAy8L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71BS3PXnWkL._AC_SX1024_.jpg",
@@ -21287,8 +21281,16 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
+   "6",
+   "6.5",
    "7",
-   "8"
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Deportivos"
  },
@@ -22209,6 +22211,7 @@ var ZAPATOS = [
   "tallas": [
    "6.5",
    "7",
+   "8",
    "8.5",
    "9",
    "9.5",
@@ -23929,8 +23932,8 @@ var ZAPATOS = [
   "marca": "Superga",
   "nombre": "2750 Cotu Classic — Beige",
   "genero": "Mujer",
-  "precio": 40.03,
-  "precio_c": 1472,
+  "precio": 34.77,
+  "precio_c": 1279,
   "fotos": [
    "https://m.media-amazon.com/images/I/61njm1tZRuL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61-U14orMmL._AC_SX1024_.jpg",
@@ -24038,8 +24041,8 @@ var ZAPATOS = [
   "marca": "Calvin Klein",
   "nombre": "Noahe — Neutral",
   "genero": "Mujer",
-  "precio": 45.59,
-  "precio_c": 1677,
+  "precio": 43.89,
+  "precio_c": 1614,
   "fotos": [
    "https://m.media-amazon.com/images/I/61vXAf3cRqL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/618pzUOW1DL._AC_SX1024_.jpg",
@@ -24202,8 +24205,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "Palermo Leather Sneakers — Black",
   "genero": "Mujer",
-  "precio": 69.55,
-  "precio_c": 2558,
+  "precio": 78.37,
+  "precio_c": 2882,
   "fotos": [
    "https://m.media-amazon.com/images/I/61+eU2coNXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61HrL9A5EvL._AC_SX1024_.jpg",
@@ -27555,7 +27558,6 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8.5",
    "10"
   ],
   "categoria": "Botines"
@@ -27661,11 +27663,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "6",
-   "7",
+   "10",
    "8",
    "9",
-   "10",
    "11"
   ],
   "categoria": "Botines"
@@ -27691,14 +27691,6 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
    "10"
   ],
   "categoria": "Botines"
@@ -27926,12 +27918,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "11"
+   "6"
   ],
   "categoria": "Botines"
  },
@@ -27991,7 +27978,6 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "6",
-   "6.5",
    "7",
    "7.5",
    "8"
@@ -28053,14 +28039,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10"
+   "6.5"
   ],
   "categoria": "Botines"
  },
@@ -28088,8 +28067,6 @@ var ZAPATOS = [
    "5.5",
    "6",
    "6.5",
-   "7",
-   "7.5",
    "8",
    "8.5",
    "10"
@@ -28202,15 +28179,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "5.5",
-   "6",
-   "6.5",
-   "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
-   "10"
+   "8.5"
   ],
   "categoria": "Botines"
  },
@@ -31809,14 +31780,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "10",
-   "10.5"
+   "5.5",
+   "6"
   ],
   "categoria": "Elegantes"
  },
@@ -32623,31 +32588,6 @@ var ZAPATOS = [
   "categoria": "Sandalias"
  },
  {
-  "codigo": "DOM-24821",
-  "marca": "Public Desire UK",
-  "nombre": "Public Desire UK Evermore Zebra Black and White Thong kitten Heeled Sandals",
-  "genero": "Mujer",
-  "precio": 43.53,
-  "precio_c": 1601,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EVERMOREZEBRA-1.jpg?v=1791380861",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EVERMOREZEBRA-2.jpg?v=1791380862",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EVERMOREZEBRA-3.jpg?v=1791380862",
-   "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EVERMOREZEBRA-4.jpg?v=1791380863"
-  ],
-  "descripcion": "Sandalia de mujer fresca y femenina, ideal para días soleados y salidas con estilo y comodidad.",
-  "detalles": [
-   "Diseño abierto y fresco para clima cálido",
-   "Tiras con ajuste cómodo y seguro",
-   "Plantilla acolchada de apoyo suave",
-   "Suela ligera y flexible"
-  ],
-  "tallas": [
-   "UK 6 / EU 39 / US 8"
-  ],
-  "categoria": "Sandalias"
- },
- {
   "codigo": "DOM-24822",
   "marca": "Journee Collection",
   "nombre": "Journee Collection ANNETT HEELED SANDALS - Black",
@@ -32944,7 +32884,15 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Sand"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -32969,7 +32917,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "White"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -32994,7 +32952,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Pink"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33019,7 +32987,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Natural Faux Raffia"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -33044,7 +33021,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black Faux Raffia"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Sandalias"
  },
@@ -33069,12 +33055,12 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "SHOE US 5",
-   "SHOE US 6",
-   "SHOE US 7",
-   "SHOE US 8",
-   "SHOE US 9",
-   "SHOE US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias"
  },
@@ -33099,12 +33085,12 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "SHOE US 5",
-   "SHOE US 6",
-   "SHOE US 7",
-   "SHOE US 8",
-   "SHOE US 9",
-   "SHOE US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias"
  },
@@ -33129,7 +33115,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Cognac Faux Suede"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33154,7 +33150,15 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "White Faux Suede"
+   "6",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33179,7 +33183,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33204,7 +33217,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Coral"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33279,7 +33302,15 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black PU"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -33304,7 +33335,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Pewter PU"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33326,7 +33367,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33348,7 +33399,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Off White"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33425,7 +33486,10 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "6.5",
+   "8",
+   "10",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -33450,7 +33514,12 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Blue"
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9"
   ],
   "categoria": "Sandalias"
  },
@@ -33475,7 +33544,13 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black PU"
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias"
  },
@@ -33500,7 +33575,7 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Grey PU"
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -33525,7 +33600,11 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -33550,7 +33629,14 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "White"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -33575,7 +33661,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "White"
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33600,7 +33695,8 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Olive"
+   "8",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -33625,7 +33721,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Tan"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33650,7 +33756,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33675,7 +33791,15 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Satin/Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33700,7 +33824,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Tan"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33725,7 +33859,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33750,7 +33894,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Tan"
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33775,7 +33928,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Grey"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33800,7 +33963,9 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "White"
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33825,7 +33990,13 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Coral"
+   "5.5",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33850,7 +34021,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Patent/White"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33875,7 +34056,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Patent/Pink"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33900,7 +34091,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Patent/Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33925,7 +34126,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Mango"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33950,7 +34161,13 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -33975,7 +34192,13 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Red"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34199,7 +34422,14 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Silver"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -34224,7 +34454,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Champagne"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Sandalias"
  },
@@ -34249,7 +34488,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Blush"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34365,10 +34614,11 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "SHOE US 7",
-   "SHOE US 8",
-   "SHOE US 9",
-   "SHOE US 10"
+   "5",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Sandalias"
  },
@@ -34393,7 +34643,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "White"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34418,7 +34678,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Red"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34443,7 +34713,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Silver"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34468,7 +34748,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Champagne"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34493,7 +34783,14 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Navy Nubuck"
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34518,7 +34815,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Cognac"
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34543,7 +34849,16 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Black PU"
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34568,7 +34883,17 @@ var ZAPATOS = [
    "Suela ligera y flexible"
   ],
   "tallas": [
-   "Navy PU"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Sandalias"
  },
@@ -34623,8 +34948,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 4 / EU 37 / US 6",
-   "UK 6 / EU 39 / US 8"
+   "8"
   ],
   "categoria": "Formales"
  },
@@ -34649,9 +34973,8 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 6 / EU 39 / US 8",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -34676,7 +34999,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5"
+   "5"
   ],
   "categoria": "Formales"
  },
@@ -34701,7 +35024,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5"
+   "5"
   ],
   "categoria": "Formales"
  },
@@ -34726,7 +35049,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5"
+   "5"
   ],
   "categoria": "Formales"
  },
@@ -34751,7 +35074,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5"
+   "5"
   ],
   "categoria": "Formales"
  },
@@ -34776,8 +35099,8 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 5 / EU 38 / US 7"
+   "5",
+   "7"
   ],
   "categoria": "Formales"
  },
@@ -34802,7 +35125,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 5 / EU 38 / US 7"
+   "7"
   ],
   "categoria": "Formales"
  },
@@ -34827,11 +35150,11 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -34856,9 +35179,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10",
-   "UK 9 / EU 42 / US 11"
+   "9",
+   "10",
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -34883,9 +35206,12 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "BLACK",
-   "CLEAR",
-   "BROWN"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -34910,10 +35236,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8"
+   "5",
+   "6",
+   "7"
   ],
   "categoria": "Formales"
  },
@@ -34938,7 +35263,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5"
+   "5"
   ],
   "categoria": "Formales"
  },
@@ -34963,9 +35288,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -34990,8 +35315,8 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6"
+   "5",
+   "6"
   ],
   "categoria": "Formales"
  },
@@ -35016,7 +35341,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 8 / EU 41 / US 10"
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35041,7 +35366,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 8 / EU 41 / US 10"
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35066,7 +35391,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 8 / EU 41 / US 10"
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35091,7 +35416,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 8 / EU 41 / US 10"
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35116,9 +35441,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10",
-   "UK 9 / EU 42 / US 11"
+   "9",
+   "10",
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -35143,7 +35468,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 4 / EU 37 / US 6"
+   "6"
   ],
   "categoria": "Formales"
  },
@@ -35168,7 +35493,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 4 / EU 37 / US 6"
+   "6"
   ],
   "categoria": "Formales"
  },
@@ -35193,7 +35518,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 7 / EU 40 / US 9"
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -35218,9 +35543,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35270,7 +35595,12 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "BROWN"
+   "6",
+   "6.5",
+   "7.5",
+   "8",
+   "8.5",
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -35295,7 +35625,12 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "GOLD"
+   "5.5",
+   "6",
+   "6.5",
+   "8",
+   "8.5",
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -35320,7 +35655,8 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Cognac"
+   "6",
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -35370,7 +35706,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Grey"
+   "5.5",
+   "6",
+   "6.5"
   ],
   "categoria": "Formales"
  },
@@ -35395,7 +35733,8 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Taupe"
+   "5.5",
+   "6.5"
   ],
   "categoria": "Formales"
  },
@@ -35420,7 +35759,16 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Brown"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -35445,9 +35793,9 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "6",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35472,7 +35820,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 8 / EU 41 / US 10"
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35497,7 +35845,14 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Black PU"
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -35522,7 +35877,15 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Brown PU"
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -35547,7 +35910,17 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Black"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -35572,7 +35945,17 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Off White"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -35597,7 +35980,16 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "Pink"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -35622,10 +36014,10 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8"
+   "5",
+   "6",
+   "7",
+   "8"
   ],
   "categoria": "Formales"
  },
@@ -35650,12 +36042,11 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35705,12 +36096,12 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35735,8 +36126,15 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "BLACK",
-   "RED"
+   "7.5",
+   "6",
+   "7",
+   "10",
+   "5.5",
+   "6.5",
+   "8",
+   "8.5",
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -35761,12 +36159,12 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35791,12 +36189,11 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -35821,12 +36218,12 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35851,7 +36248,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5"
+   "5"
   ],
   "categoria": "Formales"
  },
@@ -35876,8 +36273,8 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9"
+   "8",
+   "9"
   ],
   "categoria": "Formales"
  },
@@ -35902,7 +36299,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 6 / EU 39 / US 8"
+   "8"
   ],
   "categoria": "Formales"
  },
@@ -35927,11 +36324,11 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -35956,7 +36353,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5"
+   "5"
   ],
   "categoria": "Formales"
  },
@@ -35981,8 +36378,8 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8"
+   "7",
+   "8"
   ],
   "categoria": "Formales"
  },
@@ -36007,12 +36404,12 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -36883,10 +37280,15 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
+   "5.5",
    "6",
+   "6.5",
+   "7",
+   "7.5",
    "8",
    "9",
-   "9.5"
+   "9.5",
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -37861,7 +38263,14 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Black"
+   "5.5",
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -37911,7 +38320,7 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 8 / EU 41 / US 10"
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -37936,7 +38345,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Blush"
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -37961,7 +38379,14 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Blush"
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -37986,7 +38411,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Blue"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38011,7 +38445,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Coral"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38086,7 +38529,14 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Silver"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9.5",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -38111,7 +38561,15 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Gold PU 2"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -38136,7 +38594,18 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "White"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38160,12 +38629,12 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -38190,7 +38659,12 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Black"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -38215,9 +38689,9 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "SHOE US 5",
-   "SHOE US 6",
-   "SHOE US 9"
+   "5",
+   "6",
+   "9"
   ],
   "categoria": "Chanclas"
  },
@@ -38267,8 +38741,7 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 5 / EU 38 / US 7"
+   "7"
   ],
   "categoria": "Chanclas"
  },
@@ -38293,12 +38766,12 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9",
-   "UK 8 / EU 41 / US 10"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -38323,7 +38796,7 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5"
+   "5"
   ],
   "categoria": "Chanclas"
  },
@@ -38348,7 +38821,7 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "SHOE US 5"
+   "5"
   ],
   "categoria": "Chanclas"
  },
@@ -38373,7 +38846,17 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Champagne"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38398,11 +38881,11 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6",
-   "UK 5 / EU 38 / US 7",
-   "UK 6 / EU 39 / US 8",
-   "UK 7 / EU 40 / US 9"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Chanclas"
  },
@@ -38427,8 +38910,7 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 5 / EU 38 / US 7"
+   "5"
   ],
   "categoria": "Chanclas"
  },
@@ -38503,9 +38985,8 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "SHOE US 6",
-   "SHOE US 7",
-   "SHOE US 8"
+   "7",
+   "8"
   ],
   "categoria": "Chanclas"
  },
@@ -38586,7 +39067,17 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Mauve"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -38611,7 +39102,18 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Ivory"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38636,7 +39138,17 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Bone"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38694,7 +39206,11 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Hot Pink"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38719,7 +39235,14 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Natural Cognac"
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -38744,7 +39267,13 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Lilac"
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38769,7 +39298,17 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Taupe"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38794,7 +39333,14 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Bone"
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -38819,7 +39365,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Blush PU"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -38844,7 +39399,7 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Blue"
+   "9.5"
   ],
   "categoria": "Chanclas"
  },
@@ -38869,7 +39424,13 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Gold PU"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -38894,7 +39455,15 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Silver PU"
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -38919,7 +39488,14 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Blue"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -38944,7 +39520,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Taupe"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -38969,7 +39554,17 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Beige"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -38994,7 +39589,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Red"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -39069,8 +39673,8 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "UK 3 / EU 36 / US 5",
-   "UK 4 / EU 37 / US 6"
+   "5",
+   "6"
   ],
   "categoria": "Chanclas"
  },
@@ -39095,7 +39699,17 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "White"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -39120,7 +39734,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Pink"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -39145,7 +39768,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "White/Silver"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -39170,7 +39802,16 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Black Croco"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -39195,7 +39836,13 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "Pink Croco"
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9"
   ],
   "categoria": "Chanclas"
  },
@@ -40279,8 +40926,8 @@ var ZAPATOS = [
   "marca": "Character",
   "nombre": "Sonic Lighted - Kids",
   "genero": "Niños",
-  "precio": 46.78,
-  "precio_c": 1720,
+  "precio": 29.29,
+  "precio_c": 1077,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SNCA24R1443H1_1.jpg?v=1789507958",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SNCA24R1443H1_2.jpg?v=1789507958",
@@ -40432,8 +41079,8 @@ var ZAPATOS = [
   "marca": "Character",
   "nombre": "Sonic High Top - Toddler",
   "genero": "Niños",
-  "precio": 32.83,
-  "precio_c": 1207,
+  "precio": 21.26,
+  "precio_c": 782,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SNCA23F0615J2_1.jpg?v=1738883095",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SNCA23F0615J2_2.jpg?v=1738883095",
@@ -40487,8 +41134,8 @@ var ZAPATOS = [
   "marca": "Puma",
   "nombre": "FlexFocus Lite - Toddler",
   "genero": "Niños",
-  "precio": 46.79,
-  "precio_c": 1721,
+  "precio": 38.95,
+  "precio_c": 1432,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/31206306_1_0076b94e-504f-4ee9-a916-1eede3b29ce9.jpg?v=1796342248",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/31206306_2_e94df089-4557-4aea-8edf-e18db7c91a06.jpg?v=1796342249",
@@ -40518,8 +41165,8 @@ var ZAPATOS = [
   "marca": "Puma",
   "nombre": "FlexFocus Lite - Kids",
   "genero": "Niños",
-  "precio": 47.84,
-  "precio_c": 1759,
+  "precio": 36.81,
+  "precio_c": 1354,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/31206217_1.jpg?v=1770417521",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/31206217_2.jpg?v=1770417521",
@@ -40633,8 +41280,8 @@ var ZAPATOS = [
   "marca": "Reebok",
   "nombre": "Rush Runner 6.0 - Kids",
   "genero": "Niños",
-  "precio": 41.42,
-  "precio_c": 1523,
+  "precio": 35.73,
+  "precio_c": 1314,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100271867_1.jpg?v=1789422065",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100271867_2.jpg?v=1789422065",
@@ -40726,8 +41373,8 @@ var ZAPATOS = [
   "marca": "Character",
   "nombre": "Sonic High Top - Kids",
   "genero": "Niños",
-  "precio": 46.78,
-  "precio_c": 1720,
+  "precio": 29.29,
+  "precio_c": 1077,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SNCA23F0667C1_1.jpg?v=1789507958",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SNCA23F0667C1_2.jpg?v=1789507958",
@@ -40756,8 +41403,8 @@ var ZAPATOS = [
   "marca": "Character",
   "nombre": "Sonic Lighted - Kids",
   "genero": "Niños",
-  "precio": 41.42,
-  "precio_c": 1523,
+  "precio": 32.51,
+  "precio_c": 1196,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SNCA23R0981S1_1.jpg?v=1784843495",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/SNCA23R0981S1_2.jpg?v=1784843495",
@@ -40893,7 +41540,6 @@ var ZAPATOS = [
   "tallas": [
    "04.0",
    "06.0",
-   "07.0",
    "04.5",
    "03.5"
   ],
@@ -41824,8 +42470,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "V5 RNR Preschool Running Shoes (White/Black/Vast Grey/College Grey)",
   "genero": "Niños",
-  "precio": 89.81,
-  "precio_c": 3303,
+  "precio": 68.96,
+  "precio_c": 2536,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0852/3376/files/ba64ff80466e3d2be1953e8cfda0559d.jpg?v=1775689810",
    "https://cdn.shopify.com/s/files/1/0852/3376/files/b47f3f91a2006e0026df8b703af4c02c.jpg?v=1775689810",
@@ -42898,8 +43544,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Sparkle (Toddler/Little Kid/Big Kid) — Silver",
   "genero": "Niños",
-  "precio": 43.5,
-  "precio_c": 1600,
+  "precio": 47.54,
+  "precio_c": 1748,
   "fotos": [
    "https://m.media-amazon.com/images/I/71D46ohk7XL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71D46ohk7XL._AC_SX1024_.jpg",
@@ -42928,8 +43574,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Metallic (Toddler/Little Kid) — Gold",
   "genero": "Niños",
-  "precio": 42.1,
-  "precio_c": 1548,
+  "precio": 42.17,
+  "precio_c": 1551,
   "fotos": [
    "https://m.media-amazon.com/images/I/61k9Hecn7uL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61k9Hecn7uL._AC_SX1024_.jpg",
@@ -43147,8 +43793,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Loafer 53 (Toddler/Little Kid) — Black",
   "genero": "Niños",
-  "precio": 42.34,
-  "precio_c": 1557,
+  "precio": 41.37,
+  "precio_c": 1521,
   "fotos": [
    "https://m.media-amazon.com/images/I/71wHt8eAYEL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71wHt8eAYEL._AC_SX1024_.jpg",
@@ -43179,8 +43825,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Loafer 53 (Little Kid) — Black",
   "genero": "Niños",
-  "precio": 47.54,
-  "precio_c": 1748,
+  "precio": 52.9,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/71SfAg9aQtL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71SfAg9aQtL._AC_SX1024_.jpg",
@@ -44329,7 +44975,6 @@ var ZAPATOS = [
    "Suela formal con buena presentación"
   ],
   "tallas": [
-   "8.5",
    "9",
    "9.5",
    "10"
@@ -45459,8 +46104,8 @@ var ZAPATOS = [
   "marca": "Janie and Jack",
   "nombre": "Janie and Jack Tan Loafers (Toddler/Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 58.1,
-  "precio_c": 2137,
+  "precio": 69.2,
+  "precio_c": 2545,
   "fotos": [
    "https://m.media-amazon.com/images/I/81o-4hTFllL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81o-4hTFllL._AC_SX1024_.jpg",
@@ -46534,7 +47179,8 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "4C"
+   "4C",
+   "7C"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -46642,9 +47288,7 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "1",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -46756,7 +47400,6 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "5.5",
    "6"
   ],
   "categoria": "Casuales",
@@ -46920,7 +47563,6 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "4",
    "5.5",
    "6",
    "6.5",
@@ -47138,8 +47780,7 @@ var ZAPATOS = [
    "6",
    "7",
    "8",
-   "9",
-   "10"
+   "9"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -47742,10 +48383,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "5",
    "5.5",
-   "6",
-   "6.5"
+   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -48577,8 +49216,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Seafish Flip Flop Sandals (Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 40.0,
-  "precio_c": 1471,
+  "precio": 44.28,
+  "precio_c": 1628,
   "fotos": [
    "https://m.media-amazon.com/images/I/71WcrInLO2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71WcrInLO2L._AC_SX1024_.jpg",
@@ -49349,8 +49988,7 @@ var ZAPATOS = [
    "11",
    "12",
    "13",
-   "1",
-   "2"
+   "1"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -50654,8 +51292,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "V5 RNR Preschool Running Shoes (Black/Black/Anthracite)",
   "genero": "Niños",
-  "precio": 89.81,
-  "precio_c": 3303,
+  "precio": 68.96,
+  "precio_c": 2536,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0852/3376/files/3dcdf3f96f74a9b35b624c4271b934b4.jpg?v=1775769491",
    "https://cdn.shopify.com/s/files/1/0852/3376/files/adafffaf15664b21fdfa21180b71526f.jpg?v=1775769491",
@@ -51456,8 +52094,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "7",
-   "8"
+   "6",
+   "7"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -51826,8 +52464,7 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "12.5",
-   "13"
+   "12.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -51837,8 +52474,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Cosmic Runner Swoosh (Little Kid) — Summit White/Bright Citron",
   "genero": "Niños",
-  "precio": 43.62,
-  "precio_c": 1604,
+  "precio": 37.51,
+  "precio_c": 1379,
   "fotos": [
    "https://m.media-amazon.com/images/I/71jJSeDU8ZL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71uzQqTYJzL._AC_SX1024_.jpg"
@@ -53881,7 +54518,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "3"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -53923,8 +54560,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Carolina Lace-Up (Little Kid/Big Kid) — Medium Pink",
   "genero": "Niños",
-  "precio": 45.39,
-  "precio_c": 1669,
+  "precio": 39.49,
+  "precio_c": 1452,
   "fotos": [
    "https://m.media-amazon.com/images/I/71j5CeXlqQL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Vn+BpkmtL._AC_SX1024_.jpg",
@@ -53941,7 +54578,6 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "13.5",
    "1",
    "2",
    "3"
@@ -54062,8 +54698,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Royal Love (Toddler/Little Kid) — Metallic Beige",
   "genero": "Niños",
-  "precio": 51.83,
-  "precio_c": 1906,
+  "precio": 44.86,
+  "precio_c": 1650,
   "fotos": [
    "https://m.media-amazon.com/images/I/61gvowQ+5DL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61tbsswuibL._AC_SX1024_.jpg",
@@ -54182,8 +54818,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Soft Ballerina Princess (Toddler/Little Kid) — Gold",
   "genero": "Niños",
-  "precio": 55.88,
-  "precio_c": 2055,
+  "precio": 65.5,
+  "precio_c": 2409,
   "fotos": [
    "https://m.media-amazon.com/images/I/71xA8CRwn1L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81wGzl8CGhL._AC_SX1024_.jpg"
@@ -54200,7 +54836,6 @@ var ZAPATOS = [
    "6",
    "7",
    "8",
-   "9",
    "10"
   ],
   "categoria": "Elegantes",
@@ -54397,7 +55032,6 @@ var ZAPATOS = [
    "11",
    "12",
    "13",
-   "1",
    "3"
   ],
   "categoria": "Elegantes",
@@ -54460,8 +55094,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Soft Ballerina Princess (Toddler/Little Kid) — Metallic Blue",
   "genero": "Niños",
-  "precio": 61.8,
-  "precio_c": 2273,
+  "precio": 69.2,
+  "precio_c": 2545,
   "fotos": [
    "https://m.media-amazon.com/images/I/71pUbxRxCsL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61D7DH26qhL._AC_SX1024_.jpg",
@@ -54612,7 +55246,8 @@ var ZAPATOS = [
    "6",
    "7",
    "8",
-   "9"
+   "9",
+   "10"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -54742,8 +55377,8 @@ var ZAPATOS = [
   "marca": "Dr. Martens",
   "nombre": "Dr. Martens Maccy II J (Little Kid/Big Kid) — Black Patent",
   "genero": "Niños",
-  "precio": 66.31,
-  "precio_c": 2438,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://m.media-amazon.com/images/I/61eN-ZXvbpL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61hUqOJG1HL._AC_SX1024_.jpg",
@@ -55538,8 +56173,8 @@ var ZAPATOS = [
   "marca": "Hunter",
   "nombre": "Hunter Codys (Little Kid/Big Kid) — Silver Metallic",
   "genero": "Niños",
-  "precio": 73.81,
-  "precio_c": 2714,
+  "precio": 82.93,
+  "precio_c": 3050,
   "fotos": [
    "https://m.media-amazon.com/images/I/61BUR4y1fxL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61GnxWDzWfL._AC_SX1024_.jpg",
@@ -56445,8 +57080,8 @@ var ZAPATOS = [
   "marca": "CHARACTER",
   "nombre": "Stitch Mary Jane - Kids",
   "genero": "Niños",
-  "precio": 41.43,
-  "precio_c": 1524,
+  "precio": 35.73,
+  "precio_c": 1314,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/ECCL4431_1.jpg?v=1787866673",
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/ECCL4431_2.jpg?v=1787866673",
@@ -56577,7 +57212,6 @@ var ZAPATOS = [
   "tallas": [
    "11",
    "12",
-   "13",
    "2",
    "3"
   ],
@@ -56624,8 +57258,8 @@ var ZAPATOS = [
   "marca": "Hey Dude",
   "nombre": "Hey Dude Austin Lift Y Classic (Little Kid/Big Kid) — Grey",
   "genero": "Niños",
-  "precio": 35.73,
-  "precio_c": 1314,
+  "precio": 29.3,
+  "precio_c": 1077,
   "fotos": [
    "https://m.media-amazon.com/images/I/613AJ8-HQfL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61DkPHKyOJL._AC_SX1024_.jpg",
@@ -56655,8 +57289,8 @@ var ZAPATOS = [
   "marca": "Hey Dude",
   "nombre": "Hey Dude Austin Lift Y Classic (Little Kid/Big Kid) — Blush",
   "genero": "Niños",
-  "precio": 35.73,
-  "precio_c": 1314,
+  "precio": 29.3,
+  "precio_c": 1077,
   "fotos": [
    "https://m.media-amazon.com/images/I/613AJ8-HQfL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61DkPHKyOJL._AC_SX1024_.jpg",
@@ -56744,8 +57378,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Valencia (Little Kid/Big Kid) — Light/Pastel Brown",
   "genero": "Niños",
-  "precio": 36.54,
-  "precio_c": 1344,
+  "precio": 30.65,
+  "precio_c": 1127,
   "fotos": [
    "https://m.media-amazon.com/images/I/71ENs4VaazL._AC_SX1024_.jpg"
   ],
@@ -56802,8 +57436,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Valencia (Little Kid/Big Kid) — Chambray Dot",
   "genero": "Niños",
-  "precio": 39.49,
-  "precio_c": 1452,
+  "precio": 33.59,
+  "precio_c": 1235,
   "fotos": [
    "https://m.media-amazon.com/images/I/71ENs4VaazL._AC_SX1024_.jpg"
   ],
@@ -56969,8 +57603,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Loafer 53 (Toddler/Little Kid) — Black/Black",
   "genero": "Niños",
-  "precio": 42.34,
-  "precio_c": 1557,
+  "precio": 41.37,
+  "precio_c": 1521,
   "fotos": [
    "https://m.media-amazon.com/images/I/71JJYmpqxyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/712J7rIhbmL._AC_SX1024_.jpg",
@@ -57069,8 +57703,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "7.5",
-   "9.5"
+   "7.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -57115,8 +57748,8 @@ var ZAPATOS = [
   "marca": "Nina",
   "nombre": "Nina Mercy (Little Kid/Big Kid) — White",
   "genero": "Niños",
-  "precio": 47.53,
-  "precio_c": 1748,
+  "precio": 52.89,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Yc8aj2DsL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61BoxXs2UmL._AC_SX1024_.jpg",
@@ -57143,8 +57776,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Loafer 53 (Little Kid) — Black/Black",
   "genero": "Niños",
-  "precio": 47.54,
-  "precio_c": 1748,
+  "precio": 52.9,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/71JGmTDOGCL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71ktQpGQPaL._AC_SX1024_.jpg",
@@ -57631,8 +58264,8 @@ var ZAPATOS = [
   "marca": "Dr. Martens",
   "nombre": "Dr. Martens Jorgie J (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 55.05,
-  "precio_c": 2024,
+  "precio": 53.54,
+  "precio_c": 1969,
   "fotos": [
    "https://m.media-amazon.com/images/I/61vwc1miiZL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71FvVMM0VYL._AC_SX1024_.jpg",
@@ -57702,7 +58335,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "8",
    "10"
   ],
   "categoria": "Formales",
@@ -57944,8 +58576,8 @@ var ZAPATOS = [
   "marca": "Dr. Martens",
   "nombre": "Dr. Martens Maccy II T (Toddler) — Black",
   "genero": "Niños",
-  "precio": 60.65,
-  "precio_c": 2230,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Dc-2RkmoL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61Nza9e1leL._AC_SX1024_.jpg",
@@ -58037,8 +58669,8 @@ var ZAPATOS = [
   "marca": "Naturino",
   "nombre": "Naturino Naturino Catania 2 (Toddler/Little Kid/Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 62.55,
-  "precio_c": 2300,
+  "precio": 70.06,
+  "precio_c": 2576,
   "fotos": [
    "https://m.media-amazon.com/images/I/61sGmY0tNFL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61lSVRv0mzL._AC_SX1024_.jpg",
@@ -58612,8 +59244,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Mini Sophie (Little Kid/Big Kid) — Pink",
   "genero": "Niños",
-  "precio": 69.31,
-  "precio_c": 2549,
+  "precio": 77.78,
+  "precio_c": 2860,
   "fotos": [
    "https://m.media-amazon.com/images/I/619FVRbVQwL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/6143fZ-8QTL._AC_SX1024_.jpg",
@@ -58777,7 +59409,6 @@ var ZAPATOS = [
    "4",
    "5",
    "6",
-   "7",
    "10"
   ],
   "categoria": "Formales",
@@ -58923,7 +59554,6 @@ var ZAPATOS = [
    "6",
    "7",
    "8",
-   "9",
    "10"
   ],
   "categoria": "Formales",
@@ -59395,8 +60025,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "5.5Y",
-   "6.5Y"
+   "5.5Y"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -60502,8 +61131,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "06.0",
-   "08.0"
+   "06.0"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -62021,7 +62649,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12",
    "2",
    "3"
   ],
@@ -62203,29 +62830,6 @@ var ZAPATOS = [
    "8",
    "9",
    "10"
-  ],
-  "categoria": "Chanclas",
-  "subcat": "niña"
- },
- {
-  "codigo": "DOM-25868",
-  "marca": "Nike",
-  "nombre": "Nike Calm Slides 2.0 Grade-School",
-  "genero": "Niños",
-  "precio": 44.79,
-  "precio_c": 1647,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/IF9306-600.jpg?v=1769534495"
-  ],
-  "descripcion": "Chancla para niña de Nike. Diseño pensado para niñas, cómodo y fácil de combinar.",
-  "detalles": [
-   "Marca: Nike",
-   "Categoría: Chanclas de niña",
-   "Tallas ofrecidas: 5",
-   "Precio y disponibilidad verificados el 2026-12-07"
-  ],
-  "tallas": [
-   "5"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -62521,8 +63125,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Parrotfish Flip Flop Sandals (Little Kid/Big Kid) — Multi Color Woven Fabric",
   "genero": "Niños",
-  "precio": 26.09,
-  "precio_c": 959,
+  "precio": 24.99,
+  "precio_c": 919,
   "fotos": [
    "https://m.media-amazon.com/images/I/71k4FXxx3VL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/718eQ4DLGOL._AC_SX1024_.jpg"
@@ -62572,8 +63176,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Littles Clogs (Infant) — Blue Bolt",
   "genero": "Niños",
-  "precio": 26.89,
-  "precio_c": 989,
+  "precio": 31.43,
+  "precio_c": 1156,
   "fotos": [
    "https://m.media-amazon.com/images/I/6159pn6G3HL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61Z4NpfA4bL._AC_SX1024_.jpg",
@@ -65120,8 +65724,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Moxie Sandals (Toddler/Little Kid) — Nostalgia Rose/Papaya Punch",
   "genero": "Niños",
-  "precio": 53.11,
-  "precio_c": 1953,
+  "precio": 57.16,
+  "precio_c": 2102,
   "fotos": [
    "https://m.media-amazon.com/images/I/71FCjdCF-OL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61-B3-ce1kL._AC_SX1024_.jpg"
@@ -65609,8 +66213,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport H2 (Toddler/Little Kid) — Legion Blue/Hot Pink",
   "genero": "Niños",
-  "precio": 61.98,
-  "precio_c": 2279,
+  "precio": 61.34,
+  "precio_c": 2256,
   "fotos": [
    "https://m.media-amazon.com/images/I/81BXDnbmJyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81b6H-kko9L._AC_SX1024_.jpg"
@@ -65637,8 +66241,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Moxie Sandals (Little Kid/Big Kid) — Nostalgia Rose/Papaya Punch",
   "genero": "Niños",
-  "precio": 75.78,
-  "precio_c": 2787,
+  "precio": 74.68,
+  "precio_c": 2746,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Vq3Dr0mAL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61aIHybsh4L._AC_SX1024_.jpg"
@@ -67480,6 +68084,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
+   "3",
    "4",
    "7"
   ],
@@ -68062,31 +68667,6 @@ var ZAPATOS = [
   "subcat": "niño"
  },
  {
-  "codigo": "DOM-26076",
-  "marca": "Puma",
-  "nombre": "Roma Brain Freeze 2 Slip On Sneakers (Youth)",
-  "genero": "Niños",
-  "precio": 31.4,
-  "precio_c": 1155,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/38960601_1l.jpg?v=1795868010",
-   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/38960601_2l.jpg?v=1795868010",
-   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/38960601_3l.jpg?v=1795868011"
-  ],
-  "descripcion": "Calzado casuales para niño de PUMA. Modelo Roma Brain Freeze 2 Slip On Sneakers (Youth), cómodo y fácil de combinar para el uso diario.",
-  "detalles": [
-   "Marca: PUMA",
-   "Categoría: Casuales de niño",
-   "Tallas ofrecidas: Medium",
-   "Precio y disponibilidad verificados el 2026-12-07"
-  ],
-  "tallas": [
-   "4"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
   "codigo": "DOM-26077",
   "marca": "Puma",
   "nombre": "Rs-X Water Fight Lace Up Sneakers (Youth)",
@@ -68339,37 +68919,6 @@ var ZAPATOS = [
   ],
   "categoria": "Casuales",
   "subcat": "niña"
- },
- {
-  "codigo": "DOM-26086",
-  "marca": "Nike",
-  "nombre": "Nike Goadome Low Foam SP 'Metallic Gold and Black'",
-  "genero": "Hombre",
-  "precio": 224.5,
-  "precio_c": 8256,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IV7693_20700_M010.jpg",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IV7693_20700_M012.jpg",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IV7693_20700_M014.jpg",
-   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IV7693_20700_M011.jpg"
-  ],
-  "descripcion": "Botas resistentes para el uso diario, con construcción sólida y un estilo que combina con todo.",
-  "detalles": [
-   "Construcción resistente para uso diario",
-   "Suela con buena tracción",
-   "Ajuste cómodo durante todo el día",
-   "Acabados de marca originales"
-  ],
-  "tallas": [
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "10",
-   "10.5",
-   "11.5"
-  ],
-  "categoria": "Botas"
  },
  {
   "codigo": "DOM-26087",
@@ -69361,5 +69910,751 @@ var ZAPATOS = [
    "10"
   ],
   "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26120",
+  "marca": "Salomon",
+  "nombre": "Salomon Elixir Active Mid GTX — Iron / Etherea / Tuc Sunlight",
+  "genero": "Mujer",
+  "precio": 110.28,
+  "precio_c": 4055,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71OvtKqkyfL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71nnqepR76L._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/61Xo3MNu-tL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71DIh9DEDWL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon Elixir Active Mid GTX de Salomon: bota de senderismo con membrana GORE-TEX impermeable y transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26121",
+  "marca": "Salomon",
+  "nombre": "Salomon Aero Blaze GRVL — Astral Aura / Maritime Blue / Haute Red",
+  "genero": "Mujer",
+  "precio": 92.58,
+  "precio_c": 3405,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71A0xcdYXML._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/718byI5ReIL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/61z28vXPK1L._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/713VqcquFNL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon Aero Blaze GRVL de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26122",
+  "marca": "Salomon",
+  "nombre": "Salomon Aero Glide — Astral Aura / Vanilla Ice / Haute Red",
+  "genero": "Mujer",
+  "precio": 130.12,
+  "precio_c": 4785,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/713WQsgXn0L._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71aTo9u2BGL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/61Jxy1sc+oL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71ESJEAZ7iL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon Aero Glide de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8.5",
+   "9",
+   "9.5",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26123",
+  "marca": "Salomon",
+  "nombre": "Salomon Aero Blaze — Phantom / White / Black",
+  "genero": "Hombre",
+  "precio": 100.09,
+  "precio_c": 3681,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71ut5fHxH0L._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71DDMWuhrgL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/61cZT50euWL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71ocQFa9PtL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon Aero Blaze de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "9.5",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26124",
+  "marca": "Salomon",
+  "nombre": "Salomon Aero Blaze 3 — Bluing",
+  "genero": "Hombre",
+  "precio": 107.6,
+  "precio_c": 3957,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71vxkug7QkL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/61zGBVlaf5L._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71bI0dgS3uL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/717TEn4q1-L._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon Aero Blaze 3 de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "7",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "12.5",
+   "13",
+   "14"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26125",
+  "marca": "Salomon",
+  "nombre": "Salomon Pulsar — Black / Black / Patina Green",
+  "genero": "Hombre",
+  "precio": 115.11,
+  "precio_c": 4233,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71HxdW7J0cL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71gu-LTMPWL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/61vMfazix8L._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71mQoDKpYsL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon Pulsar de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "8",
+   "9.5",
+   "11",
+   "12.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26126",
+  "marca": "Salomon",
+  "nombre": "Salomon Aero Blaze 3 GRVL — Phantom / Black / Black",
+  "genero": "Hombre",
+  "precio": 115.11,
+  "precio_c": 4233,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71l6jo3BZjL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71UI0SyEVhL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71Tjway3-sL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71qu0pWKopL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon Aero Blaze 3 GRVL de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "8.5",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26127",
+  "marca": "Salomon",
+  "nombre": "Salomon X-Adventure — Kelp / Black / Pewter",
+  "genero": "Hombre",
+  "precio": 130.12,
+  "precio_c": 4785,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71RVwWF-CbL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71ghOmyeHaL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/714eLPgMeDL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/61wSAbEQfJL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon X-Adventure de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "11.5",
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26128",
+  "marca": "Salomon",
+  "nombre": "Salomon X Ultra 360 Edge — Aloe",
+  "genero": "Hombre",
+  "precio": 140.31,
+  "precio_c": 5160,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/716ZOJs9tHL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/711j7k7E-pL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/717LNXbURZL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71XlLxbc62L._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon X Ultra 360 Edge de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "10",
+   "11",
+   "12",
+   "14"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26129",
+  "marca": "Salomon",
+  "nombre": "Salomon X Ultra 360 Edge GORE-TEX — Peat / Olive Night / Endive",
+  "genero": "Hombre",
+  "precio": 159.61,
+  "precio_c": 5869,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81rp3iQYSsL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71oXGIjDHRL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/81pjfnJkLmL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/71lOE2BZtML._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon X Ultra 360 Edge GORE-TEX de Salomon: zapato de trail running con membrana GORE-TEX impermeable y transpirable y suela Contagrip para tracción en senderos. En descuento en Zappos en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "7.5",
+   "9",
+   "12.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26130",
+  "marca": "Salomon",
+  "nombre": "Salomon INDEX.03 — White / Black / Cherry Tomato",
+  "genero": "Hombre",
+  "precio": 146.69,
+  "precio_c": 5394,
+  "fotos": [
+   "https://cdn.dam.salomon.com/d8932346-8071-4b18-9b52-b2f401497c98/L47377200/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/b497b7bd-088a-471e-9b5f-b2f400cd2822/L47377200/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/a61e7e59-f5d0-4807-b364-b2f400d1c790/L47377200/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/d9d7eb84-90a0-45cc-8958-b2f400cf1afb/L47377200/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon INDEX.03 de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "M6/W7",
+   "M6.5/W7.5",
+   "M7/W8",
+   "M7.5/W8.5",
+   "M8/W9",
+   "M8.5/W9.5",
+   "M9/W10",
+   "M9.5/W10.5",
+   "M10/W11",
+   "M10.5/W11.5",
+   "M11/W12",
+   "M11.5/W12.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26131",
+  "marca": "Salomon",
+  "nombre": "Salomon Pulsar — Lunar Rock / White / French Blue",
+  "genero": "Hombre",
+  "precio": 130.6,
+  "precio_c": 4803,
+  "fotos": [
+   "https://cdn.dam.salomon.com/45b4b062-d9a7-4f43-81f4-b31b00b98e80/L47973300/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/d873416f-e4de-4418-940e-b33000db83b4/L47973300/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/190a29b4-8af9-44da-83bf-b31b00b72fe3/L47973300/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/74751d30-ab25-4661-b22a-b31b00bbb449/L47973300/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon Pulsar de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "12.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26132",
+  "marca": "Salomon",
+  "nombre": "Salomon Pulsar — Black / White / Cherry Tomato",
+  "genero": "Hombre",
+  "precio": 130.6,
+  "precio_c": 4803,
+  "fotos": [
+   "https://cdn.dam.salomon.com/58cedd35-4c1b-450a-a0b4-b31b00b8832c/L47975400/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/7b3cf4b7-bfa1-40a5-9870-b31b00bb82e3/L47975400/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/179638d9-4961-4993-a7ad-b31b00b85cbe/L47975400/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/4faa9f43-07ce-4f6a-9424-b31b00b7b87e/L47975400/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon Pulsar de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "14"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26133",
+  "marca": "Salomon",
+  "nombre": "Salomon Pulsar — Cyclamen / Vanilla Ice / Etherea",
+  "genero": "Mujer",
+  "precio": 130.6,
+  "precio_c": 4803,
+  "fotos": [
+   "https://cdn.dam.salomon.com/c98018b0-a4d0-4c45-92dc-b39a009d9d6b/L47973400/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/9bcd2969-bf0b-496c-8c69-b33000db8466/L47973400/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/fea99f32-94af-41d4-a525-b3860112d964/L47973400/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/988d3364-de08-4886-8124-b38b008a8c4c/L47973400/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon Pulsar de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26134",
+  "marca": "Salomon",
+  "nombre": "Salomon Pulsar — Tender Peach / Vanilla Ice / Fusion Coral",
+  "genero": "Mujer",
+  "precio": 130.6,
+  "precio_c": 4803,
+  "fotos": [
+   "https://cdn.dam.salomon.com/185b1360-b1f2-40e3-a879-b31b00b82c4b/L47973700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/3bc2657f-5946-4f93-80fa-b33000db86b7/L47973700/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/12be4872-0619-428e-af26-b31b00b7b3ee/L47973700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/cd98ce09-0994-4e80-a395-b31b00bb16f8/L47973700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon Pulsar de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26135",
+  "marca": "Salomon",
+  "nombre": "Salomon S/Lab Alpinway — White / Black / Transcend Blue",
+  "genero": "Hombre",
+  "precio": 178.87,
+  "precio_c": 6578,
+  "fotos": [
+   "https://cdn.dam.salomon.com/0d2955be-d09d-4a4a-b57d-b2f401694167/L47377900/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/fe2ac459-1c1b-4f41-b480-b2f400dc0d97/L47377900/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/2b461f24-cc80-4b76-9543-b2f400dc1987/L47377900/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/d2b6b464-2652-4bf0-98de-b2f400bc3b6c/L47377900/PNG-2000px-max-72dpi.png"
+  ],
+  "descripcion": "Salomon S/Lab Alpinway de Salomon: bota de senderismo con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "M13/W14"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26136",
+  "marca": "Salomon",
+  "nombre": "Salomon Speedcross 6 GORE-TEX — Moonscape / Black / Bird Of Paradise",
+  "genero": "Mujer",
+  "precio": 150.71,
+  "precio_c": 5542,
+  "fotos": [
+   "https://cdn.dam.salomon.com/27b9e425-cd55-4f9d-9090-b2f4009449ee/L47465700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/0d49714c-49f0-44e7-abf9-b2f400cc98d8/L47465700/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/e8b2924b-c710-47eb-9f41-b2f400d2a501/L47465700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/e8f02d07-892a-468d-bca4-b2f400d14c81/L47465700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon Speedcross 6 GORE-TEX de Salomon: zapato de trail running con membrana GORE-TEX impermeable y transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26137",
+  "marca": "Salomon",
+  "nombre": "Salomon Spikecross 6 GORE-TEX — Cow Hide / Black / Neon Flame",
+  "genero": "Hombre",
+  "precio": 170.82,
+  "precio_c": 6282,
+  "fotos": [
+   "https://cdn.dam.salomon.com/03900b86-55d1-4bbc-b916-b2f40151cdd6/L47270700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/5263081c-0175-423b-9bac-b2f401461011/L47270700/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/5aa3a8b4-f0ef-4580-a59d-b2f40150d038/L47270700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/925871a7-ba8d-4d39-9a49-b2f4014d1a1c/L47270700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon Spikecross 6 GORE-TEX de Salomon: zapato de trail running con membrana GORE-TEX impermeable y transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "M4.5/W5.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26138",
+  "marca": "Salomon",
+  "nombre": "Salomon Winter Cross Spike — Black / Neon Flame / Safety Yellow",
+  "genero": "Hombre",
+  "precio": 219.08,
+  "precio_c": 8056,
+  "fotos": [
+   "https://cdn.dam.salomon.com/e6418abd-6bec-4735-ac7c-b2f401494d11/L47307300/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/9ee3cba1-e256-4709-bf83-b2f401471300/L47307300/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/6611f1c7-84d3-41bf-9923-b2f40150d530/L47307300/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/423bf74e-13f8-4f92-9d8c-b2f4014d27ab/L47307300/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon Winter Cross Spike de Salomon: zapato de trail running con capellada técnica transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "M4.5/W5.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-26139",
+  "marca": "Salomon",
+  "nombre": "Salomon X Ultra 360 Edge Mid GORE-TEX — Gray Violet / Turbulence / Sea Foam",
+  "genero": "Hombre",
+  "precio": 154.73,
+  "precio_c": 5690,
+  "fotos": [
+   "https://cdn.dam.salomon.com/27fbce81-eca6-4a36-8e5d-b2f40093007e/L47816000/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/28915175-a106-492e-b231-b2f301411e9d/L47816000/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/36cc9f0b-c004-4bc0-8093-b2f30144acf5/L47816000/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/5e8bd849-6b2e-471c-b8d6-b2f3014185ea/L47816000/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon X Ultra 360 Edge Mid GORE-TEX de Salomon: bota de senderismo con membrana GORE-TEX impermeable y transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "11.5",
+   "13"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26140",
+  "marca": "Salomon",
+  "nombre": "Salomon X Ultra 360 Mid GORE-TEX — Phantom / Iron / Etherea",
+  "genero": "Mujer",
+  "precio": 146.69,
+  "precio_c": 5394,
+  "fotos": [
+   "https://cdn.dam.salomon.com/df87422b-9fa5-497d-8473-b2f40091d9fe/L47865700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/1956f9bc-ca0e-407a-b5b0-b31b00b6c2c0/L47865700/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/c359292b-3012-4f21-ab19-b2f301452f1a/L47865700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/efee84a5-f0bd-4f24-ab69-b2f301421d45/L47865700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon X Ultra 360 Mid GORE-TEX de Salomon: bota de senderismo con membrana GORE-TEX impermeable y transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "10.5",
+   "11"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26141",
+  "marca": "Salomon",
+  "nombre": "Salomon X Ultra 5 GORE-TEX — Burlwood / French Roast / Rattan",
+  "genero": "Mujer",
+  "precio": 154.73,
+  "precio_c": 5690,
+  "fotos": [
+   "https://cdn.dam.salomon.com/61d79007-7b0a-4746-804a-b2f40093bfaf/L47726000/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/d1d94d68-e9af-4e96-86b5-b2f301414292/L47726000/PNG-2000px-max-72dpi.png",
+   "https://cdn.dam.salomon.com/b43519e4-19d0-4a52-91ab-b2f400939f45/L47726000/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+   "https://cdn.dam.salomon.com/d8357259-da45-42a6-93a9-b2f40093035c/L47726000/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12"
+  ],
+  "descripcion": "Salomon X Ultra 5 GORE-TEX de Salomon: bota de senderismo con membrana GORE-TEX impermeable y transpirable y suela Contagrip para tracción en senderos. En descuento en Salomon en este color.",
+  "detalles": [
+   "Suela Contagrip para tracción en trail",
+   "Capellada técnica Salomon",
+   "Calzado de senderismo/trail"
+  ],
+  "tallas": [
+   "9.5"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26142",
+  "marca": "Corkys",
+  "nombre": "Corkys Lil Bit Knotty Platform Sandal — Black",
+  "genero": "Mujer",
+  "precio": 47.51,
+  "precio_c": 1747,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/10-0176-BLWD_1l.jpg?v=1792999552",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/10-0176-BLWD_2l.jpg?v=1792999552",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/10-0176-BLWD_3l.jpg?v=1792999552",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/10-0176-BLWD_4l.jpg?v=1792999552"
+  ],
+  "descripcion": "Sandalia de plataforma para mujer con nudo decorativo, cómoda para el uso diario y fácil de combinar.",
+  "detalles": [
+   "Calzado verificado en la tienda fuente",
+   "Tallas reales en stock al verificar"
+  ],
+  "tallas": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-26143",
+  "marca": "Lugz",
+  "nombre": "Lugz Convoy 6 Inch Round Toe Lace Up Boots — Black",
+  "genero": "Hombre",
+  "precio": 52.89,
+  "precio_c": 1945,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/MCNWD-001_1l.jpg?v=1794662536",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/MCNWD-001_2l.jpg?v=1794662536",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/MCNWD-001_3l.jpg?v=1794662536",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/MCNWD-001_4l.jpg?v=1794662536"
+  ],
+  "descripcion": "Bota de trabajo para hombre de 6 pulgadas con cordones, puntera redonda y construcción resistente para el diario.",
+  "detalles": [
+   "Calzado verificado en la tienda fuente",
+   "Tallas reales en stock al verificar"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13",
+   "16"
+  ],
+  "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-26144",
+  "marca": "Crocs",
+  "nombre": "Crocs Classic Sandal V2 (Little Kid/Big Kid) — Pink Milk/Glitter",
+  "genero": "Niños",
+  "precio": 38.9,
+  "precio_c": 1431,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71ZaXQvPi6L._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/61xTawpRgLL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71ecOzyGuAL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/81LEreQU67L._SX700_.jpg"
+  ],
+  "descripcion": "Sandalia Crocs Classic V2 para niña en rosa con glitter, ligera y fácil de limpiar, ideal para el diario y el agua.",
+  "detalles": [
+   "Calzado verificado en la tienda fuente",
+   "Tallas reales en stock al verificar"
+  ],
+  "tallas": [
+   "2 Little Kid",
+   "3 Little Kid",
+   "5 Big Kid",
+   "6 Big Kid"
+  ],
+  "categoria": "Chanclas",
+  "subcat": "niña"
+ },
+ {
+  "codigo": "DOM-26145",
+  "marca": "Steve Madden",
+  "nombre": "Steve Madden Possession Toddler — Black",
+  "genero": "Niños",
+  "precio": 39.38,
+  "precio_c": 1448,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/steve_20madden_tpossessionp_20black_IF156.jpg?v=1775159040",
+   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/steve_20madden_tpossessionp_20black_IF092.jpg?v=1775643040",
+   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/steve_20madden_tpossessionp_20black_IF157.jpg?v=1775643040",
+   "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/steve_20madden_tpossessionp_20black_IF093.jpg?v=1775643040"
+  ],
+  "descripcion": "Sneaker casual Steve Madden Possession para niño pequeño en negro, con cierre práctico y suela cómoda.",
+  "detalles": [
+   "Calzado verificado en la tienda fuente",
+   "Tallas reales en stock al verificar"
+  ],
+  "tallas": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
  }
 ];

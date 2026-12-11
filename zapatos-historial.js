@@ -61941,6 +61941,10 @@ var ZAP_HISTORIAL = [
   "nombre": "New Balance 530 Wide — Fast Track / Pebble"
  },
  {
+  "codigo": "DOM-24821",
+  "nombre": "Public Desire UK Evermore Zebra Black and White Thong kitten Heeled Sandals"
+ },
+ {
   "codigo": "DOM-2483",
   "nombre": "Puma FlexFocus Lite — Powder Pink / Fuchsia Glow / White"
  },
@@ -62461,6 +62465,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Tacón kitten de punta fina con detalle de corazón - Lila"
  },
  {
+  "codigo": "DOM-25868",
+  "nombre": "Nike Calm Slides 2.0 Grade-School"
+ },
+ {
   "codigo": "DOM-2587",
   "nombre": "Tacón bloque bajo de punta fina en gamuza sintética - Camel"
  },
@@ -62553,8 +62561,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Tacón de tira en T Olina, horma angosta — Azul marino"
  },
  {
+  "codigo": "DOM-26076",
+  "nombre": "Roma Brain Freeze 2 Slip On Sneakers (Youth)"
+ },
+ {
   "codigo": "DOM-2608",
   "nombre": "Mocasín plano Kenly — Rosa empolvado"
+ },
+ {
+  "codigo": "DOM-26086",
+  "nombre": "Nike Goadome Low Foam SP 'Metallic Gold and Black'"
  },
  {
   "codigo": "DOM-2609",
