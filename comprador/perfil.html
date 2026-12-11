@@ -38,7 +38,7 @@ main{max-width:760px;margin:0 auto;padding:26px 18px 70px}
 .acc-body{display:none;margin-top:16px}
 .sec.open .acc-body{display:block}
 .acc-chev{color:var(--mut);font-size:15px;transition:transform .2s ease;flex:0 0 auto}
-.sec.open .acc-chev{transform:rotate(180deg)}
+.sec.open .acc-chev{transform:rotate(90deg)}
 .acc-note{font-size:13px;color:var(--mut);margin-bottom:14px}
 .aj-group{background:#f7f8fa;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
 .aj-group:last-child{margin-bottom:0}
@@ -844,7 +844,7 @@ function initAccordions(){
     sec.dataset.acc = '1';
     var head = document.createElement('button');
     head.type = 'button'; head.className = 'acc-head';
-    head.innerHTML = '<span>' + h2.innerHTML + '</span><span class="acc-chev">▾</span>';
+    head.innerHTML = '<span>' + h2.innerHTML + '</span><span class="acc-chev">▸</span>';
     var body = document.createElement('div'); body.className = 'acc-body';
     while(sec.firstChild) body.appendChild(sec.firstChild);
     var old = body.querySelector('h2'); if(old) old.parentNode.removeChild(old);
