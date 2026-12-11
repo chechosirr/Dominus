@@ -480,6 +480,20 @@ html{background:#f2f2f4}
 #catview .cat-sub{color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.7)}
 }
 </style>
+
+<style>
+/* ESCRITORIO (orden Sergio 2026-12-11, PUBLICADO): escaparate grande sobre fondo blanco, sin imagen difuminada; el zapato arriba y la pregunta debajo. El telefono NO se toca: todo va dentro de min-width:1024px. */
+@media (min-width:1024px){
+ #catview{background:#ffffff}
+ #catview .esc-fondo .esc-slide{background:#ffffff}
+ #catview .esc-fondo .esc-blur{display:none}
+ #catview .esc-fondo::after{background:none}
+ #catview .esc-fondo .esc-main{top:0;height:82%;object-position:center;mix-blend-mode:normal}
+ #catview .esc-brand{color:#232327}
+ #catview .esc-brand em{background:linear-gradient(120deg,#17171a 0%,#565b63 35%,#232327 55%,#7c828b 80%,#2c2c30 100%);-webkit-background-clip:text;background-clip:text}
+ #catview .cat-sub{color:#26262b;text-shadow:none}
+}
+</style>
 </head>
 <body>
 <script>
