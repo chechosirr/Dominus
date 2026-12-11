@@ -52,7 +52,7 @@
   <div class="meta" id="g-meta"></div>
  </div>
 
- <a class="btn btn-wa" id="g-wa" href="#" target="_blank" rel="noopener" style="display:none">Confirmar por WhatsApp</a>
+ <!-- Sergio 2026-12-11: boton de confirmar por chat ELIMINADO (innecesario) -->
  <a class="btn btn-dark" id="g-back" href="index.html">Seguir explorando</a>
  <a class="btn btn-ghost" href="index.html">Ir al inicio</a>
 </main>
@@ -74,19 +74,6 @@ if(g && g.codigo){
   if(g.extra) meta += (meta ? '<br>' : '') + esc(g.extra);
   document.getElementById('g-meta').innerHTML = meta;
   document.getElementById('g-sum').style.display = 'block';
- }
- /* PREVIEW chat: el boton de confirmacion abre el chat propio de Dominus (antes WhatsApp) */
- if(g.codigo || g.wa){
-  var wa = document.getElementById('g-wa');
-  wa.href = '#';
-  wa.removeAttribute('target');
-  wa.textContent = g.tipo === 'zapatos' ? 'Confirmar datos de entrega por el chat' : 'Ver mi pedido en el chat';
-  wa.onclick = function(e){
-   e.preventDefault();
-   if(window.DominusChat) window.DominusChat.open({ prefill: 'Hola, quiero confirmar mi pedido' + (g.codigo ? ' (c\u00f3digo de rastreo: ' + g.codigo + ')' : '') + '.' });
-   return false;
-  };
-  wa.style.display = 'block';
  }
  var back = document.getElementById('g-back');
  if(g.tipo === 'zapatos'){ back.href = 'zapatos.html'; back.textContent = 'Seguir viendo zapatos'; }
