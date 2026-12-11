@@ -217,6 +217,7 @@ body.is-admin .tabs{display:none}
   </section>
 
   <section id="tab-vzap" class="hidden">
+    <a href="https://puente.ragerservices.net/dominus/pedidos/admin" target="_blank" rel="noopener" style="display:block;padding:13px 16px;border:1px solid #d4d8de;border-radius:12px;margin-bottom:12px;font-weight:700;text-decoration:none;color:#173a5e;background:#eef4fb">📦 Rastreo de pedidos — estado de cada pedido (En curso / Completado), avance de pasos y datos de la tienda →</a>
     <input class="search" id="vzap-q" type="search" placeholder="Buscar venta de zapatos por cliente, artículo o transacción…">
     <p class="mut" style="margin:0 0 12px">Ventas de tu tienda de zapatos cobradas por PayPal. Se registran solas cuando entra un pago con códigos DOM-###.</p>
     <div id="vzap-list"><p class="mut">Cargando ventas…</p></div>
@@ -631,7 +632,9 @@ Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function
  if(!tok) return; var url = 'https://puente.ragerservices.net/dominus/chat/admin#t=' + encodeURIComponent(tok);
  Array.prototype.forEach.call(document.querySelectorAll('a[href="https://puente.ragerservices.net/dominus/chat/admin"]'), function(a){ a.href = url; });
  var urlIa = 'https://puente.ragerservices.net/dominus/chats-ia/admin#t=' + encodeURIComponent(tok);
- Array.prototype.forEach.call(document.querySelectorAll('a[href="https://puente.ragerservices.net/dominus/chats-ia/admin"]'), function(a){ a.href = urlIa; }); })();
+ Array.prototype.forEach.call(document.querySelectorAll('a[href="https://puente.ragerservices.net/dominus/chats-ia/admin"]'), function(a){ a.href = urlIa; });
+ var urlPed = 'https://puente.ragerservices.net/dominus/pedidos/admin#t=' + encodeURIComponent(tok);
+ Array.prototype.forEach.call(document.querySelectorAll('a[href="https://puente.ragerservices.net/dominus/pedidos/admin"]'), function(a){ a.href = urlPed; }); })();
 
 /* ===== Zapatos: catálogo de la tienda con ajustes del administrador ===== */
 function zapEfectivo(z){

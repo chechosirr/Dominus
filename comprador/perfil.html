@@ -117,6 +117,7 @@ button.login-cta-h{font-family:inherit;cursor:pointer;border:0}
 
 <style>
 /* ===== TEMA OSCURO tipo secciones de categorias + pastillas solidas + campos grandes (orden Sergio 2026-12-11, PUBLICADO) ===== */
+main{width:100%} /* ancho SIEMPRE completo: sin esto, body flex + margin auto encoge el panel */
 :root{--bg:#17171c;--card:#1e1e24;--line:rgba(255,255,255,.16);--txt:#f5f5f7;--mut:#a7adb8;--acc:#e8e8ec}
 body{background:radial-gradient(120% 60% at 15% 0%, rgba(255,176,102,.10), rgba(255,176,102,0) 60%),radial-gradient(100% 55% at 90% 100%, rgba(120,140,180,.10), rgba(120,140,180,0) 60%),linear-gradient(to bottom, #1d1d21, #101013 55%, #0b0b0d);color:#f5f5f7}
 header.top{background:#17171a;border-bottom-color:rgba(255,255,255,.12)}
@@ -137,6 +138,52 @@ main input:not([type=checkbox]):not([type=radio]),main textarea,main select{widt
 main input::placeholder,main textarea::placeholder{color:rgba(255,255,255,.45)}
 .passwrap input{padding-right:78px!important}
 .eye{color:#a7adb8}
+/* ===== HISTORIAL: pedidos con estado y barra de 5 pasos (orden Sergio 2026-12-11, PUBLICADO) ===== */
+.ped{border:1px solid var(--line);border-radius:16px;padding:6px 14px 14px;margin-bottom:12px;background:rgba(255,255,255,.03)}
+.ped-head{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;color:var(--txt);font-family:inherit;cursor:pointer;padding:12px 0 8px;text-align:left}
+.ped-cod{font-weight:800;font-size:16px;letter-spacing:.05em}
+.ped-f{margin-left:auto;color:var(--mut);font-size:12px;white-space:nowrap}
+.ped-badge{font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.ped-curso{background:#5a4512;color:#ffd97a}
+.ped-fin{background:#14532d;color:#86efac}
+.ped-chev{color:var(--mut);font-size:15px}
+.ped-sum{color:var(--mut);font-size:13px;padding:0 0 6px}
+.ped-det{display:none;border-top:1px solid var(--line);padding-top:12px;margin-top:6px}
+.ped.open .ped-det{display:block}
+.ped-it{font-size:13.5px;padding:3px 0;color:var(--txt)}
+.ped-tot{display:flex;justify-content:space-between;font-weight:800;margin-top:8px;font-size:14.5px}
+.steps{display:flex;gap:3px;margin:14px 0 4px}
+.stp{flex:1;text-align:center}
+.stp i{display:block;height:7px;border-radius:99px;background:rgba(127,127,140,.35)}
+.stp.on i{background:#57b96a}
+.stp span{font-size:9.5px;color:var(--mut);display:block;margin-top:5px;line-height:1.35}
+.stp.on span{color:var(--txt)}
+.ped-env{font-size:12.5px;color:var(--mut);margin-top:10px;line-height:1.5}
+/* ===== HEADER tipo zapatos (orden Sergio 2026-12-11): flecha atras EN EL HEADER, logo centrado; sin flecha solo en la vista principal. Ningun otro boton de volver. ===== */
+#hdr-back{display:none;background:transparent;border:0;color:#f5f5f7;font-size:1.35rem;padding:6px 10px;cursor:pointer;line-height:1}
+body.pagina #hdr-back{display:block}
+header.top{position:relative}
+body.pagina header.top .logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+body.pagina #menu-btn{visibility:visible}
+/* ===== Tarjetas del menu del panel COMO las de categorias (orden Sergio 2026-12-11) ===== */
+@media (max-width:1023px){
+ main{padding-left:12px;padding-right:12px}
+ .sec{padding:0 20px}
+ .acc-head{min-height:84px}
+}
+/* ===== MODO PAGINA (orden Sergio 2026-12-11): al elegir una seccion, su contenido ocupa TODA la pagina; los demas botones desaparecen y se vuelve con ATRAS ===== */
+body.pagina .welcome{display:none}
+body.pagina #main .sec{display:none}
+body.pagina #main .sec.open{display:block}
+body.pagina .sec.open .acc-head{cursor:default}
+@media (min-width:900px){ body.pagina #main{display:block} body.pagina #main .sec.open{width:100%} }
+.ped-sep{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--mut);margin:18px 0 8px;text-transform:uppercase}
+/* Sergio 2026-12-11: en TELEFONO la marca EN CURSO/COMPLETADO va ARRIBA A LA DERECHA del cuadro */
+@media (max-width:1023px){
+ .ped{padding:0 14px 14px}
+ .ped-badge{display:block;margin:0 -14px;padding:10px 14px;border-radius:16px 16px 0 0;text-align:center;font-size:12.5px;letter-spacing:.07em}
+ .ped-head{padding:13px 0 6px}
+}
 /* ===== PC: secciones como TARJETAS tipo categorias (mismo tamano: 138px, 2/3 de ancho, titulo 30px) y campos/pastillas MAS chicos (orden Sergio 2026-12-11, PUBLICADO) ===== */
 @media (min-width:1024px){
  #main{display:flex;flex-direction:column;align-items:stretch;gap:16px;max-width:66.6vw;margin:0 auto}
@@ -150,20 +197,41 @@ main input::placeholder,main textarea::placeholder{color:rgba(255,255,255,.45)}
  .btn{width:100%;max-width:420px;padding:13px 22px;font-size:16px}
 }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== MENU DESPLEGABLE IGUAL AL DE RAGER (orden Sergio 2026-12-11, PUBLICADO): en telefono cajon desde la derecha con fondo atenuado; en PC pantalla completa con enlaces centrados; letra Copperplate/Cinzel ===== */
+.menu{display:flex!important;position:fixed;inset:0;z-index:4000;background:rgba(0,0,0,.78);justify-content:flex-end;padding:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .32s ease,visibility 0s linear .32s;border:0!important;border-radius:0;box-shadow:none;min-width:0}
+.menu.open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .32s ease}
+.menu-panel{width:min(72vw,290px);min-height:100vh;min-height:100dvh;background:#030609;padding:78px 18px 38px;display:flex;flex-direction:column;gap:28px;align-content:start;box-sizing:border-box}
+.menu a{display:block;padding:0;font-family:Copperplate,"Copperplate Gothic Light","Copperplate Gothic",Cinzel,serif;font-size:clamp(22px,6vw,29px);font-weight:400;color:#f5f5f7!important;text-decoration:none;letter-spacing:.02em;line-height:1.2;text-align:left}
+.menu a:hover{opacity:.75}
+.menu a#menu-logout{color:#ff5252!important}
+.menu-close{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));width:42px;height:42px;border:1px solid #fff;background:transparent;color:#fff;font-size:28px;cursor:pointer;line-height:1;z-index:1}
+@media (min-width:761px){
+ .menu{background:rgba(2,4,7,.98);align-items:center;justify-content:center}
+ .menu-panel{width:auto;min-height:0;background:transparent;padding:30px;align-items:center;gap:30px}
+ .menu a{font-size:clamp(36px,6vw,78px);font-weight:900;text-align:center}
+ .menu-close{right:max(35px,env(safe-area-inset-right));top:max(35px,env(safe-area-inset-top));width:54px;height:54px;font-size:34px}
+}
+</style>
 </head>
 <body>
 <header class="top">
+  <button id="hdr-back" type="button" aria-label="Volver atrás">←</button>
   <a class="logo" href="../index.html">DOMIN<em>US</em></a>
   <div class="top-actions">
     <div class="menu-wrap">
     <button id="menu-btn" aria-label="Menú">☰</button>
     <nav class="menu" id="menu">
+      <button class="menu-close" type="button" aria-label="Cerrar menú" onclick="document.getElementById('menu').classList.remove('open')">✕</button>
+      <div class="menu-panel">
       <a href="../index.html">Inicio</a>
       <a href="../cuenta.html" onclick="return goMiCuenta()">Mi cuenta</a>
       <a href="../comprador/perfil.html?ver=carrito">Carrito</a>
           <a href="#" onclick="return DominusChatOpen(event)">Ayuda</a>
           <a href="#" onclick="return DominusChatOpenHistory(event)">Mis chats</a>
  <a href="#" id="menu-logout" style="display:none;color:#ff7b7b" onclick="return doLogout()">Cerrar sesión</a>
+</div>
 </nav>
   </div>
   </div>
@@ -648,6 +716,14 @@ function saveOrders(ppId, code){
   }).filter(function(r){ return r.seller_id; });
   if(!rows.length) return;
   var post = function(rs){ return fetch(SUPABASE_URL + '/rest/v1/orders', { method: 'POST', headers: h(session.access_token), body: JSON.stringify(rs) }); };
+  try{
+    fetch(pedBase() + '/api/registrar', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ codigo: code, email: session.user.email,
+        nombre: (session.user.user_metadata && session.user.user_metadata.nombre) || '',
+        items: rows.map(function(r){ return { titulo: r.titulo, qty: r.qty, precio: r.precio }; }),
+        total: money(rows.reduce(function(s, r){ return s + Number(r.precio) * r.qty; }, 0)), tipo: 'carrito' })
+    }).catch(function(){});
+  }catch(e){}
   var sin = function(rs, col){ return rs.map(function(rw){ var c = {}; for(var k in rw){ if(k !== col) c[k] = rw[k]; } return c; }); };
   post(rows).then(function(r){
     if(r.ok) return;
@@ -658,23 +734,85 @@ function saveOrders(ppId, code){
     }).catch(function(){});
   }).catch(function(){});
 }
+var PASOS_PED = ["", "Pago recibido", "Pedido procesado", "Pedido enviado", "Pedido en tránsito", "Pedido completado"];
+function pedBase(){
+  return location.pathname.indexOf('dominus-preview-bot') !== -1
+    ? 'https://puente.ragerservices.net/dominus-preview-bot/pedidos'
+    : 'https://puente.ragerservices.net/dominus/pedidos';
+}
+function pedTok(){
+  return location.pathname.indexOf('dominus-preview-bot') !== -1
+    ? (session.user.email || '') : session.access_token;
+}
+function fechaCorta(iso){
+  try{ return new Date(iso).toLocaleDateString('es-NI', { day:'numeric', month:'short' }); }catch(e){ return ''; }
+}
+function togglePed(cod){
+  var el = document.getElementById('ped-' + cod);
+  if(el) el.classList.toggle('open');
+}
+function pedCard(p){
+  var f = new Date(p.creado).toLocaleDateString('es-NI', { day:'numeric', month:'short', year:'numeric' });
+  var badge = p.completado
+    ? '<span class="ped-badge ped-fin">COMPLETADO ✓</span>'
+    : '<span class="ped-badge ped-curso">EN CURSO</span>';
+  var its = (p.items || []).map(function(it){
+    return '<div class="ped-it">' + esc(it.titulo) + (it.talla ? ' · Talla US ' + esc(it.talla) : '') + ' ×' + (it.qty || 1) + '</div>';
+  }).join('');
+  var bar = '<div class="steps">';
+  for(var i = 1; i <= 5; i++){
+    var fe = p.fechas && p.fechas[String(i)] ? '<br><b>' + fechaCorta(p.fechas[String(i)]) + '</b>' : '';
+    bar += '<div class="stp' + (i <= p.paso ? ' on' : '') + '"><i></i><span>' + PASOS_PED[i] + fe + '</span></div>';
+  }
+  bar += '</div>';
+  var env = '';
+  if(p.paso >= 3 && (p.transportista || p.rastreo_envio))
+    env = '<div class="ped-env">Paquetería: <b>' + esc(p.transportista || '') + '</b>' + (p.rastreo_envio ? ' · Rastreo: <b>' + esc(p.rastreo_envio) + '</b>' : '') + '</div>';
+  var primero = (p.items && p.items[0]) ? esc(p.items[0].titulo) + ((p.items.length > 1) ? ' y ' + (p.items.length - 1) + ' más' : '') : '';
+  return '<div class="ped" id="ped-' + p.codigo + '">' + badge
+    + '<button type="button" class="ped-head" onclick="togglePed(\'' + p.codigo + '\')">'
+    + '<span class="ped-cod">' + p.codigo + '</span>'
+    + '<span class="ped-f">' + f + '</span><span class="ped-chev">▾</span></button>'
+    + '<div class="ped-sum">' + primero + '</div>'
+    + '<div class="ped-det">' + its
+    + '<div class="ped-tot"><span>Total pagado</span><span>' + esc(p.total || '') + '</span></div>'
+    + bar + env + '</div></div>';
+}
 function loadHistory(){
   var box = document.getElementById('hist-list');
   if(!box) return;
-  fetch(SUPABASE_URL + '/rest/v1/orders?buyer_id=eq.' + session.user.id + '&select=titulo,precio,qty,created_at&order=created_at.desc&limit=50',
+  box.innerHTML = '<p class="empty">Cargando…</p>';
+  fetch(pedBase() + '/api/mios', { headers: { 'Authorization': 'Bearer ' + pedTok() } })
+    .then(function(r){ return r.json(); })
+    .then(function(d){ renderHist(box, (d && d.pedidos) || []); })
+    .catch(function(){ renderHist(box, []); });
+}
+function renderHist(box, peds){
+  var codes = {}; peds.forEach(function(p){ codes[p.codigo] = 1; });
+  var html = peds.map(pedCard).join('');
+  fetch(SUPABASE_URL + '/rest/v1/orders?buyer_id=eq.' + session.user.id + '&select=titulo,precio,qty,created_at,codigo_rastreo&order=created_at.desc&limit=50',
     { headers: h(session.access_token) })
     .then(function(r){ return r.json(); })
     .then(function(rows){
-      if(!rows || !rows.length){ box.innerHTML = '<p class="empty">Aún no tienes compras.</p>'; return; }
-      box.innerHTML = rows.map(function(o){
-        var d = new Date(o.created_at);
-        var f = d.toLocaleDateString('es-NI', { day:'numeric', month:'short', year:'numeric' });
-        return '<div class="item"><div class="info"><b>' + esc(o.titulo) + '</b><small>' + o.qty + ' × ' + money(o.precio) + ' · ' + f + '</small></div>'
-          + '<span class="pa">' + money(Number(o.precio) * o.qty) + '</span></div>';
-      }).join('');
+      var extra = (rows || []).filter(function(o){ return !o.codigo_rastreo || !codes[o.codigo_rastreo]; });
+      if(extra.length){
+        html += '<p class="ped-sep">Compras anteriores</p>' + extra.map(function(o){
+          var d = new Date(o.created_at);
+          var f = d.toLocaleDateString('es-NI', { day:'numeric', month:'short', year:'numeric' });
+          return '<div class="item"><div class="info"><b>' + esc(o.titulo) + '</b><small>' + o.qty + ' × ' + money(o.precio) + ' · ' + f + '</small></div>'
+            + '<span class="pa">' + money(Number(o.precio) * o.qty) + '</span></div>';
+        }).join('');
+      }
+      box.innerHTML = html || '<p class="empty">Aún no tienes compras.</p>';
     })
-    .catch(function(){ box.innerHTML = '<p class="empty">No se pudo cargar.</p>'; });
+    .catch(function(){ box.innerHTML = html || '<p class="empty">Aún no tienes compras.</p>'; });
 }
+var hdrBackBtn = document.getElementById('hdr-back');
+if(hdrBackBtn) hdrBackBtn.onclick = function(){
+  Array.prototype.forEach.call(document.querySelectorAll('#main .sec.open'), function(s){ s.classList.remove('open'); });
+  document.body.classList.remove('pagina');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
 function boot(){
   session = getSession();
   if(!session || !session.access_token){ location.href = 'cuenta.html'; return; }
@@ -711,7 +849,13 @@ function initAccordions(){
     while(sec.firstChild) body.appendChild(sec.firstChild);
     var old = body.querySelector('h2'); if(old) old.parentNode.removeChild(old);
     sec.appendChild(head); sec.appendChild(body);
-    head.onclick = function(){ sec.classList.toggle('open'); };
+    head.onclick = function(){
+      if(sec.classList.contains('open')) return;
+      Array.prototype.forEach.call(document.querySelectorAll('#main .sec.open'), function(s){ s.classList.remove('open'); });
+      sec.classList.add('open');
+      document.body.classList.add('pagina');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
   });
 }
 function render(){
@@ -889,6 +1033,7 @@ function rmItem(id){
 boot();
 
 document.getElementById('menu-btn').onclick = function(e){ e.stopPropagation(); document.getElementById('menu').classList.toggle('open'); };
+document.getElementById('menu').addEventListener('click', function(e){ if(e.target === this) this.classList.remove('open'); });
 document.addEventListener('click', function(){ var m = document.getElementById('menu'); if(m) m.classList.remove('open'); });
 function routeMiCuenta(tipo, slug){
   if(tipo === 'vendedor' && slug){ location.href = '../vendedor/index.html?s=' + encodeURIComponent(slug) + '&edit=1'; }

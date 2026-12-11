@@ -1325,6 +1325,15 @@ function shipParts(){
  try{ var caps = details.purchase_units && details.purchase_units[0] && details.purchase_units[0].payments && details.purchase_units[0].payments.captures; if(caps && caps[0] && caps[0].id) capId = caps[0].id; }catch(e){}
  var detItems = cart.map(function(it){ var pp = byCode(it.codigo); return pp ? (it.codigo + ' ' + pp.nombre + ' · Talla US ' + it.talla + ' ×' + it.qty) : ''; }).filter(Boolean).join('; ');
  var detEntrega = 'Entrega: ' + (sd.nombre || nombre) + (sd.direccion ? ', ' + sd.direccion : '') + (spq.ciudad ? ', ' + spq.ciudad + (spq.depto ? ', ' + spq.depto : '') : '') + (t.esUS ? ', Estados Unidos' + (spq.zip ? ' ZIP ' + spq.zip : '') + ' · Envío EE. UU. $4.99/par' : '') + (sd.telefono ? ' · Tel: ' + sd.telefono : '');
+ try{
+    var _sess = null; try{ _sess = JSON.parse(localStorage.getItem('dominus_session') || 'null'); }catch(e){}
+    var _pedBase = location.pathname.indexOf('dominus-preview-bot') !== -1 ? 'https://puente.ragerservices.net/dominus-preview-bot/pedidos' : 'https://puente.ragerservices.net/dominus/pedidos';
+    fetch(_pedBase + '/api/registrar', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ codigo: zapTrack, email: (_sess && _sess.user && _sess.user.email) || '',
+        nombre: (sd && sd.nombre) || nombre || '', tipo: 'zapatos', total: money(t.total),
+        items: cart.map(function(it){ var pp2 = byCode(it.codigo); return pp2 ? { titulo: it.codigo + ' · ' + pp2.nombre, talla: it.talla, qty: it.qty, precio: pp2.precio } : null; }).filter(Boolean) })
+    }).catch(function(){});
+  }catch(e){}
  registrarVentaZap({ fecha_pago: new Date().toISOString(), cliente: (sd.nombre || nombre || ''), detalle: detItems + ' · Rastreo: ' + zapTrack + ' || ' + detEntrega, monto: Number(t.total), paypal_id: capId, codigo_rastreo: zapTrack });
  try{ localStorage.setItem('dominus_gracias', JSON.stringify({ tipo: 'zapatos', codigo: zapTrack, nombre: nombre, total: money(t.total), items: lines.map(function(x){ return x.replace(/^• /, ''); }), paypal: data.orderID, wa: 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg), extra: t.esUS ? 'Envío a Estados Unidos ($4.99 por par).' : 'Envío ' + (t.tipo === 'prio' ? 'Prioritario' : 'Standard') + ' · entrega estimada en ' + t.plazo + ' días hábiles. Entrega a la puerta de tu casa.' })); }catch(e){}
  cart = []; saveCart();
