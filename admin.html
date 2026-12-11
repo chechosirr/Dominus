@@ -136,8 +136,8 @@ body.is-admin .tabs{display:none}
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
 <style>
 /* ===== MENU DESPLEGABLE IGUAL AL DE RAGER (orden Sergio 2026-12-11, PUBLICADO): cajon en telefono, pantalla completa en PC; letra Copperplate/Cinzel; Cerrar sesion en rojo ===== */
-.ddnav{display:flex!important;position:fixed;inset:0;z-index:4000;background:rgba(0,0,0,.78);justify-content:flex-end;padding:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .32s ease,visibility 0s linear .32s;border:0!important;border-radius:0;box-shadow:none;min-width:0}
-.ddnav.open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .32s ease}
+.ddnav{position:fixed;inset:0;z-index:4000;background:rgba(0,0,0,.78);justify-content:flex-end;padding:0;display:none!important;border:0!important;border-radius:0;box-shadow:none;min-width:0}
+.ddnav.open{display:flex!important}
 .ddnav .menu-panel{width:min(72vw,290px);min-height:100vh;min-height:100dvh;background:#030609;padding:78px 18px 38px;display:flex;flex-direction:column;gap:24px;align-content:start;box-sizing:border-box}
 .ddnav a{padding:0;font-family:Copperplate,"Copperplate Gothic Light","Copperplate Gothic",Cinzel,serif;font-size:clamp(20px,5.6vw,27px);font-weight:400;color:#f5f5f7!important;letter-spacing:.02em;line-height:1.2;text-align:left;border-bottom:0}
 .ddnav a:hover{opacity:.75;background:none}
