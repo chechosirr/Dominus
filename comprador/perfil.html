@@ -864,7 +864,7 @@ function render(){
   var subtotal = cart.reduce(function(s, it){ return s + Number(it.products.precio) * it.qty; }, 0);
   var fees = cart.length ? calcFees(subtotal) : { service: 0, shipping: 0, total: 0 };
   var total = fees.total;
-  var html = '<div class="welcome"><div><h1>Hola, <span class="hl">' + esc(name) + '</span></h1>'
+  var html = '<div class="welcome"><div><h1>Hola, <span class="hl">' + esc(name) + '.</span></h1>'
     + '<small style="color:var(--mut);font-size:13px">' + esc(session.user.email) + '</small></div>'
     + '</div>' /* Sergio 2026-12-11: boton Explorar productos ELIMINADO del encabezado */
     + '<div class="sec"><h2>Direcciones</h2>'
