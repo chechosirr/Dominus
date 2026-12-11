@@ -10901,6 +10901,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Cole Haan Grand Atlantic Penny Loafer — Brown"
  },
  {
+  "codigo": "DOM-12368",
+  "nombre": "Vans Old Skool — Black / True White"
+ },
+ {
   "codigo": "DOM-1237",
   "nombre": "Jordan Max Aura (Toddler) — Black/Gym Red/White"
  },
@@ -61761,6 +61765,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Softride Enzo Evo Hyperwave Running Shoes"
  },
  {
+  "codigo": "DOM-24433",
+  "nombre": "Chuck Taylor All Star Embroidered Florals High-top — Pink"
+ },
+ {
   "codigo": "DOM-2444",
   "nombre": "Diadora Brasil 2 R Turf Soccer Shoes"
  },
@@ -61805,6 +61813,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Super Team Lace Up Sneakers"
  },
  {
+  "codigo": "DOM-24533",
+  "nombre": "Chuck Taylor® All Star® Move Platform Ox — Black"
+ },
+ {
   "codigo": "DOM-2454",
   "nombre": "Puma Club II Lace Up Sneakers"
  },
@@ -61823,6 +61835,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2458",
   "nombre": "Puma Softride St Miller Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-24589",
+  "nombre": "Chuck Taylor All Star Lift Double Stack — White"
  },
  {
   "codigo": "DOM-2459",
@@ -61925,6 +61941,14 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Samba OG (Full Rhinestone) — Black / White / Gum"
  },
  {
+  "codigo": "DOM-24791",
+  "nombre": "adidas Samba OG Mule Shoes"
+ },
+ {
+  "codigo": "DOM-24792",
+  "nombre": "adidas Samba OG Mule Shoes"
+ },
+ {
   "codigo": "DOM-248",
   "nombre": "Crocs Classic Justice League Clog Multicolor (Niños)"
  },
@@ -62015,6 +62039,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2498",
   "nombre": "Skechers Bobs Squad Waves — Slate"
+ },
+ {
+  "codigo": "DOM-24980",
+  "nombre": "adidas Samba Ballet Shoes"
+ },
+ {
+  "codigo": "DOM-24982",
+  "nombre": "adidas Samba OG Mule Shoes"
  },
  {
   "codigo": "DOM-2499",
@@ -62113,6 +62145,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Initiator — White / Metallic Silver / White / Black"
  },
  {
+  "codigo": "DOM-25108",
+  "nombre": "Under Armour Surge 5 Alternate Closure Running Shoes (Infant/Toddler) — Gray"
+ },
+ {
   "codigo": "DOM-2511",
   "nombre": "New Balance 471 — Glint Blue / Black"
  },
@@ -62137,12 +62173,20 @@ var ZAP_HISTORIAL = [
   "nombre": "DC Manteca 4 — Grey / Light Grey"
  },
  {
+  "codigo": "DOM-25165",
+  "nombre": "Dunk Low Infant Toddler Basketball Shoes (White/Hyper Royal/Hyper Royal)"
+ },
+ {
   "codigo": "DOM-2517",
   "nombre": "Vans Authentic — Black"
  },
  {
   "codigo": "DOM-2518",
   "nombre": "Vans Authentic — Grey Mint Green"
+ },
+ {
+  "codigo": "DOM-25181",
+  "nombre": "990V6 Infant Toddler Running Shoes (Grey/Silver)"
  },
  {
   "codigo": "DOM-2519",
@@ -62233,6 +62277,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Vionic Botín Chelsea Georgina — Hazelnut Brown Waxy Leather"
  },
  {
+  "codigo": "DOM-25351",
+  "nombre": "Adidas Superstar II Toddler"
+ },
+ {
   "codigo": "DOM-2536",
   "nombre": "Born Bota Mckenna — Black"
  },
@@ -62265,6 +62313,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection Bota Vaquera Alta Dolly — Cognac"
  },
  {
+  "codigo": "DOM-25425",
+  "nombre": "Crocs Classic Clog Grade-School"
+ },
+ {
+  "codigo": "DOM-25427",
+  "nombre": "Crocs Classic Clog Pre-School"
+ },
+ {
   "codigo": "DOM-2543",
   "nombre": "Journee Collection Arely Pointed Toe Booties — Dark Denim"
  },
@@ -62273,12 +62329,40 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection Harlowe Chelsea Booties Wide — Navy"
  },
  {
+  "codigo": "DOM-25448",
+  "nombre": "Classic Clog Race Cars Infant Toddler Sandals (Grey/Red)"
+ },
+ {
   "codigo": "DOM-2545",
   "nombre": "Journee Collection Maeve Heeled Booties — Navy"
  },
  {
+  "codigo": "DOM-25451",
+  "nombre": "UGG Tasman II Slippers Grade-School"
+ },
+ {
+  "codigo": "DOM-25452",
+  "nombre": "UGG Tasman II Slippers Pre-School"
+ },
+ {
+  "codigo": "DOM-25454",
+  "nombre": "UGG Tasman II Slippers Pre-School"
+ },
+ {
   "codigo": "DOM-2546",
   "nombre": "Journee Collection Ophelia Low Block Ballet Flats — Cream Chocolate Plaid"
+ },
+ {
+  "codigo": "DOM-25460",
+  "nombre": "Tasman Slipper Grade School Sandals (Chestnut)"
+ },
+ {
+  "codigo": "DOM-25461",
+  "nombre": "Tasman II Slipper Grade School Sandals (Moonlight)"
+ },
+ {
+  "codigo": "DOM-25465",
+  "nombre": "Monster Mash Classic Clog Infant Toddler Sandals (Ribbon Blue)"
  },
  {
   "codigo": "DOM-2547",
@@ -62301,8 +62385,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection Blanca D'Orsay Stiletto Pumps — Patent Gold"
  },
  {
+  "codigo": "DOM-25508",
+  "nombre": "Under Armour Surge 5 Alternate Closure Running Shoes (Infant/Toddler) — Black/Black/White"
+ },
+ {
   "codigo": "DOM-2551",
   "nombre": "Journee Collection Milie Multi Strap Sandals — Sand"
+ },
+ {
+  "codigo": "DOM-25512",
+  "nombre": "Under Armour Surge 5 Alternate Closure Running Shoes (Infant/Toddler) — Castlerock/White/Black"
  },
  {
   "codigo": "DOM-2552",
@@ -62385,12 +62477,28 @@ var ZAP_HISTORIAL = [
   "nombre": "Tacón de vestir con tira en T - Nude"
  },
  {
+  "codigo": "DOM-25698",
+  "nombre": "Speedcat Ballet - Kids"
+ },
+ {
+  "codigo": "DOM-25699",
+  "nombre": "Speedcat Ballet - Kids"
+ },
+ {
   "codigo": "DOM-257",
   "nombre": "New Balance DynaSoft 468 v1 Slip-On Daybreak/Cosmic Jade (Niños)"
  },
  {
   "codigo": "DOM-2570",
   "nombre": "Tacón de tiras de punto con tacón bloque - Rojo"
+ },
+ {
+  "codigo": "DOM-25700",
+  "nombre": "Speedcat Ballet - Youth"
+ },
+ {
+  "codigo": "DOM-25701",
+  "nombre": "Speedcat Ballet - Youth"
  },
  {
   "codigo": "DOM-2571",
@@ -62501,8 +62609,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Sandalia de tacón bloque Kayleen — Negro"
  },
  {
+  "codigo": "DOM-25934",
+  "nombre": "UGG Tasman II Slippers Grade-School"
+ },
+ {
   "codigo": "DOM-2594",
   "nombre": "Sandalia gladiadora Delilah — Peltre"
+ },
+ {
+  "codigo": "DOM-25940",
+  "nombre": "UGG Tasman II Shiny Dots (Toddler) — Black"
  },
  {
   "codigo": "DOM-2595",
@@ -62553,6 +62669,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Flat con tacón Gretchenn, horma ancha — Rosa empolvado"
  },
  {
+  "codigo": "DOM-26050",
+  "nombre": "Classic Clog - Toddler"
+ },
+ {
   "codigo": "DOM-2606",
   "nombre": "Tacón Mary Jane Windy, horma angosta — Blanco"
  },
@@ -62601,24 +62721,108 @@ var ZAP_HISTORIAL = [
   "nombre": "Mocasín plano Wrenn — Blanco"
  },
  {
+  "codigo": "DOM-26146",
+  "nombre": "Nike Mind 001 Hemp / Pale Ivory - Sanddrift HQ4307-200 Men's — beige"
+ },
+ {
+  "codigo": "DOM-26148",
+  "nombre": "Nike Mens Ja Morant Ja 3 Animal Pack — black/university red/safety orange"
+ },
+ {
   "codigo": "DOM-2615",
   "nombre": "Mocasín plano Lainey — Azul"
+ },
+ {
+  "codigo": "DOM-26151",
+  "nombre": "Hybrid RN Training Shoes — white"
+ },
+ {
+  "codigo": "DOM-26152",
+  "nombre": "Air Force 1 Mid '07 Shoes — black"
+ },
+ {
+  "codigo": "DOM-26155",
+  "nombre": "Air Foamposite Pro \"LSU\" Shoes — yellow"
  },
  {
   "codigo": "DOM-2616",
   "nombre": "Flat tejido Ekko — Arena"
  },
  {
+  "codigo": "DOM-26161",
+  "nombre": "Saucony Mens Progrid Omni 9 — silver/black"
+ },
+ {
+  "codigo": "DOM-26162",
+  "nombre": "Salomon Mens XT-6 Steel Streets — white/black/brown"
+ },
+ {
+  "codigo": "DOM-26163",
+  "nombre": "Vans Old Skool — (Dodgers) Blue/White"
+ },
+ {
+  "codigo": "DOM-26165",
+  "nombre": "Jordan Mens Retro 4 Hydro — yellow/black"
+ },
+ {
+  "codigo": "DOM-26166",
+  "nombre": "Timberland Mens 6\" Hairy Suede Premium Waterproof Boot - Shoes — wheat/black"
+ },
+ {
+  "codigo": "DOM-26167",
+  "nombre": "Jordan Mens Retro 5 Hydro - Shoes — white/blue/black"
+ },
+ {
+  "codigo": "DOM-26169",
+  "nombre": "Air Rift 2 Summit White Swan — summit white"
+ },
+ {
   "codigo": "DOM-2617",
   "nombre": "Bota vaquera Kayleen — Café"
+ },
+ {
+  "codigo": "DOM-26170",
+  "nombre": "Adidas Womens Originals Samba OG — crystal white/core white"
+ },
+ {
+  "codigo": "DOM-26172",
+  "nombre": "Caitlin 1 \"Caitlin Blue\" Basketball Shoes — white"
  },
  {
   "codigo": "DOM-2618",
   "nombre": "Bota vaquera Kayleen — Negro"
  },
  {
+  "codigo": "DOM-26181",
+  "nombre": "327 Sneakers In Sea Salt/white/black — sea salt/white/black"
+ },
+ {
+  "codigo": "DOM-26182",
+  "nombre": "Arahi SR Shoes — white/white"
+ },
+ {
+  "codigo": "DOM-26183",
+  "nombre": "PUMA Speedcat OG Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-26185",
+  "nombre": "Chuck Taylor All Star Low Top Unisex Shoes — black"
+ },
+ {
+  "codigo": "DOM-26188",
+  "nombre": "Crocs Boys Classic Clogs — black/black"
+ },
+ {
   "codigo": "DOM-2619",
   "nombre": "Botín vaquero Miranda — Café"
+ },
+ {
+  "codigo": "DOM-26192",
+  "nombre": "Kids' Rave Run v2 Bungee Lace with Top Strap Running Shoes — pink"
+ },
+ {
+  "codigo": "DOM-26196",
+  "nombre": "Nike Boys Air Force 1 Low Lace — black/black"
  },
  {
   "codigo": "DOM-262",
@@ -62633,36 +62837,176 @@ var ZAP_HISTORIAL = [
   "nombre": "Bota vaquera de punta fina Maria — Café"
  },
  {
+  "codigo": "DOM-26210",
+  "nombre": "Nike Mens Ja Morant Ja 3 Animal Pack - Basketball Shoes — black/university red/safety orange"
+ },
+ {
+  "codigo": "DOM-26211",
+  "nombre": "Adidas Mens Originals Samba — brown/brown/white"
+ },
+ {
+  "codigo": "DOM-26213",
+  "nombre": "Air Force 1 '07 Shoes — black"
+ },
+ {
+  "codigo": "DOM-26214",
+  "nombre": "Air Jordan 4 RM Tan Sneakers in Sail/Light Armory Blue/Light Bone | Men Low-Top — sail/light armory blue/light bone/ironstone"
+ },
+ {
   "codigo": "DOM-2622",
   "nombre": "Botín de agujetas Baylor — Café"
+ },
+ {
+  "codigo": "DOM-26221",
+  "nombre": "Saucony Mens Pro Grid Omni 9 — silver/shadow"
+ },
+ {
+  "codigo": "DOM-26223",
+  "nombre": "Nike Mens Air Max 270 Premium - Running Shoes — black/metallic silver/anthracite"
+ },
+ {
+  "codigo": "DOM-26224",
+  "nombre": "Jordan Mens Retro 4 Hydro — fire red/white/black"
+ },
+ {
+  "codigo": "DOM-26228",
+  "nombre": "Adidas Womens Originals Samba OG — white/black"
  },
  {
   "codigo": "DOM-2623",
   "nombre": "Botín de punta fina Kelssa — Café"
  },
  {
+  "codigo": "DOM-26233",
+  "nombre": "Nike Dunk Low Cacao Wow (Women's) — brown"
+ },
+ {
+  "codigo": "DOM-26236",
+  "nombre": "Crocs Womens Classic Clogs — brown/tan"
+ },
+ {
+  "codigo": "DOM-26237",
+  "nombre": "Classic Mini Heritage — chestnut"
+ },
+ {
+  "codigo": "DOM-26238",
+  "nombre": "Birkenstock Boston Soft Footbed Oiled Leather Clog"
+ },
+ {
+  "codigo": "DOM-26239",
+  "nombre": "327 Lace-Up Sneakers In White / Brown — white / brown"
+ },
+ {
   "codigo": "DOM-2624",
   "nombre": "Botín de punta fina Kelssa — Negro"
+ },
+ {
+  "codigo": "DOM-26241",
+  "nombre": "PUMA Speedcat Ballet Suede Sneakers"
+ },
+ {
+  "codigo": "DOM-26242",
+  "nombre": "New Balance 530 Pink Sugar Women's — pink"
+ },
+ {
+  "codigo": "DOM-26246",
+  "nombre": "Crocs Boys Classic Clogs — purple/purple"
+ },
+ {
+  "codigo": "DOM-26249",
+  "nombre": "Under Armour Surge 5 Boys' Pre-School Running Shoes — black"
  },
  {
   "codigo": "DOM-2625",
   "nombre": "Botín Chelsea Wrenley — Negro"
  },
  {
+  "codigo": "DOM-26250",
+  "nombre": "Kids' Rave Run v2 Bungee Lace with Top Strap Running Shoes — blue/yellow"
+ },
+ {
+  "codigo": "DOM-26259",
+  "nombre": "Adidas Kids Originals Superstar — white/black"
+ },
+ {
   "codigo": "DOM-2626",
   "nombre": "Sandalia slide Brisa — Serpiente"
+ },
+ {
+  "codigo": "DOM-26262",
+  "nombre": "Preschool UGG Tasman — black/black"
+ },
+ {
+  "codigo": "DOM-26268",
+  "nombre": "Ja 3 \"Explorer\" Basketball Shoes — grey"
+ },
+ {
+  "codigo": "DOM-26269",
+  "nombre": "Adidas Mens Originals Samba — brown/tan"
  },
  {
   "codigo": "DOM-2627",
   "nombre": "Sandalia slide Prisilla — Taupe"
  },
  {
+  "codigo": "DOM-26271",
+  "nombre": "Nike Mens Air Force 1 '07 — black/black"
+ },
+ {
+  "codigo": "DOM-26274",
+  "nombre": "Air Foamposite Pro Premium Shoes — black"
+ },
+ {
+  "codigo": "DOM-26279",
+  "nombre": "Saucony Mens Progrid Omni 9 — grey/red/black"
+ },
+ {
   "codigo": "DOM-2628",
   "nombre": "Sandalia slide Prisilla — Hueso"
  },
  {
+  "codigo": "DOM-26281",
+  "nombre": "Nike Mens Air Max 270 Premium - Running Shoes — silver/grey/grey"
+ },
+ {
+  "codigo": "DOM-26282",
+  "nombre": "Jordan Mens Retro 4 Hydro — black/red/grey"
+ },
+ {
+  "codigo": "DOM-26283",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot - Shoes — black"
+ },
+ {
+  "codigo": "DOM-26285",
+  "nombre": "Adidas Womens Originals Samba OG — beige/black"
+ },
+ {
+  "codigo": "DOM-26288",
+  "nombre": "Nike Sabrina 4 — green/gray"
+ },
+ {
+  "codigo": "DOM-26289",
+  "nombre": "Jordan 1 Low Wolf Grey (Women's) — grey"
+ },
+ {
   "codigo": "DOM-2629",
   "nombre": "Sandalia slide Arrina — Negro"
+ },
+ {
+  "codigo": "DOM-26291",
+  "nombre": "Classic Mini II Boots — dusty orchid"
+ },
+ {
+  "codigo": "DOM-26292",
+  "nombre": "Birkenstock Boston Soft Footbed Suede Leather Clog"
+ },
+ {
+  "codigo": "DOM-26294",
+  "nombre": "HOKA Arahi 8 - Running Shoes — blue/pink/pink"
+ },
+ {
+  "codigo": "DOM-26296",
+  "nombre": "530 White Natural Indigo — natural"
  },
  {
   "codigo": "DOM-263",
@@ -62673,40 +63017,160 @@ var ZAP_HISTORIAL = [
   "nombre": "Tacón bloque bajo Sylvia — Azul"
  },
  {
+  "codigo": "DOM-26300",
+  "nombre": "Crocs Boys Classic Clogs — white/white"
+ },
+ {
+  "codigo": "DOM-26304",
+  "nombre": "Kids' Rave Run v2 Running Shoes — pink"
+ },
+ {
+  "codigo": "DOM-26305",
+  "nombre": "Toddler's Wind Fst Sneakers In Silver/blue/pink — silver/blue/pink"
+ },
+ {
   "codigo": "DOM-2631",
   "nombre": "Tacón kitten mocasín Celina — Plateado"
+ },
+ {
+  "codigo": "DOM-26314",
+  "nombre": "Preschool UGG Tasman — dusted cocoa"
+ },
+ {
+  "codigo": "DOM-26319",
+  "nombre": "Ja 3 \"Uncle Phil\" Basketball Shoes — blue"
  },
  {
   "codigo": "DOM-2632",
   "nombre": "Tacón kitten destalonado Paulina — Plateado"
  },
  {
+  "codigo": "DOM-26320",
+  "nombre": "adidas Originals Samba — blue/brown/yellow"
+ },
+ {
+  "codigo": "DOM-26322",
+  "nombre": "Nike Mens Air Force 1 Low '07 - Running Shoes — white/black"
+ },
+ {
+  "codigo": "DOM-26325",
+  "nombre": "Air Foamposite One Shoes — grey"
+ },
+ {
+  "codigo": "DOM-26326",
+  "nombre": "Crocs Mens Classic Clogs — white/white"
+ },
+ {
   "codigo": "DOM-2633",
   "nombre": "Tacón kitten de tiras Jennifer — Rosa"
+ },
+ {
+  "codigo": "DOM-26331",
+  "nombre": "Nike Mens Air Max 270 Premium - Running Shoes — white/metallic silver"
+ },
+ {
+  "codigo": "DOM-26333",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot — gold/brown nubuck"
+ },
+ {
+  "codigo": "DOM-26339",
+  "nombre": "Jordan 1 Low Panda (2023) (Women's) — white"
  },
  {
   "codigo": "DOM-2634",
   "nombre": "Tacón kitten destalonado Nellia — Negro"
  },
  {
+  "codigo": "DOM-26342",
+  "nombre": "Birkenstock Boston Rivets Suede Leather Clog"
+ },
+ {
+  "codigo": "DOM-26345",
+  "nombre": "PUMA Speedcat Ballet Metallic Sneakers"
+ },
+ {
   "codigo": "DOM-2635",
   "nombre": "Mocasín plano Wrenn — Rosa"
+ },
+ {
+  "codigo": "DOM-26350",
+  "nombre": "Crocs Classic Clogs — black/black"
+ },
+ {
+  "codigo": "DOM-26354",
+  "nombre": "New Balance Boys Rave Run — red"
  },
  {
   "codigo": "DOM-2636",
   "nombre": "Mule Lila — Café"
  },
  {
+  "codigo": "DOM-26364",
+  "nombre": "UGG Boys Tasman — black/black"
+ },
+ {
+  "codigo": "DOM-26368",
+  "nombre": "Ja 3 Basketball Shoes — white"
+ },
+ {
+  "codigo": "DOM-26369",
+  "nombre": "Adidas Mens Originals Samba — blue/brown/yellow"
+ },
+ {
   "codigo": "DOM-2637",
   "nombre": "Mocasín plano Lainey — Negro"
+ },
+ {
+  "codigo": "DOM-26371",
+  "nombre": "Nike Mens Air Force 1 Low '07 — black/red/black"
+ },
+ {
+  "codigo": "DOM-26373",
+  "nombre": "Timberland Premium 6-INCH Waterproof Boot in Wheat | Men — wheat"
+ },
+ {
+  "codigo": "DOM-26374",
+  "nombre": "Air Foamposite Pro \"TCU\" Shoes — purple"
+ },
+ {
+  "codigo": "DOM-26375",
+  "nombre": "Crocs Mens Classic Clogs — atmosphere/atmosphere"
+ },
+ {
+  "codigo": "DOM-26376",
+  "nombre": "Jordan 1 Low SE Concord — black"
+ },
+ {
+  "codigo": "DOM-26378",
+  "nombre": "Saucony Mens Progrid Omni 9 — white/brown"
  },
  {
   "codigo": "DOM-2638",
   "nombre": "Celia Gable Flip Flop — Fuchsia"
  },
  {
+  "codigo": "DOM-26381",
+  "nombre": "Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot — black"
+ },
+ {
+  "codigo": "DOM-26382",
+  "nombre": "Air Rift Shoes — purple"
+ },
+ {
+  "codigo": "DOM-26386",
+  "nombre": "Nike Sabrina 3 'WNBA 30th' — sail/midnight navy/wnba 30th"
+ },
+ {
   "codigo": "DOM-2639",
   "nombre": "Celia Atlas 2 Band Sandal — White Pat PU"
+ },
+ {
+  "codigo": "DOM-26397",
+  "nombre": "Crocs Classic Clogs — purple/purple"
+ },
+ {
+  "codigo": "DOM-26399",
+  "nombre": "Under Armour Surge 5 Boys' Pre-School Running Shoes — anthem red"
  },
  {
   "codigo": "DOM-264",
@@ -62717,40 +63181,188 @@ var ZAP_HISTORIAL = [
   "nombre": "Celia Papaya H Band Slide — Black"
  },
  {
+  "codigo": "DOM-26400",
+  "nombre": "Kids' Rave Run v2 LACE Running Shoes — blue/pink"
+ },
+ {
+  "codigo": "DOM-26401",
+  "nombre": "Kid's Wind Sneakers In Purple/grey — purple/grey"
+ },
+ {
   "codigo": "DOM-2641",
   "nombre": "KAYLEEN Ballet Flat — Camel"
+ },
+ {
+  "codigo": "DOM-26410",
+  "nombre": "UGG Boys Tasman — chestnut/beige/tan"
+ },
+ {
+  "codigo": "DOM-26413",
+  "nombre": "Adidas Mens Samba Coca Cola — black/silver"
+ },
+ {
+  "codigo": "DOM-26415",
+  "nombre": "Nike Mens Air Force 1 Low '07 — summit white/summit white/strata gray"
+ },
+ {
+  "codigo": "DOM-26416",
+  "nombre": "Jordan 4 Retro OG Flight Club — white"
+ },
+ {
+  "codigo": "DOM-26419",
+  "nombre": "Crocs Mens Classic Clogs — black/black"
  },
  {
   "codigo": "DOM-2642",
   "nombre": "Journee Collection Mindee Loafer Flats in Wide — Grey"
  },
  {
+  "codigo": "DOM-26422",
+  "nombre": "Saucony Mens Pro Grid Omni 9 - Running Shoes — blue/white/red"
+ },
+ {
+  "codigo": "DOM-26425",
+  "nombre": "Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot — wheat"
+ },
+ {
+  "codigo": "DOM-26426",
+  "nombre": "Nike Womens Air Rift - Running Shoes — white/black/black"
+ },
+ {
   "codigo": "DOM-2643",
   "nombre": "Journee Collection Mindee Loafer Flats in Wide — Taupe"
+ },
+ {
+  "codigo": "DOM-26437",
+  "nombre": "Crocs Classic Clogs — white/white"
+ },
+ {
+  "codigo": "DOM-26438",
+  "nombre": "PUMA Speedcat - Boys' Grade School Basketball Shoes — black/white"
+ },
+ {
+  "codigo": "DOM-26439",
+  "nombre": "Under Armour Surge 5 Boys' Pre-School Running Shoes — academy"
  },
  {
   "codigo": "DOM-2644",
   "nombre": "Journee Collection Jezlin D'Orsay Flats in Wide — Black"
  },
  {
+  "codigo": "DOM-26442",
+  "nombre": "Nike Kids Air Force 1 Low — white/white"
+ },
+ {
+  "codigo": "DOM-26443",
+  "nombre": "adidas Originals Samba — white/core black/gum"
+ },
+ {
+  "codigo": "DOM-26448",
+  "nombre": "Nike Mens Air Foamposite Pro NCAA — purple/gold"
+ },
+ {
+  "codigo": "DOM-26449",
+  "nombre": "Crocs Mens Classic Clogs — espresso/espresso"
+ },
+ {
   "codigo": "DOM-2645",
   "nombre": "Journee Collection Jezlin D'Orsay Flats in Faux Suede — Green"
+ },
+ {
+  "codigo": "DOM-26450",
+  "nombre": "Jordan 1 Low SE Black Sail Light British Tan — black"
+ },
+ {
+  "codigo": "DOM-26452",
+  "nombre": "Saucony Mens Pro Grid Omni 9 - Running Shoes — white/black/silver"
+ },
+ {
+  "codigo": "DOM-26454",
+  "nombre": "Nike Air Max 270 White Black — white"
+ },
+ {
+  "codigo": "DOM-26456",
+  "nombre": "Nike Womens Air Rift - Running Shoes — white/pure platinum"
  },
  {
   "codigo": "DOM-2646",
   "nombre": "Journee Collection Jezlin D'Orsay Flats in Faux Suede — Blue"
  },
  {
+  "codigo": "DOM-26463",
+  "nombre": "PUMA Womens Speedcat Go — black/white"
+ },
+ {
+  "codigo": "DOM-26467",
+  "nombre": "Nike Mens Air Force 1 '07 — white/white/brown"
+ },
+ {
+  "codigo": "DOM-26469",
+  "nombre": "Nike Mens Air Foamposite Pro — white/black/summit"
+ },
+ {
   "codigo": "DOM-2647",
   "nombre": "Journee Collection Flow Casual Lace Up Sneakers — White"
+ },
+ {
+  "codigo": "DOM-26471",
+  "nombre": "Jordan 1 Low Triple White — white"
+ },
+ {
+  "codigo": "DOM-26473",
+  "nombre": "Saucony Mens Pro Grid Omni 9 — naval/multi"
+ },
+ {
+  "codigo": "DOM-26476",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot — black"
+ },
+ {
+  "codigo": "DOM-26477",
+  "nombre": "Air Rift Bleached Lilac Flowers — lilac"
  },
  {
   "codigo": "DOM-2648",
   "nombre": "Journee Collection Flow Casual Lace Up Sneakers — Light Grey"
  },
  {
+  "codigo": "DOM-26481",
+  "nombre": "UGG Womens Classic Mini — black"
+ },
+ {
+  "codigo": "DOM-26482",
+  "nombre": "Birkenstock Womens Boston Shearling — tan/tan"
+ },
+ {
+  "codigo": "DOM-26484",
+  "nombre": "PUMA Womens Speedcat Go — chocolate brown/alpine snow"
+ },
+ {
+  "codigo": "DOM-26486",
+  "nombre": "Adidas Mens Originals Samba — core black/core black/gum"
+ },
+ {
   "codigo": "DOM-2649",
   "nombre": "Journee Collection Ekko Vegan Leather Flats in Wide — Black"
+ },
+ {
+  "codigo": "DOM-26490",
+  "nombre": "Nike Mens Air Foamposite Pro NCAA — white/purple/tcu"
+ },
+ {
+  "codigo": "DOM-26491",
+  "nombre": "Crocs Mens Classic Clogs — turbo teal"
+ },
+ {
+  "codigo": "DOM-26494",
+  "nombre": "Saucony Mens Progrid Omni 9 - Running Shoes — grey/red/black"
+ },
+ {
+  "codigo": "DOM-26497",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot — duffel bag"
+ },
+ {
+  "codigo": "DOM-26498",
+  "nombre": "Nike Womens Air Rift - Basketball Shoes — black/brown"
  },
  {
   "codigo": "DOM-265",
@@ -62761,40 +63373,156 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection Colette Slide Sandals in Wide — Silver"
  },
  {
+  "codigo": "DOM-26502",
+  "nombre": "Birkenstock Womens Boston Soft Footbed — mocha"
+ },
+ {
+  "codigo": "DOM-26503",
+  "nombre": "Arahi 5 Sneakers In Dazzling Blue/black — dazzling blue/black"
+ },
+ {
+  "codigo": "DOM-26506",
+  "nombre": "Adidas Mens Originals Samba — gum/clay/shadow olive"
+ },
+ {
+  "codigo": "DOM-26508",
+  "nombre": "Nike Mens Air Force 1 '07 — white/black/flash crimson"
+ },
+ {
   "codigo": "DOM-2651",
   "nombre": "Journee Collection Colette Slide Sandals in Wide — Cognac"
+ },
+ {
+  "codigo": "DOM-26510",
+  "nombre": "Air Foamposite Pro \"Mummy Duck\" Shoes — black"
+ },
+ {
+  "codigo": "DOM-26511",
+  "nombre": "Classic Clog In White — white"
+ },
+ {
+  "codigo": "DOM-26517",
+  "nombre": "Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot - Shoes — black"
+ },
+ {
+  "codigo": "DOM-26518",
+  "nombre": "Nike Womens Air Rift Neo — black/lt magenta"
  },
  {
   "codigo": "DOM-2652",
   "nombre": "Journee Collection Ekko Woven Flats in Vegan Leather — White PU"
  },
  {
+  "codigo": "DOM-26522",
+  "nombre": "Birkenstock Womens Boston — snake oyster/black"
+ },
+ {
+  "codigo": "DOM-26526",
+  "nombre": "Adidas Mens Originals Samba — white/core black"
+ },
+ {
   "codigo": "DOM-2653",
   "nombre": "Journee Collection Genevive T-Strap Sandals in Vegan Leather — Brown"
+ },
+ {
+  "codigo": "DOM-26530",
+  "nombre": "Air Foamposite One x Stranger Things Shoes — black"
+ },
+ {
+  "codigo": "DOM-26536",
+  "nombre": "Timberland Mens Heritage Stitch 6\" Premium Waterproof Boot - Shoes — wheat"
+ },
+ {
+  "codigo": "DOM-26537",
+  "nombre": "Nike Womens Air Rift — black/brown"
  },
  {
   "codigo": "DOM-2654",
   "nombre": "adidas Adilette Lite Slides — Pink"
  },
  {
+  "codigo": "DOM-26545",
+  "nombre": "adidas Originals Samba — blue/multi"
+ },
+ {
   "codigo": "DOM-2655",
   "nombre": "KAYLEEN Slingback Pump — Nude"
+ },
+ {
+  "codigo": "DOM-26555",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot - Shoes — duffel bag"
+ },
+ {
+  "codigo": "DOM-26556",
+  "nombre": "Nike Womens Air Rift — white/black/black"
  },
  {
   "codigo": "DOM-2656",
   "nombre": "KAYLEEN Slingback Pump — Black"
  },
  {
+  "codigo": "DOM-26562",
+  "nombre": "PUMA Womens Speedcat OG — black/white"
+ },
+ {
+  "codigo": "DOM-26567",
+  "nombre": "Nike Mens Air Foamposite Pro NCAA — red/gray"
+ },
+ {
   "codigo": "DOM-2657",
   "nombre": "Starter Fastbreak Low X — Black/Fuchsia"
+ },
+ {
+  "codigo": "DOM-26573",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot - Shoes — gold/brown nubuck"
+ },
+ {
+  "codigo": "DOM-26574",
+  "nombre": "Air Rift 2 Kenya — white"
+ },
+ {
+  "codigo": "DOM-26577",
+  "nombre": "Birkenstock Womens Boston — blue/blue"
  },
  {
   "codigo": "DOM-2658",
   "nombre": "Starter Fastbreak Low X — (Lace) White/Grey/Lavendar"
  },
  {
+  "codigo": "DOM-26581",
+  "nombre": "adidas Originals Samba — silver/white"
+ },
+ {
+  "codigo": "DOM-26583",
+  "nombre": "Air Force 1 '07 Shoes — white"
+ },
+ {
+  "codigo": "DOM-26584",
+  "nombre": "Air Foamposite Pro \"FSU\" Shoes — red"
+ },
+ {
+  "codigo": "DOM-26588",
+  "nombre": "Saucony Mens Progrid Omni 9 - Running Shoes — silver/black"
+ },
+ {
   "codigo": "DOM-2659",
   "nombre": "Starter Star Light X — White/Pink/Silver"
+ },
+ {
+  "codigo": "DOM-26591",
+  "nombre": "Air Rift Breathe Triple Black — triple black"
+ },
+ {
+  "codigo": "DOM-26595",
+  "nombre": "PUMA Womens Speedcat OG — haute coffee/frosted ivory"
+ },
+ {
+  "codigo": "DOM-26597",
+  "nombre": "adidas Originals Samba — white/core black"
+ },
+ {
+  "codigo": "DOM-26599",
+  "nombre": "Nike Air Force 1 Low '07 Black White — white"
  },
  {
   "codigo": "DOM-266",
@@ -62805,36 +63533,164 @@ var ZAP_HISTORIAL = [
   "nombre": "Starter Star Light X — (Floral) Pale Lilac"
  },
  {
+  "codigo": "DOM-26600",
+  "nombre": "Air Foamposite Pro \"Ohio State\" Shoes — white"
+ },
+ {
+  "codigo": "DOM-26606",
+  "nombre": "Timberland Mens 6\" Premium Waterproof Boot — peacoat"
+ },
+ {
   "codigo": "DOM-2661",
   "nombre": "KAYLEEN Ballet Flat — Wine Red"
+ },
+ {
+  "codigo": "DOM-26610",
+  "nombre": "Arahi 8 Running Shoes In Rose Cream/alabaster — rose cream/alabaster"
+ },
+ {
+  "codigo": "DOM-26611",
+  "nombre": "PUMA Womens Speedcat OG — red/white"
+ },
+ {
+  "codigo": "DOM-26613",
+  "nombre": "adidas Originals Samba — brown/tan"
+ },
+ {
+  "codigo": "DOM-26616",
+  "nombre": "Air Foamposite Pro Pine Green — pine green"
+ },
+ {
+  "codigo": "DOM-26617",
+  "nombre": "Classic Clogs In Grey — grey"
+ },
+ {
+  "codigo": "DOM-26619",
+  "nombre": "Nike Dunk Low — white/blue"
  },
  {
   "codigo": "DOM-2662",
   "nombre": "Journee Collection Jeylah Dress Heels — Lilac PU"
  },
  {
+  "codigo": "DOM-26620",
+  "nombre": "Saucony Mens Pro Grid Omni 9 - Running Shoes — silver/shadow"
+ },
+ {
+  "codigo": "DOM-26623",
+  "nombre": "Nike Womens Air Rift - Shoes — black /dk driftwood"
+ },
+ {
+  "codigo": "DOM-26626",
+  "nombre": "Arahi 8 Running Shoes In Starlight Flow/midnight Blue — starlight flow/midnight blue"
+ },
+ {
+  "codigo": "DOM-26629",
+  "nombre": "adidas Originals Samba — tan/black/brown"
+ },
+ {
   "codigo": "DOM-2663",
   "nombre": "Puma Cool Cat 2.0 — Cloud Pink/Rose Gold"
+ },
+ {
+  "codigo": "DOM-26636",
+  "nombre": "Saucony Mens Pro Grid Omni 9 - Running Shoes — naval/multi"
+ },
+ {
+  "codigo": "DOM-26639",
+  "nombre": "Birkenstock Womens Boston Soft Footbed — taupe suede"
  },
  {
   "codigo": "DOM-2664",
   "nombre": "Puma Cool Cat 2.0 — (Tossed Pattern) Bridal Rose/Metallic Gold/Puma Silver"
  },
  {
+  "codigo": "DOM-26643",
+  "nombre": "Air Rift Dark Hazel — white"
+ },
+ {
+  "codigo": "DOM-26648",
+  "nombre": "Air Rift Mesh Black — black"
+ },
+ {
   "codigo": "DOM-2665",
   "nombre": "Skechers Martha Stewart Ultra Flex 3.0 Slip-In Shine On Us — Navy Knit/White"
+ },
+ {
+  "codigo": "DOM-26653",
+  "nombre": "Air Rift Polka Dots Light Magenta Crimson — crimson"
+ },
+ {
+  "codigo": "DOM-26654",
+  "nombre": "Birkenstock Womens Boston Shearling — black/black"
+ },
+ {
+  "codigo": "DOM-26655",
+  "nombre": "Arahi 8 Stability Shoe In Black/white — black/white"
+ },
+ {
+  "codigo": "DOM-26658",
+  "nombre": "Nike Womens Air Rift - Running Shoes — black/cool grey/white"
+ },
+ {
+  "codigo": "DOM-26659",
+  "nombre": "Birkenstock Womens Boston Shearling — tan/brown"
  },
  {
   "codigo": "DOM-2666",
   "nombre": "Skechers Martha Stewart Ultra Flex 3.0 Slip-In Shine On Us — Natural Knit/Natural"
  },
  {
+  "codigo": "DOM-26661",
+  "nombre": "PUMA Speedcat Ballet Dress-Up — black/garnet glow"
+ },
+ {
+  "codigo": "DOM-26663",
+  "nombre": "Nike Womens Air Rift Neo - Running Shoes — black/lt magenta"
+ },
+ {
+  "codigo": "DOM-26664",
+  "nombre": "Birkenstock Womens Boston Shearling — taupe"
+ },
+ {
+  "codigo": "DOM-26667",
+  "nombre": "Nike Womens Air Rift Lace — off noir/off noir"
+ },
+ {
   "codigo": "DOM-2667",
   "nombre": "KAYLEEN Block Heeled Sandal — Gold"
  },
  {
+  "codigo": "DOM-26671",
+  "nombre": "Nike Womens Air Rift Mesh - Running Shoes — black/black/white"
+ },
+ {
+  "codigo": "DOM-26674",
+  "nombre": "Converse Womens Chuck Taylor All Star High — golden view/gold palm/black"
+ },
+ {
+  "codigo": "DOM-26675",
+  "nombre": "Air Rift Black Flowers — black"
+ },
+ {
   "codigo": "DOM-2668",
   "nombre": "Journee Collection Meeya Casual Lace Up Sneakers — Natural"
+ },
+ {
+  "codigo": "DOM-26681",
+  "nombre": "Air Rift Mesh Shoes — black"
+ },
+ {
+  "codigo": "DOM-26684",
+  "nombre": "Nike Womens Air Rift - Basketball Shoes — black/cool grey"
+ },
+ {
+  "codigo": "DOM-26687",
+  "nombre": "Nike Womens Air Rift — black/cool grey"
+ },
+ {
+  "codigo": "DOM-26688",
+  "nombre": "Birkenstock Boston Shearling Suede Leather Clog"
  },
  {
   "codigo": "DOM-2669",
@@ -62849,8 +63705,52 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Karmen Rebelle Patchwork — Black"
  },
  {
+  "codigo": "DOM-26707",
+  "nombre": "Tsukihoshi Kids B. Racer (Infant/Toddler) — Royal/Red"
+ },
+ {
+  "codigo": "DOM-26708",
+  "nombre": "Tsukihoshi Kids B. Racer (Infant/Toddler) — White/Pink"
+ },
+ {
+  "codigo": "DOM-26709",
+  "nombre": "Tsukihoshi Kids B.Storm (Toddler) — Silver/Gray"
+ },
+ {
   "codigo": "DOM-2671",
   "nombre": "Puma Suede XL Braided Lace Up Sneakers — Green"
+ },
+ {
+  "codigo": "DOM-26710",
+  "nombre": "Tsukihoshi Kids B.Storm (Toddler) — Steel/Cobalt"
+ },
+ {
+  "codigo": "DOM-26711",
+  "nombre": "Tsukihoshi Kids Charge BTS (Little Kid/Big Kid) — White/White"
+ },
+ {
+  "codigo": "DOM-26712",
+  "nombre": "Tsukihoshi Kids Charge BTS (Toddler/Little Kid) — Black/Black"
+ },
+ {
+  "codigo": "DOM-26713",
+  "nombre": "Tsukihoshi Kids Court (Toddler/Little Kid) — Gold/White"
+ },
+ {
+  "codigo": "DOM-26714",
+  "nombre": "Tsukihoshi Kids Court (Toddler/Little Kid) — Green/White"
+ },
+ {
+  "codigo": "DOM-26715",
+  "nombre": "Tsukihoshi Kids Glitz (Toddler/Little Kid) — Rose/Lavender"
+ },
+ {
+  "codigo": "DOM-26716",
+  "nombre": "Tsukihoshi Kids Jet (Toddler/Little Kid) — Charcoal/Sea"
+ },
+ {
+  "codigo": "DOM-26717",
+  "nombre": "Tsukihoshi Kids Jet (Toddler/Little Kid) — Pink/Pink"
  },
  {
   "codigo": "DOM-2672",
@@ -62907,6 +63807,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2684",
   "nombre": "Skechers Bobs Arch Comfort Slip-Ins Mary Jane — Navy Linen/White"
+ },
+ {
+  "codigo": "DOM-26845",
+  "nombre": "Men's Dunk Low Retro Shoes In Starter Jacket Metallic Silver Black"
  },
  {
   "codigo": "DOM-2685",
