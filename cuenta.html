@@ -367,6 +367,7 @@ document.getElementById('btn-up').onclick = function(){
       };
       var done = function(s){
         saveSession(s);
+        try{ fetch('https://puente.ragerservices.net/dominus/pedidos/api/bienvenida', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + s.access_token }, body: JSON.stringify({ tipo: tipo, nombre: name }) }).catch(function(){}); }catch(e){}
         var fotoFile = document.getElementById('up-foto-ref').files[0];
         var proceed = function(){
           ensureProfile(s, name, extra).then(function(){
