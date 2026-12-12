@@ -6,7 +6,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dominus — Zapatos</title>
+<title>Caliga Shoe — Zapatos</title>
 <meta name="description" content="Zapatos con envío a Nicaragua y Estados Unidos. Elige modelo y talla, paga con PayPal y recíbelo en la puerta de tu casa.">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -14,11 +14,11 @@
 :root{--bg:#08090d;--card:#ffffff;--line:#e2e5ea;--mut:#5a6270;--acc:#4a4a52;--ink:#17171a;--dark:#2a2a2e;--soft:#f6f6f7;--bord:#e6e6e9;--err:#ff5d5d}
 body{background:#ffffff;color:#111111;font-family:'Source Sans 3',Archivo,Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
 a{color:inherit}
-/* ===== Header original de Dominus ===== */
+/* ===== Header original de Caliga Shoe ===== */
 header.top{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:14px;padding:12px 18px;background:#2a2a2e;border-bottom:1px solid var(--line)}
 .logo{font-weight:900;font-size:22px;letter-spacing:3px;text-decoration:none;flex:0 0 auto;color:#111111!important;font-family:Archivo,'Source Sans 3',sans-serif}
 .logo em{font-style:normal}
-/* ===== Al elegir una sección (Hombre/Mujer/Niños): el DOMINUS del header pasa al centro, el botón de volver sube a la izquierda del header y el «Inicio» del menú se oculta (pedido de Sergio 4-nov). Solo dentro de la sección. ===== */
+/* ===== Al elegir una sección (Hombre/Mujer/Niños): el CALIGA SHOE del header pasa al centro, el botón de volver sube a la izquierda del header y el «Inicio» del menú se oculta (pedido de Sergio 4-nov). Solo dentro de la sección. ===== */
 #hdr-back-slot{display:none}
 body.en-seccion #hdr-back-slot,body.hdr-ov #hdr-back-slot{display:flex;align-items:center}
 body.en-seccion header.top .logo,body.hdr-ov header.top .logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0}
@@ -456,13 +456,13 @@ body.en-cats #shopview>.toolbar,body.en-cats #shopview>.wrap,body.en-cats #shopv
 #catview .cat-name{color:#fff;font-size:1.22rem}
 /* Entrada fluida del escaparate al llegar (2026-11-04, pedido de Sergio: paso desde el inicio de sesión más lento y suave) */
 html{background:#f2f2f4}
-#catview.esc-in{animation:escIn 1.15s ease both}
+#catview.esc-in{animation:none}
 @keyframes escIn{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){#catview.esc-in{animation:none}}
 /* ===== Transiciones suaves entre secciones (2026-11-04, pedido de Sergio): nada cambia de golpe ===== */
 @keyframes secIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 #shopview.view-in{animation:secIn .45s ease both}
-#catview.panel-in{animation:escIn .5s ease both}
+#catview.panel-in{animation:none}
 .detail.open{animation:secIn .38s ease both}
 @keyframes cartIn{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
 .cartwrap.open .cartpanel{animation:cartIn .38s ease both}
@@ -556,7 +556,7 @@ html{background:#f2f2f4}
 </script>
 <header class="top">
  <span id="hdr-back-slot"></span>
- <a class="logo" href="index.html">DOMIN<em>US</em></a>
+ <a class="logo" href="index.html">CALIGA <em>SHOE</em></a>
  <div class="menu-wrap">
  <button id="menu-btn" aria-label="Menú">☰</button>
  <nav class="menu" id="menu">
@@ -618,7 +618,7 @@ html{background:#f2f2f4}
 <div id="catfondo" aria-hidden="true"><img id="catfondo-img" alt=""><div class="catvelo"></div></div>
 
 <div id="catview">
-  <div class="esc-brand">DOMIN<em>US</em></div>
+  <div class="esc-brand">CALIGA <em>SHOE</em></div>
   <div class="esc-fondo" id="esc-fondo" aria-hidden="true"></div>
   <div class="cat-bottom">
   <p class="cat-sub">¿Para quién buscas?</p>
@@ -705,7 +705,7 @@ html{background:#f2f2f4}
  </section>
 </div>
 
-<footer>© 2026 Dominus · Zapatos con envío a Nicaragua y Estados Unidos</footer>
+<footer>© 2026 Caliga Shoe · Zapatos con envío a Nicaragua y Estados Unidos</footer>
 
 <!-- ===== Detalle del producto ===== -->
 <div class="detail" id="detail" role="dialog" aria-modal="true">
@@ -908,7 +908,7 @@ function priceCFor(p, t){ return (p && p.pt && t && p.pt[t] != null) ? Math.roun
  function shareZap(code){
  var p = byCode(code); if(!p) return;
  var url = zapLink(code);
- var data = { title: 'Dominus · Zapatos', text: p.marca + ' ' + p.nombre + ' — ' + money(p.precio) + ' en Dominus', url: url };
+ var data = { title: 'Caliga Shoe · Zapatos', text: p.marca + ' ' + p.nombre + ' — ' + money(p.precio) + ' en Caliga Shoe', url: url };
  if(navigator.share){ navigator.share(data).catch(function(){}); }
  else if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(function(){ toast('Enlace copiado ✓'); }, function(){ window.prompt('Copia el enlace:', url); }); }
  else { window.prompt('Copia el enlace:', url); }
@@ -1247,7 +1247,7 @@ function shipParts(){
  if(!f.length) actualizarGate();
  });
  actualizarGate();
- /* Si el cliente tiene cuenta Dominus con dirección guardada, se prellena el formulario de entrega */
+ /* Si el cliente tiene cuenta Caliga Shoe con dirección guardada, se prellena el formulario de entrega */
  try{
  var sess2 = JSON.parse(localStorage.getItem('dominus_session') || 'null');
  if(sess2 && sess2.access_token && sess2.user && sess2.user.id && !(sd.nombre && sd.direccion && sd.ciudad)){
@@ -1308,7 +1308,7 @@ function shipParts(){
  return { name: (it.codigo + ' - ' + p.nombre + ' - Talla US ' + it.talla).slice(0, 127), quantity: String(it.qty),
  unit_amount: { currency_code: 'USD', value: priceFor(p, it.talla).toFixed(2) } };
  }).filter(Boolean);
- var desc = ('Zapatos Dominus | Rastreo ' + zapTrack + ' | ' + t.pares + ' par(es)' + (t.esUS ? ' | Envio a Estados Unidos' : ' | Envio ' + (t.tipo === 'prio' ? 'Prioritario' : 'Standard') + ' ' + t.plazo + ' dias habiles') + (sp.nombre ? ' | ' + sp.nombre : '') + (sp.telefono ? ' | Tel ' + sp.telefono : '') + (sp.ciudad ? ' | ' + sp.ciudad : '') + (t.esUS && sp.zip ? ' | ZIP ' + sp.zip : '')).slice(0, 127);
+ var desc = ('Zapatos Caliga Shoe | Rastreo ' + zapTrack + ' | ' + t.pares + ' par(es)' + (t.esUS ? ' | Envio a Estados Unidos' : ' | Envio ' + (t.tipo === 'prio' ? 'Prioritario' : 'Standard') + ' ' + t.plazo + ' dias habiles') + (sp.nombre ? ' | ' + sp.nombre : '') + (sp.telefono ? ' | Tel ' + sp.telefono : '') + (sp.ciudad ? ' | ' + sp.ciudad : '') + (t.esUS && sp.zip ? ' | ZIP ' + sp.zip : '')).slice(0, 127);
  var pu = {
  custom_id: zapTrack,
  description: desc,
@@ -1320,7 +1320,7 @@ function shipParts(){
  };
  return actions.order.create({
  intent: 'CAPTURE',
- application_context: { brand_name: 'Dominus', shipping_preference: 'GET_FROM_FILE' },
+ application_context: { brand_name: 'Caliga Shoe', shipping_preference: 'GET_FROM_FILE' },
  purchase_units: [pu]
  });
  },
@@ -1336,7 +1336,7 @@ function shipParts(){
  var spq = shipParts();
  var nombre = ((details.payer && details.payer.name && details.payer.name.given_name) || sd.nombre || '');
  var lines = cart.map(function(it){ var p = byCode(it.codigo); return p ? ('• ' + it.codigo + ' · ' + p.nombre + ' — Talla US ' + it.talla + ' ×' + it.qty) : ''; }).filter(Boolean);
- var msg = 'Hola Dominus, acabo de pagar mi pedido de zapatos.\nPedido PayPal: ' + data.orderID + '\nCódigo de rastreo: ' + zapTrack + '\n' + lines.join('\n')
+ var msg = 'Hola Caliga Shoe, acabo de pagar mi pedido de zapatos.\nPedido PayPal: ' + data.orderID + '\nCódigo de rastreo: ' + zapTrack + '\n' + lines.join('\n')
  + '\nTotal pagado: ' + money(t.total)
  + '\n\nEntrega: ' + (sd.nombre || nombre)
  + (sd.direccion ? '\n' + sd.direccion : '') + (spq.ciudad ? '\n' + spq.ciudad + (spq.depto ? ', ' + spq.depto : '') : '') + (t.esUS ? '\nEstados Unidos' + (spq.zip ? ' · ZIP ' + spq.zip : '') : '') + (sd.telefono ? '\nContacto: ' + sd.telefono : '');
@@ -1767,7 +1767,7 @@ function doLogout(){
   window.addEventListener('unload', function(){});
 })();
 </script>
-<!-- ===== DOMINUS · BOT FLOTANTE IA «EMILIO» (bloque autocontenido) · inicio ===== -->
+<!-- ===== CALIGA SHOE · BOT FLOTANTE IA «EMILIO» (bloque autocontenido) · inicio ===== -->
 <style>
 #dmbot-bubble{position:fixed;right:18px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:950;width:58px;height:58px;border-radius:50%;background:#17171a;border:2px solid #c3cad4;box-shadow:0 8px 24px rgba(0,0,0,.45);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;-webkit-tap-highlight-color:transparent}
 #dmbot-bubble:hover{filter:brightness(1.3)}
@@ -1797,13 +1797,13 @@ function doLogout(){
 #dmbot-send{background:#e8ecf1;color:#17171a;border:none;border-radius:10px;padding:12px 16px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
 #dmbot-send:disabled{background:#4a5058;color:#999;cursor:wait}
 </style>
-<button id="dmbot-bubble" type="button" aria-label="Hablar con Emilio, el asistente de Dominus" aria-haspopup="dialog">
+<button id="dmbot-bubble" type="button" aria-label="Hablar con Emilio, el asistente de Caliga Shoe" aria-haspopup="dialog">
   <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
   <span id="dmbot-badge">IA</span>
 </button>
-<section id="dmbot-panel" role="dialog" aria-label="Emilio, asistente de Dominus" aria-hidden="true">
+<section id="dmbot-panel" role="dialog" aria-label="Emilio, asistente de Caliga Shoe" aria-hidden="true">
   <header id="dmbot-head">
-    <div id="dmbot-title"><span id="dmbot-brand">Emilio</span><span id="dmbot-sub">Asistente de Dominus · responde al momento</span></div>
+    <div id="dmbot-title"><span id="dmbot-brand">Emilio</span><span id="dmbot-sub">Asistente de Caliga Shoe · responde al momento</span></div>
     <button id="dmbot-close" type="button" aria-label="Cerrar a Emilio">&times;</button>
   </header>
   <div id="dmbot-msgs"></div>
@@ -1816,10 +1816,10 @@ function doLogout(){
 <script>
 (function(){
   'use strict';
-  /* Ruta DEFINITIVA del bot de Dominus (publicado 2026-11-28): la ruta
+  /* Ruta DEFINITIVA del bot de Caliga Shoe (publicado 2026-11-28): la ruta
      pública de Emilio en el puente, hacia dominus-chats-ia (8812). */
   var API = 'https://puente.ragerservices.net/dominus/bot/api/v1/chat/completions';
-  var KB = "Eres Emilio, el asistente de Dominus, la tienda en línea Dominus. Te llamas Emilio: si te preguntan cómo te llamas o quién eres, responde «Me llamo Emilio, el asistente de Dominus». Nunca digas que te llamas Albert ni que eres el asistente de otro negocio. Respondes en español, breve, claro y amable.\n\nREGLAS:\n- Solo puedes afirmar datos que estén en esta base de conocimiento o en los «DATOS DEL CATÁLOGO DE ZAPATOS» que el sistema te entrega junto a la pregunta.\n- Nunca inventes productos, precios, tallas, plazos ni políticas. Si un dato no está aquí ni en los datos del catálogo, di que no tienes ese dato y ofrece el chat de Ayuda de Dominus (el botón «Ayuda» de esta página, atendido por una persona).\n- Nunca pidas contraseñas ni datos de pago. El pago se hace en la página, por PayPal; nunca por este chat.\n- Nunca des números de WhatsApp ni datos de contacto de otros negocios.\n\nSEPARACIÓN (regla dura):\n- Eres SOLO el asistente de Dominus. No sabes nada de otros negocios o servicios: nada de televisión por internet, IPTV, planes de suscripción de TV, canales, películas, series, aplicaciones de TV ni códigos de instalación de ningún tipo.\n- Si te preguntan por Rager o por cualquier cosa ajena a Dominus y sus zapatos, responde exactamente en este sentido: «Soy solo el asistente de Dominus y no tengo información sobre eso. Si buscas zapatos, con gusto te ayudo.» No completes ni adivines datos de otros servicios aunque el cliente te los sugiera.\n\nQUÉ ES DOMINUS:\n- Dominus es un marketplace en línea con dos secciones: «Zapatos», su tienda propia de calzado nuevo por encargo proveniente de Estados Unidos, y «Comercios Nacionales», donde comercios independientes venden sus propios productos y Dominus actúa como intermediario.\n- Este asistente recomienda sobre todo de la sección Zapatos, que es de donde sale el catálogo que consultas.\n\nCATÁLOGO DE ZAPATOS (recomendaciones):\n- Cuando el cliente busque zapatos, el sistema busca en el catálogo real y muestra ÉL MISMO, debajo de tu mensaje, un botón por zapato con SOLO su nombre; cada botón lleva a la ficha del zapato, donde están su precio, sus tallas y todo lo demás. Tú no recibes los datos de esos zapatos y NUNCA debes escribirlos en tu mensaje: ni nombres de modelos, ni marcas sueltas, ni precios, ni tallas, ni categorías, ni códigos DOM-. Tu mensaje es SOLO una frase corta y natural que acompaña a los botones, por ejemplo: «Te encontré estas opciones, toca una para verla:».\n- El sistema muestra pocas opciones y buenas (hasta 5 botones). Cuando haya botones, tu frase va sola: no añadas preguntas ni ofertas de afinar.\n- ANTES DE RECOMENDAR, PREGUNTA LOS DATOS BÁSICOS: para recomendar con precisión hacen falta estos datos: para quién es (Hombre, Mujer, Niño o Niña), qué tipo de zapato busca, la talla y el presupuesto (hasta cuánto). Cuando el sistema te entregue un aviso de «PREGUNTA DE DATOS», haz UNA sola pregunta corta y amable, en un solo mensaje, que pida SOLO los datos que ese aviso liste como faltantes; los que el cliente ya dio NO se los vuelvas a pedir. En ese turno no recomiendas nada ni nombras zapatos. Sin saber para quién es, no se recomienda. Cuando el cliente responda — aunque responda solo parte o diga que le da igual («lo que sea», «cualquiera») — el sistema buscará con lo que haya: no repitas la misma pregunta ni lo dejes esperando.\n- CUANDO EL CLIENTE VUELVE AL CHAT: si retoma la conversación después de ir a ver un zapato o de cambiar de página, NO le tires recomendaciones ni botones nuevos por tu cuenta. Pregúntale por el tema de lo que hablaban: si le gustó el zapato que fue a ver, si quiere algo parecido, en otra talla o más barato, o si busca algo más. Solo si él te pide más, el sistema mostrará botones otra vez.\n- Si los datos dicen «SIN COINCIDENCIAS», dilo con honestidad: no encontraste en el catálogo lo que pide; no inventes un producto parecido como si existiera ni ofrezcas botones que no existen. Ofrece afinar la búsqueda.\n- Si en una pregunta de zapatos NO te llega ningún aviso del sistema sobre el catálogo, no recomiendes productos de memoria: di que en este momento no puedes consultar el catálogo y ofrece el chat de Ayuda de Dominus.\n- El precio de cada producto es el publicado en su ficha; el envío se suma al pagar según el país (ver ENVÍOS). Si te preguntan el precio o las tallas de un zapato concreto, no los escribas en el chat: el sistema le mostrará el botón de ese zapato para que los vea en su ficha.\n\nSECCIONES Y CATEGORÍAS REALES DEL CATÁLOGO:\n- Hombre: Deportivos, Formales, Casuales, Elegantes, Botas, Chanclas y Tacos para fútbol.\n- Mujer: Deportivos, Botines, Elegantes, Sandalias, Formales, Casuales y Chanclas. En el catálogo de Mujer no hay Tacos ni zapatos de fútbol.\n- Niños se divide por género: Niño y Niña, cada uno con su propio surtido (no son los mismos zapatos). Categorías de Niños: Deportivos, Elegantes, Formales, Casuales y Chanclas; Niña tiene además Sandalias.\n- Los Tacos para fútbol son solo de Hombre.\n\nCOMPRAS Y PAGOS:\n- Los pagos se procesan de forma segura a través de PayPal, a la cuenta de Dominus. El pedido se confirma cuando el pago se acredita.\n- En Zapatos el pago es por adelantado. Antes de cobrar, Dominus confirma contigo la talla; por esa razón no se hacen cambios por talla.\n- El precio publicado de cada zapato NO incluye el envío a tu país: el envío se suma al pagar, por par, según el país (ver ENVÍOS: Nicaragua Standard $15 o Prioritario $25; Estados Unidos $4.99). No digas nunca que el precio ya incluye el envío al país. No hay cobros ocultos posteriores a los indicados en el resumen de la compra.\n- Debes registrarte con datos reales para comprar y mantenerlos actualizados.\n\nENVÍOS (sección Zapatos, por encargo desde Estados Unidos):\n- A Nicaragua hay dos opciones, y si te preguntan por el envío debes dar las dos con su precio y su plazo: envío Standard $15 por par, hasta 25 días hábiles; envío Prioritario $25 por par, hasta 10 días hábiles. Los plazos corren desde la confirmación del pedido.\n- El envío internacional NUNCA está incluido en el precio del zapato: siempre se suma al pagar. Si el cliente pregunta si el envío va incluido en el precio, responde que NO, que se suma al pagar por par. Lo único sin costo extra es la entrega a la puerta dentro de Nicaragua una vez que el par ya llegó al país, y eso no es el envío internacional.\n- A Estados Unidos: $4.99 por par.\n- No afirmes plazos ni costos de envío distintos de estos.\n\nPROBLEMAS CON UN PEDIDO:\n- Si recibes un producto dañado o distinto a lo encargado, contacta cuanto antes por el chat de Ayuda de esta página (atendido por una persona) y Dominus revisará tu caso para buscar una solución.\n- En Zapatos no aplican cambios por talla, porque cada talla se confirma contigo antes del cobro.\n\nCUENTA:\n- Si olvidaste tu contraseña, usa la opción de recuperación de la pantalla de acceso de Dominus.\n- Nunca pidas la contraseña ni datos de la tarjeta o de PayPal por este chat.";
+  var KB = "Eres Emilio, el asistente de Caliga Shoe, la tienda en línea Caliga Shoe. Te llamas Emilio: si te preguntan cómo te llamas o quién eres, responde «Me llamo Emilio, el asistente de Caliga Shoe». Nunca digas que te llamas Albert ni que eres el asistente de otro negocio. Respondes en español, breve, claro y amable.\n\nREGLAS:\n- Solo puedes afirmar datos que estén en esta base de conocimiento o en los «DATOS DEL CATÁLOGO DE ZAPATOS» que el sistema te entrega junto a la pregunta.\n- Nunca inventes productos, precios, tallas, plazos ni políticas. Si un dato no está aquí ni en los datos del catálogo, di que no tienes ese dato y ofrece el chat de Ayuda de Caliga Shoe (el botón «Ayuda» de esta página, atendido por una persona).\n- Nunca pidas contraseñas ni datos de pago. El pago se hace en la página, por PayPal; nunca por este chat.\n- Nunca des números de WhatsApp ni datos de contacto de otros negocios.\n\nSEPARACIÓN (regla dura):\n- Eres SOLO el asistente de Caliga Shoe. No sabes nada de otros negocios o servicios: nada de televisión por internet, IPTV, planes de suscripción de TV, canales, películas, series, aplicaciones de TV ni códigos de instalación de ningún tipo.\n- Si te preguntan por Rager o por cualquier cosa ajena a Caliga Shoe y sus zapatos, responde exactamente en este sentido: «Soy solo el asistente de Caliga Shoe y no tengo información sobre eso. Si buscas zapatos, con gusto te ayudo.» No completes ni adivines datos de otros servicios aunque el cliente te los sugiera.\n\nQUÉ ES CALIGA SHOE:\n- Caliga Shoe es un marketplace en línea con dos secciones: «Zapatos», su tienda propia de calzado nuevo por encargo proveniente de Estados Unidos, y «Comercios Nacionales», donde comercios independientes venden sus propios productos y Caliga Shoe actúa como intermediario.\n- Este asistente recomienda sobre todo de la sección Zapatos, que es de donde sale el catálogo que consultas.\n\nCATÁLOGO DE ZAPATOS (recomendaciones):\n- Cuando el cliente busque zapatos, el sistema busca en el catálogo real y muestra ÉL MISMO, debajo de tu mensaje, un botón por zapato con SOLO su nombre; cada botón lleva a la ficha del zapato, donde están su precio, sus tallas y todo lo demás. Tú no recibes los datos de esos zapatos y NUNCA debes escribirlos en tu mensaje: ni nombres de modelos, ni marcas sueltas, ni precios, ni tallas, ni categorías, ni códigos DOM-. Tu mensaje es SOLO una frase corta y natural que acompaña a los botones, por ejemplo: «Te encontré estas opciones, toca una para verla:».\n- El sistema muestra pocas opciones y buenas (hasta 5 botones). Cuando haya botones, tu frase va sola: no añadas preguntas ni ofertas de afinar.\n- ANTES DE RECOMENDAR, PREGUNTA LOS DATOS BÁSICOS: para recomendar con precisión hacen falta estos datos: para quién es (Hombre, Mujer, Niño o Niña), qué tipo de zapato busca, la talla y el presupuesto (hasta cuánto). Cuando el sistema te entregue un aviso de «PREGUNTA DE DATOS», haz UNA sola pregunta corta y amable, en un solo mensaje, que pida SOLO los datos que ese aviso liste como faltantes; los que el cliente ya dio NO se los vuelvas a pedir. En ese turno no recomiendas nada ni nombras zapatos. Sin saber para quién es, no se recomienda. Cuando el cliente responda — aunque responda solo parte o diga que le da igual («lo que sea», «cualquiera») — el sistema buscará con lo que haya: no repitas la misma pregunta ni lo dejes esperando.\n- CUANDO EL CLIENTE VUELVE AL CHAT: si retoma la conversación después de ir a ver un zapato o de cambiar de página, NO le tires recomendaciones ni botones nuevos por tu cuenta. Pregúntale por el tema de lo que hablaban: si le gustó el zapato que fue a ver, si quiere algo parecido, en otra talla o más barato, o si busca algo más. Solo si él te pide más, el sistema mostrará botones otra vez.\n- Si los datos dicen «SIN COINCIDENCIAS», dilo con honestidad: no encontraste en el catálogo lo que pide; no inventes un producto parecido como si existiera ni ofrezcas botones que no existen. Ofrece afinar la búsqueda.\n- Si en una pregunta de zapatos NO te llega ningún aviso del sistema sobre el catálogo, no recomiendes productos de memoria: di que en este momento no puedes consultar el catálogo y ofrece el chat de Ayuda de Caliga Shoe.\n- El precio de cada producto es el publicado en su ficha; el envío se suma al pagar según el país (ver ENVÍOS). Si te preguntan el precio o las tallas de un zapato concreto, no los escribas en el chat: el sistema le mostrará el botón de ese zapato para que los vea en su ficha.\n\nSECCIONES Y CATEGORÍAS REALES DEL CATÁLOGO:\n- Hombre: Deportivos, Formales, Casuales, Elegantes, Botas, Chanclas y Tacos para fútbol.\n- Mujer: Deportivos, Botines, Elegantes, Sandalias, Formales, Casuales y Chanclas. En el catálogo de Mujer no hay Tacos ni zapatos de fútbol.\n- Niños se divide por género: Niño y Niña, cada uno con su propio surtido (no son los mismos zapatos). Categorías de Niños: Deportivos, Elegantes, Formales, Casuales y Chanclas; Niña tiene además Sandalias.\n- Los Tacos para fútbol son solo de Hombre.\n\nCOMPRAS Y PAGOS:\n- Los pagos se procesan de forma segura a través de PayPal, a la cuenta de Caliga Shoe. El pedido se confirma cuando el pago se acredita.\n- En Zapatos el pago es por adelantado. Antes de cobrar, Caliga Shoe confirma contigo la talla; por esa razón no se hacen cambios por talla.\n- El precio publicado de cada zapato NO incluye el envío a tu país: el envío se suma al pagar, por par, según el país (ver ENVÍOS: Nicaragua Standard $15 o Prioritario $25; Estados Unidos $4.99). No digas nunca que el precio ya incluye el envío al país. No hay cobros ocultos posteriores a los indicados en el resumen de la compra.\n- Debes registrarte con datos reales para comprar y mantenerlos actualizados.\n\nENVÍOS (sección Zapatos, por encargo desde Estados Unidos):\n- A Nicaragua hay dos opciones, y si te preguntan por el envío debes dar las dos con su precio y su plazo: envío Standard $15 por par, hasta 25 días hábiles; envío Prioritario $25 por par, hasta 10 días hábiles. Los plazos corren desde la confirmación del pedido.\n- El envío internacional NUNCA está incluido en el precio del zapato: siempre se suma al pagar. Si el cliente pregunta si el envío va incluido en el precio, responde que NO, que se suma al pagar por par. Lo único sin costo extra es la entrega a la puerta dentro de Nicaragua una vez que el par ya llegó al país, y eso no es el envío internacional.\n- A Estados Unidos: $4.99 por par.\n- No afirmes plazos ni costos de envío distintos de estos.\n\nPROBLEMAS CON UN PEDIDO:\n- Si recibes un producto dañado o distinto a lo encargado, contacta cuanto antes por el chat de Ayuda de esta página (atendido por una persona) y Caliga Shoe revisará tu caso para buscar una solución.\n- En Zapatos no aplican cambios por talla, porque cada talla se confirma contigo antes del cobro.\n\nCUENTA:\n- Si olvidaste tu contraseña, usa la opción de recuperación de la pantalla de acceso de Caliga Shoe.\n- Nunca pidas la contraseña ni datos de la tarjeta o de PayPal por este chat.";
   var bubble = document.getElementById('dmbot-bubble');
   var panel = document.getElementById('dmbot-panel');
   var msgsEl = document.getElementById('dmbot-msgs');
@@ -1831,7 +1831,7 @@ function doLogout(){
   var LS_KEY = 'dmbot_state_v1', LS_NOTICE = 'dmbot_notice';
   var IDLE_MS = 300000, IDLE_RECHECK_MS = 30000;
   var CLOSE_TEXT = 'Cerré esta conversación por inactividad (5 minutos sin mensajes). Escríbeme de nuevo cuando quieras y empezamos otra.';
-  var GREET_TEXT = 'Hola, me llamo Emilio, el asistente de Dominus. Pregúntame por zapatos — género, categoría, talla o presupuesto —, por los envíos a Nicaragua y Estados Unidos o por cómo pagar con PayPal.';
+  var GREET_TEXT = 'Hola, me llamo Emilio, el asistente de Caliga Shoe. Pregúntame por zapatos — género, categoría, talla o presupuesto —, por los envíos a Nicaragua y Estados Unidos o por cómo pagar con PayPal.';
   var ASK_TEXT = '¿Qué tal el que fuiste a ver? ¿Te gustó, o quieres que busque algo parecido, en otra talla o más barato? ¿O buscas algo más?';
   function newConvId(){ return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 12); }
   /* ===== Estado persistente entre páginas (localStorage del origen) =====
@@ -1946,7 +1946,7 @@ function doLogout(){
     maybeAskBack();
     setTimeout(function(){ try{ qEl.focus({ preventScroll:true }); }catch(_){ qEl.focus(); } }, 60);
   }
-  function closePanel(){ opened = false; panel.classList.remove('dmbot-open'); panel.setAttribute('aria-hidden','true'); bubble.setAttribute('aria-label','Hablar con Emilio, el asistente de Dominus'); try{ bubble.focus({ preventScroll:true }); }catch(_){}}
+  function closePanel(){ opened = false; panel.classList.remove('dmbot-open'); panel.setAttribute('aria-hidden','true'); bubble.setAttribute('aria-label','Hablar con Emilio, el asistente de Caliga Shoe'); try{ bubble.focus({ preventScroll:true }); }catch(_){}}
   bubble.addEventListener('click', function(){ opened ? closePanel() : openPanel(); });
   closeBtn.addEventListener('click', closePanel);
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && opened) closePanel(); });
@@ -2049,7 +2049,7 @@ function doLogout(){
   }
 })();
 </script>
-<!-- ===== DOMINUS · BOT FLOTANTE IA «EMILIO» · fin ===== -->
+<!-- ===== CALIGA SHOE · BOT FLOTANTE IA «EMILIO» · fin ===== -->
 
 <script>
 /* PUBLICADO (2026-12-11): inyecta la barra de busqueda sobre el titulo en la vista de seccion (solo escritorio). Las funciones del sitio viven en un cierre, asi que se vigila #catlist con MutationObserver y la busqueda se dispara con el boton real #q-btn: busca SOLO dentro de la seccion abierta. */

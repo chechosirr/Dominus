@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Administración — Dominus</title>
+<title>Administración — Caliga Shoe</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -153,7 +153,7 @@ body.is-admin .tabs{display:none}
 </head>
 <body>
 <header class="top">
-  <a class="logo" href="admin.html">DOMIN<span>US</span></a>
+  <a class="logo" href="admin.html">CALIGA <span>SHOE</span></a>
   <div class="menuwrap">
     <button id="menubtn" aria-label="Menú">☰</button>
     <nav class="ddnav" id="ddnav">
@@ -431,7 +431,7 @@ function hoyPedidosGrupos(){
 function copiaVenta(v){
  var dz = detalleZap(v.detalle);
  var rast = rastreoDe(v.detalle, v.codigo_rastreo);
- return 'PEDIDO DOMINUS · ZAPATOS\n'
+ return 'PEDIDO CALIGA SHOE · ZAPATOS\n'
  + dz.items.split('; ').join('\n')
  + '\nTotal: ' + money(v.monto)
  + '\nCliente: ' + (v.cliente || '')

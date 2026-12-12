@@ -6,7 +6,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mi perfil — Dominus</title>
+<title>Mi perfil — Caliga Shoe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -218,7 +218,7 @@ body.pagina .sec.open .acc-head{cursor:default}
 <body>
 <header class="top">
   <button id="hdr-back" type="button" aria-label="Volver atrás">←</button>
-  <a class="logo" href="../index.html">DOMIN<em>US</em></a>
+  <a class="logo" href="../index.html">CALIGA <em>SHOE</em></a>
   <div class="top-actions">
     <div class="menu-wrap">
     <button id="menu-btn" aria-label="Menú">☰</button>
@@ -272,7 +272,7 @@ body.pagina .sec.open .acc-head{cursor:default}
 })();
 </script>
 <main id="main"><p class="empty">Cargando…</p></main>
-<footer>© 2026 Dominus · Compra y vende seguro</footer>
+<footer>© 2026 Caliga Shoe · Compra y vende seguro</footer>
 <script>
 var SUPABASE_URL = "https://mmmkwkjzfyijnffniykt.supabase.co";
 var SUPABASE_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1tbWt3a2p6Znlpam5mZm5peWt0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIwOTIzNDUsImV4cCI6MjEwNzY2ODM0NX0.xa-0G0E1vbGZGUvfvWsAMS9vNdg17pR68ee-kU8aur4";
@@ -308,7 +308,7 @@ function money(n){ return '$' + Number(n).toFixed(2); }
 
 function deleteMyAccountBuyer(){
   if(!session || !session.access_token){ alert('Entra a tu cuenta primero.'); return; }
-  if(!confirm('¿Eliminar tu cuenta de Dominus?\n\nSe borrará tu perfil, tu carrito y tu cuenta de acceso. Esto NO se puede deshacer.')) return;
+  if(!confirm('¿Eliminar tu cuenta de Caliga Shoe?\n\nSe borrará tu perfil, tu carrito y tu cuenta de acceso. Esto NO se puede deshacer.')) return;
   var frase = prompt('Para confirmar, escribe ELIMINAR:');
   if(!frase || frase.trim().toUpperCase() !== 'ELIMINAR'){ alert('Cancelado. Tu cuenta sigue activa.'); return; }
   var tok = session.access_token, uid = session.user.id;
@@ -342,7 +342,7 @@ function renderPayPalButtons(total){
       createOrder: function(data, actions){
         trackCodeCompra = genTrack();
         return actions.order.create({
-          purchase_units: [{ custom_id: trackCodeCompra, amount: { value: total.toFixed(2), currency_code: 'USD' }, description: 'Rastreo: ' + trackCodeCompra + ' · Compra en Dominus' + (_prof && _prof.direccion ? ' · Entrega: ' + _prof.direccion + (_prof.ciudad ? ', ' + _prof.ciudad : '') : '') }]
+          purchase_units: [{ custom_id: trackCodeCompra, amount: { value: total.toFixed(2), currency_code: 'USD' }, description: 'Rastreo: ' + trackCodeCompra + ' · Compra en Caliga Shoe' + (_prof && _prof.direccion ? ' · Entrega: ' + _prof.direccion + (_prof.ciudad ? ', ' + _prof.ciudad : '') : '') }]
         });
       },
       onApprove: function(data, actions){
@@ -382,7 +382,7 @@ function waOrderURL(){
   var lines = cart.map(function(it){ return '• ' + it.products.titulo + (it.talla ? ' · Talla ' + it.talla : '') + ' x' + it.qty + ' (' + money(Number(it.products.precio) * it.qty) + ') — ' + it.products.sellers.nombre; });
   var subtotal = cart.reduce(function(s, it){ return s + Number(it.products.precio) * it.qty; }, 0);
   var total = calcFees(subtotal).total;
-  var msg = 'Hola Dominus, mi pedido:\n' + lines.join('\n') + '\nTotal: ' + money(total) + (trackCodeCompra ? '\nCódigo de rastreo: ' + trackCodeCompra : '');
+  var msg = 'Hola Caliga Shoe, mi pedido:\n' + lines.join('\n') + '\nTotal: ' + money(total) + (trackCodeCompra ? '\nCódigo de rastreo: ' + trackCodeCompra : '');
   var p = _prof || {};
   var dir = [p.direccion, [p.ciudad, p.departamento].filter(Boolean).join(', '), p.pais].filter(Boolean);
   if(dir.length || p.telefono){
@@ -391,7 +391,7 @@ function waOrderURL(){
     if(p.referencia) msg += '\nReferencia: ' + p.referencia;
     if(p.telefono) msg += '\nContacto: ' + p.telefono;
   } else {
-    msg += '\n\n(⚠️ Aún no tengo datos de entrega registrados en Dominus — los completo en "Direcciones")';
+    msg += '\n\n(⚠️ Aún no tengo datos de entrega registrados en Caliga Shoe — los completo en "Direcciones")';
   }
   return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
 }
