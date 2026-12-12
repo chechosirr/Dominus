@@ -1,5 +1,5 @@
 /* =====================================================================
-   Dominus — Chat de Ayuda propio + experiencia de administrador
+   Caliga Shoe — Chat de Ayuda propio + experiencia de administrador
    (PREVIEW 2026-11-06 — solo en la copia preview-chat, NO en producción)
 
    Chat: backend propio en el VPS, base https://puente.ragerservices.net/dominus/chat
@@ -15,7 +15,7 @@
      dominus_chat_name  — nombre que dio la primera vez
      dominus_chat_contact — contacto opcional
 
-   Experiencia de administrador: Dominus reconoce al admin con el MISMO
+   Experiencia de administrador: Caliga Shoe reconoce al admin con el MISMO
    marcador que ya usa todo el sitio: la fila del usuario en la tabla
    `profiles` de Supabase con es_admin = true (ver supabase-admin.sql;
    así lo comprueban cuenta.html al entrar, goMiCuenta() en
@@ -37,7 +37,7 @@ var OPTS = window.DOMINUS_CHAT_OPTS || {};
 var BASE = OPTS.base || '';               /* '../' en páginas dentro de subcarpeta */
 var FLOATING = OPTS.floating !== false;   /* botón flotante: escaparate y tienda */
 
-/* ---------------- estilos (paleta Dominus: #2a2a2e + plateado) ---------------- */
+/* ---------------- estilos (paleta Caliga Shoe: #2a2a2e + plateado) ---------------- */
 var CSS = ''
 + '#dc-help-btn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:120;display:inline-flex;align-items:center;gap:8px;background:rgba(24,20,16,.28);color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:12px 20px;font-family:inherit;font-size:15px;font-weight:700;letter-spacing:.02em;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.18);text-shadow:0 1px 3px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}'
 + '#dc-help-btn:active{transform:scale(.97)}'
@@ -106,7 +106,7 @@ var btn = null;
 if(FLOATING){
   btn = document.createElement('button');
   btn.id = 'dc-help-btn'; btn.type = 'button';
-  btn.setAttribute('aria-label', 'Ayuda — abrir el chat de Dominus');
+  btn.setAttribute('aria-label', 'Ayuda — abrir el chat de Caliga Shoe');
   btn.innerHTML = 'Ayuda';
   document.body.appendChild(btn);
   btn.addEventListener('click', function(){ toggleChat(); });
@@ -127,9 +127,9 @@ if(FLOATING){
 var panel = document.createElement('div');
 panel.id = 'dc-panel';
 panel.setAttribute('role', 'dialog');
-panel.setAttribute('aria-label', 'Chat de ayuda de Dominus');
+panel.setAttribute('aria-label', 'Chat de ayuda de Caliga Shoe');
 panel.innerHTML =
-  '<div class="dc-head"><div><div class="dc-title">Ayuda · Dominus</div><div class="dc-sub">Escríbenos aquí mismo, te respondemos en este chat.</div></div>'
+  '<div class="dc-head"><div><div class="dc-title">Ayuda · Caliga Shoe</div><div class="dc-sub">Escríbenos aquí mismo, te respondemos en este chat.</div></div>'
   + '<button class="dc-x" type="button" aria-label="Cerrar">✕</button></div>'
   + '<div class="dc-lobby" id="dc-lobby"><p>Para hablar con nosotros, toca el botón <b>«Iniciar un chat nuevo»</b>: ahí se abre tu conversación y te respondemos por aquí.</p>'
   + '<button id="dc-lobby-btn" type="button">Iniciar un chat nuevo</button></div>'
@@ -287,7 +287,7 @@ function showGateOrComposer(){
        no se ve hasta que el visitante envía sus datos. */
     msgsEl.style.display = 'none';
     gateEl.style.display = 'block'; compEl.style.display = 'none';
-    if(!conv && !rendered) msgsEl.innerHTML = '<div class="dc-hint">Hola 👋 Este es el chat de ayuda de Dominus.<br>Déjanos tu nombre y escríbenos: te respondemos aquí mismo.</div>';
+    if(!conv && !rendered) msgsEl.innerHTML = '<div class="dc-hint">Hola 👋 Este es el chat de ayuda de Caliga Shoe.<br>Déjanos tu nombre y escríbenos: te respondemos aquí mismo.</div>';
   } else {
     msgsEl.style.display = '';
     gateEl.style.display = 'none'; compEl.style.display = 'flex';
