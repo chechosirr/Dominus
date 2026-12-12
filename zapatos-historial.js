@@ -61497,6 +61497,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Spezial Light Handball Shoes"
  },
  {
+  "codigo": "DOM-23832",
+  "nombre": "Nike JA 4 (Bright Crimson/Multi-Color)"
+ },
+ {
   "codigo": "DOM-2384",
   "nombre": "adidas Adizero Impact American Football Cleats"
  },
@@ -61573,6 +61577,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Diadora Serifos Plus Slide Sandals"
  },
  {
+  "codigo": "DOM-24007",
+  "nombre": "Nike Kobe Air Force 1 Low (Summit White/Daybreak)"
+ },
+ {
   "codigo": "DOM-2401",
   "nombre": "adidas Court Tns Premiere Rt"
  },
@@ -61591,6 +61599,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2405",
   "nombre": "Puma Palermo Weathered Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-24059",
+  "nombre": "Florsheim Rucci Cap Toe Bal Oxford"
  },
  {
   "codigo": "DOM-2406",
@@ -61645,6 +61657,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Samba LT Shoes"
  },
  {
+  "codigo": "DOM-24178",
+  "nombre": "Johnston & Murphy Bolivar Plain Toe Boots"
+ },
+ {
   "codigo": "DOM-2418",
   "nombre": "Deer Stags Wherever Slipper"
  },
@@ -61663,6 +61679,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2421",
   "nombre": "Puma Cell Thrill Dash Training Shoes"
+ },
+ {
+  "codigo": "DOM-24214",
+  "nombre": "Nike Reactx Rejuven8 Slide"
  },
  {
   "codigo": "DOM-2422",
@@ -61691,6 +61711,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2427",
   "nombre": "Puma Roma 24 Standard Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-24276",
+  "nombre": "Crocs Disney Minnie Mouse & Daisy Cozzzy Sandals"
  },
  {
   "codigo": "DOM-2428",
@@ -61757,8 +61781,20 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Lightshift 2.0 Shoes"
  },
  {
+  "codigo": "DOM-24415",
+  "nombre": "Lacoste Serve Slides 0.0"
+ },
+ {
   "codigo": "DOM-2442",
   "nombre": "Puma Scuderia Ferrari Trinity 2 Lace Up Sneakers"
+ },
+ {
+  "codigo": "DOM-24421",
+  "nombre": "Rally Open-mesh Slip-on Skate Trainers — Pink"
+ },
+ {
+  "codigo": "DOM-24423",
+  "nombre": "Amplimove Trainer — Black"
  },
  {
   "codigo": "DOM-2443",
@@ -61779,6 +61815,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2446",
   "nombre": "Puma King Pro Soccer Cleats"
+ },
+ {
+  "codigo": "DOM-24465",
+  "nombre": "Softride Harli Slip-On Cross Training Shoes — Black"
  },
  {
   "codigo": "DOM-2447",
@@ -61807,6 +61847,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2452",
   "nombre": "adidas Grand Court 2.0 Shoes"
+ },
+ {
+  "codigo": "DOM-24521",
+  "nombre": "Champion Canvas Lace Up — Navy"
  },
  {
   "codigo": "DOM-2453",
@@ -61917,6 +61961,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Public Desire UK Lillah Silver Metallic Heart Detail Flats"
  },
  {
+  "codigo": "DOM-24738",
+  "nombre": "Public Desire UK Ultimate Black Lace Up Diamante Encrusted Pointed Toe Stiletto Heels"
+ },
+ {
   "codigo": "DOM-2474",
   "nombre": "adidas VL Court 3.0 — White / Black / Grey"
  },
@@ -61933,12 +61981,20 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike P-6000 SE (Snakeskin) — Lt Bone / Lt Bone / Black"
  },
  {
+  "codigo": "DOM-24773",
+  "nombre": "Public Desire UK Sushi Brown Patent Buckle Detail Slingback Court Shoes"
+ },
+ {
   "codigo": "DOM-2478",
   "nombre": "adidas Samba OG (Quad Lace) — Brown / Warm Vanilla / Maroon"
  },
  {
   "codigo": "DOM-2479",
   "nombre": "adidas Samba OG (Full Rhinestone) — Black / White / Gum"
+ },
+ {
+  "codigo": "DOM-24790",
+  "nombre": "Pharrell Williams x adidas Vario Flat Earther Trainers"
  },
  {
   "codigo": "DOM-24791",
@@ -62021,6 +62077,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Reebok Glide Low — Moonstone / Luxe Grey / Chalk"
  },
  {
+  "codigo": "DOM-24937",
+  "nombre": "Public Desire UK Louis Burgundy Patent Ankle Strap Court Mid Heel"
+ },
+ {
   "codigo": "DOM-2494",
   "nombre": "Reebok Court Advance — Chalk / Break Away Green / Earth"
  },
@@ -62043,6 +62103,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-24980",
   "nombre": "adidas Samba Ballet Shoes"
+ },
+ {
+  "codigo": "DOM-24981",
+  "nombre": "Pharrell Williams x adidas Vario Flat Earther Trainers"
  },
  {
   "codigo": "DOM-24982",
@@ -62097,6 +62161,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Air Max 270 — Black / Anthracite / White"
  },
  {
+  "codigo": "DOM-25028",
+  "nombre": "Public Desire UK Everlast Gold Thong Flip Flop Heels"
+ },
+ {
+  "codigo": "DOM-25029",
+  "nombre": "Public Desire UK Everlast Black Kitten Heel Thong Sandals"
+ },
+ {
   "codigo": "DOM-2503",
   "nombre": "Skechers Slip-Ins Squad Chaos SR Wide — Black"
  },
@@ -62105,8 +62177,20 @@ var ZAP_HISTORIAL = [
   "nombre": "Windsor Buckle Up Croc Embossed Shoulder Bag"
  },
  {
+  "codigo": "DOM-25037",
+  "nombre": "Public Desire UK Soho Black Croc Barely There Strappy Stiletto Heels"
+ },
+ {
   "codigo": "DOM-2504",
   "nombre": "Nike V5 RNR (Suede) — Lt Orewood Brown / Pale Ivory / Black"
+ },
+ {
+  "codigo": "DOM-25045",
+  "nombre": "Public Desire UK Polaris Red Croc Snipped Toe Ankle Boots"
+ },
+ {
+  "codigo": "DOM-25046",
+  "nombre": "Public Desire UK Decaf Brown Croc Square Toe Penny Loafer"
  },
  {
   "codigo": "DOM-25047",
@@ -62249,6 +62333,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Crew Undershirt 2-Pack Grade-School"
  },
  {
+  "codigo": "DOM-25308",
+  "nombre": "Nike Force 1 Low EasyOn Toddler"
+ },
+ {
   "codigo": "DOM-2531",
   "nombre": "Steve Madden Bota Alta Everest — Black Leather"
  },
@@ -62319,6 +62407,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-25427",
   "nombre": "Crocs Classic Clog Pre-School"
+ },
+ {
+  "codigo": "DOM-25429",
+  "nombre": "Nike Calm Slides Grade-School"
  },
  {
   "codigo": "DOM-2543",
