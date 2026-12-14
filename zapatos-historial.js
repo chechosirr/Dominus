@@ -61897,6 +61897,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Jabbar LO Shoes"
  },
  {
+  "codigo": "DOM-24609",
+  "nombre": "Public Desire UK Electra Black Square Toe Mid Heeled Over The Knee Boots"
+ },
+ {
   "codigo": "DOM-2461",
   "nombre": "Puma Softride Carson Fresh Knit Fade Lace Up Sneakers"
  },
@@ -62837,6 +62841,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Air Foamposite Pro \"LSU\" Shoes — yellow"
  },
  {
+  "codigo": "DOM-26156",
+  "nombre": "Classic Clog — atmosphere"
+ },
+ {
   "codigo": "DOM-2616",
   "nombre": "Flat tejido Ekko — Arena"
  },
@@ -62943,6 +62951,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-26214",
   "nombre": "Air Jordan 4 RM Tan Sneakers in Sail/Light Armory Blue/Light Bone | Men Low-Top — sail/light armory blue/light bone/ironstone"
+ },
+ {
+  "codigo": "DOM-26217",
+  "nombre": "Classic Clog — pink milk"
  },
  {
   "codigo": "DOM-2622",
