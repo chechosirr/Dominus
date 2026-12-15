@@ -72437,6 +72437,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Air Rift 2 Kenya — white"
  },
  {
+  "codigo": "DOM-26575",
+  "nombre": "adidas SAMBA SHOES — semi screaming green / core black / gold"
+ },
+ {
   "codigo": "DOM-26577",
   "nombre": "Birkenstock Womens Boston — blue/blue"
  },
@@ -72865,6 +72869,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Apres Melody Low Boot — Chestnut"
  },
  {
+  "codigo": "DOM-26860",
+  "nombre": "Clifton 9 GTX®"
+ },
+ {
   "codigo": "DOM-2687",
   "nombre": "Apres Melody Low Boot — Black"
  },
@@ -73029,6 +73037,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Marina Thong — Black/White"
  },
  {
+  "codigo": "DOM-27014",
+  "nombre": "NIKE Big Nike Low - Mens"
+ },
+ {
   "codigo": "DOM-2702",
   "nombre": "Nike Celso Girl Thong — Black/White"
  },
@@ -73103,6 +73115,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2719",
   "nombre": "Journee Collection Lummie Casual Lace Up Sneakers — Silver PU"
+ },
+ {
+  "codigo": "DOM-27199",
+  "nombre": "Puma Super Team Palais Artisan (Alpine Snow-Frosted Ivory)"
  },
  {
   "codigo": "DOM-272",
@@ -73697,6 +73713,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Timberland 6-Inch Premium Boots Toddler"
  },
  {
+  "codigo": "DOM-28536",
+  "nombre": "Nike Force 1 Low EasyOn Toddler"
+ },
+ {
   "codigo": "DOM-2854",
   "nombre": "Cloudswift Preschool Running Shoes (Salt/White)"
  },
@@ -73709,8 +73729,16 @@ var ZAP_HISTORIAL = [
   "nombre": "ProGrid Guide 7 Preschool Running Shoes (Pink/Black)"
  },
  {
+  "codigo": "DOM-28562",
+  "nombre": "New Balance 480 Grade-School"
+ },
+ {
   "codigo": "DOM-2857",
   "nombre": "Asics GEL-CUMULUS 16 Pre-School"
+ },
+ {
+  "codigo": "DOM-28570",
+  "nombre": "Nike ReactX Rejuven8 Pre-School"
  },
  {
   "codigo": "DOM-2858",
@@ -73729,6 +73757,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Air Jordan 2 Retro Italy Preschool Lifestyle Shoes (White/Fire Red)"
  },
  {
+  "codigo": "DOM-28606",
+  "nombre": "Nike Calm Slides 2.0 Grade-School"
+ },
+ {
   "codigo": "DOM-2861",
   "nombre": "Nike Air Max 95 Pre-School"
  },
@@ -73739,6 +73771,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2863",
   "nombre": "The North Face Chilkat V Waterproof Boots Pre-School"
+ },
+ {
+  "codigo": "DOM-28632",
+  "nombre": "Nike Calm Slides Grade-School"
  },
  {
   "codigo": "DOM-2864",
@@ -73957,6 +73993,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Jordan AJ 1 Mid (Big Kid) — Perla Rosa / Medium Soft Rosa / Blanco"
  },
  {
+  "codigo": "DOM-29121",
+  "nombre": "Coolcat 2.0 - Kids"
+ },
+ {
   "codigo": "DOM-2913",
   "nombre": "adidas Samba OG (Big Kid) — Blanco / Negro / Goma"
  },
@@ -74045,8 +74085,36 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Grand Court 3.0 (Big Kid) — Leo (white / Crystal Linen / Coffee)"
  },
  {
+  "codigo": "DOM-29321",
+  "nombre": "Adidas Yeezy Slide 'Salt' Grade-School"
+ },
+ {
+  "codigo": "DOM-29322",
+  "nombre": "Adidas Yeezy Slide 'Flax' Grade-School"
+ },
+ {
+  "codigo": "DOM-29324",
+  "nombre": "Classic Velvet Clog - Youth"
+ },
+ {
+  "codigo": "DOM-29328",
+  "nombre": "Adidas YEEZY SLIDE BONE TODDLER"
+ },
+ {
+  "codigo": "DOM-29329",
+  "nombre": "Adidas YEEZY SLIDE ONYX TODDLER"
+ },
+ {
   "codigo": "DOM-2933",
   "nombre": "adidas VL Court 3.0 (Big Kid) — Transparente Rosa / Goma"
+ },
+ {
+  "codigo": "DOM-29335",
+  "nombre": "UGG Disquette Slipper Grade-School"
+ },
+ {
+  "codigo": "DOM-29338",
+  "nombre": "UGG Disquette Slipper Grade-School"
  },
  {
   "codigo": "DOM-2934",
