@@ -64345,6 +64345,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Softride Enzo Evo Hyperwave Running Shoes"
  },
  {
+  "codigo": "DOM-24430",
+  "nombre": "Chuck Taylor All Star High-Top — Coral"
+ },
+ {
   "codigo": "DOM-24433",
   "nombre": "Chuck Taylor All Star Embroidered Florals High-top — Pink"
  },
@@ -68123,6 +68127,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-25302",
   "nombre": "Sperry Coastal Break Chukka (Toddler) — Tan"
+ },
+ {
+  "codigo": "DOM-25303",
+  "nombre": "Vans Knu Skool Elastic Lace Toddler"
  },
  {
   "codigo": "DOM-25304",
@@ -72793,6 +72801,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Victori One — Photon Dust/Wolf Grey/Nike Script"
  },
  {
+  "codigo": "DOM-26741",
+  "nombre": "Omni 22"
+ },
+ {
   "codigo": "DOM-2675",
   "nombre": "Nike Victori One — Particle Rose/Sail/Nike Script"
  },
@@ -73007,6 +73019,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2696",
   "nombre": "Journee Collection Nairri Faux Suede Strappy Heels in Wide — Grey"
+ },
+ {
+  "codigo": "DOM-26960",
+  "nombre": "adidas Samba OG White/Wonder Gold Metallic"
+ },
+ {
+  "codigo": "DOM-26967",
+  "nombre": "New Balance 530 Youth Linen/Stoneware"
  },
  {
   "codigo": "DOM-2697",
@@ -73297,6 +73317,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Authentic - Toddler"
  },
  {
+  "codigo": "DOM-27597",
+  "nombre": "Nike Phantom 6 High Elite Artificial Grass Pro Soccer Cleats - Breakout Pack (SU26)"
+ },
+ {
   "codigo": "DOM-276",
   "nombre": "Skechers Microspec Max - Epic Brights Azul Claro (Niños)"
  },
@@ -73329,6 +73353,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Adidas Superstar II Toddler"
  },
  {
+  "codigo": "DOM-27662",
+  "nombre": "Rally Open-mesh Slip-on Skate Trainers — Pink"
+ },
+ {
+  "codigo": "DOM-27664",
+  "nombre": "Amplimove Trainer — Black"
+ },
+ {
   "codigo": "DOM-2767",
   "nombre": "Royal Prime 2.0 - Toddler"
  },
@@ -73353,12 +73385,24 @@ var ZAP_HISTORIAL = [
   "nombre": "Mary Jane - Toddler"
  },
  {
+  "codigo": "DOM-27718",
+  "nombre": "Champion Canvas Lace Up — Navy"
+ },
+ {
   "codigo": "DOM-2772",
   "nombre": "Saucony Ride Millennium Toddler"
  },
  {
+  "codigo": "DOM-27725",
+  "nombre": "Pazey — Silver"
+ },
+ {
   "codigo": "DOM-2773",
   "nombre": "Kawa Slide - Toddler"
+ },
+ {
+  "codigo": "DOM-27738",
+  "nombre": "Chuck Taylor® All Star® Move Platform Ox — Black"
  },
  {
   "codigo": "DOM-2774",
@@ -73407,6 +73451,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2784",
   "nombre": "Ed Hardy Geisha Low Pre-School"
+ },
+ {
+  "codigo": "DOM-27842",
+  "nombre": "Softride Harli Slip-On Cross Training Shoes — Black"
  },
  {
   "codigo": "DOM-2785",
@@ -73637,6 +73685,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Adidas Samba OG Toddler"
  },
  {
+  "codigo": "DOM-28362",
+  "nombre": "adidas D.O.N. Issue 6 Basketball Shoes (Big Kid) — Green"
+ },
+ {
   "codigo": "DOM-2837",
   "nombre": "Chuck Taylor All Star Lift Platform Preschool Lifestyle Shoes (Black)"
  },
@@ -73675,6 +73727,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2845",
   "nombre": "Retro 4 - Toddler"
+ },
+ {
+  "codigo": "DOM-28452",
+  "nombre": "See Kai Run Miller (Toddler/Little Kid) — Tan"
  },
  {
   "codigo": "DOM-2846",
@@ -73765,8 +73821,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Air Max 95 Pre-School"
  },
  {
+  "codigo": "DOM-28616",
+  "nombre": "Reef Little Ahi Flip Flop (Infant/Toddler/Little Kid) — Multi"
+ },
+ {
   "codigo": "DOM-2862",
   "nombre": "Air Diamond Turff II Preschool Basketball Shoes (Black/White/Fire Red/Metallic Gold)"
+ },
+ {
+  "codigo": "DOM-28627",
+  "nombre": "Under Armour Ignite 7 Slide (Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-2863",
