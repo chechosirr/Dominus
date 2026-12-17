@@ -72357,6 +72357,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection Ekko Woven Flats in Vegan Leather — White PU"
  },
  {
+  "codigo": "DOM-26520",
+  "nombre": "adidas SUPERSTAR II SHOES — cloud white / core black / off white"
+ },
+ {
   "codigo": "DOM-26522",
   "nombre": "Birkenstock Womens Boston — snake oyster/black"
  },
@@ -72861,6 +72865,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Skechers Bobs Beso Hidden Wedge Sneaker — Light Pink"
  },
  {
+  "codigo": "DOM-26829",
+  "nombre": "Clifton 10"
+ },
+ {
   "codigo": "DOM-2683",
   "nombre": "Skechers Bobs Beso Hidden Wedge Sneaker — Black"
  },
@@ -73015,6 +73023,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2695",
   "nombre": "Journee Collection Colette Slide Sandals in Vegan Leather — Silver"
+ },
+ {
+  "codigo": "DOM-26956",
+  "nombre": "Crocs Classic Clog The Powerpuff Girls Blossom Pink"
  },
  {
   "codigo": "DOM-2696",
@@ -73423,6 +73435,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2778",
   "nombre": "Nike ReactX Rejuven8 Pre-School"
+ },
+ {
+  "codigo": "DOM-27788",
+  "nombre": "Step — Brown"
  },
  {
   "codigo": "DOM-2779",
@@ -74103,6 +74119,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2922",
   "nombre": "Nike Flex Runner 4 (Big Kid) — Laser Fucsia / Negro / Blanco"
+ },
+ {
+  "codigo": "DOM-29221",
+  "nombre": "Kurt Geiger London Mini Kensington Espadrille (Toddler) — Multi"
  },
  {
   "codigo": "DOM-2923",
