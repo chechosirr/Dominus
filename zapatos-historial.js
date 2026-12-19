@@ -64349,6 +64349,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Chuck Taylor All Star High-Top — Coral"
  },
  {
+  "codigo": "DOM-24431",
+  "nombre": "Chuck Taylor All Star Malden Street Low Top — Navy"
+ },
+ {
   "codigo": "DOM-24433",
   "nombre": "Chuck Taylor All Star Embroidered Florals High-top — Pink"
  },
@@ -68253,6 +68257,10 @@ var ZAP_HISTORIAL = [
   "nombre": "New Balance 1906R Pre-School"
  },
  {
+  "codigo": "DOM-25335",
+  "nombre": "Jordan Air Jordan 1 Mid Pre-School"
+ },
+ {
   "codigo": "DOM-25336",
   "nombre": "Asics GEL-1130 Pre-School"
  },
@@ -70293,6 +70301,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Tacón kitten de punta fina con detalle de corazón - Lila"
  },
  {
+  "codigo": "DOM-25860",
+  "nombre": "Crocs Minnie Mouse Classic Clog Pre-School"
+ },
+ {
   "codigo": "DOM-25861",
   "nombre": "Nike Calm Slides 2.0 Pre-School"
  },
@@ -71969,6 +71981,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Mule Lila — Café"
  },
  {
+  "codigo": "DOM-26360",
+  "nombre": "Vans Kids Knu Skool Leopard — brown/black"
+ },
+ {
   "codigo": "DOM-26361",
   "nombre": "Adidas Kids Originals Superstar II — black/white"
  },
@@ -72873,6 +72889,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Skechers Bobs Beso Hidden Wedge Sneaker — Black"
  },
  {
+  "codigo": "DOM-26833",
+  "nombre": "Chuck Taylor All Star Malden Street Low Top"
+ },
+ {
   "codigo": "DOM-2684",
   "nombre": "Skechers Bobs Arch Comfort Slip-Ins Mary Jane — Navy Linen/White"
  },
@@ -72895,6 +72915,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2687",
   "nombre": "Apres Melody Low Boot — Black"
+ },
+ {
+  "codigo": "DOM-26872",
+  "nombre": "Women's Cloud X 4 - Black/Eclipse"
  },
  {
   "codigo": "DOM-2688",
@@ -73021,6 +73045,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Crocs Classic Glitter Clogs (Little Kid/Big Kid) — Cocoa Creme"
  },
  {
+  "codigo": "DOM-26945",
+  "nombre": "Crocs Classic Clog South Park Cartman Multi"
+ },
+ {
   "codigo": "DOM-2695",
   "nombre": "Journee Collection Colette Slide Sandals in Vegan Leather — Silver"
  },
@@ -73071,6 +73099,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-27014",
   "nombre": "NIKE Big Nike Low - Mens"
+ },
+ {
+  "codigo": "DOM-27016",
+  "nombre": "REEBOK Classic Nylon - Mens"
  },
  {
   "codigo": "DOM-2702",
@@ -73325,6 +73357,10 @@ var ZAP_HISTORIAL = [
   "nombre": "I Am Rainbow Unicorn Classic Clog Infant Toddler Sandals (White)"
  },
  {
+  "codigo": "DOM-27588",
+  "nombre": "Nike Phantom 6 Low Elite Artificial Grass Pro Soccer Cleats - Break 'Em Pack (FA26)"
+ },
+ {
   "codigo": "DOM-2759",
   "nombre": "Authentic - Toddler"
  },
@@ -73377,6 +73413,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Royal Prime 2.0 - Toddler"
  },
  {
+  "codigo": "DOM-27675",
+  "nombre": "Puakea — White"
+ },
+ {
+  "codigo": "DOM-27678",
+  "nombre": "Go Walk Flex Relish Hands Free Slip-Ins — Bone"
+ },
+ {
   "codigo": "DOM-2768",
   "nombre": "Ed Hardy Dragon Hi Pre-School"
  },
@@ -73403,6 +73447,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2772",
   "nombre": "Saucony Ride Millennium Toddler"
+ },
+ {
+  "codigo": "DOM-27723",
+  "nombre": "Zayla — Black"
  },
  {
   "codigo": "DOM-27725",
@@ -73457,6 +73505,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Sonic High Top - Toddler"
  },
  {
+  "codigo": "DOM-27818",
+  "nombre": "Flexpadrille Lo - So Chic — White"
+ },
+ {
   "codigo": "DOM-2782",
   "nombre": "Adidas Superstar II Rhinestone Pre-School"
  },
@@ -73471,6 +73523,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-27842",
   "nombre": "Softride Harli Slip-On Cross Training Shoes — Black"
+ },
+ {
+  "codigo": "DOM-27846",
+  "nombre": "Public Desire UK Howdy Pink Patent Pointed Toe Western Cowboy Block Ankle Boots"
+ },
+ {
+  "codigo": "DOM-27847",
+  "nombre": "Public Desire UK Sagittarius Vintage Black Buckle Detail Over The Knee Boots"
  },
  {
   "codigo": "DOM-2785",
@@ -73601,6 +73661,10 @@ var ZAP_HISTORIAL = [
   "nombre": "1000 Infant Toddler Running Shoes (Pink/Grey)"
  },
  {
+  "codigo": "DOM-28132",
+  "nombre": "Public Desire UK Midnight Mid heel Clear Perspex Wrap Around Diamante Bow Pointed Toe"
+ },
+ {
   "codigo": "DOM-2814",
   "nombre": "530 - Toddler"
  },
@@ -73679,6 +73743,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2831",
   "nombre": "Tasman II Slipper Infant Toddler Sandals (Brown/Beige)"
+ },
+ {
+  "codigo": "DOM-28317",
+  "nombre": "Lilly Pulitzer Pool Flip-Flops — White"
  },
  {
   "codigo": "DOM-2832",
@@ -73877,6 +73945,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Reebok Zig Dynamica (Big Kid) — Negro / Negro"
  },
  {
+  "codigo": "DOM-28685",
+  "nombre": "Converse Chuck Taylor&#174; All Star&#174; Madison (Little Kid) — Black"
+ },
+ {
   "codigo": "DOM-2869",
   "nombre": "Reebok Rush Runner Slip-On (Big Kid) — Dust Rosa / Rosa / Blanco"
  },
@@ -73961,6 +74033,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Kawa Slide (Big Kid) — Negro / Blanco"
  },
  {
+  "codigo": "DOM-28870",
+  "nombre": "Stride Rite SM Lucianne (Infant/Toddler) — Iridescent"
+ },
+ {
   "codigo": "DOM-2888",
   "nombre": "Nike Kawa Slide (Big Kid) — Laser / Fucsia / Negro / Blanco"
  },
@@ -74003,6 +74079,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2897",
   "nombre": "Converse Chuck Taylor Lift Hi Platform (Big Kid) — Negro / Natural Marfil / Blanco"
+ },
+ {
+  "codigo": "DOM-28975",
+  "nombre": "Stride Rite SRT Nell (Toddler) — Brown"
+ },
+ {
+  "codigo": "DOM-28978",
+  "nombre": "Steve Madden Chayna (Little Kid/Big Kid) — Rainbow Multi"
  },
  {
   "codigo": "DOM-2898",
@@ -74101,6 +74185,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Jordan Franchise (Big Kid) — Rojo / Negro"
  },
  {
+  "codigo": "DOM-29184",
+  "nombre": "Hey Dude Wendy Slipper Slingback (Toddler) — Light Pink"
+ },
+ {
   "codigo": "DOM-2919",
   "nombre": "Skechers Glide Step (Big Kid) — Negro"
  },
@@ -74115,6 +74203,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2921",
   "nombre": "Puma Future 7 Play FG/AG (Big Kid) — Negro / Blanco"
+ },
+ {
+  "codigo": "DOM-29219",
+  "nombre": "Naturino Flower Mountain Nazca 2 Junior (Little Kid) — Pink/Lilac"
  },
  {
   "codigo": "DOM-2922",
@@ -74223,6 +74315,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2939",
   "nombre": "Jordan Retro 1 High OG (Big Kid) — Dk Powder Azul / Dk Powder Azul Vela"
+ },
+ {
+  "codigo": "DOM-29390",
+  "nombre": "Salomon X Ultra 360 Edge — Deep Lichen Green"
  },
  {
   "codigo": "DOM-294",
