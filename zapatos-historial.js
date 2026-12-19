@@ -72905,6 +72905,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Reebok Court Advance — (Ribbon Laces) White/Elemental Pink/Gum"
  },
  {
+  "codigo": "DOM-26857",
+  "nombre": "Ghost Max 3"
+ },
+ {
   "codigo": "DOM-2686",
   "nombre": "Apres Melody Low Boot — Chestnut"
  },
@@ -73469,6 +73473,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Vans Old Skool Elastic Lace Toddler"
  },
  {
+  "codigo": "DOM-27741",
+  "nombre": "Lotus Rx Recovery Shoes — Beige"
+ },
+ {
   "codigo": "DOM-2775",
   "nombre": "Rebound Slam - Toddler"
  },
@@ -74015,6 +74023,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2883",
   "nombre": "adidas Adilette Shower (Big Kid) — Negro / Blanco / Negro"
+ },
+ {
+  "codigo": "DOM-28833",
+  "nombre": "Mini Melissa Ultragirl Classic Bow Baby (Toddler/Little Kid) — Pink"
  },
  {
   "codigo": "DOM-2884",
