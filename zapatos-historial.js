@@ -72857,6 +72857,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Reebok Energen Lux — Muted Mauve/White/Berry Chill"
  },
  {
+  "codigo": "DOM-26785",
+  "nombre": "Revolution 7 (Toddler/Little Kid)"
+ },
+ {
   "codigo": "DOM-2679",
   "nombre": "Reebok Energen Lux — Black/Black/Black"
  },
@@ -73373,6 +73377,10 @@ var ZAP_HISTORIAL = [
   "nombre": "I Am Rainbow Unicorn Classic Clog Infant Toddler Sandals (White)"
  },
  {
+  "codigo": "DOM-27585",
+  "nombre": "adidas F50 Hyperfast Elite Firm Ground Soccer Cleats - Road To Glory Pack (SP26)"
+ },
+ {
   "codigo": "DOM-27588",
   "nombre": "Nike Phantom 6 Low Elite Artificial Grass Pro Soccer Cleats - Break 'Em Pack (FA26)"
  },
@@ -73691,6 +73699,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-28132",
   "nombre": "Public Desire UK Midnight Mid heel Clear Perspex Wrap Around Diamante Bow Pointed Toe"
+ },
+ {
+  "codigo": "DOM-28133",
+  "nombre": "Public Desire UK Angelic Silver Mirror Perspex Bow Wrap Around Court Stiletto Heel"
  },
  {
   "codigo": "DOM-2814",
@@ -74371,6 +74383,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2943",
   "nombre": "Jordan AJ 1 Mid SE (Big Kid) — Team Rojo / Blanco / Negro"
+ },
+ {
+  "codigo": "DOM-29430",
+  "nombre": "Nike Air Force 1 '07 'Stars' — White/White"
  },
  {
   "codigo": "DOM-2944",
