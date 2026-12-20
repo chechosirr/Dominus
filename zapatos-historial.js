@@ -68905,6 +68905,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection Paloma Slingback Kitten Heels — Blue Sparkle"
  },
  {
+  "codigo": "DOM-25521",
+  "nombre": "Saucony Omni 9 Toddler"
+ },
+ {
   "codigo": "DOM-25522",
   "nombre": "Flex Runner 4 - Toddler"
  },
@@ -72877,8 +72881,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Avia Avi-Move Wide — Jet Black/White/Pale Gold"
  },
  {
+  "codigo": "DOM-26813",
+  "nombre": "Twi-lites 2.0 - Bit Of Happiness, Lighted 314383L (Little Kid)"
+ },
+ {
   "codigo": "DOM-2682",
   "nombre": "Skechers Bobs Beso Hidden Wedge Sneaker — Light Pink"
+ },
+ {
+  "codigo": "DOM-26822",
+  "nombre": "Ghost Max 3"
  },
  {
   "codigo": "DOM-26829",
@@ -73413,6 +73425,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Amplimove Trainer — Black"
  },
  {
+  "codigo": "DOM-27669",
+  "nombre": "Court Graffik SD — Gray"
+ },
+ {
   "codigo": "DOM-2767",
   "nombre": "Royal Prime 2.0 - Toddler"
  },
@@ -73603,6 +73619,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2799",
   "nombre": "Toy Story Lighted - Toddler"
+ },
+ {
+  "codigo": "DOM-27999",
+  "nombre": "Public Desire UK Chantilly Red Ankle Strap Detail Court Shoes"
  },
  {
   "codigo": "DOM-280",
