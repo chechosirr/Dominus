@@ -84041,6 +84041,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma PUMA X SMILEYWORLD Scuff Slipper (Big Kid) — Negro"
  },
  {
+  "codigo": "DOM-29698",
+  "nombre": "Jordan Brand Jordan 1 Retro High OG 'Love Letter' (TD) - Shadow Brown/Team Red"
+ },
+ {
   "codigo": "DOM-297",
   "nombre": "Vans Old Skool (Men) - Nineties Brown/Purple"
  },
@@ -84403,6 +84407,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3051",
   "nombre": "Eurostar Empire Steel Toe — Dark Brown"
+ },
+ {
+  "codigo": "DOM-30511",
+  "nombre": "Public Desire UK Seductive Gold Mirror Pu Diamante Strap Pointed Toe Stiletto High Heels"
  },
  {
   "codigo": "DOM-3052",
