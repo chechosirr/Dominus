@@ -84033,6 +84033,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Air Max Metro (Big Kid) — Negro / Claro Photo Azul / Illusion Verde"
  },
  {
+  "codigo": "DOM-29651",
+  "nombre": "JASON MARKK ESSENTIAL KIT"
+ },
+ {
   "codigo": "DOM-2966",
   "nombre": "Nike Air Max Metro (Big Kid) — Negro / Multi Color Carbón / Off Noir"
  },
@@ -84273,6 +84277,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Under Armour Charged Assert 11 Alternate Closure (Little Kid) — Anthracite/Posh Pink/Blue Float"
  },
  {
+  "codigo": "DOM-30195",
+  "nombre": "Court Graffik SD — Gray"
+ },
+ {
+  "codigo": "DOM-30196",
+  "nombre": "Puakea — White"
+ },
+ {
   "codigo": "DOM-302",
   "nombre": "etnies Jameson 2 Eco (Men) - (Vegan) Navy/Gum/Gold"
  },
@@ -84343,6 +84355,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3034",
   "nombre": "Nike OffCourt Slide Black/Black/Summit White (Women)"
+ },
+ {
+  "codigo": "DOM-30343",
+  "nombre": "NATURALIZER WOMENS TURNER SLIP ON SNEAKER - BLUE"
  },
  {
   "codigo": "DOM-3035",
@@ -84953,6 +84969,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Crocs Echo Clog — (YGO Blue Dragon) Blue"
  },
  {
+  "codigo": "DOM-31621",
+  "nombre": "Crocs Echo Clogs (Toddler) — Lava"
+ },
+ {
   "codigo": "DOM-3163",
   "nombre": "Crocs Echo Clog — (YGO Dark Magician) Purple"
  },
@@ -84967,6 +84987,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3165",
   "nombre": "adidas Predator Club FT TF — Black/Silver/Pulse Mint"
+ },
+ {
+  "codigo": "DOM-31652",
+  "nombre": "Crocs Classic Superman Clogs (Little Kid/Big Kid) — Multi"
  },
  {
   "codigo": "DOM-3166",
@@ -85051,6 +85075,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3183",
   "nombre": "Skechers Stryde Cup Roades Slip Ins — Natural/Green"
+ },
+ {
+  "codigo": "DOM-31831",
+  "nombre": "Salomon X Ultra 360 Edge GORE-TEX — Tea"
  },
  {
   "codigo": "DOM-3184",
