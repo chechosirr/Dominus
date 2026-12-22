@@ -71381,6 +71381,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Flat ballet tejido Kayleen — Café"
  },
  {
+  "codigo": "DOM-26130",
+  "nombre": "Salomon INDEX.03 — White / Black / Cherry Tomato"
+ },
+ {
   "codigo": "DOM-2614",
   "nombre": "Mocasín plano Wrenn — Blanco"
  },
@@ -83965,6 +83969,10 @@ var ZAP_HISTORIAL = [
   "nombre": "New Balance 740 (Big Kid) — Plateado Metálico / Negro"
  },
  {
+  "codigo": "DOM-29513",
+  "nombre": "Cole Haan Original Grand Quadstreak Running Sneakers"
+ },
+ {
   "codigo": "DOM-2952",
   "nombre": "adidas Handball Spezial (Big Kid) — Azul Marino / Celeste / Goma"
  },
@@ -84289,6 +84297,10 @@ var ZAP_HISTORIAL = [
   "nombre": "PUMA Court Pro 3 Basketball Shoes (Little Kid/Big Kid) — Puma Black / Puma White"
  },
  {
+  "codigo": "DOM-30245",
+  "nombre": "ADIDAS WOMENS X_PLRPATH RUNNING SHOE - SAND"
+ },
+ {
   "codigo": "DOM-3025",
   "nombre": "adidas Grand Court 3.0 Elastic Lace & Strap (Little Kid) — St Tropic Bloom / Purple Burst / Yellow"
  },
@@ -84601,6 +84613,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Gazelle Indoor Shoes — Brown"
  },
  {
+  "codigo": "DOM-30946",
+  "nombre": "See Kai Run Miller (Toddler/Little Kid) — Tan"
+ },
+ {
   "codigo": "DOM-3095",
   "nombre": "Crocs Crocband Clog — (NBA Warriors) Blue/Yellow"
  },
@@ -84629,6 +84645,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Reebok Court Advance — (NBK) Black/Black"
  },
  {
+  "codigo": "DOM-31003",
+  "nombre": "Florsheim KNX Knit Double Strap (Little Kid/Big Kid) — Pink"
+ },
+ {
   "codigo": "DOM-3101",
   "nombre": "adidas Adizero Turf Training Racing Team Shoes — Black"
  },
@@ -84649,16 +84669,40 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas x Coca-Cola Superstar II Shoes — White"
  },
  {
+  "codigo": "DOM-31052",
+  "nombre": "Under Armour Assert 10 Alternate Closure Sneakers (Toddler) — Black"
+ },
+ {
   "codigo": "DOM-3106",
   "nombre": "Nike Air Max 90 PRM — Light Orewood Brown/Neutral Olive/Blue Tint"
+ },
+ {
+  "codigo": "DOM-31064",
+  "nombre": "SKECHERS Glide-Step Plus 404160L (Little Kid/Big Kid) — Blue"
  },
  {
   "codigo": "DOM-3107",
   "nombre": "adidas Supernova Ease 2 Running Shoes — Grey"
  },
  {
+  "codigo": "DOM-31077",
+  "nombre": "SKECHERS Flex-Glow Ultra 400141N (Toddler) — Black"
+ },
+ {
+  "codigo": "DOM-31078",
+  "nombre": "Converse Chuck Taylor&#174; All Star&#174; Madison (Little Kid) — Black"
+ },
+ {
+  "codigo": "DOM-31079",
+  "nombre": "SKECHERS Lil'Glide Step Lights 407628N (Toddler) — Gray"
+ },
+ {
   "codigo": "DOM-3108",
   "nombre": "adidas Running x Song For The Mute Supernova Rise 3 Running Shoes — Green"
+ },
+ {
+  "codigo": "DOM-31084",
+  "nombre": "SKECHERS Skech-Air Flight 404095l (Little Kid/Big Kid) — Navy"
  },
  {
   "codigo": "DOM-3109",
@@ -84691,6 +84735,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3115",
   "nombre": "adidas Supernova Rise 3 Running Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-31150",
+  "nombre": "Under Armour Ignite 7 Slides (Little Kid/Big Kid) — Black"
+ },
+ {
+  "codigo": "DOM-31151",
+  "nombre": "Under Armour Ignite 7 Slide (Little Kid/Big Kid) — Black"
  },
  {
   "codigo": "DOM-3116",
@@ -84905,6 +84957,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Crocs Echo Clog — (YGO Dark Magician) Purple"
  },
  {
+  "codigo": "DOM-31638",
+  "nombre": "L.L.Bean Sweater Fleece Slipper Motif (Toddler/Little Kid/Big Kid) — Glacier Blue Shark"
+ },
+ {
   "codigo": "DOM-3164",
   "nombre": "Nike Calm 2.0 Slide — Moon Particle/Moon Particle"
  },
@@ -84955,6 +85011,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3175",
   "nombre": "Lee Noah Hi — White Mono/Gum"
+ },
+ {
+  "codigo": "DOM-31757",
+  "nombre": "Mini Melissa Possession Shiny (Little Kid/Big Kid) — Pink"
  },
  {
   "codigo": "DOM-3176",
