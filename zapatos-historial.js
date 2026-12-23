@@ -84085,6 +84085,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Diadora Pichichi 6 MD Firm Ground Soccer Cleats (Big Kid) — Naranja"
  },
  {
+  "codigo": "DOM-29752",
+  "nombre": "Stacy Adams Pharaoh Cap Toe Oxford"
+ },
+ {
   "codigo": "DOM-2976",
   "nombre": "And1 Charge Basketball Shoes (Big Kid) — Rosa"
  },
@@ -84213,6 +84217,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Hey Dude Camden Quilted — Charcoal"
  },
  {
+  "codigo": "DOM-30042",
+  "nombre": "Columbia Peakfreak Roam Sandal"
+ },
+ {
   "codigo": "DOM-3005",
   "nombre": "SKECHERS Go Walk Joy Stretch Fit — Black"
  },
@@ -84243,6 +84251,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3011",
   "nombre": "Sanuk Cosmic Aquarius 2 — Purple Rosebud"
+ },
+ {
+  "codigo": "DOM-30115",
+  "nombre": "Nike Phantom 6 High Elite LV8 Firm Ground Soccer Cleats - Showtime Pack (SU26)"
  },
  {
   "codigo": "DOM-3012",
@@ -84315,6 +84327,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3025",
   "nombre": "adidas Grand Court 3.0 Elastic Lace & Strap (Little Kid) — St Tropic Bloom / Purple Burst / Yellow"
+ },
+ {
+  "codigo": "DOM-30258",
+  "nombre": "Court Advance — Beige"
  },
  {
   "codigo": "DOM-3026",
@@ -84737,6 +84753,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Skateboarding Gazelle ADV Shoes — Yellow"
  },
  {
+  "codigo": "DOM-31118",
+  "nombre": "Nike Ava Rover Grade-School"
+ },
+ {
   "codigo": "DOM-3112",
   "nombre": "Jordan Retro 5 — Black/Black/Picante Red/Glow N The Dark"
  },
@@ -85023,6 +85043,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3172",
   "nombre": "adidas Adilette Slides — (Club America) Black/Carbon"
+ },
+ {
+  "codigo": "DOM-31728",
+  "nombre": "Kurt Geiger London Mini Kensington Espadrille (Toddler) — Multi"
  },
  {
   "codigo": "DOM-3173",
