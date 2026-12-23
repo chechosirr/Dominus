@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "26 de octubre de 2026";
+var ZAP_VERIFICADO = "23 de diciembre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -214,8 +214,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Knu Skool (Big Kid) — Negro/Blanco Verdadero",
   "genero": "Niños",
-  "precio": 57.3,
-  "precio_c": 2107,
+  "precio": 57.25,
+  "precio_c": 2105,
   "fotos": [
    "https://m.media-amazon.com/images/I/71ws9qEPPLL.jpg",
    "https://m.media-amazon.com/images/I/71CmoDShJEL.jpg",
@@ -1301,10 +1301,10 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "03.5",
-   "04.0",
-   "04.5",
-   "05.5"
+   "3.5",
+   "4",
+   "4.5",
+   "5.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -1329,12 +1329,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "13.0",
-   "01.0",
-   "02.0",
-   "03.0"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -1359,12 +1359,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "13.0",
-   "01.0",
-   "02.0",
-   "03.0"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -1671,8 +1671,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Vomero 5 Pre-School",
   "genero": "Niños",
-  "precio": 111.89,
-  "precio_c": 4115,
+  "precio": 95.78,
+  "precio_c": 3522,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IR4587_20001_PS034.jpg?v=1776369132",
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IR4587_20001_PS036.jpg?v=1776369132",
@@ -1943,8 +1943,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Air Force 1 Low Grade-School",
   "genero": "Niños",
-  "precio": 106.53,
-  "precio_c": 3918,
+  "precio": 85.05,
+  "precio_c": 3128,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IZ2002_20045_GS090.jpg?v=1788880604",
    "https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IZ2002_20045_GS092.jpg?v=1788880604",
@@ -2047,10 +2047,7 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "4",
-   "6",
-   "7",
-   "9"
+   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -2187,11 +2184,8 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "4",
-   "5",
    "5.5",
-   "6",
-   "6.5"
+   "6"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -2761,12 +2755,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "07.0",
-   "04.5",
-   "03.5",
-   "06.0",
-   "06.5",
-   "05.5"
+   "7",
+   "4.5",
+   "3.5",
+   "6",
+   "6.5",
+   "5.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -2822,12 +2816,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "03.5",
-   "04.0",
-   "04.5",
-   "05.0",
-   "05.5",
-   "06.0"
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -2853,12 +2847,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "13.0",
-   "01.0",
-   "02.0",
-   "03.0"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -2884,12 +2878,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "13.0",
-   "01.0",
-   "02.0",
-   "03.0"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -2915,14 +2909,14 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "03.5",
-   "04.0",
-   "04.5",
-   "05.0",
-   "05.5",
-   "06.0",
-   "06.5",
-   "07.0"
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -2948,7 +2942,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "04.0"
+   "4"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -2974,8 +2968,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "04.0",
-   "05.0"
+   "4",
+   "5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3121,13 +3115,13 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "10.0",
-   "04.0",
-   "05.0",
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0"
+   "10",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3153,7 +3147,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "03.0"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3179,9 +3173,9 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "06.0",
-   "05.0",
-   "05.5"
+   "6",
+   "5",
+   "5.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3207,11 +3201,11 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "04.0",
-   "05.0",
-   "05.5",
-   "06.0",
-   "04.5"
+   "4",
+   "5",
+   "5.5",
+   "6",
+   "4.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3237,13 +3231,13 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "10.0",
-   "04.0",
-   "05.0",
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0"
+   "10",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3269,10 +3263,10 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "12.0",
-   "13.0",
-   "01.0",
-   "03.0"
+   "12",
+   "13",
+   "1",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3298,13 +3292,13 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "04.0",
-   "05.0",
-   "05.5",
-   "06.0",
-   "06.5",
-   "07.0",
-   "04.5"
+   "4",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "4.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3361,12 +3355,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "13.0",
-   "01.0",
-   "02.0",
-   "03.0"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3418,12 +3412,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "05.0",
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0",
-   "10.0"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -3476,11 +3470,11 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "12.0",
-   "13.0",
-   "03.0",
-   "01.0",
-   "02.0"
+   "12",
+   "13",
+   "3",
+   "1",
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3506,11 +3500,11 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "12.0",
-   "03.0",
-   "01.0",
-   "02.0",
-   "13.0"
+   "12",
+   "3",
+   "1",
+   "2",
+   "13"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3590,8 +3584,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "06.0",
-   "05.0"
+   "6",
+   "5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3617,7 +3611,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "03.0"
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3643,8 +3637,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "06.0",
-   "08.0"
+   "6",
+   "8"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3670,8 +3664,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "03.0",
-   "02.0"
+   "3",
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3697,12 +3691,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "13.0",
-   "01.0",
-   "02.0",
-   "03.0"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3728,12 +3722,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "05.0",
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0",
-   "10.0"
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3759,8 +3753,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "03.0",
-   "02.0"
+   "3",
+   "2"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -3842,12 +3836,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "05.0",
-   "07.0",
-   "06.0",
-   "08.0",
-   "09.0",
-   "10.0"
+   "5",
+   "7",
+   "6",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -3873,12 +3867,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "13.0",
-   "01.0",
-   "02.0",
-   "03.0"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -3904,9 +3898,9 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "04.0",
-   "05.0",
-   "06.0"
+   "4",
+   "5",
+   "6"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -3932,8 +3926,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "02.0",
-   "03.0"
+   "2",
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -3959,9 +3953,9 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "04.0",
-   "05.0",
-   "06.0"
+   "4",
+   "5",
+   "6"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -4120,8 +4114,8 @@ var ZAPATOS = [
   "marca": "UGG",
   "nombre": "UGG Tasman II Shiny Dots (Toddler) — Chestnut",
   "genero": "Niños",
-  "precio": 75.06,
-  "precio_c": 2760,
+  "precio": 75.08,
+  "precio_c": 2761,
   "fotos": [
    "https://m.media-amazon.com/images/I/81Z2n7XVjtL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81Fnv7F7keL._AC_SX1024_.jpg",
@@ -4167,12 +4161,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "10.0",
-   "01.0",
-   "02.0",
-   "13.0"
+   "11",
+   "12",
+   "10",
+   "1",
+   "2",
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -4197,12 +4191,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "10.0",
-   "05.0",
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0"
+   "10",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -4227,12 +4221,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "11.0",
-   "12.0",
-   "13.0",
-   "01.0",
-   "02.0",
-   "03.0"
+   "11",
+   "12",
+   "13",
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -4446,7 +4440,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
-   "8.5",
    "9.5",
    "10",
    "10.5",
@@ -5369,8 +5362,8 @@ var ZAPATOS = [
   "marca": "Classic",
   "nombre": "Classic Mini Deconstructed — sand",
   "genero": "Mujer",
-  "precio": 143.64,
-  "precio_c": 5282,
+  "precio": 132.91,
+  "precio_c": 4888,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c1dd377b43dd4a3eabb40e4956225dce.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/25eb3d47306548ca9d8541d6d403b226.jpg",
@@ -5692,6 +5685,7 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
+   "5.5",
    "4.5",
    "5",
    "4"
@@ -5733,8 +5727,8 @@ var ZAPATOS = [
   "marca": "Ys",
   "nombre": "Ys 01 Slide Sandals In Black — black",
   "genero": "Hombre",
-  "precio": 153.3,
-  "precio_c": 5637,
+  "precio": 167.24,
+  "precio_c": 6150,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1430afecb616415688fd342d0055ea92.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/49a9894ff8f84b0b9c6ec3bb1c71252d.jpg",
@@ -6423,9 +6417,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3",
+   "13",
    "11.5",
    "12",
-   "13",
    "11",
    "10.5",
    "12.5"
@@ -7271,6 +7265,7 @@ var ZAPATOS = [
    "6.5",
    "6",
    "9.5",
+   "7",
    "10",
    "8.5",
    "7.5",
@@ -7410,8 +7405,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor All Star Alt Star Canvas High-Top Sneaker — red",
   "genero": "Mujer",
-  "precio": 62.13,
-  "precio_c": 2285,
+  "precio": 72.84,
+  "precio_c": 2679,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2584129a656845ad92eff4be7c47eb93.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dc6e0c1e198d4ae58324bbfc23fd3f8c.jpg",
@@ -7620,8 +7615,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance Made in USA 990v6 M990GL6 Sneakers Gray White Lifestyle Shoes — grey/white",
   "genero": "Niños",
-  "precio": 189.77,
-  "precio_c": 6979,
+  "precio": 216.58,
+  "precio_c": 7965,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8df3b8c3b4a24bd09db7896be7e765a1.webp",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/aab2330cb1e54de5a2967ee1654723be_c9a62199-fac8-4890-88ce-40be1e184fd0.webp",
@@ -7636,10 +7631,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "9",
-   "10",
    "13",
    "11.5",
-   "11",
    "9.5",
    "8.5",
    "12",
@@ -8009,7 +8002,11 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
-   "11"
+   "9",
+   "7",
+   "8.5",
+   "10",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -8356,6 +8353,7 @@ var ZAPATOS = [
    "9.5",
    "8.5",
    "8",
+   "12",
    "10.5",
    "11.5",
    "9"
@@ -9457,7 +9455,6 @@ var ZAPATOS = [
   "tallas": [
    "13",
    "10",
-   "14",
    "11",
    "9",
    "10.5",
@@ -9881,8 +9878,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor All Star Eva Lift Canvas High-Top Sneaker — black",
   "genero": "Mujer",
-  "precio": 62.13,
-  "precio_c": 2285,
+  "precio": 64.26,
+  "precio_c": 2363,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f210ecd59ee7472f9bad0c6471ca2073.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/df5b5de3991b452497000c41339fe0f1.jpg",
@@ -10225,8 +10222,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor All Star Eva Lift Canvas High-Top Sneaker — blue",
   "genero": "Mujer",
-  "precio": 62.13,
-  "precio_c": 2285,
+  "precio": 64.26,
+  "precio_c": 2363,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/dd09998d685846c9be7818cb9aa7f451.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fa92fd74e21b40ed93fbe77425ed9767.jpg",
@@ -10648,8 +10645,7 @@ var ZAPATOS = [
    "11.5",
    "12",
    "10",
-   "10.5",
-   "13"
+   "10.5"
   ],
   "categoria": "Casuales"
  },
@@ -11039,8 +11035,8 @@ var ZAPATOS = [
   "marca": "Birkenstock",
   "nombre": "Birkenstock Boston Chunky Shearling Suede Clog — black",
   "genero": "Mujer",
-  "precio": 186.53,
-  "precio_c": 6859,
+  "precio": 169.38,
+  "precio_c": 6229,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7f1a0459e2a547058566614ef61017c2.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/605f49066d774a5d920712ce9cf28fd6.jpg",
@@ -12312,8 +12308,6 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
-   "3.5",
-   "5",
    "5.5",
    "6.5",
    "7"
@@ -12490,6 +12484,7 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
+   "11",
    "11.5",
    "12",
    "12.5",
@@ -12623,8 +12618,7 @@ var ZAPATOS = [
    "12.5",
    "13",
    "13.5",
-   "1",
-   "1.5"
+   "1"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -12634,8 +12628,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 574 New-B Hook-and-Loop (Infant/Toddler) — Atlantic Blue/Clementine",
   "genero": "Niños",
-  "precio": 72.73,
-  "precio_c": 2675,
+  "precio": 76.61,
+  "precio_c": 2817,
   "fotos": [
    "https://m.media-amazon.com/images/I/71tO80JE6iL._AC_UY1000_.jpg",
    "https://m.media-amazon.com/images/I/612ektEiYJL._AC_UY1000_.jpg",
@@ -13749,8 +13743,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Sabrina",
   "genero": "Mujer",
-  "precio": 113.19,
-  "precio_c": 4162,
+  "precio": 112.7,
+  "precio_c": 4144,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Fof4BMRQL._SX700_.jpg"
   ],
@@ -14298,8 +14292,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "Rave Run Hook-And-Loop (Infant/Toddler)",
   "genero": "Niños",
-  "precio": 52.98,
-  "precio_c": 1948,
+  "precio": 52.9,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/81pGmLCmMwL._SX700_.jpg"
   ],
@@ -14321,8 +14315,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor® All Star® Lift Platform Shine (Big Kid)",
   "genero": "Niños",
-  "precio": 52.79,
-  "precio_c": 1941,
+  "precio": 53.11,
+  "precio_c": 1953,
   "fotos": [
    "https://m.media-amazon.com/images/I/71l1wx1sVUL._SX700_.jpg"
   ],
@@ -14345,8 +14339,8 @@ var ZAPATOS = [
   "marca": "UGG",
   "nombre": "Tasman II Shiny Dots (Toddler)",
   "genero": "Niños",
-  "precio": 75.06,
-  "precio_c": 2760,
+  "precio": 75.08,
+  "precio_c": 2761,
   "fotos": [
    "https://m.media-amazon.com/images/I/717qji8GvwL._SX700_.jpg"
   ],
@@ -14533,8 +14527,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor® All Star® Lift Platform Lace (Big Kid)",
   "genero": "Niños",
-  "precio": 81.86,
-  "precio_c": 3010,
+  "precio": 60.74,
+  "precio_c": 2234,
   "fotos": [
    "https://m.media-amazon.com/images/I/61DPOMvqbHL._SX700_.jpg"
   ],
@@ -14609,8 +14603,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor® All Star® Lift Platform Lace (Little Kid)",
   "genero": "Niños",
-  "precio": 61.34,
-  "precio_c": 2256,
+  "precio": 61.29,
+  "precio_c": 2254,
   "fotos": [
    "https://m.media-amazon.com/images/I/71C-fPP9GcL._SX700_.jpg"
   ],
@@ -14769,8 +14763,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Grade School Surge 5 Running Shoes (Big Kid)",
   "genero": "Niños",
-  "precio": 57.7,
-  "precio_c": 2122,
+  "precio": 57.66,
+  "precio_c": 2120,
   "fotos": [
    "https://m.media-amazon.com/images/I/810LK-y36JL._SX700_.jpg"
   ],
@@ -14956,8 +14950,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Surge 4 Sneakers (Big Kid)",
   "genero": "Niños",
-  "precio": 68.49,
-  "precio_c": 2519,
+  "precio": 68.99,
+  "precio_c": 2537,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Zu9VnwRjL._SX700_.jpg"
   ],
@@ -15005,8 +14999,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor® All Star® Easy-On Planets (Little Kid)",
   "genero": "Niños",
-  "precio": 61.17,
-  "precio_c": 2249,
+  "precio": 61.83,
+  "precio_c": 2274,
   "fotos": [
    "https://m.media-amazon.com/images/I/71L-4KvphjL._SX700_.jpg"
   ],
@@ -15099,8 +15093,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
-   "12.5"
+   "10.5"
   ],
   "categoria": "Casuales"
  },
@@ -15391,7 +15384,6 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "7",
    "8"
   ],
   "categoria": "Casuales"
@@ -15633,8 +15625,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Authentic Wide",
   "genero": "Hombre",
-  "precio": 62.17,
-  "precio_c": 2286,
+  "precio": 62.12,
+  "precio_c": 2284,
   "fotos": [
    "https://m.media-amazon.com/images/I/61D8ut6QWdL._SX700_.jpg"
   ],
@@ -15971,16 +15963,20 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
+   "6",
    "6.5",
    "7",
    "7.5",
    "8",
+   "8.5",
    "9",
    "9.5",
+   "10",
    "10.5",
    "11",
    "11.5",
    "12",
+   "13",
    "14",
    "15"
   ],
@@ -16025,8 +16021,8 @@ var ZAPATOS = [
   "marca": "Brooks",
   "nombre": "Ghost Max SE",
   "genero": "Mujer",
-  "precio": 128.96,
-  "precio_c": 4742,
+  "precio": 128.75,
+  "precio_c": 4735,
   "fotos": [
    "https://m.media-amazon.com/images/I/71iiChh+kbL._SX700_.jpg"
   ],
@@ -16037,6 +16033,7 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
+   "7",
    "7.5",
    "8",
    "8.5",
@@ -16288,7 +16285,6 @@ var ZAPATOS = [
    "8.5",
    "9",
    "10",
-   "11",
    "11.5",
    "12",
    "13"
@@ -16328,8 +16324,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Air Max 270",
   "genero": "Mujer",
-  "precio": 129.05,
-  "precio_c": 4746,
+  "precio": 137.6,
+  "precio_c": 5060,
   "fotos": [
    "https://m.media-amazon.com/images/I/71epJgCL4sL._SX700_.jpg"
   ],
@@ -16343,6 +16339,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6.5",
+   "7",
    "8.5",
    "10.5",
    "12"
@@ -16528,7 +16525,11 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
+   "5.5",
+   "7.5",
+   "8.5",
    "9.5",
+   "10.5",
    "11.5",
    "13.5",
    "14.5",
@@ -16581,7 +16582,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "7.5",
    "9",
    "9.5",
    "10.5",
@@ -16837,8 +16837,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7.5"
+   "6.5"
   ],
   "categoria": "Casuales"
  },
@@ -16943,8 +16942,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "Mega Scene 402162N (Toddler)",
   "genero": "Niños",
-  "precio": 42.24,
-  "precio_c": 1553,
+  "precio": 48.67,
+  "precio_c": 1790,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Vol6IbC0L._SX700_.jpg"
   ],
@@ -16987,8 +16986,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Air Max 270 (Big Kid)",
   "genero": "Niños",
-  "precio": 116.18,
-  "precio_c": 4272,
+  "precio": 115.11,
+  "precio_c": 4233,
   "fotos": [
    "https://m.media-amazon.com/images/I/71+N13MEx0S._SX700_.jpg"
   ],
@@ -17037,8 +17036,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "740 Bungee Lace (Little Kid)",
   "genero": "Niños",
-  "precio": 75.36,
-  "precio_c": 2771,
+  "precio": 75.47,
+  "precio_c": 2775,
   "fotos": [
    "https://m.media-amazon.com/images/I/81QR6g3WijL._SX700_.jpg"
   ],
@@ -17152,8 +17151,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "Rave Run Hook-And-Loop (Infant/Toddler)",
   "genero": "Niños",
-  "precio": 51.7,
-  "precio_c": 1901,
+  "precio": 51.8,
+  "precio_c": 1905,
   "fotos": [
    "https://m.media-amazon.com/images/I/81pGmLCmMwL._SX700_.jpg"
   ],
@@ -17362,8 +17361,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Cohesion TR14 LTT Trail Running Shoes (Little Kid/Big Kid)",
   "genero": "Niños",
-  "precio": 59.4,
-  "precio_c": 2184,
+  "precio": 59.14,
+  "precio_c": 2175,
   "fotos": [
    "https://m.media-amazon.com/images/I/71RbjGtApOL._SX700_.jpg"
   ],
@@ -18801,8 +18800,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7.5",
-   "8.5",
-   "11"
+   "8.5"
   ],
   "categoria": "Deportivos"
  },
@@ -19455,7 +19453,8 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13.5",
-   "1"
+   "1",
+   "2"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -20155,6 +20154,7 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
+   "11",
    "11.5",
    "13"
   ],
@@ -21235,8 +21235,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "SKECHERS Go Golf Max 2 Rover Hands Free Slip-Ins",
   "genero": "Hombre",
-  "precio": 105.85,
-  "precio_c": 3893,
+  "precio": 84.17,
+  "precio_c": 3095,
   "fotos": [
    "https://m.media-amazon.com/images/I/71pLTT5BHnL._AC_SX500_.jpg"
   ],
@@ -21319,7 +21319,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "8.5",
    "9",
    "11"
   ],
@@ -22328,8 +22327,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush KORE City Rally Oxford Athletic Style Moccasin Toe Lightweight Lace-Up",
   "genero": "Hombre",
-  "precio": 65.32,
-  "precio_c": 2402,
+  "precio": 65.49,
+  "precio_c": 2408,
   "fotos": [
    "https://m.media-amazon.com/images/I/71A8Z+9gABL._AC_SX500_.jpg"
   ],
@@ -22395,8 +22394,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Kore City Walk EZ Moccasin Toe Lace-Up Lightweight Easy-On Easy-Off Oxford",
   "genero": "Hombre",
-  "precio": 69.46,
-  "precio_c": 2554,
+  "precio": 69.5,
+  "precio_c": 2556,
   "fotos": [
    "https://m.media-amazon.com/images/I/71H-wIA9OZL._AC_SX500_.jpg"
   ],
@@ -22609,8 +22608,8 @@ var ZAPATOS = [
   "marca": "Kenneth Cole",
   "nombre": "Kenneth Cole Nio Wing Lace Up Oxford",
   "genero": "Hombre",
-  "precio": 75.88,
-  "precio_c": 2790,
+  "precio": 75.97,
+  "precio_c": 2794,
   "fotos": [
    "https://m.media-amazon.com/images/I/61iyCjl2bTL._AC_SX500_.jpg"
   ],
@@ -22628,6 +22627,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
+   "10.5",
    "11.5"
   ],
   "categoria": "Formales"
@@ -22637,8 +22637,8 @@ var ZAPATOS = [
   "marca": "Marc Joseph New York",
   "nombre": "Marc Joseph New York Monaco Loafer",
   "genero": "Hombre",
-  "precio": 76.5,
-  "precio_c": 2813,
+  "precio": 78.6,
+  "precio_c": 2890,
   "fotos": [
    "https://m.media-amazon.com/images/I/61a04dsRMeL._AC_SX500_.jpg"
   ],
@@ -22680,6 +22680,7 @@ var ZAPATOS = [
    "7",
    "8.5",
    "9",
+   "9.5",
    "10",
    "10.5",
    "11",
@@ -22854,8 +22855,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Circuit Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 85.02,
-  "precio_c": 3127,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://m.media-amazon.com/images/I/71oECtYT7KL._AC_SX500_.jpg"
   ],
@@ -22885,8 +22886,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Sheridan Moc Toe Slip-On Loafer",
   "genero": "Hombre",
-  "precio": 79.7,
-  "precio_c": 2931,
+  "precio": 85.06,
+  "precio_c": 3128,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Hf55PLBYL._AC_SX500_.jpg"
   ],
@@ -22995,7 +22996,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11",
@@ -23520,8 +23520,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Pacer Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 103.95,
-  "precio_c": 3823,
+  "precio": 104.99,
+  "precio_c": 3861,
   "fotos": [
    "https://m.media-amazon.com/images/I/71PR5obr5ML._AC_SX500_.jpg"
   ],
@@ -23757,8 +23757,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Jackson Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 119.39,
-  "precio_c": 4390,
+  "precio": 106.51,
+  "precio_c": 3917,
   "fotos": [
    "https://m.media-amazon.com/images/I/61klxsgzVKL._AC_SX500_.jpg"
   ],
@@ -24066,7 +24066,7 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Otto Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 80.62,
+  "precio": 80.63,
   "precio_c": 2965,
   "fotos": [
    "https://m.media-amazon.com/images/I/71tIE-sfFXL._AC_SX500_.jpg"
@@ -24430,8 +24430,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Kore Ez Icon Moccasin Toe Slip-On Easy-On Easy-Off Dress Casual Shoe Loafer",
   "genero": "Hombre",
-  "precio": 95.75,
-  "precio_c": 3521,
+  "precio": 106.51,
+  "precio_c": 3917,
   "fotos": [
    "https://m.media-amazon.com/images/I/613xPJ2-ToL._AC_SX500_.jpg"
   ],
@@ -24531,8 +24531,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Davenport Venetian",
   "genero": "Hombre",
-  "precio": 96.41,
-  "precio_c": 3545,
+  "precio": 96.52,
+  "precio_c": 3549,
   "fotos": [
    "https://m.media-amazon.com/images/I/61BQXUZDwWL._AC_SX500_.jpg"
   ],
@@ -24607,8 +24607,8 @@ var ZAPATOS = [
   "marca": "Marc Joseph New York",
   "nombre": "Marc Joseph New York North Street Oxford (Hands Free Technology)",
   "genero": "Hombre",
-  "precio": 98.1,
-  "precio_c": 3608,
+  "precio": 98.13,
+  "precio_c": 3609,
   "fotos": [
    "https://m.media-amazon.com/images/I/61wuub+kHcL._AC_SX500_.jpg"
   ],
@@ -24812,7 +24812,8 @@ var ZAPATOS = [
    "11.5",
    "12",
    "13",
-   "14"
+   "14",
+   "15"
   ],
   "categoria": "Formales"
  },
@@ -24836,6 +24837,7 @@ var ZAPATOS = [
   "tallas": [
    "7.5",
    "9",
+   "9.5",
    "10",
    "11",
    "11.5",
@@ -25901,7 +25903,6 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
    "11",
    "11.5",
@@ -26020,8 +26021,7 @@ var ZAPATOS = [
    "9",
    "10",
    "10.5",
-   "11",
-   "13"
+   "11"
   ],
   "categoria": "Casuales"
  },
@@ -26353,8 +26353,8 @@ var ZAPATOS = [
   "marca": "Dockers",
   "nombre": "Dockers Byrd",
   "genero": "Hombre",
-  "precio": 51.02,
-  "precio_c": 1876,
+  "precio": 47.53,
+  "precio_c": 1748,
   "fotos": [
    "https://m.media-amazon.com/images/I/71AyYp5uxdL._AC_SX500_.jpg"
   ],
@@ -26438,7 +26438,6 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "9",
    "10",
    "11"
   ],
@@ -26547,8 +26546,8 @@ var ZAPATOS = [
   "marca": "Tommy Hilfiger",
   "nombre": "Tommy Hilfiger Momil",
   "genero": "Hombre",
-  "precio": 52.28,
-  "precio_c": 1923,
+  "precio": 52.27,
+  "precio_c": 1922,
   "fotos": [
    "https://m.media-amazon.com/images/I/61NV9YTeeJL._AC_SX500_.jpg"
   ],
@@ -27832,7 +27831,6 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -28139,7 +28137,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -28624,8 +28621,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Dickinson Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 111.88,
-  "precio_c": 4114,
+  "precio": 135.48,
+  "precio_c": 4982,
   "fotos": [
    "https://m.media-amazon.com/images/I/81MfPwkxeFL._AC_SX500_.jpg"
   ],
@@ -29023,8 +29020,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan 2.Zerogrand Laser Wingtip Oxfords Lined",
   "genero": "Hombre",
-  "precio": 149.41,
-  "precio_c": 5494,
+  "precio": 149.37,
+  "precio_c": 5493,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Gel7zmYWL._AC_SX500_.jpg"
   ],
@@ -29332,7 +29329,6 @@ var ZAPATOS = [
    "7.5",
    "9",
    "9.5",
-   "10",
    "10.5",
    "13"
   ],
@@ -30242,8 +30238,7 @@ var ZAPATOS = [
    "12",
    "13",
    "14",
-   "15",
-   "16"
+   "15"
   ],
   "categoria": "Elegantes"
  },
@@ -30997,7 +30992,6 @@ var ZAPATOS = [
    "9.5",
    "10",
    "11",
-   "11.5",
    "12",
    "12.5",
    "13.5",
@@ -31011,8 +31005,8 @@ var ZAPATOS = [
   "marca": "Dr. Scholl's",
   "nombre": "Dr. Scholl's August Lace-up Short Boots",
   "genero": "Hombre",
-  "precio": 74.34,
-  "precio_c": 2734,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Fd4fpe-cL._AC_SX500_.jpg"
   ],
@@ -31225,8 +31219,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Trail Mix Plain Toe Chukka Boot",
   "genero": "Hombre",
-  "precio": 98.22,
-  "precio_c": 3612,
+  "precio": 98.2,
+  "precio_c": 3611,
   "fotos": [
    "https://m.media-amazon.com/images/I/61XW1CKJk3L._AC_SX500_.jpg"
   ],
@@ -31420,6 +31414,7 @@ var ZAPATOS = [
   "tallas": [
    "8",
    "10",
+   "11",
    "12"
   ],
   "categoria": "Botas"
@@ -32031,8 +32026,7 @@ var ZAPATOS = [
    "10.5",
    "11",
    "12",
-   "13",
-   "14"
+   "13"
   ],
   "categoria": "Botas"
  },
@@ -32284,8 +32278,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Launch Plain Toe Chukka Boots",
   "genero": "Hombre",
-  "precio": 108.04,
-  "precio_c": 3973,
+  "precio": 108.01,
+  "precio_c": 3972,
   "fotos": [
    "https://m.media-amazon.com/images/I/71iwI-WUFVL._AC_SX500_.jpg"
   ],
@@ -32441,8 +32435,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Mini Lug Chukka",
   "genero": "Hombre",
-  "precio": 113.8,
-  "precio_c": 4185,
+  "precio": 113.59,
+  "precio_c": 4177,
   "fotos": [
    "https://m.media-amazon.com/images/I/71e7hiksB1L._AC_SX500_.jpg"
   ],
@@ -32525,7 +32519,8 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "13"
+   "13",
+   "14"
   ],
   "categoria": "Botas"
  },
@@ -32797,8 +32792,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "10.5",
-   "11.5"
+   "10.5"
   ],
   "categoria": "Botas"
  },
@@ -32996,7 +32990,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "9.5",
-   "10.5",
    "11.5",
    "12",
    "13"
@@ -33239,7 +33232,7 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Hightrail Waterproof Hiking Boots",
   "genero": "Hombre",
-  "precio": 129.82,
+  "precio": 129.81,
   "precio_c": 4774,
   "fotos": [
    "https://m.media-amazon.com/images/I/71t3TEUxbpL._AC_SX500_.jpg"
@@ -33516,6 +33509,8 @@ var ZAPATOS = [
    "5",
    "6",
    "7",
+   "10",
+   "13",
    "18"
   ],
   "categoria": "Chanclas"
@@ -33730,8 +33725,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Adilette Aqua Slides",
   "genero": "Hombre",
-  "precio": 39.21,
-  "precio_c": 1442,
+  "precio": 39.18,
+  "precio_c": 1441,
   "fotos": [
    "https://m.media-amazon.com/images/I/61kh1s-RX9L._AC_SX500_.jpg"
   ],
@@ -33853,8 +33848,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "10",
-   "14"
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -34142,8 +34136,7 @@ var ZAPATOS = [
    "10",
    "11",
    "12",
-   "13",
-   "14"
+   "13"
   ],
   "categoria": "Chanclas"
  },
@@ -34599,8 +34592,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Buckle Clogs",
   "genero": "Hombre",
-  "precio": 58.25,
-  "precio_c": 2142,
+  "precio": 65.29,
+  "precio_c": 2401,
   "fotos": [
    "https://m.media-amazon.com/images/I/71eND4so3cL._AC_SX500_.jpg"
   ],
@@ -34613,7 +34606,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "5"
+   "5",
+   "6"
   ],
   "categoria": "Chanclas"
  },
@@ -34899,7 +34893,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "6"
+   "6",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -34927,7 +34922,8 @@ var ZAPATOS = [
    "8.5",
    "9.5",
    "10.5",
-   "11.5"
+   "11.5",
+   "12.5"
   ],
   "categoria": "Chanclas"
  },
@@ -35055,8 +35051,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Laguna 3 Strap River Sandal Lightweight Adjustable and Comfortable",
   "genero": "Hombre",
-  "precio": 63.57,
-  "precio_c": 2338,
+  "precio": 60.15,
+  "precio_c": 2212,
   "fotos": [
    "https://m.media-amazon.com/images/I/612XYi+raaL._AC_SX500_.jpg"
   ],
@@ -35084,8 +35080,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Lauguna Closed Toe Fisherman Sport River Lightweight Sandals",
   "genero": "Hombre",
-  "precio": 58.23,
-  "precio_c": 2141,
+  "precio": 57.19,
+  "precio_c": 2103,
   "fotos": [
    "https://m.media-amazon.com/images/I/61pS9KPf43L._AC_SX500_.jpg"
   ],
@@ -40155,8 +40151,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Surge 5 Running Shoes — Gray",
   "genero": "Mujer",
-  "precio": 65.49,
-  "precio_c": 2408,
+  "precio": 62.28,
+  "precio_c": 2290,
   "fotos": [
    "https://m.media-amazon.com/images/I/71F8Zeiv-xL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Hi7fb6XaL._AC_SX1024_.jpg",
@@ -40180,7 +40176,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "9.5",
    "10",
    "10.5",
    "11",
@@ -40366,8 +40361,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "Go Run Consistent Mapleton — Neutral",
   "genero": "Mujer",
-  "precio": 66.31,
-  "precio_c": 2438,
+  "precio": 75.67,
+  "precio_c": 2783,
   "fotos": [
    "https://m.media-amazon.com/images/I/7136A0DpABL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71NTtMoz4TL._AC_SX1024_.jpg",
@@ -40382,8 +40377,11 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
+   "6",
+   "6.5",
    "7",
-   "7.5",
+   "8",
+   "8.5",
    "9",
    "9.5",
    "10",
@@ -40725,8 +40723,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Grand Court — Black",
   "genero": "Mujer",
-  "precio": 74.34,
-  "precio_c": 2734,
+  "precio": 66.26,
+  "precio_c": 2437,
   "fotos": [
    "https://m.media-amazon.com/images/I/71x0MXkshyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/710VBhrEtmL._AC_SX1024_.jpg",
@@ -40762,8 +40760,8 @@ var ZAPATOS = [
   "marca": "Dr. Scholl's",
   "nombre": "Be True Lace-up Shoes — Gray",
   "genero": "Mujer",
-  "precio": 85.08,
-  "precio_c": 3129,
+  "precio": 70.06,
+  "precio_c": 2576,
   "fotos": [
    "https://m.media-amazon.com/images/I/81AOe+umugL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/812j21aYfzL._AC_SX1024_.jpg",
@@ -40851,8 +40849,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "Go Run Consistent 3 Core Track — Black",
   "genero": "Mujer",
-  "precio": 74.06,
-  "precio_c": 2723,
+  "precio": 75.03,
+  "precio_c": 2759,
   "fotos": [
    "https://m.media-amazon.com/images/I/71G7pSLWRDL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71L-dWRiqiL._AC_SX1024_.jpg",
@@ -40882,8 +40880,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Response 2 Running Shoes — Black",
   "genero": "Mujer",
-  "precio": 74.1,
-  "precio_c": 2725,
+  "precio": 74.15,
+  "precio_c": 2727,
   "fotos": [
    "https://m.media-amazon.com/images/I/71EUbp1wr4L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71JGSOYCzxL._AC_SX1024_.jpg",
@@ -40952,8 +40950,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "Max Cushioning Endeavour — Blue",
   "genero": "Mujer",
-  "precio": 90.17,
-  "precio_c": 3316,
+  "precio": 74.32,
+  "precio_c": 2733,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Y0DKt7lSL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71XNTkPjELL._AC_SX1024_.jpg",
@@ -42067,7 +42065,6 @@ var ZAPATOS = [
   "tallas": [
    "6.5",
    "7.5",
-   "8",
    "9"
   ],
   "categoria": "Casuales"
@@ -50317,8 +50314,8 @@ var ZAPATOS = [
   "marca": "FitFlop",
   "nombre": "FitFlop Delicato Metallic Mary Janes — Silver",
   "genero": "Mujer",
-  "precio": 112.55,
-  "precio_c": 4139,
+  "precio": 112.48,
+  "precio_c": 4136,
   "fotos": [
    "https://m.media-amazon.com/images/I/71JpzqV0WrL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71JpzqV0WrL._AC_SX1024_.jpg",
@@ -50449,6 +50446,7 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
+   "7.5",
    "8",
    "8.5",
    "9",
@@ -50462,8 +50460,8 @@ var ZAPATOS = [
   "marca": "UGG",
   "nombre": "UGG Lowmel Mules — Brown",
   "genero": "Mujer",
-  "precio": 114.57,
-  "precio_c": 4213,
+  "precio": 114.46,
+  "precio_c": 4209,
   "fotos": [
    "https://m.media-amazon.com/images/I/71AupwDtkCL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71AupwDtkCL._AC_SX1024_.jpg",
@@ -50681,8 +50679,8 @@ var ZAPATOS = [
   "marca": "FitFlop",
   "nombre": "FitFlop Delicato Snake Mary Jane — Black",
   "genero": "Mujer",
-  "precio": 118.02,
-  "precio_c": 4340,
+  "precio": 122.61,
+  "precio_c": 4509,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Gu53tLEYL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Gu53tLEYL._AC_SX1024_.jpg",
@@ -52193,8 +52191,8 @@ var ZAPATOS = [
   "marca": "LifeStride",
   "nombre": "LifeStride Captivate Strappy Block Heel Dress Sandals — Silver",
   "genero": "Mujer",
-  "precio": 74.34,
-  "precio_c": 2734,
+  "precio": 85.06,
+  "precio_c": 3128,
   "fotos": [
    "https://m.media-amazon.com/images/I/61+gUs6Fg8L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61+gUs6Fg8L._AC_SX1024_.jpg",
@@ -52460,8 +52458,8 @@ var ZAPATOS = [
   "marca": "Michael Kors",
   "nombre": "Michael Kors Harper Heeled Sandals — Gold",
   "genero": "Mujer",
-  "precio": 131.79,
-  "precio_c": 4846,
+  "precio": 119.07,
+  "precio_c": 4379,
   "fotos": [
    "https://m.media-amazon.com/images/I/71YdqbHLwuL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71YdqbHLwuL._AC_SX1024_.jpg",
@@ -52859,8 +52857,8 @@ var ZAPATOS = [
   "marca": "Cinq &#224; Sept",
   "nombre": "Cinq &#224; Sept Arianna Platform Sandals — Brown",
   "genero": "Mujer",
-  "precio": 461.25,
-  "precio_c": 16962,
+  "precio": 381.62,
+  "precio_c": 14034,
   "fotos": [
    "https://m.media-amazon.com/images/I/61t2RRYnedL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61t2RRYnedL._AC_SX1024_.jpg",
@@ -56310,8 +56308,8 @@ var ZAPATOS = [
   "marca": "SOREL",
   "nombre": "SOREL Ella Iii Slingback — White",
   "genero": "Mujer",
-  "precio": 102.95,
-  "precio_c": 3786,
+  "precio": 102.5,
+  "precio_c": 3769,
   "fotos": [
    "https://m.media-amazon.com/images/I/61zL-es0ZpL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61zL-es0ZpL._AC_SX1024_.jpg",
@@ -56415,8 +56413,8 @@ var ZAPATOS = [
   "marca": "SOREL",
   "nombre": "SOREL Revel Ave Mary Jane — Black",
   "genero": "Mujer",
-  "precio": 111.19,
-  "precio_c": 4089,
+  "precio": 111.08,
+  "precio_c": 4085,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Xv-Pmp-SL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61Xv-Pmp-SL._AC_SX1024_.jpg",
@@ -56449,8 +56447,8 @@ var ZAPATOS = [
   "marca": "Franco Sarto",
   "nombre": "Franco Sarto L-Rainey Pump — Brown",
   "genero": "Mujer",
-  "precio": 112.83,
-  "precio_c": 4149,
+  "precio": 112.41,
+  "precio_c": 4134,
   "fotos": [
    "https://m.media-amazon.com/images/I/71MCXdbmt2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71MCXdbmt2L._AC_SX1024_.jpg",
@@ -56549,8 +56547,8 @@ var ZAPATOS = [
   "marca": "Franco Sarto",
   "nombre": "Franco Sarto L-Racer Pump Bow Pump Shoes — Red",
   "genero": "Mujer",
-  "precio": 115.89,
-  "precio_c": 4262,
+  "precio": 115.58,
+  "precio_c": 4250,
   "fotos": [
    "https://m.media-amazon.com/images/I/61yS0pp17GL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61yS0pp17GL._AC_SX1024_.jpg",
@@ -56629,7 +56627,6 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "7",
-   "10",
    "12"
   ],
   "categoria": "Formales"
@@ -57263,8 +57260,8 @@ var ZAPATOS = [
   "marca": "Seychelles",
   "nombre": "Seychelles Wish List Clear Patent VL Sandal — Multi",
   "genero": "Mujer",
-  "precio": 34.1,
-  "precio_c": 1254,
+  "precio": 31.72,
+  "precio_c": 1166,
   "fotos": [
    "https://m.media-amazon.com/images/I/511+uG+iSXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/511+uG+iSXL._AC_SX1024_.jpg",
@@ -57279,9 +57276,9 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "7.5",
-   "8.5",
-   "9.5"
+   "6",
+   "6.5",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -59239,8 +59236,8 @@ var ZAPATOS = [
   "marca": "Kate Spade New York",
   "nombre": "Kate Spade New York Sandie Flip-Flops Sandals — Bone",
   "genero": "Mujer",
-  "precio": 109.41,
-  "precio_c": 4023,
+  "precio": 110.7,
+  "precio_c": 4071,
   "fotos": [
    "https://m.media-amazon.com/images/I/51dMd2cmNeL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/51dMd2cmNeL._AC_SX1024_.jpg",
@@ -59323,7 +59320,6 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "7",
    "8",
    "9",
    "10",
@@ -59354,7 +59350,6 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "6",
    "7",
    "9",
    "10",
@@ -62735,8 +62730,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Scout (Little Kid/Big Kid) — Gold",
   "genero": "Niños",
-  "precio": 79.71,
-  "precio_c": 2931,
+  "precio": 58.8,
+  "precio_c": 2162,
   "fotos": [
    "https://m.media-amazon.com/images/I/61bn0PK8wRL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61bn0PK8wRL._AC_SX1024_.jpg",
@@ -62788,8 +62783,8 @@ var ZAPATOS = [
   "marca": "See Kai Run",
   "nombre": "See Kai Run Connor (Toddler/Little Kid) — White",
   "genero": "Niños",
-  "precio": 70.05,
-  "precio_c": 2576,
+  "precio": 55.05,
+  "precio_c": 2024,
   "fotos": [
    "https://m.media-amazon.com/images/I/71SOXtbv9BL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71SOXtbv9BL._AC_SX1024_.jpg",
@@ -62804,7 +62799,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "6",
    "7",
    "8",
    "9",
@@ -62901,8 +62895,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Rolan Cap Toe Oxfords (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 61.49,
-  "precio_c": 2261,
+  "precio": 61.39,
+  "precio_c": 2258,
   "fotos": [
    "https://m.media-amazon.com/images/I/71fEWnzCJTL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71fEWnzCJTL._AC_SX1024_.jpg",
@@ -62951,8 +62945,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Rolan Cap Toe Oxfords (Toddler/Little Kid/Big Kid) — Tan",
   "genero": "Niños",
-  "precio": 62.94,
-  "precio_c": 2315,
+  "precio": 62.86,
+  "precio_c": 2312,
   "fotos": [
    "https://m.media-amazon.com/images/I/81mbhlYZ2UL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81mbhlYZ2UL._AC_SX1024_.jpg",
@@ -63159,6 +63153,10 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6.5",
+   "7",
+   "7.5",
+   "8.5",
+   "9",
    "9.5"
   ],
   "categoria": "Formales",
@@ -63220,6 +63218,10 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6.5",
+   "7",
+   "7.5",
+   "8.5",
+   "9",
    "9.5"
   ],
   "categoria": "Formales",
@@ -63230,8 +63232,8 @@ var ZAPATOS = [
   "marca": "Johnston & Murphy",
   "nombre": "Johnston & Murphy Upton Venetian (Little Kid/Big Kid) — Tan",
   "genero": "Niños",
-  "precio": 68.91,
-  "precio_c": 2534,
+  "precio": 69.07,
+  "precio_c": 2540,
   "fotos": [
    "https://m.media-amazon.com/images/I/61gxenFM-oL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61gxenFM-oL._AC_SX1024_.jpg",
@@ -63972,6 +63974,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11.5",
+   "12.5",
    "13.5",
    "2",
    "2.5",
@@ -64112,7 +64115,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
+   "11",
    "11.5",
+   "12",
    "12.5",
    "13",
    "13.5",
@@ -64643,8 +64648,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Cup II Boat (Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 68.93,
-  "precio_c": 2535,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://m.media-amazon.com/images/I/61xY83tjaPL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71fjLdeTe1L._AC_SX1024_.jpg",
@@ -64853,8 +64858,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Jasper Venetian Jr. (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 79.7,
-  "precio_c": 2931,
+  "precio": 59.51,
+  "precio_c": 2188,
   "fotos": [
    "https://m.media-amazon.com/images/I/615zQPUmxXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/615zQPUmxXL._AC_SX1024_.jpg",
@@ -65105,7 +65110,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
+   "11",
    "11.5",
+   "12",
    "12.5",
    "13",
    "13.5",
@@ -65702,8 +65709,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Oliver (Toddler/Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 51.33,
-  "precio_c": 1888,
+  "precio": 50.51,
+  "precio_c": 1857,
   "fotos": [
    "https://m.media-amazon.com/images/I/71sTr8AsKPL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71sTr8AsKPL._AC_SX1024_.jpg",
@@ -65891,8 +65898,8 @@ var ZAPATOS = [
   "marca": "Bearpaw",
   "nombre": "Bearpaw Chelsea Rain Boot (Toddler/Little Kid) — Navy",
   "genero": "Niños",
-  "precio": 36.8,
-  "precio_c": 1353,
+  "precio": 38.14,
+  "precio_c": 1403,
   "fotos": [
    "https://m.media-amazon.com/images/I/71yaAR94npL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/711V6d5PndL._AC_SX1024_.jpg",
@@ -65906,8 +65913,7 @@ var ZAPATOS = [
    "Cierre de cordones o velcro según la talla"
   ],
   "tallas": [
-   "1",
-   "3"
+   "1"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -70406,7 +70412,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "7",
    "8",
    "8.5",
    "9.5",
@@ -71239,8 +71244,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Lightorama Runner Elastic Lace Shoes (Toddler) — White/Purple Burst/Lucid Lemon",
   "genero": "Niños",
-  "precio": 46.48,
-  "precio_c": 1709,
+  "precio": 46.49,
+  "precio_c": 1710,
   "fotos": [
    "https://m.media-amazon.com/images/I/71VoJ8IWmvL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61r1oaSBB2L._AC_SX1024_.jpg",
@@ -71364,8 +71369,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Flex Runner 4 (Little Kid) — Cool Grey/Cool Grey/Dark Grey/White",
   "genero": "Niños",
-  "precio": 48.3,
-  "precio_c": 1776,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://m.media-amazon.com/images/I/71U65iInJGL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Fxdp1GzKL._AC_SX1024_.jpg",
@@ -71380,7 +71385,18 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "2.5"
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -71433,6 +71449,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
+   "12.5",
    "2",
    "2.5",
    "3"
@@ -73387,8 +73404,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Cosmic Runner Light (Infant/Toddler) — Palest Purple/Persian Violet",
   "genero": "Niños",
-  "precio": 50.92,
-  "precio_c": 1873,
+  "precio": 51.14,
+  "precio_c": 1881,
   "fotos": [
    "https://m.media-amazon.com/images/I/61MtP+3EC9L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71UinONJ-RL._AC_SX1024_.jpg",
@@ -73666,6 +73683,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
+   "5",
    "6",
    "7",
    "9",
@@ -73696,7 +73714,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "1.5",
-   "2",
    "3"
   ],
   "categoria": "Deportivos",
@@ -73707,8 +73724,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Flex Runner 4 (Big Kid) — Black/Black/Anthracite",
   "genero": "Niños",
-  "precio": 53.02,
-  "precio_c": 1950,
+  "precio": 52.98,
+  "precio_c": 1948,
   "fotos": [
    "https://m.media-amazon.com/images/I/711+cNxuiRL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71M44+lxmmL._AC_SX1024_.jpg",
@@ -73763,7 +73780,7 @@ var ZAPATOS = [
   "marca": "Merrell",
   "nombre": "Merrell Trail Chaser (Little Kid/Big Kid) — Navy/Blue",
   "genero": "Niños",
-  "precio": 53.75,
+  "precio": 53.77,
   "precio_c": 1977,
   "fotos": [
    "https://m.media-amazon.com/images/I/71e15qGjzVL._AC_SX1024_.jpg",
@@ -73789,8 +73806,7 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -73850,7 +73866,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
-   "11",
    "11.5",
    "12",
    "12.5",
@@ -73869,8 +73884,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Pre School Size Lockdown 8 Basketball Shoes (Little Kid) — Black/White/White",
   "genero": "Niños",
-  "precio": 54.88,
-  "precio_c": 2018,
+  "precio": 54.7,
+  "precio_c": 2012,
   "fotos": [
    "https://m.media-amazon.com/images/I/819KmxxY3mL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81He-Xzqx7L._AC_SX1024_.jpg",
@@ -73887,8 +73902,6 @@ var ZAPATOS = [
   "tallas": [
    "1",
    "1.5",
-   "2",
-   "2.5",
    "3"
   ],
   "categoria": "Deportivos",
@@ -73994,6 +74007,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
+   "13",
    "1",
    "2",
    "3"
@@ -74150,8 +74164,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Patent (Toddler/Little Kid) — Cypress Patent/Black",
   "genero": "Niños",
-  "precio": 45.82,
-  "precio_c": 1685,
+  "precio": 50.22,
+  "precio_c": 1847,
   "fotos": [
    "https://m.media-amazon.com/images/I/610tWn6adjL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61iXzlFBFzL._AC_SX1024_.jpg",
@@ -74771,8 +74785,8 @@ var ZAPATOS = [
   "marca": "Sam Edelman",
   "nombre": "Sam Edelman Maeve Michaela (Little Kid/Big Kid) — Gold 1",
   "genero": "Niños",
-  "precio": 62.53,
-  "precio_c": 2299,
+  "precio": 62.61,
+  "precio_c": 2302,
   "fotos": [
    "https://m.media-amazon.com/images/I/81m7BOGnzDL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81Q0jSD-B7L._AC_SX1024_.jpg",
@@ -76564,8 +76578,8 @@ var ZAPATOS = [
   "marca": "Naturino",
   "nombre": "Naturino Darling (Toddler/Little Kid) — Platinum 1",
   "genero": "Niños",
-  "precio": 90.72,
-  "precio_c": 3336,
+  "precio": 88.93,
+  "precio_c": 3270,
   "fotos": [
    "https://m.media-amazon.com/images/I/61MnxUKoxXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/51rtI6Z+QJL._AC_SX1024_.jpg",
@@ -76780,7 +76794,6 @@ var ZAPATOS = [
   "tallas": [
    "4",
    "5",
-   "7",
    "9",
    "10"
   ],
@@ -77403,8 +77416,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Oliver (Toddler/Little Kid/Big Kid) — Brown 1",
   "genero": "Niños",
-  "precio": 51.33,
-  "precio_c": 1888,
+  "precio": 50.51,
+  "precio_c": 1857,
   "fotos": [
    "https://m.media-amazon.com/images/I/71sTr8AsKPL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81ghVco6uwL._AC_SX1024_.jpg",
@@ -77488,8 +77501,8 @@ var ZAPATOS = [
   "marca": "Nina",
   "nombre": "Nina Nicola (Toddler/Little Kid/Big Kid) — Black Smooth",
   "genero": "Niños",
-  "precio": 54.76,
-  "precio_c": 2014,
+  "precio": 54.96,
+  "precio_c": 2021,
   "fotos": [
    "https://m.media-amazon.com/images/I/61RLMpgykCL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61SZyR5l0cL._AC_SX1024_.jpg",
@@ -78447,8 +78460,8 @@ var ZAPATOS = [
   "marca": "Stride Rite",
   "nombre": "Stride Rite SR Selena (Toddler) — Pink Multi",
   "genero": "Niños",
-  "precio": 62.64,
-  "precio_c": 2304,
+  "precio": 64.53,
+  "precio_c": 2373,
   "fotos": [
    "https://m.media-amazon.com/images/I/71aBe9cfpjL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71PpgDhrQfL._AC_SX1024_.jpg",
@@ -78658,8 +78671,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Kiko (Little Kid/Big Kid) — White",
   "genero": "Niños",
-  "precio": 65.53,
-  "precio_c": 2410,
+  "precio": 65.56,
+  "precio_c": 2411,
   "fotos": [
    "https://m.media-amazon.com/images/I/71CFA8xfFjL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71vytMyrfhL._AC_SX1024_.jpg",
@@ -78715,8 +78728,8 @@ var ZAPATOS = [
   "marca": "Merrell",
   "nombre": "Merrell Jungle Moc Leather (Toddler/Little Kid/Big Kid) — Gunsmoke",
   "genero": "Niños",
-  "precio": 68.93,
-  "precio_c": 2535,
+  "precio": 65.16,
+  "precio_c": 2396,
   "fotos": [
    "https://m.media-amazon.com/images/I/71EyozK8zXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71dkYSWXJmL._AC_SX1024_.jpg",
@@ -83450,8 +83463,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Unfurgettable Vegan Suede Clogs (Little Kid/Big Kid) — Sandstone",
   "genero": "Niños",
-  "precio": 48.56,
-  "precio_c": 1786,
+  "precio": 52.86,
+  "precio_c": 1944,
   "fotos": [
    "https://m.media-amazon.com/images/I/7125i+mNkfL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Mu2o6M1HL._AC_SX1024_.jpg",
@@ -83605,8 +83618,8 @@ var ZAPATOS = [
   "marca": "Rothy&apos;s",
   "nombre": "Rothy&apos;s Clogs (Toddler/Little Kid/Big Kid) — Soft Orchid",
   "genero": "Niños",
-  "precio": 51.83,
-  "precio_c": 1906,
+  "precio": 62.55,
+  "precio_c": 2300,
   "fotos": [
    "https://m.media-amazon.com/images/I/7147OWtIVCL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/7111CSdPmbL._AC_SX1024_.jpg",
@@ -83928,8 +83941,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Graphic Clogs (Little Kid/Big Kid) — Atmosphere/Multi Glow Splatter",
   "genero": "Niños",
-  "precio": 52.89,
-  "precio_c": 1945,
+  "precio": 58.21,
+  "precio_c": 2141,
   "fotos": [
    "https://m.media-amazon.com/images/I/61GaTmitiOL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/618htXPXySL._AC_SX1024_.jpg",
@@ -84034,7 +84047,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "11 Little Kid"
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -84060,7 +84073,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "11",
    "12",
    "13",
    "1",
@@ -84134,8 +84146,8 @@ var ZAPATOS = [
   "marca": "Hey Dude",
   "nombre": "Hey Dude Wally Slipper Cozy Reindeer (Little Kid/Big Kid) — Lion Orange/Downtown Brown",
   "genero": "Niños",
-  "precio": 53.43,
-  "precio_c": 1965,
+  "precio": 55.0,
+  "precio_c": 2023,
   "fotos": [
    "https://m.media-amazon.com/images/I/8150p22QmmL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81T4wRFJFgL._AC_SX1024_.jpg",
@@ -84248,8 +84260,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Toy Story Classic Clog (Little Kid/Big Kid) — Blue Grey",
   "genero": "Niños",
-  "precio": 57.18,
-  "precio_c": 2103,
+  "precio": 68.93,
+  "precio_c": 2535,
   "fotos": [
    "https://m.media-amazon.com/images/I/71FrMTWTvZL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/610RJd3-gFL._AC_SX1024_.jpg",
@@ -84276,8 +84288,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Lined Clogs (Toddler) — Pink Milk/Daisy",
   "genero": "Niños",
-  "precio": 48.91,
-  "precio_c": 1799,
+  "precio": 58.21,
+  "precio_c": 2141,
   "fotos": [
    "https://m.media-amazon.com/images/I/512mK6xV2GL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/618NHCUVT5L._AC_SX1024_.jpg",
@@ -84293,11 +84305,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
    "10"
   ],
   "categoria": "Chanclas",
@@ -84508,7 +84515,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "7",
    "8",
    "8.5",
    "9.5",
@@ -84712,8 +84718,8 @@ var ZAPATOS = [
   "marca": "UGG",
   "nombre": "UGG Tasman Mule (Little Kid/Big Kid) — Horizon Pink",
   "genero": "Niños",
-  "precio": 78.25,
-  "precio_c": 2878,
+  "precio": 78.34,
+  "precio_c": 2881,
   "fotos": [
    "https://m.media-amazon.com/images/I/71GPqXclK0L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71XyyuCp4uL._AC_SX1024_.jpg",
@@ -84728,6 +84734,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
+   "13",
    "2",
    "3"
   ],
@@ -85726,8 +85733,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport Boundless Sandals (Toddler/Little Kid/Big Kid) — Legion Blue/Willowherb",
   "genero": "Niños",
-  "precio": 42.79,
-  "precio_c": 1574,
+  "precio": 43.22,
+  "precio_c": 1589,
   "fotos": [
    "https://m.media-amazon.com/images/I/71zPyvwpEWL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71BNg4XBqsL._AC_SX1024_.jpg",
@@ -85809,8 +85816,8 @@ var ZAPATOS = [
   "marca": "Teva",
   "nombre": "Teva Original Universal Metallic (Toddler/Little Kid/Big Kid) — Quiet Green Multi",
   "genero": "Niños",
-  "precio": 58.26,
-  "precio_c": 2142,
+  "precio": 50.67,
+  "precio_c": 1863,
   "fotos": [
    "https://m.media-amazon.com/images/I/71nQB-dx5nL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81h34GDLKVL._AC_SX1024_.jpg",
@@ -85944,8 +85951,8 @@ var ZAPATOS = [
   "marca": "Kurt Geiger London",
   "nombre": "Kurt Geiger London Mini Orson (Little Kid/Big Kid) — Denim/Multi",
   "genero": "Niños",
-  "precio": 39.92,
-  "precio_c": 1468,
+  "precio": 35.31,
+  "precio_c": 1298,
   "fotos": [
    "https://m.media-amazon.com/images/I/71SHeH+g+yL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71ajXIXyU0L._AC_SX1024_.jpg",
@@ -85986,7 +85993,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "8.5",
    "9.5"
   ],
   "categoria": "Sandalias",
@@ -85997,8 +86003,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Starry (Toddler/Little Kid) — Pearly Lilac",
   "genero": "Niños",
-  "precio": 50.42,
-  "precio_c": 1854,
+  "precio": 50.43,
+  "precio_c": 1855,
   "fotos": [
    "https://m.media-amazon.com/images/I/71emC-o0ITL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81sqJ5KSYoL._AC_SX1024_.jpg",
@@ -86028,8 +86034,8 @@ var ZAPATOS = [
   "marca": "Ten Little",
   "nombre": "Ten Little Splash Sandals (Infant/Toddler/Little Kid) — Aqua Mint",
   "genero": "Niños",
-  "precio": 51.12,
-  "precio_c": 1880,
+  "precio": 51.02,
+  "precio_c": 1876,
   "fotos": [
    "https://m.media-amazon.com/images/I/61IjTIZsrZL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61+2V4r9ioL._AC_SX1024_.jpg",
@@ -86113,8 +86119,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Mona (Little Kid/Big Kid) — Bone",
   "genero": "Niños",
-  "precio": 61.8,
-  "precio_c": 2273,
+  "precio": 51.28,
+  "precio_c": 1886,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Fz4XLD7tL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61p1Indl5PL._AC_SX1024_.jpg",
@@ -87177,8 +87183,8 @@ var ZAPATOS = [
   "marca": "Stride Rite",
   "nombre": "Stride Rite Ms. Rachel Light Up Bow Sandals (Infant/Toddler) — White",
   "genero": "Niños",
-  "precio": 49.06,
-  "precio_c": 1804,
+  "precio": 49.08,
+  "precio_c": 1805,
   "fotos": [
    "https://m.media-amazon.com/images/I/7156IkMvPjL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71b2222FTgL._AC_SX1024_.jpg",
@@ -87319,8 +87325,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Fisherman Sandals (Little Kid/Big Kid) — Chalk/Flower",
   "genero": "Niños",
-  "precio": 43.73,
-  "precio_c": 1608,
+  "precio": 42.12,
+  "precio_c": 1549,
   "fotos": [
    "https://m.media-amazon.com/images/I/61L0CRedBXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61hrQ5VMvnL._AC_SX1024_.jpg",
@@ -87335,7 +87341,9 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "5 Big Kid"
+   "1",
+   "2",
+   "3"
   ],
   "categoria": "Sandalias",
   "subcat": "niña"
@@ -87538,7 +87546,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "4",
    "6",
    "7"
   ],
@@ -87902,8 +87909,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Old Skool™ (Little Kid) — Nineties Multi",
   "genero": "Niños",
-  "precio": 48.08,
-  "precio_c": 1768,
+  "precio": 47.96,
+  "precio_c": 1764,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Ji78MQd5L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81GAoxZyC4L._AC_SX1024_.jpg",
@@ -87938,8 +87945,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 468 Slip-On (Infant/Toddler) — Light Zinc Blue/Neo Flame",
   "genero": "Niños",
-  "precio": 50.21,
-  "precio_c": 1846,
+  "precio": 52.89,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/718dNhshAYL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71KBuuiBqoL._AC_SX1024_.jpg",
@@ -89026,7 +89033,6 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "7.5",
    "9.5",
    "11"
   ],
@@ -89085,7 +89091,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "8",
    "10"
   ],
   "categoria": "Sandalias",
