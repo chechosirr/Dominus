@@ -83885,6 +83885,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Converse Chuck Taylor All Star Core Hi (Infant/Toddler) — Pink"
  },
  {
+  "codigo": "DOM-29433",
+  "nombre": "Salomon Quest 4 GTX — Magnet / Black / Quarry"
+ },
+ {
   "codigo": "DOM-29435",
   "nombre": "Saffron — Blush"
  },
@@ -83927,6 +83931,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-29446",
   "nombre": "Public Desire UK Lolly Chocolate Brown Court High Heel"
+ },
+ {
+  "codigo": "DOM-29447",
+  "nombre": "Harris Tweed x Vans LX Old Skool 36 - Navy/Multi"
  },
  {
   "codigo": "DOM-29449",
@@ -84273,6 +84281,10 @@ var ZAP_HISTORIAL = [
   "nombre": "White Mountain Noah — Dark Brown 1"
  },
  {
+  "codigo": "DOM-30153",
+  "nombre": "Salomon Quest 4 GTX®"
+ },
+ {
   "codigo": "DOM-3016",
   "nombre": "Propet Travelbound Mary Jane — Light Grey"
  },
@@ -84569,6 +84581,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Court Vision Low — (Stitch) Black/White"
  },
  {
+  "codigo": "DOM-30775",
+  "nombre": "Havaianas Slim Flip Flop Sandal — Black"
+ },
+ {
   "codigo": "DOM-3078",
   "nombre": "Puma Speedcat Dressed Lace Up Sneaker — Black"
  },
@@ -84851,6 +84867,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3131",
   "nombre": "Puma Style Rider Vegas Flagship Lace Up Sneakers — Black"
+ },
+ {
+  "codigo": "DOM-31310",
+  "nombre": "Retro 4 - Toddler"
  },
  {
   "codigo": "DOM-3132",
