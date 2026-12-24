@@ -68861,6 +68861,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Fast Break Low X - Youth"
  },
  {
+  "codigo": "DOM-25506",
+  "nombre": "Chuck Taylor All Star Bow Easy On - Toddler"
+ },
+ {
   "codigo": "DOM-25508",
   "nombre": "Under Armour Surge 5 Alternate Closure Running Shoes (Infant/Toddler) — Black/Black/White"
  },
@@ -68939,6 +68943,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2553",
   "nombre": "Keen Targhee III Waterproof Hiking Boots — Brown"
+ },
+ {
+  "codigo": "DOM-25530",
+  "nombre": "Chuck Taylor All Star - Kids"
  },
  {
   "codigo": "DOM-25531",
@@ -83953,6 +83961,10 @@ var ZAP_HISTORIAL = [
   "nombre": "New Balance 530 (Big Kid) — Blanco / Azul Marino"
  },
  {
+  "codigo": "DOM-29463",
+  "nombre": "Reebok BB 1000 Retro Basketball Shoes"
+ },
+ {
   "codigo": "DOM-2947",
   "nombre": "New Balance 530 (Big Kid) — Blanco / Rosa Sugar"
  },
@@ -84177,6 +84189,10 @@ var ZAP_HISTORIAL = [
   "nombre": "ASICS GEL-Contend 7 — Black / Hazard Green"
  },
  {
+  "codigo": "DOM-29939",
+  "nombre": "Barbour Blaine Chukka Boots"
+ },
+ {
   "codigo": "DOM-2994",
   "nombre": "ASICS GEL-Dedicate 8 Tennis — White / Black"
  },
@@ -84197,6 +84213,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Ariat Hilo — Medium Grey Knit"
  },
  {
+  "codigo": "DOM-29985",
+  "nombre": "CROCS Classic Clog- Mens"
+ },
+ {
   "codigo": "DOM-2999",
   "nombre": "Mix No. 6 Elgen Sneaker — Black / Blue"
  },
@@ -84215,6 +84235,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3002",
   "nombre": "Mix No. 6 Emerry Sneaker — Black"
+ },
+ {
+  "codigo": "DOM-30021",
+  "nombre": "Teva Meacham Sandals"
  },
  {
   "codigo": "DOM-3003",
@@ -84315,6 +84339,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3020",
   "nombre": "SKECHERS Hands Free Slip-Ins Microspec Velocity 404220L (Little Kid/Big Kid) — Charcoal / Orange"
+ },
+ {
+  "codigo": "DOM-30209",
+  "nombre": "GEL-Dedicate 8 Tennis Shoe — White"
  },
  {
   "codigo": "DOM-3021",
@@ -84611,6 +84639,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3083",
   "nombre": "Nike Air Max 90 — Black/White/Gum"
+ },
+ {
+  "codigo": "DOM-30837",
+  "nombre": "LifeStride Balanceknit Mule/Clog Shoes — Gray"
  },
  {
   "codigo": "DOM-3084",
@@ -85063,6 +85095,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3172",
   "nombre": "adidas Adilette Slides — (Club America) Black/Carbon"
+ },
+ {
+  "codigo": "DOM-31720",
+  "nombre": "MIA Stefanni (Toddler/Little Kid) — White"
+ },
+ {
+  "codigo": "DOM-31721",
+  "nombre": "MIA Stefanni (Toddler/Little Kid) — Soft Light Pink"
  },
  {
   "codigo": "DOM-31728",
