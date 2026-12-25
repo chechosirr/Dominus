@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "26 de octubre de 2026";
+var ZAP_VERIFICADO = "25 de diciembre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -702,8 +702,8 @@ var ZAPATOS = [
   "marca": "TIMBERLAND PRO",
   "nombre": "TIMBERLAND PRO Gritstone 6\" - Mens",
   "genero": "Hombre",
-  "precio": 116.49,
-  "precio_c": 4284,
+  "precio": 95.77,
+  "precio_c": 3522,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/TB1A1WG2214_1.jpg"
   ],
@@ -3894,8 +3894,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Zootopia Classic Clogs (Little Kid/Big Kid) — Zootopia",
   "genero": "Niños",
-  "precio": 49.94,
-  "precio_c": 1836,
+  "precio": 49.67,
+  "precio_c": 1827,
   "fotos": [
    "https://m.media-amazon.com/images/I/71-nL82k3mL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61M2puXiY4L._AC_SX1024_.jpg",
@@ -4370,7 +4370,6 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "6.5",
-   "9.5",
    "10",
    "10.5",
    "11"
@@ -4970,8 +4969,8 @@ var ZAPATOS = [
   "marca": "Timberland",
   "nombre": "Timberland 6 Inch Lace Waterproof Boot Wheat TB110061713 Men's — brown",
   "genero": "Hombre",
-  "precio": 202.64,
-  "precio_c": 7452,
+  "precio": 208.0,
+  "precio_c": 7649,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b80afe1a46634e5a93acafb54ba92d1b_0cbd61ca-0765-4c25-bd39-54fe9bb0d4ec.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a38d40f72f6f419f91a0b44addc6b09e_7e83b1f4-2edc-4e80-b7ad-81f0d805292f.jpg",
@@ -4986,7 +4985,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10",
-   "11.5",
    "11",
    "13",
    "9",
@@ -5101,15 +5099,15 @@ var ZAPATOS = [
    "11",
    "8.5",
    "12",
-   "10.5",
    "10",
-   "5",
    "11.5",
    "6.5",
    "7.5",
    "6",
    "7",
-   "9"
+   "9",
+   "5",
+   "10.5"
   ],
   "categoria": "Casuales"
  },
@@ -5174,8 +5172,8 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
+   "10.5",
    "11",
-   "12.5",
    "16.5",
    "11.5",
    "12",
@@ -5183,13 +5181,13 @@ var ZAPATOS = [
    "7.5",
    "13.5",
    "13",
-   "10.5",
    "9.5",
    "14",
    "14.5",
    "5.5",
    "10",
    "6",
+   "12.5",
    "15",
    "15.5",
    "7",
@@ -5726,16 +5724,15 @@ var ZAPATOS = [
    "7.5",
    "9.5",
    "13",
+   "7",
    "8",
    "11",
    "9",
    "10",
    "14",
    "6",
-   "7",
    "8.5",
-   "6.5",
-   "12"
+   "6.5"
   ],
   "categoria": "Deportivos"
  },
@@ -5881,6 +5878,7 @@ var ZAPATOS = [
    "5",
    "9",
    "8",
+   "10",
    "13",
    "14",
    "15",
@@ -7444,7 +7442,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "5",
-   "4",
    "6",
    "6.5",
    "5.5"
@@ -8276,7 +8273,6 @@ var ZAPATOS = [
    "9.5",
    "8.5",
    "8",
-   "12",
    "10.5",
    "11.5",
    "9"
@@ -9188,7 +9184,6 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "7",
-   "8.5",
    "7.5",
    "6.5",
    "8"
@@ -9379,6 +9374,7 @@ var ZAPATOS = [
   "tallas": [
    "13",
    "10",
+   "14",
    "11",
    "9",
    "10.5",
@@ -9581,7 +9577,6 @@ var ZAPATOS = [
   "tallas": [
    "11.5",
    "13",
-   "11",
    "12"
   ],
   "categoria": "Casuales"
@@ -10328,8 +10323,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Old Skool Mono Classic Sneaker in Dark Teal | Men Low-Top — dark teal",
   "genero": "Hombre",
-  "precio": 73.94,
-  "precio_c": 2719,
+  "precio": 65.36,
+  "precio_c": 2404,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/04d27983fc26443dbab48b2353ae094d.png",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/960ee228908c49619b18daa8ecac0eea.jpg"
@@ -12557,8 +12552,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 574 New-B Hook-and-Loop (Infant/Toddler) — Atlantic Blue/Clementine",
   "genero": "Niños",
-  "precio": 76.61,
-  "precio_c": 2817,
+  "precio": 76.5,
+  "precio_c": 2813,
   "fotos": [
    "https://m.media-amazon.com/images/I/71tO80JE6iL._AC_UY1000_.jpg",
    "https://m.media-amazon.com/images/I/612ektEiYJL._AC_UY1000_.jpg",
@@ -13064,7 +13059,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
-   "12",
    "14"
   ],
   "categoria": "Deportivos"
@@ -13670,8 +13664,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Sabrina",
   "genero": "Mujer",
-  "precio": 113.27,
-  "precio_c": 4165,
+  "precio": 113.66,
+  "precio_c": 4180,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Fof4BMRQL._SX700_.jpg"
   ],
@@ -13899,6 +13893,7 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
+   "3.5",
    "4",
    "4.5",
    "5",
@@ -13959,7 +13954,6 @@ var ZAPATOS = [
    "1",
    "1.5",
    "2",
-   "2.5",
    "3"
   ],
   "categoria": "Casuales"
@@ -13991,8 +13985,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "530",
   "genero": "Mujer",
-  "precio": 87.49,
-  "precio_c": 3217,
+  "precio": 87.57,
+  "precio_c": 3220,
   "fotos": [
    "https://m.media-amazon.com/images/I/71sWebvpEeL._SX700_.jpg"
   ],
@@ -14218,8 +14212,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "Rave Run Hook-And-Loop (Infant/Toddler)",
   "genero": "Niños",
-  "precio": 52.9,
-  "precio_c": 1945,
+  "precio": 53.0,
+  "precio_c": 1949,
   "fotos": [
    "https://m.media-amazon.com/images/I/81pGmLCmMwL._SX700_.jpg"
   ],
@@ -14341,8 +14335,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "990v6 (Big Kid)",
   "genero": "Niños",
-  "precio": 140.84,
-  "precio_c": 5179,
+  "precio": 134.41,
+  "precio_c": 4943,
   "fotos": [
    "https://m.media-amazon.com/images/I/71G6AMfS00L._SX700_.jpg"
   ],
@@ -14453,8 +14447,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor® All Star® Lift Platform Lace (Big Kid)",
   "genero": "Niños",
-  "precio": 60.72,
-  "precio_c": 2233,
+  "precio": 74.67,
+  "precio_c": 2746,
   "fotos": [
    "https://m.media-amazon.com/images/I/61DPOMvqbHL._SX700_.jpg"
   ],
@@ -14632,8 +14626,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor® All Star® Eva Lift (Little Kid)",
   "genero": "Niños",
-  "precio": 57.4,
-  "precio_c": 2111,
+  "precio": 57.46,
+  "precio_c": 2113,
   "fotos": [
    "https://m.media-amazon.com/images/I/71VGsjRPFTL._SX700_.jpg"
   ],
@@ -14689,8 +14683,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Grade School Surge 5 Running Shoes (Big Kid)",
   "genero": "Niños",
-  "precio": 56.85,
-  "precio_c": 2091,
+  "precio": 56.76,
+  "precio_c": 2087,
   "fotos": [
    "https://m.media-amazon.com/images/I/810LK-y36JL._SX700_.jpg"
   ],
@@ -14849,8 +14843,8 @@ var ZAPATOS = [
   "marca": "Skechers",
   "nombre": "Skech-O-Saurus Lights 2.0 400121L (Little Kid/Big Kid)",
   "genero": "Niños",
-  "precio": 66.63,
-  "precio_c": 2450,
+  "precio": 66.52,
+  "precio_c": 2446,
   "fotos": [
    "https://m.media-amazon.com/images/I/71OJIHi0w6L._SX700_.jpg"
   ],
@@ -14925,8 +14919,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor® All Star® Easy-On Planets (Little Kid)",
   "genero": "Niños",
-  "precio": 61.83,
-  "precio_c": 2274,
+  "precio": 61.8,
+  "precio_c": 2273,
   "fotos": [
    "https://m.media-amazon.com/images/I/71L-4KvphjL._SX700_.jpg"
   ],
@@ -15001,8 +14995,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor All Star Lace Low Top Sneakers",
   "genero": "Hombre",
-  "precio": 58.66,
-  "precio_c": 2157,
+  "precio": 58.91,
+  "precio_c": 2166,
   "fotos": [
    "https://m.media-amazon.com/images/I/71IgSIz+jGL._SX700_.jpg"
   ],
@@ -15105,7 +15099,7 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Chuck Taylor All Star Camo High-Top Sneakers",
   "genero": "Hombre",
-  "precio": 60.24,
+  "precio": 60.23,
   "precio_c": 2215,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Nj2c2VZNL._SX700_.jpg"
@@ -15478,8 +15472,7 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "14",
-   "15"
+   "14"
   ],
   "categoria": "Casuales"
  },
@@ -15546,8 +15539,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Authentic Wide",
   "genero": "Hombre",
-  "precio": 61.98,
-  "precio_c": 2279,
+  "precio": 62.09,
+  "precio_c": 2283,
   "fotos": [
    "https://m.media-amazon.com/images/I/61D8ut6QWdL._SX700_.jpg"
   ],
@@ -15951,8 +15944,8 @@ var ZAPATOS = [
   "marca": "Brooks",
   "nombre": "Ghost Max SE",
   "genero": "Mujer",
-  "precio": 128.9,
-  "precio_c": 4740,
+  "precio": 128.72,
+  "precio_c": 4734,
   "fotos": [
    "https://m.media-amazon.com/images/I/71iiChh+kbL._SX700_.jpg"
   ],
@@ -16214,7 +16207,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "10",
    "10.5",
@@ -16248,8 +16240,7 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
-   "9.5"
+   "8.5"
   ],
   "categoria": "Casuales"
  },
@@ -16258,8 +16249,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Air Max 270",
   "genero": "Mujer",
-  "precio": 137.6,
-  "precio_c": 5060,
+  "precio": 129.05,
+  "precio_c": 4746,
   "fotos": [
    "https://m.media-amazon.com/images/I/71epJgCL4sL._SX700_.jpg"
   ],
@@ -16274,6 +16265,7 @@ var ZAPATOS = [
    "5.5",
    "6.5",
    "7",
+   "7.5",
    "8.5",
    "10.5",
    "12"
@@ -16462,7 +16454,6 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "6.5",
-   "8.5",
    "11.5",
    "13.5",
    "14.5",
@@ -16575,8 +16566,8 @@ var ZAPATOS = [
   "marca": "Birkenstock",
   "nombre": "Boston Clog Rivets - Suede",
   "genero": "Mujer",
-  "precio": 141.35,
-  "precio_c": 5198,
+  "precio": 122.57,
+  "precio_c": 4507,
   "fotos": [
    "https://m.media-amazon.com/images/I/71vh+-r8SBL._SX700_.jpg"
   ],
@@ -16918,8 +16909,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Air Max 270 (Big Kid)",
   "genero": "Niños",
-  "precio": 115.11,
-  "precio_c": 4233,
+  "precio": 117.25,
+  "precio_c": 4312,
   "fotos": [
    "https://m.media-amazon.com/images/I/71+N13MEx0S._SX700_.jpg"
   ],
@@ -16956,7 +16947,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "5",
    "6",
    "6.5",
    "7"
@@ -16968,8 +16958,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "740 Bungee Lace (Little Kid)",
   "genero": "Niños",
-  "precio": 75.38,
-  "precio_c": 2772,
+  "precio": 75.41,
+  "precio_c": 2773,
   "fotos": [
    "https://m.media-amazon.com/images/I/81QR6g3WijL._SX700_.jpg"
   ],
@@ -17051,8 +17041,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Star Runner 5 (Little Kid)",
   "genero": "Niños",
-  "precio": 61.46,
-  "precio_c": 2260,
+  "precio": 61.68,
+  "precio_c": 2268,
   "fotos": [
    "https://m.media-amazon.com/images/I/71n3uo5sGNL._SX700_.jpg"
   ],
@@ -17083,7 +17073,7 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "Rave Run Hook-And-Loop (Infant/Toddler)",
   "genero": "Niños",
-  "precio": 51.9,
+  "precio": 51.92,
   "precio_c": 1909,
   "fotos": [
    "https://m.media-amazon.com/images/I/81pGmLCmMwL._SX700_.jpg"
@@ -17292,8 +17282,8 @@ var ZAPATOS = [
   "marca": "Saucony",
   "nombre": "Cohesion TR14 LTT Trail Running Shoes (Little Kid/Big Kid)",
   "genero": "Niños",
-  "precio": 59.2,
-  "precio_c": 2177,
+  "precio": 59.22,
+  "precio_c": 2178,
   "fotos": [
    "https://m.media-amazon.com/images/I/71RbjGtApOL._SX700_.jpg"
   ],
@@ -17349,8 +17339,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "Rave Run v2 Bungee Lace with Top Strap (Little Kid/Big Kid)",
   "genero": "Niños",
-  "precio": 57.82,
-  "precio_c": 2126,
+  "precio": 57.91,
+  "precio_c": 2130,
   "fotos": [
    "https://m.media-amazon.com/images/I/617BLEjDVkL._SX700_.jpg"
   ],
@@ -17476,8 +17466,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Air Max 270 (Little Kid)",
   "genero": "Niños",
-  "precio": 133.34,
-  "precio_c": 4903,
+  "precio": 132.88,
+  "precio_c": 4887,
   "fotos": [
    "https://m.media-amazon.com/images/I/61qXzEG-bvL._SX700_.jpg"
   ],
@@ -18325,8 +18315,8 @@ var ZAPATOS = [
   "marca": "Salomon",
   "nombre": "Salomon Aero Blaze 3 GRVL — Black",
   "genero": "Mujer",
-  "precio": 115.11,
-  "precio_c": 4233,
+  "precio": 113.12,
+  "precio_c": 4160,
   "fotos": [
    "https://m.media-amazon.com/images/I/81FzIeL3INL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81hsVrFtpIL._AC_SX1024_.jpg",
@@ -18770,7 +18760,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-17"
   ],
   "tallas": [
-   "6.5",
    "10",
    "10.5",
    "11"
@@ -18998,8 +18987,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8.5",
-   "10",
-   "11.5"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -19318,8 +19306,7 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13.5",
-   "1",
-   "2"
+   "1"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -22237,8 +22224,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Kore City Walk EZ Moccasin Toe Lace-Up Lightweight Easy-On Easy-Off Oxford",
   "genero": "Hombre",
-  "precio": 69.48,
-  "precio_c": 2555,
+  "precio": 69.43,
+  "precio_c": 2553,
   "fotos": [
    "https://m.media-amazon.com/images/I/71H-wIA9OZL._AC_SX500_.jpg"
   ],
@@ -22389,8 +22376,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Griff Plain Toe Oxford Lightweight and Comfortable for all Occasions Suede Lace-Up",
   "genero": "Hombre",
-  "precio": 74.35,
-  "precio_c": 2734,
+  "precio": 68.99,
+  "precio_c": 2537,
   "fotos": [
    "https://m.media-amazon.com/images/I/71jP0y7oT1L._AC_SX500_.jpg"
   ],
@@ -22453,8 +22440,8 @@ var ZAPATOS = [
   "marca": "Kenneth Cole",
   "nombre": "Kenneth Cole Nio Wing Lace Up Oxford",
   "genero": "Hombre",
-  "precio": 75.91,
-  "precio_c": 2792,
+  "precio": 76.15,
+  "precio_c": 2800,
   "fotos": [
    "https://m.media-amazon.com/images/I/61iyCjl2bTL._AC_SX500_.jpg"
   ],
@@ -22482,8 +22469,8 @@ var ZAPATOS = [
   "marca": "Marc Joseph New York",
   "nombre": "Marc Joseph New York Monaco Loafer",
   "genero": "Hombre",
-  "precio": 76.5,
-  "precio_c": 2813,
+  "precio": 78.59,
+  "precio_c": 2890,
   "fotos": [
    "https://m.media-amazon.com/images/I/61a04dsRMeL._AC_SX500_.jpg"
   ],
@@ -22794,8 +22781,8 @@ var ZAPATOS = [
   "marca": "Dr. Scholl's",
   "nombre": "Dr. Scholl's Stuart Slip-On Derby Shoes",
   "genero": "Hombre",
-  "precio": 85.06,
-  "precio_c": 3128,
+  "precio": 81.53,
+  "precio_c": 2998,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Zn-eqsoXL._AC_SX500_.jpg"
   ],
@@ -22821,8 +22808,8 @@ var ZAPATOS = [
   "marca": "Clarks",
   "nombre": "Clarks Brantin Loafer",
   "genero": "Hombre",
-  "precio": 90.86,
-  "precio_c": 3341,
+  "precio": 85.5,
+  "precio_c": 3144,
   "fotos": [
    "https://m.media-amazon.com/images/I/71-W6ZxGGlL._AC_SX500_.jpg"
   ],
@@ -23108,7 +23095,6 @@ var ZAPATOS = [
    "9.5",
    "10",
    "11.5",
-   "12",
    "13"
   ],
   "categoria": "Formales"
@@ -23441,8 +23427,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Renegade Moc Toe Penny Loafer",
   "genero": "Hombre",
-  "precio": 106.78,
-  "precio_c": 3927,
+  "precio": 106.74,
+  "precio_c": 3925,
   "fotos": [
    "https://m.media-amazon.com/images/I/71y2bZBJ8uL._AC_SX500_.jpg"
   ],
@@ -23600,8 +23586,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Jackson Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 106.53,
-  "precio_c": 3918,
+  "precio": 106.51,
+  "precio_c": 3917,
   "fotos": [
    "https://m.media-amazon.com/images/I/61klxsgzVKL._AC_SX500_.jpg"
   ],
@@ -23713,8 +23699,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Go-To Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 107.55,
-  "precio_c": 3955,
+  "precio": 107.52,
+  "precio_c": 3954,
   "fotos": [
    "https://m.media-amazon.com/images/I/71U2juMOylL._AC_SX500_.jpg"
   ],
@@ -23910,8 +23896,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Otto Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 80.73,
-  "precio_c": 2969,
+  "precio": 80.75,
+  "precio_c": 2970,
   "fotos": [
    "https://m.media-amazon.com/images/I/71tIE-sfFXL._AC_SX500_.jpg"
   ],
@@ -24272,8 +24258,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Kore Ez Icon Moccasin Toe Slip-On Easy-On Easy-Off Dress Casual Shoe Loafer",
   "genero": "Hombre",
-  "precio": 106.51,
-  "precio_c": 3917,
+  "precio": 91.96,
+  "precio_c": 3382,
   "fotos": [
    "https://m.media-amazon.com/images/I/613xPJ2-ToL._AC_SX500_.jpg"
   ],
@@ -24305,8 +24291,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Kore Pro Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 101.13,
-  "precio_c": 3719,
+  "precio": 98.48,
+  "precio_c": 3622,
   "fotos": [
    "https://m.media-amazon.com/images/I/61tjx8OiDoL._AC_SX500_.jpg"
   ],
@@ -24373,8 +24359,8 @@ var ZAPATOS = [
   "marca": "Sperry",
   "nombre": "Sperry Davenport Venetian",
   "genero": "Hombre",
-  "precio": 96.34,
-  "precio_c": 3543,
+  "precio": 96.53,
+  "precio_c": 3550,
   "fotos": [
    "https://m.media-amazon.com/images/I/61BQXUZDwWL._AC_SX500_.jpg"
   ],
@@ -24474,8 +24460,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Grand 4-Eye Loafers",
   "genero": "Hombre",
-  "precio": 98.72,
-  "precio_c": 3630,
+  "precio": 98.73,
+  "precio_c": 3631,
   "fotos": [
    "https://m.media-amazon.com/images/I/61F6ekqqfhL._AC_SX500_.jpg"
   ],
@@ -24525,8 +24511,8 @@ var ZAPATOS = [
   "marca": "Deer Stags",
   "nombre": "Deer Stags Walkmaster Plain Toe Oxford",
   "genero": "Hombre",
-  "precio": 111.87,
-  "precio_c": 4114,
+  "precio": 111.9,
+  "precio_c": 4115,
   "fotos": [
    "https://m.media-amazon.com/images/I/71tqTNfeQtL._AC_SX500_.jpg"
   ],
@@ -24682,6 +24668,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
+   "10.5",
    "11",
    "11.5",
    "12",
@@ -24768,8 +24755,7 @@ var ZAPATOS = [
    "8",
    "9",
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "categoria": "Formales"
  },
@@ -25156,8 +25142,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "8.5",
-   "9.5"
+   "8.5"
   ],
   "categoria": "Casuales"
  },
@@ -25743,7 +25728,6 @@ var ZAPATOS = [
    "10.5",
    "11.5",
    "13",
-   "14",
    "15"
   ],
   "categoria": "Casuales"
@@ -25983,7 +25967,6 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "8",
    "9",
    "11",
    "12",
@@ -26158,8 +26141,8 @@ var ZAPATOS = [
   "marca": "Calvin Klein",
   "nombre": "Calvin Klein Roon",
   "genero": "Hombre",
-  "precio": 50.43,
-  "precio_c": 1855,
+  "precio": 50.54,
+  "precio_c": 1859,
   "fotos": [
    "https://m.media-amazon.com/images/I/71kr0mLjlsL._AC_SX500_.jpg"
   ],
@@ -27926,8 +27909,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "11.5",
-   "13",
-   "15"
+   "13"
   ],
   "categoria": "Elegantes"
  },
@@ -28324,8 +28306,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Tarango Modified Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 130.36,
-  "precio_c": 4794,
+  "precio": 130.47,
+  "precio_c": 4798,
   "fotos": [
    "https://m.media-amazon.com/images/I/71S2wQoKXNL._AC_SX500_.jpg"
   ],
@@ -28693,8 +28675,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Corbetta Cap Toe Oxford",
   "genero": "Hombre",
-  "precio": 158.4,
-  "precio_c": 5825,
+  "precio": 158.33,
+  "precio_c": 5822,
   "fotos": [
    "https://m.media-amazon.com/images/I/61rSvxJ4QzL._AC_SX500_.jpg"
   ],
@@ -28926,8 +28908,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Zerogrand Remastered Stitchlite Wingtip Oxford",
   "genero": "Hombre",
-  "precio": 152.64,
-  "precio_c": 5613,
+  "precio": 127.48,
+  "precio_c": 4688,
   "fotos": [
    "https://m.media-amazon.com/images/I/81oVyOZtyuL._AC_SX500_.jpg"
   ],
@@ -29377,8 +29359,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Ledley Grand Cap Toe Oxfords",
   "genero": "Hombre",
-  "precio": 190.84,
-  "precio_c": 7018,
+  "precio": 190.89,
+  "precio_c": 7020,
   "fotos": [
    "https://m.media-amazon.com/images/I/71VSrVWyhyL._AC_SX500_.jpg"
   ],
@@ -30850,8 +30832,8 @@ var ZAPATOS = [
   "marca": "Dr. Scholl's",
   "nombre": "Dr. Scholl's August Lace-up Short Boots",
   "genero": "Hombre",
-  "precio": 76.32,
-  "precio_c": 2807,
+  "precio": 74.34,
+  "precio_c": 2734,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Fd4fpe-cL._AC_SX500_.jpg"
   ],
@@ -31064,8 +31046,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Trail Mix Plain Toe Chukka Boot",
   "genero": "Hombre",
-  "precio": 98.23,
-  "precio_c": 3612,
+  "precio": 98.25,
+  "precio_c": 3613,
   "fotos": [
    "https://m.media-amazon.com/images/I/61XW1CKJk3L._AC_SX500_.jpg"
   ],
@@ -32117,8 +32099,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Launch Plain Toe Chukka Boots",
   "genero": "Hombre",
-  "precio": 108.1,
-  "precio_c": 3975,
+  "precio": 108.07,
+  "precio_c": 3974,
   "fotos": [
    "https://m.media-amazon.com/images/I/71iwI-WUFVL._AC_SX500_.jpg"
   ],
@@ -32243,8 +32225,8 @@ var ZAPATOS = [
   "marca": "Clarks",
   "nombre": "Clarks Wallaston Boot",
   "genero": "Hombre",
-  "precio": 112.96,
-  "precio_c": 4154,
+  "precio": 106.49,
+  "precio_c": 3916,
   "fotos": [
    "https://m.media-amazon.com/images/I/71PT7fZL1OL._AC_SX500_.jpg"
   ],
@@ -32714,8 +32696,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
-   "13"
+   "8"
   ],
   "categoria": "Botas"
  },
@@ -33047,8 +33028,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Hightrail Waterproof Hiking Boots",
   "genero": "Hombre",
-  "precio": 130.12,
-  "precio_c": 4785,
+  "precio": 129.98,
+  "precio_c": 4780,
   "fotos": [
    "https://m.media-amazon.com/images/I/71t3TEUxbpL._AC_SX500_.jpg"
   ],
@@ -33323,7 +33304,6 @@ var ZAPATOS = [
    "5",
    "6",
    "7",
-   "13",
    "18"
   ],
   "categoria": "Chanclas"
@@ -33775,8 +33755,8 @@ var ZAPATOS = [
   "marca": "Dockers",
   "nombre": "Dockers Shorewood Fisherman Sandal",
   "genero": "Hombre",
-  "precio": 48.53,
-  "precio_c": 1785,
+  "precio": 48.6,
+  "precio_c": 1787,
   "fotos": [
    "https://m.media-amazon.com/images/I/71uEOntncyL._AC_SX500_.jpg"
   ],
@@ -34136,8 +34116,8 @@ var ZAPATOS = [
   "marca": "Reef",
   "nombre": "Reef Fanning Slide H20",
   "genero": "Hombre",
-  "precio": 50.2,
-  "precio_c": 1846,
+  "precio": 49.81,
+  "precio_c": 1832,
   "fotos": [
    "https://m.media-amazon.com/images/I/71yPDuAHF8L._AC_SX500_.jpg"
   ],
@@ -34374,8 +34354,7 @@ var ZAPATOS = [
   "tallas": [
    "4",
    "6",
-   "8",
-   "13"
+   "8"
   ],
   "categoria": "Chanclas"
  },
@@ -34428,8 +34407,8 @@ var ZAPATOS = [
   "marca": "Nunn Bush",
   "nombre": "Nunn Bush Huck Sport Closed Toe Fisherman Sandal",
   "genero": "Hombre",
-  "precio": 58.18,
-  "precio_c": 2140,
+  "precio": 58.05,
+  "precio_c": 2135,
   "fotos": [
    "https://m.media-amazon.com/images/I/71BytqtOXyL._AC_SX500_.jpg"
   ],
@@ -34709,8 +34688,7 @@ var ZAPATOS = [
    "7.5",
    "8.5",
    "9.5",
-   "10.5",
-   "11.5"
+   "10.5"
   ],
   "categoria": "Chanclas"
  },
@@ -34733,7 +34711,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "9",
    "12",
    "13"
   ],
@@ -34788,8 +34765,8 @@ var ZAPATOS = [
   "marca": "Marc Joseph New York",
   "nombre": "Marc Joseph New York Roman Court Sandals",
   "genero": "Hombre",
-  "precio": 75.71,
-  "precio_c": 2784,
+  "precio": 75.64,
+  "precio_c": 2782,
   "fotos": [
    "https://m.media-amazon.com/images/I/611Iw2JIfoL._AC_SX500_.jpg"
   ],
@@ -35153,8 +35130,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Adichill Golf Mules",
   "genero": "Hombre",
-  "precio": 103.92,
-  "precio_c": 3822,
+  "precio": 105.26,
+  "precio_c": 3871,
   "fotos": [
    "https://m.media-amazon.com/images/I/71K8ObgoGUL._AC_SX500_.jpg"
   ],
@@ -35196,7 +35173,6 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "7",
-   "8",
    "9"
   ],
   "categoria": "Chanclas"
@@ -35616,6 +35592,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "8",
+   "9",
    "12"
   ],
   "categoria": "Chanclas"
@@ -35683,8 +35660,8 @@ var ZAPATOS = [
   "marca": "Stacy Adams",
   "nombre": "Stacy Adams Calderon City Sandal",
   "genero": "Hombre",
-  "precio": 66.83,
-  "precio_c": 2458,
+  "precio": 66.72,
+  "precio_c": 2454,
   "fotos": [
    "https://m.media-amazon.com/images/I/61gXlNC1NfL._AC_SX500_.jpg"
   ],
@@ -35758,8 +35735,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "PUMA Ultra 5 Pro Firm/Artificial Ground Soccer Cleats",
   "genero": "Hombre",
-  "precio": 94.72,
-  "precio_c": 3483,
+  "precio": 76.48,
+  "precio_c": 2812,
   "fotos": [
    "https://m.media-amazon.com/images/I/71sjXlo9gsL._AC_SX500_.jpg"
   ],
@@ -39616,8 +39593,7 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
-   "5",
-   "5.5"
+   "5"
   ],
   "categoria": "Deportivos"
  },
@@ -39693,7 +39669,6 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
-   "7.5",
    "9.5"
   ],
   "categoria": "Deportivos"
@@ -39748,7 +39723,6 @@ var ZAPATOS = [
    "6",
    "6.5",
    "7.5",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -39898,8 +39872,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Surge 5 Running Shoes — Gray",
   "genero": "Mujer",
-  "precio": 62.28,
-  "precio_c": 2290,
+  "precio": 58.8,
+  "precio_c": 2162,
   "fotos": [
    "https://m.media-amazon.com/images/I/71F8Zeiv-xL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Hi7fb6XaL._AC_SX1024_.jpg",
@@ -40108,8 +40082,8 @@ var ZAPATOS = [
   "marca": "SKECHERS",
   "nombre": "Go Run Consistent Mapleton — Neutral",
   "genero": "Mujer",
-  "precio": 75.67,
-  "precio_c": 2783,
+  "precio": 77.0,
+  "precio_c": 2832,
   "fotos": [
    "https://m.media-amazon.com/images/I/7136A0DpABL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71NTtMoz4TL._AC_SX1024_.jpg",
@@ -40444,8 +40418,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Grand Court — Black",
   "genero": "Mujer",
-  "precio": 74.4,
-  "precio_c": 2736,
+  "precio": 62.51,
+  "precio_c": 2299,
   "fotos": [
    "https://m.media-amazon.com/images/I/71x0MXkshyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/710VBhrEtmL._AC_SX1024_.jpg",
@@ -40559,7 +40533,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
-   "8.5",
    "9.5"
   ],
   "categoria": "Deportivos"
@@ -40634,8 +40607,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Grand Court Low Shoes — White",
   "genero": "Mujer",
-  "precio": 78.32,
-  "precio_c": 2880,
+  "precio": 70.33,
+  "precio_c": 2586,
   "fotos": [
    "https://m.media-amazon.com/images/I/71QrUx3TjyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Sd4NNTVTL._AC_SX1024_.jpg",
@@ -40686,6 +40659,7 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
+   "7",
    "8",
    "9",
    "9.5",
@@ -41889,8 +41863,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "Shibusa — Black",
   "genero": "Mujer",
-  "precio": 48.6,
-  "precio_c": 1787,
+  "precio": 47.53,
+  "precio_c": 1748,
   "fotos": [
    "https://m.media-amazon.com/images/I/61VJbgydJOL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61vnRCGEmTL._AC_SX1024_.jpg",
@@ -41933,11 +41907,11 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "05.0",
-   "05.5",
-   "06.0",
-   "06.5",
-   "10.5"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7"
   ],
   "categoria": "Casuales"
  },
@@ -41962,17 +41936,17 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "05.0",
-   "05.5",
-   "06.0",
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -41997,16 +41971,16 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "05.5",
-   "06.0",
-   "07.0",
-   "06.5",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0"
+   "5.5",
+   "6",
+   "7",
+   "6.5",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -42523,8 +42497,7 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "7.5",
-   "8.5"
+   "7.5"
   ],
   "categoria": "Casuales"
  },
@@ -44979,6 +44952,7 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "6",
+   "8.5",
    "9",
    "10"
   ],
@@ -45138,8 +45112,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Saffron Tan Brown Suedette Knee High Biker Boot",
   "genero": "Mujer",
-  "precio": 72.49,
-  "precio_c": 2666,
+  "precio": 89.36,
+  "precio_c": 3286,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SAFFRONCHOCOLATE0074.jpg?v=1795520658",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SAFFRONCHOCOLATE0077.jpg?v=1795180033",
@@ -45216,7 +45190,10 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "5.5"
+   "5.5",
+   "6",
+   "6.5",
+   "7"
   ],
   "categoria": "Botines"
  },
@@ -46847,8 +46824,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Ellen Brown Suedette Over the Knee Boot",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ELLENBROWN0025.jpg?v=1795520199",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ELLENBROWN0029.jpg?v=1795179986",
@@ -46877,8 +46854,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Madagascar Brown Suede Knee High Pointy Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MadagascaBrown-1.jpg?v=1791384592",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MadagascaBrown-2.jpg?v=1791384592",
@@ -46907,8 +46884,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Madagascar Zebra Print Knee High Pointy Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MadagascarZebra-1.jpg?v=1791384596",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MadagascarZebra-3.jpg?v=1791384596",
@@ -46935,8 +46912,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Bordeaux Chocolate Suede Slouchy Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BordeauxBrown-1.jpg?v=1791383987",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BordeauxBrown-2.jpg?v=1791383987",
@@ -46965,8 +46942,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Helena Black Wedge Pointed Knee High Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/HELENABLACK-1_3af3615d-e7c6-4c84-9163-26a06c3c5dbd.jpg?v=1791382030",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/HELENABLACK-2_0c243f53-6ad9-4f85-b999-e356e59aa50a.jpg?v=1791382031",
@@ -46995,8 +46972,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Rooftop Taupe Faux Suede Vintage Knee High Biker Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ROOFTOPTAUPE-1.jpg?v=1783429962",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ROOFTOPTAUPE-2.jpg?v=1783429962",
@@ -47022,8 +46999,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Ellen Black Suedette Pointed Toe Over the Knee Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ELLEN-1.jpg?v=1761208773",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ELLENBLACKSUEDETTE-1.jpg?v=1762174593",
@@ -47047,8 +47024,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Maison Black Pu Knee High Block Heeled Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MAISONBLACKPU-1_a72a093c-e1b8-4de7-a487-634c57655c39.jpg?v=1762515539",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MaisonBlack-2.jpg?v=1764674668",
@@ -47077,8 +47054,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Fifth Ave Black Pu Slouchy Mid Heel Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FIFTHAVENUEBLACK-1.jpg?v=1761305461",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FIFTHAVENUEBLACK-2.jpg?v=1761305461",
@@ -47107,8 +47084,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Jenny Black Curved Heel Knee High Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JENNYBLACK-1.jpg?v=1760385239",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JENNYBLACK.jpg?v=1762176030",
@@ -47135,8 +47112,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Fifth Ave Off White Pu Slouchy Mid Heel Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FIFTHAVENUEWHITE-1.jpg?v=1760384299",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/FIFTHAVENUEWHITE-2.jpg?v=1760384300",
@@ -47162,8 +47139,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK La Dolce Vita Slate Grey Rouched Kitten Heel Knee High Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LADOLCEVITASLATEGREY-1_db1c0574-17a3-495f-bc49-f1350e9eeee0.jpg?v=1759842649",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LADOLCEVITASLATEGREY-2_f6142ddb-1e02-45bf-884b-c1d587a0b2cd.jpg?v=1759842649",
@@ -47189,8 +47166,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK La Dolce Vita Taupe Ruched Kitten Heel Knee High Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LADOLCEVITATAUPE-1.jpg?v=1757601212",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LADOLCEVITATAUPE-2.jpg?v=1757601212",
@@ -47216,8 +47193,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK River Black Double Buckle Detail Pu High Knee Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RIVERBLACK-1_a4875338-87a5-4551-b4bc-a267fe26b40f.jpg?v=1756981635",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RiverBlack-2_3c684530-8465-4f35-9754-d39ea9c616c0.jpg?v=1764674783",
@@ -47246,8 +47223,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Boomer Brown Suedette Pointed Toe Knee High Mid Heel Boots",
   "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
+  "precio": 90.44,
+  "precio_c": 3326,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BOOMERBROWN-1.jpg?v=1756818084",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BOOMERBROWN-2.jpg?v=1756818083",
@@ -47430,7 +47407,15 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "8.5"
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "10",
+   "9"
   ],
   "categoria": "Botines"
  },
@@ -47456,7 +47441,10 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
+   "6",
    "6.5",
+   "7",
+   "7.5",
    "8",
    "8.5",
    "9",
@@ -47502,8 +47490,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Wifey Black Knee High Pointed Heel Boot",
   "genero": "Mujer",
-  "precio": 78.93,
-  "precio_c": 2903,
+  "precio": 99.02,
+  "precio_c": 3641,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/WifeyBlack-1.jpg?v=1791384970",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/WifeyBlack-2.jpg?v=1791384969",
@@ -47532,8 +47520,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Stan Brown Suedette Wide Shaft Knee High Boots",
   "genero": "Mujer",
-  "precio": 78.93,
-  "precio_c": 2903,
+  "precio": 99.02,
+  "precio_c": 3641,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/StarBrown-1.jpg?v=1791386709",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/StarBrown-2.jpg?v=1791386710",
@@ -47562,8 +47550,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Stan Black Extreme Wide Shaft Knee High Boots",
   "genero": "Mujer",
-  "precio": 78.93,
-  "precio_c": 2903,
+  "precio": 99.02,
+  "precio_c": 3641,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/StarBlack-1.jpg?v=1791386732",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/StarBlack-2.jpg?v=1791386732",
@@ -47592,8 +47580,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Andi Black Knee high Chunky Sole Boots",
   "genero": "Mujer",
-  "precio": 78.93,
-  "precio_c": 2903,
+  "precio": 99.02,
+  "precio_c": 3641,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ANDI-1.jpg?v=1761831282",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ANDIBLACK-1.jpg?v=1761831282",
@@ -47620,8 +47608,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Apology Wide Fit Black Pu Knee High Block Heel Boots",
   "genero": "Mujer",
-  "precio": 78.93,
-  "precio_c": 2903,
+  "precio": 99.02,
+  "precio_c": 3641,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/APOLOGYMATT-1_99c882e4-8b0a-465b-8896-3ab66bebdc6c.jpg?v=1761305139",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/APOLOGYMATT-5.jpg?v=1761305139",
@@ -47699,8 +47687,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Yara Black Pu Barely There Mid Stiletto Heels",
   "genero": "Mujer",
-  "precio": 41.39,
-  "precio_c": 1522,
+  "precio": 42.17,
+  "precio_c": 1551,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A9672.jpg?v=1704468725",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/771A9671_1818d309-a78f-4933-8cfc-5e44895ae885.jpg?v=1704468725",
@@ -47740,6 +47728,9 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
+   "6",
+   "6.5",
+   "8",
    "8.5",
    "9",
    "10"
@@ -47984,8 +47975,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Evermore Gold Cracked Pu Thong Low Flared Heels",
   "genero": "Mujer",
-  "precio": 43.53,
-  "precio_c": 1601,
+  "precio": 45.39,
+  "precio_c": 1669,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EVERMOREGOLD_1.jpg?v=1737032637",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EVERMOREGOLD_2.jpg?v=1737032637",
@@ -48015,8 +48006,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Ark Red Spaghetti Strap Toe Post Mid Heels",
   "genero": "Mujer",
-  "precio": 43.53,
-  "precio_c": 1601,
+  "precio": 45.39,
+  "precio_c": 1669,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ARKRED_1.jpg?v=1717602568",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ARKRED_2.jpg?v=1717602569",
@@ -48043,8 +48034,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Babe Silver Mirror Pu Lace Up Strappy Square Toe Barley There Thin Block High Heels",
   "genero": "Mujer",
-  "precio": 43.53,
-  "precio_c": 1601,
+  "precio": 45.39,
+  "precio_c": 1669,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BABE_1.jpg?v=1715271212",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BABE_2.jpg?v=1715271212",
@@ -48068,8 +48059,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Chaos Gold Pu Square Toe Strappy Barely There Stiletto Heels",
   "genero": "Mujer",
-  "precio": 43.53,
-  "precio_c": 1601,
+  "precio": 45.39,
+  "precio_c": 1669,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/products/771A0898.jpg?v=1659093909",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/products/771A0897.jpg?v=1659093909",
@@ -48192,8 +48183,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Melys Black Pu Pointed Toe Cross Strap Mid Heels",
   "genero": "Mujer",
-  "precio": 44.61,
-  "precio_c": 1640,
+  "precio": 47.54,
+  "precio_c": 1748,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MELYSBLACK_1.jpg?v=1737033024",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MELYSBLACK_2.jpg?v=1737033023",
@@ -48217,8 +48208,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Irisa Cracked Black Lace Up Strappy Mid Heels",
   "genero": "Mujer",
-  "precio": 44.61,
-  "precio_c": 1640,
+  "precio": 47.54,
+  "precio_c": 1748,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/IRISABLACK_4.jpg?v=1726735943",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/IRISABLACK_1.jpg?v=1726735943",
@@ -48242,8 +48233,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Geri Nude Patent Barely There Square Toe Block Heels",
   "genero": "Mujer",
-  "precio": 44.61,
-  "precio_c": 1640,
+  "precio": 47.54,
+  "precio_c": 1748,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GERINUDEPAINT_2.jpg?v=1694422022",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/GERINUDEPAINT_7.jpg?v=1694422022",
@@ -48359,8 +48350,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Cameron Bronze Metallic Strappy Toe Post Mid Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CAMERONBRONZE.jpg?v=1724337213",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CAMERONBRONZE_1.jpg?v=1724337214",
@@ -48414,8 +48405,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Vix Black Patent Flower Detail Mule Mid Heel",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/VIX-BLACK-1.jpg?v=1749208717",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/VIX-BLACK-2.jpg?v=1749208716",
@@ -48438,8 +48429,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Selene Burgundy Patent Curved Heels Barely There",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SELENEBURGUDY-1.jpg?v=1758031724",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SELENEBURGUNDY-1.jpg?v=1762177419",
@@ -48463,8 +48454,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Robin White Strappy Square Toe Mid Block Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ROBINWHITE-1_a020d57c-32cf-4b26-9f55-3f9afef16af4.jpg?v=1761209835",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ROBINWHITE-2_89ca02c7-ba6a-4e28-b10c-0f237cc2610b.jpg?v=1761209835",
@@ -48488,8 +48479,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Mawu Red Pu Strappy Barely There Mid Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MAWURED_2.jpg?v=1743171252",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MAWURED_3.jpg?v=1743171252",
@@ -48513,8 +48504,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Shibuya Black Snake Texture Pu Square Toe Lace Up Low Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SHIBUYA-BLACK-30.jpg?v=1746023334",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SHIBUYA-BLACK-40.jpg?v=1746023334",
@@ -48538,8 +48529,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Natalya Black Barely There Mid Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/NATALYABLACK-1.jpg?v=1760387094",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/NATALYABLACK-2.jpg?v=1760387094",
@@ -48569,8 +48560,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Bree Black Patent Barely There Square Toe Mid Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BREEBLACK.jpg?v=1739376485",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BREEBLACK_1.jpg?v=1739376485",
@@ -48594,8 +48585,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Bree Chocolate Pu Barely There Square Toe Mid Stiletto Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BREECHOCOLATE-1.jpg?v=1762864577",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BREECHOCOLATE-2.jpg?v=1762864577",
@@ -48619,8 +48610,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Natalya Silver Barely There Square Toe Stiletto Mid Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/NATALYASILVERMETPU-1.jpg?v=1760387228",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/NATALYASILVERMETPU-2.jpg?v=1760387228",
@@ -48650,8 +48641,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Trendsetter Silver Knot Detail Flare Platform Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TRENDSETTERSILV_1.jpg?v=1711466522",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TRENDSETTERSILV_2.jpg?v=1711466522",
@@ -48676,8 +48667,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Robin Bronze Strappy Square Toe Mid Block Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ROBINBRONZE_1.jpg?v=1710257567",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/ROBINBRONZE_2.jpg?v=1710257567",
@@ -48701,8 +48692,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Inka Silver Mirror Perspex Round Toe Flat Block Heels",
   "genero": "Mujer",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 50.76,
+  "precio_c": 1867,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/products/IMG_1182.jpg?v=1677771593",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/products/IMG_1183.jpg?v=1677771593",
@@ -48762,8 +48753,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Riven Olive Strappy Court High Heel",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RIVEROLIVE-1.jpg?v=1791384767",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/RIVEROLIVE-2.jpg?v=1791384768",
@@ -48790,8 +48781,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Extra Leopard Slingback Court High Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EXTRALEOPARD-1.jpg?v=1762514180",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/EXTRALEOPARD-2.jpg?v=1762514182",
@@ -48821,8 +48812,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Jemma Nude Pu Diamante Barely There Barely There Stiletto Heels",
   "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
+  "precio": 58.26,
+  "precio_c": 2142,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JemmaNude3.jpg?v=1695311326",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/JemmaNude.jpg?v=1695311326",
@@ -48905,7 +48896,8 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9"
+   "9",
+   "10"
   ],
   "categoria": "Elegantes"
  },
@@ -49064,8 +49056,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Salsa Chocolate Sling Back Pointed Toe Heels",
   "genero": "Mujer",
-  "precio": 54.26,
-  "precio_c": 1995,
+  "precio": 61.48,
+  "precio_c": 2261,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SALSACHOCOLATE-1.jpg?v=1759842875",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/SALSACHOCOLATE-2.jpg?v=1759842875",
@@ -49329,9 +49321,12 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "6",
+   "6.5",
    "7",
    "7.5",
    "8",
+   "8.5",
+   "9",
    "10"
   ],
   "categoria": "Elegantes"
@@ -49341,8 +49336,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Crystal Brown Satin Platform High Heel Mule",
   "genero": "Mujer",
-  "precio": 55.33,
-  "precio_c": 2035,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CrystalBrownSatin-1.jpg?v=1791384131",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/CrystalBrownSatin-2.jpg?v=1791384131",
@@ -49371,8 +49366,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Belsa Burgundy Diamante Strappy High Heel",
   "genero": "Mujer",
-  "precio": 55.33,
-  "precio_c": 2035,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/belsaburgundy-1.jpg?v=1791383875",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/belsaburgundy-2.jpg?v=1791383876",
@@ -49400,8 +49395,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Lumi Gold Starfish Detail Tie High Heels",
   "genero": "Mujer",
-  "precio": 55.33,
-  "precio_c": 2035,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LUMIGOLD-1.jpg?v=1783430023",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LUMIGOLD-2.jpg?v=1783430024",
@@ -49428,8 +49423,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Kirsty Black Diamante Toe Detail High Heels",
   "genero": "Mujer",
-  "precio": 55.33,
-  "precio_c": 2035,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/KIRSTYBLACK-1.jpg?v=1763726386",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/Kirsty-2.jpg?v=1765290971",
@@ -49457,8 +49452,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Vain Cream & Gold Pu Barley There Pencil Stiletto High Heels",
   "genero": "Mujer",
-  "precio": 55.33,
-  "precio_c": 2035,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/VAINCREAM_1.jpg?v=1754475556",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/VAINCREAM-2.jpg?v=1754475557",
@@ -49485,8 +49480,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Mica Silver Chrome Orchid Barely There Heels",
   "genero": "Mujer",
-  "precio": 55.33,
-  "precio_c": 2035,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MICA_2.jpg?v=1730992685",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/MICA.jpg?v=1730992684",
@@ -49510,8 +49505,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Blissy Silver Multi Strap Bow Platform Heels",
   "genero": "Mujer",
-  "precio": 55.33,
-  "precio_c": 2035,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BLISSYSILVER_c892a6ea-81e2-49e6-acad-a6e20e0619a3.jpg?v=1730992601",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/BLISSYSILVER_1_adbe4f37-6c13-4aaf-8302-fa056205084a.jpg?v=1730992601",
@@ -49536,8 +49531,8 @@ var ZAPATOS = [
   "marca": "Public Desire UK",
   "nombre": "Public Desire UK Ti Amo Burgundy Padlock Detail Barely There Pointed Toe Stiletto Heels",
   "genero": "Mujer",
-  "precio": 55.33,
-  "precio_c": 2035,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TIAMOBURGENDY-1.jpg?v=1760389474",
    "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/TIAMOBURGENDY-2.jpg?v=1760389474",
@@ -49801,13 +49796,15 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
+   "5.5",
    "6",
    "6.5",
    "7",
    "7.5",
    "8",
    "8.5",
-   "9"
+   "9",
+   "10"
   ],
   "categoria": "Elegantes"
  },
@@ -49835,8 +49832,11 @@ var ZAPATOS = [
    "5.5",
    "6",
    "6.5",
+   "7",
+   "7.5",
    "8",
    "8.5",
+   "9",
    "10"
   ],
   "categoria": "Elegantes"
@@ -50016,8 +50016,8 @@ var ZAPATOS = [
   "marca": "Franco Sarto",
   "nombre": "Franco Sarto Odilia Mary Jane Shoes — Brown",
   "genero": "Mujer",
-  "precio": 107.6,
-  "precio_c": 3957,
+  "precio": 111.87,
+  "precio_c": 4114,
   "fotos": [
    "https://m.media-amazon.com/images/I/61+Aow7EgfL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61+Aow7EgfL._AC_SX1024_.jpg",
@@ -50041,8 +50041,8 @@ var ZAPATOS = [
   "marca": "FitFlop",
   "nombre": "FitFlop Delicato Metallic Mary Janes — Silver",
   "genero": "Mujer",
-  "precio": 112.46,
-  "precio_c": 4136,
+  "precio": 112.52,
+  "precio_c": 4138,
   "fotos": [
    "https://m.media-amazon.com/images/I/71JpzqV0WrL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71JpzqV0WrL._AC_SX1024_.jpg",
@@ -50187,8 +50187,8 @@ var ZAPATOS = [
   "marca": "UGG",
   "nombre": "UGG Lowmel Mules — Brown",
   "genero": "Mujer",
-  "precio": 114.72,
-  "precio_c": 4219,
+  "precio": 114.76,
+  "precio_c": 4220,
   "fotos": [
    "https://m.media-amazon.com/images/I/71AupwDtkCL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71AupwDtkCL._AC_SX1024_.jpg",
@@ -52014,8 +52014,8 @@ var ZAPATOS = [
   "marca": "Vince Camuto",
   "nombre": "Vince Camuto Fisella Cross Band Espadrille Wedge Sandals — Gold",
   "genero": "Mujer",
-  "precio": 105.65,
-  "precio_c": 3885,
+  "precio": 105.32,
+  "precio_c": 3873,
   "fotos": [
    "https://m.media-amazon.com/images/I/81MVGsYMVJL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81MVGsYMVJL._AC_SX1024_.jpg",
@@ -52421,8 +52421,8 @@ var ZAPATOS = [
   "marca": "Kate Spade New York",
   "nombre": "Kate Spade New York Leandra Espadrille Wedge Sandal — Neutral",
   "genero": "Mujer",
-  "precio": 188.41,
-  "precio_c": 6929,
+  "precio": 192.19,
+  "precio_c": 7068,
   "fotos": [
    "https://m.media-amazon.com/images/I/71y8RlyzkRL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71y8RlyzkRL._AC_SX1024_.jpg",
@@ -52581,8 +52581,8 @@ var ZAPATOS = [
   "marca": "Cinq &#224; Sept",
   "nombre": "Cinq &#224; Sept Arianna Platform Sandals — Brown",
   "genero": "Mujer",
-  "precio": 381.62,
-  "precio_c": 14034,
+  "precio": 382.24,
+  "precio_c": 14056,
   "fotos": [
    "https://m.media-amazon.com/images/I/61t2RRYnedL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61t2RRYnedL._AC_SX1024_.jpg",
@@ -56145,8 +56145,8 @@ var ZAPATOS = [
   "marca": "SOREL",
   "nombre": "SOREL Revel Ave Mary Jane — Black",
   "genero": "Mujer",
-  "precio": 111.0,
-  "precio_c": 4082,
+  "precio": 110.89,
+  "precio_c": 4078,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Xv-Pmp-SL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61Xv-Pmp-SL._AC_SX1024_.jpg",
@@ -56179,8 +56179,8 @@ var ZAPATOS = [
   "marca": "Franco Sarto",
   "nombre": "Franco Sarto L-Rainey Pump — Brown",
   "genero": "Mujer",
-  "precio": 112.57,
-  "precio_c": 4140,
+  "precio": 111.1,
+  "precio_c": 4086,
   "fotos": [
    "https://m.media-amazon.com/images/I/71MCXdbmt2L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71MCXdbmt2L._AC_SX1024_.jpg",
@@ -56279,8 +56279,8 @@ var ZAPATOS = [
   "marca": "Franco Sarto",
   "nombre": "Franco Sarto L-Racer Pump Bow Pump Shoes — Red",
   "genero": "Mujer",
-  "precio": 114.82,
-  "precio_c": 4222,
+  "precio": 115.67,
+  "precio_c": 4254,
   "fotos": [
    "https://m.media-amazon.com/images/I/61yS0pp17GL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61yS0pp17GL._AC_SX1024_.jpg",
@@ -56357,8 +56357,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "6",
-   "7"
+   "6"
   ],
   "categoria": "Formales"
  },
@@ -57581,7 +57580,6 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "9",
    "10"
   ],
   "categoria": "Chanclas"
@@ -59117,8 +59115,8 @@ var ZAPATOS = [
   "marca": "SOREL",
   "nombre": "SOREL Roam'N&#8482; Slides — Black",
   "genero": "Mujer",
-  "precio": 115.52,
-  "precio_c": 4248,
+  "precio": 115.58,
+  "precio_c": 4250,
   "fotos": [
    "https://m.media-amazon.com/images/I/71oDzKYV9YL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71oDzKYV9YL._AC_SX1024_.jpg",
@@ -59412,8 +59410,8 @@ var ZAPATOS = [
   "marca": "LifeStride",
   "nombre": "LifeStride Galleria Mule/Clog Shoes — Taupe",
   "genero": "Mujer",
-  "precio": 69.08,
-  "precio_c": 2540,
+  "precio": 67.58,
+  "precio_c": 2485,
   "fotos": [
    "https://m.media-amazon.com/images/I/71dkIcg9scL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71dkIcg9scL._AC_SX1024_.jpg",
@@ -62567,7 +62565,7 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Rolan Cap Toe Oxfords (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 61.31,
+  "precio": 61.33,
   "precio_c": 2255,
   "fotos": [
    "https://m.media-amazon.com/images/I/71fEWnzCJTL._AC_SX1024_.jpg",
@@ -62642,8 +62640,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Highland Canvas Plain Toe Oxford Jr. (Toddler/Little Kid/Big Kid) — Taupe",
   "genero": "Niños",
-  "precio": 63.01,
-  "precio_c": 2317,
+  "precio": 63.04,
+  "precio_c": 2318,
   "fotos": [
    "https://m.media-amazon.com/images/I/71pUdHRqSyL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71pUdHRqSyL._AC_SX1024_.jpg",
@@ -62904,8 +62902,8 @@ var ZAPATOS = [
   "marca": "Johnston & Murphy",
   "nombre": "Johnston & Murphy Upton Venetian (Little Kid/Big Kid) — Tan",
   "genero": "Niños",
-  "precio": 69.43,
-  "precio_c": 2553,
+  "precio": 69.45,
+  "precio_c": 2554,
   "fotos": [
    "https://m.media-amazon.com/images/I/61gxenFM-oL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61gxenFM-oL._AC_SX1024_.jpg",
@@ -65382,8 +65380,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Oliver (Toddler/Little Kid/Big Kid) — Brown",
   "genero": "Niños",
-  "precio": 48.86,
-  "precio_c": 1797,
+  "precio": 48.88,
+  "precio_c": 1798,
   "fotos": [
    "https://m.media-amazon.com/images/I/71sTr8AsKPL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71sTr8AsKPL._AC_SX1024_.jpg",
@@ -65740,8 +65738,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "PUMA Hands-Free Slip-Ins: Bounder-Brisk-Burst 403822N (Toddler) — Gray",
   "genero": "Niños",
-  "precio": 45.17,
-  "precio_c": 1661,
+  "precio": 39.93,
+  "precio_c": 1468,
   "fotos": [
    "https://m.media-amazon.com/images/I/71wmJVVBNYL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71wm84RjprL._AC_SX1024_.jpg",
@@ -71074,8 +71072,8 @@ var ZAPATOS = [
   "marca": "Merrell",
   "nombre": "Merrell Moab Speed 2 Low Waterproof (Little Kid/Big Kid) — Turquoise/Coral",
   "genero": "Niños",
-  "precio": 56.33,
-  "precio_c": 2071,
+  "precio": 48.6,
+  "precio_c": 1787,
   "fotos": [
    "https://m.media-amazon.com/images/I/510fmMobFfL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/51WmR128L-L._AC_SX1024_.jpg",
@@ -73039,8 +73037,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Cosmic Runner Light (Infant/Toddler) — Palest Purple/Persian Violet",
   "genero": "Niños",
-  "precio": 51.48,
-  "precio_c": 1893,
+  "precio": 51.42,
+  "precio_c": 1891,
   "fotos": [
    "https://m.media-amazon.com/images/I/61MtP+3EC9L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71UinONJ-RL._AC_SX1024_.jpg",
@@ -73240,8 +73238,8 @@ var ZAPATOS = [
   "marca": "Merrell",
   "nombre": "Merrell Agility Peak KDZ (Little Kid/Big Kid) — Charcoal/Pink",
   "genero": "Niños",
-  "precio": 52.47,
-  "precio_c": 1930,
+  "precio": 52.35,
+  "precio_c": 1925,
   "fotos": [
    "https://m.media-amazon.com/images/I/71FDqlziamL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71TGdqcHPnL._AC_SX1024_.jpg",
@@ -73317,9 +73315,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "5",
    "6",
-   "7",
    "9",
    "10"
   ],
@@ -73358,8 +73354,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Flex Runner 4 (Big Kid) — Black/Black/Anthracite",
   "genero": "Niños",
-  "precio": 52.92,
-  "precio_c": 1946,
+  "precio": 53.26,
+  "precio_c": 1959,
   "fotos": [
    "https://m.media-amazon.com/images/I/711+cNxuiRL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71M44+lxmmL._AC_SX1024_.jpg",
@@ -73451,8 +73447,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Flex Runner 4 (Big Kid) — Black/Black/White",
   "genero": "Niños",
-  "precio": 54.26,
-  "precio_c": 1995,
+  "precio": 54.28,
+  "precio_c": 1996,
   "fotos": [
    "https://m.media-amazon.com/images/I/711+cNxuiRL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71M44+lxmmL._AC_SX1024_.jpg",
@@ -73520,8 +73516,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Pre School Size Lockdown 8 Basketball Shoes (Little Kid) — Black/White/White",
   "genero": "Niños",
-  "precio": 58.26,
-  "precio_c": 2142,
+  "precio": 52.9,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/819KmxxY3mL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81He-Xzqx7L._AC_SX1024_.jpg",
@@ -73800,8 +73796,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver Patent (Toddler/Little Kid) — Cypress Patent/Black",
   "genero": "Niños",
-  "precio": 46.01,
-  "precio_c": 1692,
+  "precio": 50.22,
+  "precio_c": 1847,
   "fotos": [
    "https://m.media-amazon.com/images/I/610tWn6adjL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61iXzlFBFzL._AC_SX1024_.jpg",
@@ -73915,8 +73911,8 @@ var ZAPATOS = [
   "marca": "Rothy&apos;s",
   "nombre": "Rothy&apos;s Tux Bow Mary Jane (Toddler/Little Kid/Big Kid) — Kitty Cat",
   "genero": "Niños",
-  "precio": 74.35,
-  "precio_c": 2734,
+  "precio": 73.28,
+  "precio_c": 2695,
   "fotos": [
    "https://m.media-amazon.com/images/I/71JFB-Lz3WL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71FN3ATVP3L._AC_SX1024_.jpg",
@@ -73971,8 +73967,8 @@ var ZAPATOS = [
   "marca": "Rothy&apos;s",
   "nombre": "Rothy&apos;s Big Bow Mary Jane (Toddler/Little Kid/Big Kid) — Conch",
   "genero": "Niños",
-  "precio": 73.28,
-  "precio_c": 2695,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://m.media-amazon.com/images/I/71mH3DXqksL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71umDccpEHL._AC_SX1024_.jpg",
@@ -74421,8 +74417,8 @@ var ZAPATOS = [
   "marca": "Sam Edelman",
   "nombre": "Sam Edelman Maeve Michaela (Little Kid/Big Kid) — Gold 1",
   "genero": "Niños",
-  "precio": 62.52,
-  "precio_c": 2299,
+  "precio": 61.78,
+  "precio_c": 2272,
   "fotos": [
    "https://m.media-amazon.com/images/I/81m7BOGnzDL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81Q0jSD-B7L._AC_SX1024_.jpg",
@@ -76216,8 +76212,8 @@ var ZAPATOS = [
   "marca": "Naturino",
   "nombre": "Naturino Darling (Toddler/Little Kid) — Platinum 1",
   "genero": "Niños",
-  "precio": 87.67,
-  "precio_c": 3224,
+  "precio": 86.1,
+  "precio_c": 3166,
   "fotos": [
    "https://m.media-amazon.com/images/I/61MnxUKoxXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/51rtI6Z+QJL._AC_SX1024_.jpg",
@@ -76829,8 +76825,8 @@ var ZAPATOS = [
   "marca": "Mini Melissa",
   "nombre": "Mini Melissa Ultragirl Springtime (Little Kid/Big Kid) — Blue",
   "genero": "Niños",
-  "precio": 44.34,
-  "precio_c": 1631,
+  "precio": 41.64,
+  "precio_c": 1531,
   "fotos": [
    "https://m.media-amazon.com/images/I/512QZsSfY-L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/51dsa7DYV+L._AC_SX1024_.jpg",
@@ -76918,8 +76914,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver (Toddler/Little Kid) — Pink Carnation/Bright White",
   "genero": "Niños",
-  "precio": 46.75,
-  "precio_c": 1719,
+  "precio": 46.72,
+  "precio_c": 1718,
   "fotos": [
    "https://m.media-amazon.com/images/I/715XtfrxQeL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71XcV9W4BJL._AC_SX1024_.jpg",
@@ -77055,8 +77051,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Oliver (Toddler/Little Kid/Big Kid) — Brown 1",
   "genero": "Niños",
-  "precio": 48.86,
-  "precio_c": 1797,
+  "precio": 48.88,
+  "precio_c": 1798,
   "fotos": [
    "https://m.media-amazon.com/images/I/71sTr8AsKPL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81ghVco6uwL._AC_SX1024_.jpg",
@@ -77140,8 +77136,8 @@ var ZAPATOS = [
   "marca": "Nina",
   "nombre": "Nina Nicola (Toddler/Little Kid/Big Kid) — Black Smooth",
   "genero": "Niños",
-  "precio": 54.84,
-  "precio_c": 2017,
+  "precio": 54.73,
+  "precio_c": 2013,
   "fotos": [
    "https://m.media-amazon.com/images/I/61RLMpgykCL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61SZyR5l0cL._AC_SX1024_.jpg",
@@ -77252,8 +77248,8 @@ var ZAPATOS = [
   "marca": "Old Soles",
   "nombre": "Old Soles Pave Classic-T (Infant/Toddler) — Millet Pink",
   "genero": "Niños",
-  "precio": 58.05,
-  "precio_c": 2135,
+  "precio": 44.32,
+  "precio_c": 1630,
   "fotos": [
    "https://m.media-amazon.com/images/I/716uFRDR09L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71HxtBQC+pL._AC_SX1024_.jpg",
@@ -77450,8 +77446,8 @@ var ZAPATOS = [
   "marca": "Floafers",
   "nombre": "Floafers Prodigy Driver (Big Kid) — Navy Peony/Bright White",
   "genero": "Niños",
-  "precio": 58.26,
-  "precio_c": 2142,
+  "precio": 68.99,
+  "precio_c": 2537,
   "fotos": [
    "https://m.media-amazon.com/images/I/71VQ4dcA+DL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71KPWs3TNFL._AC_SX1024_.jpg",
@@ -77691,8 +77687,8 @@ var ZAPATOS = [
   "marca": "Dr. Martens",
   "nombre": "Dr. Martens Jorgie T (Toddler) — Black",
   "genero": "Niños",
-  "precio": 58.8,
-  "precio_c": 2162,
+  "precio": 48.34,
+  "precio_c": 1778,
   "fotos": [
    "https://m.media-amazon.com/images/I/71EAoqOqecL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71dWRQDtlTL._AC_SX1024_.jpg",
@@ -78070,8 +78066,8 @@ var ZAPATOS = [
   "marca": "Nina",
   "nombre": "Nina Joansie (Toddler/Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 62.55,
-  "precio_c": 2300,
+  "precio": 58.25,
+  "precio_c": 2142,
   "fotos": [
    "https://m.media-amazon.com/images/I/71RDjft7MXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61zKVf577rL._AC_SX1024_.jpg",
@@ -78310,8 +78306,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Kiko (Little Kid/Big Kid) — White",
   "genero": "Niños",
-  "precio": 65.72,
-  "precio_c": 2417,
+  "precio": 65.75,
+  "precio_c": 2418,
   "fotos": [
    "https://m.media-amazon.com/images/I/71CFA8xfFjL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71vytMyrfhL._AC_SX1024_.jpg",
@@ -78367,8 +78363,8 @@ var ZAPATOS = [
   "marca": "Merrell",
   "nombre": "Merrell Jungle Moc Leather (Toddler/Little Kid/Big Kid) — Gunsmoke",
   "genero": "Niños",
-  "precio": 59.65,
-  "precio_c": 2194,
+  "precio": 56.34,
+  "precio_c": 2072,
   "fotos": [
    "https://m.media-amazon.com/images/I/71EyozK8zXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71dkYSWXJmL._AC_SX1024_.jpg",
@@ -79184,8 +79180,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Mayson (Little Kid/Big Kid) — Denim",
   "genero": "Niños",
-  "precio": 73.26,
-  "precio_c": 2694,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://m.media-amazon.com/images/I/71DYxtc92ML._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71mZJCoqylL._AC_SX1024_.jpg",
@@ -80037,8 +80033,7 @@ var ZAPATOS = [
    "6.5",
    "7.5",
    "8",
-   "9",
-   "10"
+   "9"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -80076,8 +80071,8 @@ var ZAPATOS = [
   "marca": "Bearpaw",
   "nombre": "Bearpaw Bow Bootie (Toddler) — Chocolate",
   "genero": "Niños",
-  "precio": 31.44,
-  "precio_c": 1156,
+  "precio": 27.15,
+  "precio_c": 998,
   "fotos": [
    "https://m.media-amazon.com/images/I/81hvij24mqL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81+ApqwUkuL._AC_SX1024_.jpg",
@@ -80108,8 +80103,8 @@ var ZAPATOS = [
   "marca": "Bearpaw",
   "nombre": "Bearpaw Bow Bootie (Toddler) — Chestnut",
   "genero": "Niños",
-  "precio": 31.44,
-  "precio_c": 1156,
+  "precio": 27.15,
+  "precio_c": 998,
   "fotos": [
    "https://m.media-amazon.com/images/I/81hvij24mqL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81+ApqwUkuL._AC_SX1024_.jpg",
@@ -80219,8 +80214,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "11",
-   "13"
+   "11"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -81976,7 +81970,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "2",
    "3"
   ],
   "categoria": "Chanclas",
@@ -83612,8 +83605,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Bluey Classic Clogs (Toddler) — Bluey/Blue",
   "genero": "Niños",
-  "precio": 52.89,
-  "precio_c": 1945,
+  "precio": 47.53,
+  "precio_c": 1748,
   "fotos": [
    "https://m.media-amazon.com/images/I/71rSC5aP-HL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71KlaZgRGJL._AC_SX1024_.jpg",
@@ -83759,8 +83752,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Marbled Tie-Dye Clogs (Little Kid/Big Kid) — Aquamarine/Multi",
   "genero": "Niños",
-  "precio": 53.38,
-  "precio_c": 1963,
+  "precio": 43.93,
+  "precio_c": 1615,
   "fotos": [
    "https://m.media-amazon.com/images/I/71L6NtEcVXL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61Ph4BjPv5L._AC_SX1024_.jpg",
@@ -83786,8 +83779,8 @@ var ZAPATOS = [
   "marca": "Hey Dude",
   "nombre": "Hey Dude Wally Slipper Cozy Reindeer (Little Kid/Big Kid) — Lion Orange/Downtown Brown",
   "genero": "Niños",
-  "precio": 53.6,
-  "precio_c": 1971,
+  "precio": 53.43,
+  "precio_c": 1965,
   "fotos": [
    "https://m.media-amazon.com/images/I/8150p22QmmL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81T4wRFJFgL._AC_SX1024_.jpg",
@@ -83812,8 +83805,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Bluey Classic Clogs (Little Kid/Big Kid) — Bluey/Blue",
   "genero": "Niños",
-  "precio": 58.25,
-  "precio_c": 2142,
+  "precio": 52.89,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/81IrpzmefzL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/617qyzGgyJL._AC_SX1024_.jpg",
@@ -84310,8 +84303,8 @@ var ZAPATOS = [
   "marca": "UGG",
   "nombre": "UGG Tazzelle (Little Kid/Big Kid) — Black",
   "genero": "Niños",
-  "precio": 93.66,
-  "precio_c": 3444,
+  "precio": 94.28,
+  "precio_c": 3467,
   "fotos": [
    "https://m.media-amazon.com/images/I/61L3yjpF19L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61JUVay4apL._AC_SX1024_.jpg",
@@ -84327,7 +84320,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "13",
-   "2",
    "3"
   ],
   "categoria": "Chanclas",
@@ -84354,8 +84346,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "13",
-   "3"
+   "13"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -84365,7 +84356,7 @@ var ZAPATOS = [
   "marca": "UGG",
   "nombre": "UGG Tasman Mule (Little Kid/Big Kid) — Horizon Pink",
   "genero": "Niños",
-  "precio": 77.98,
+  "precio": 78.0,
   "precio_c": 2868,
   "fotos": [
    "https://m.media-amazon.com/images/I/71GPqXclK0L._AC_SX1024_.jpg",
@@ -84560,7 +84551,6 @@ var ZAPATOS = [
   "tallas": [
    "13",
    "1",
-   "2",
    "3"
   ],
   "categoria": "Chanclas",
@@ -85324,8 +85314,8 @@ var ZAPATOS = [
   "marca": "KEEN",
   "nombre": "KEEN Newport Boundless Sandals (Toddler/Little Kid/Big Kid) — Legion Blue/Willowherb",
   "genero": "Niños",
-  "precio": 43.11,
-  "precio_c": 1585,
+  "precio": 43.05,
+  "precio_c": 1583,
   "fotos": [
    "https://m.media-amazon.com/images/I/71zPyvwpEWL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71BNg4XBqsL._AC_SX1024_.jpg",
@@ -85710,8 +85700,8 @@ var ZAPATOS = [
   "marca": "Steve Madden",
   "nombre": "Steve Madden Mona (Little Kid/Big Kid) — Bone",
   "genero": "Niños",
-  "precio": 51.28,
-  "precio_c": 1886,
+  "precio": 50.22,
+  "precio_c": 1847,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Fz4XLD7tL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61p1Indl5PL._AC_SX1024_.jpg",
@@ -85858,8 +85848,8 @@ var ZAPATOS = [
   "marca": "Hunter",
   "nombre": "Hunter Edosa (Toddler/Little Kid) — Black",
   "genero": "Niños",
-  "precio": 52.89,
-  "precio_c": 1945,
+  "precio": 63.21,
+  "precio_c": 2324,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Fb5lKjQ-L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61X07Xtd8zL._AC_SX1024_.jpg",
@@ -86571,8 +86561,8 @@ var ZAPATOS = [
   "marca": "Merrell",
   "nombre": "Merrell Hydro Trekker (Little Kid/Big Kid) — Grey",
   "genero": "Niños",
-  "precio": 55.31,
-  "precio_c": 2034,
+  "precio": 47.54,
+  "precio_c": 1748,
   "fotos": [
    "https://m.media-amazon.com/images/I/81rf3h1DgIL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81htZAbAzLL._AC_SX1024_.jpg",
@@ -86774,8 +86764,8 @@ var ZAPATOS = [
   "marca": "Stride Rite",
   "nombre": "Stride Rite Ms. Rachel Light Up Bow Sandals (Infant/Toddler) — White",
   "genero": "Niños",
-  "precio": 49.08,
-  "precio_c": 1805,
+  "precio": 49.12,
+  "precio_c": 1806,
   "fotos": [
    "https://m.media-amazon.com/images/I/7156IkMvPjL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71b2222FTgL._AC_SX1024_.jpg",
@@ -87147,8 +87137,8 @@ var ZAPATOS = [
   "marca": "Merrell",
   "nombre": "Merrell Bare Steps Sandals (Toddler) — Lilac/Metallic",
   "genero": "Niños",
-  "precio": 49.98,
-  "precio_c": 1838,
+  "precio": 43.78,
+  "precio_c": 1610,
   "fotos": [
    "https://m.media-amazon.com/images/I/71R8pt9CNzL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71mzi8aTUBL._AC_SX1024_.jpg",
@@ -87429,7 +87419,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "5",
    "6",
    "8",
    "9",
@@ -87499,8 +87488,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Old Skool™ (Little Kid) — Nineties Multi",
   "genero": "Niños",
-  "precio": 48.13,
-  "precio_c": 1770,
+  "precio": 48.08,
+  "precio_c": 1768,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Ji78MQd5L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81GAoxZyC4L._AC_SX1024_.jpg",
