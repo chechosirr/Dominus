@@ -72961,6 +72961,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Journee Collection Talani Dress Pumps — Red"
  },
  {
+  "codigo": "DOM-26896",
+  "nombre": "Mega Scene 402162N (Toddler)"
+ },
+ {
   "codigo": "DOM-269",
   "nombre": "PUMA Palermo Jasmine Flower/Vapor Gray (Niños)"
  },
@@ -83805,6 +83809,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Reebok Court Advance Ribbon Laces White/Elemental Pink/Gum - Womens"
  },
  {
+  "codigo": "DOM-29397",
+  "nombre": "Clifton 9 Black/Multi"
+ },
+ {
   "codigo": "DOM-29398",
   "nombre": "Klaire (Little Kid/Big Kid) Pale Pink Athena"
  },
@@ -83985,6 +83993,10 @@ var ZAP_HISTORIAL = [
   "nombre": "New Balance 740 (Big Kid) — Blanco / Plateado Metálico"
  },
  {
+  "codigo": "DOM-29505",
+  "nombre": "NIKE Air Max Alpha Trainer 6 - Mens"
+ },
+ {
   "codigo": "DOM-2951",
   "nombre": "New Balance 740 (Big Kid) — Plateado Metálico / Negro"
  },
@@ -84157,6 +84169,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Attacanto Firm Ground/Artificial Ground Soccer Cleats (Big Kid) — Gris"
  },
  {
+  "codigo": "DOM-29867",
+  "nombre": "Barbour Tinstone Chelsea Boots"
+ },
+ {
   "codigo": "DOM-2987",
   "nombre": "adidas X_PLR PATH (Big Kid) — Negro / Negro"
  },
@@ -84207,6 +84223,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2997",
   "nombre": "Skechers Hotshot Diegoh — Black / White"
+ },
+ {
+  "codigo": "DOM-29972",
+  "nombre": "Havaianas MEN'S TOP FLIP FLOPS"
  },
  {
   "codigo": "DOM-2998",
@@ -84537,6 +84557,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Extos Collector Lace Up Sneaker — Grey"
  },
  {
+  "codigo": "DOM-30609",
+  "nombre": "Tory Burch Pave Heel Sandal 90mm — Black"
+ },
+ {
   "codigo": "DOM-3061",
   "nombre": "Jordan Spizike Low — University Blue/White/Midnight Navy"
  },
@@ -84745,6 +84769,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Court Vision Low — Brown"
  },
  {
+  "codigo": "DOM-31049",
+  "nombre": "Nike Force 1 Low EasyOn Toddler"
+ },
+ {
   "codigo": "DOM-3105",
   "nombre": "adidas x Coca-Cola Superstar II Shoes — White"
  },
@@ -84807,6 +84835,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3112",
   "nombre": "Jordan Retro 5 — Black/Black/Picante Red/Glow N The Dark"
+ },
+ {
+  "codigo": "DOM-31124",
+  "nombre": "Vans Old Skool Grade-School"
  },
  {
   "codigo": "DOM-3113",
