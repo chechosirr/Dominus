@@ -72921,6 +72921,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Chuck Taylor All Star Malden Street Low Top"
  },
  {
+  "codigo": "DOM-26835",
+  "nombre": "Clifton Boot MM"
+ },
+ {
   "codigo": "DOM-2684",
   "nombre": "Skechers Bobs Arch Comfort Slip-Ins Mary Jane — Navy Linen/White"
  },
@@ -84193,6 +84197,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas VL Court 3.0 (Big Kid) — Blanco / Gris / Goma"
  },
  {
+  "codigo": "DOM-29908",
+  "nombre": "Florsheim Launch Plain Toe Chukka Boots"
+ },
+ {
   "codigo": "DOM-2991",
   "nombre": "Jordan Retro 4 (Big Kid) — Blanco / Medium Soft Rosa / Half Azul"
  },
@@ -84353,6 +84361,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puakea — White"
  },
  {
+  "codigo": "DOM-30198",
+  "nombre": "Flexpadrille Lo - So Chic — Red"
+ },
+ {
   "codigo": "DOM-302",
   "nombre": "etnies Jameson 2 Eco (Men) - (Vegan) Navy/Gum/Gold"
  },
@@ -84387,6 +84399,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3025",
   "nombre": "adidas Grand Court 3.0 Elastic Lace & Strap (Little Kid) — St Tropic Bloom / Purple Burst / Yellow"
+ },
+ {
+  "codigo": "DOM-30257",
+  "nombre": "Hallie — White"
  },
  {
   "codigo": "DOM-30258",
