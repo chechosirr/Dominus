@@ -94773,6 +94773,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Diadora Brasil Elite 2 Lightweight MPH Firm Ground Soccer Cleats — White"
  },
  {
+  "codigo": "DOM-32116",
+  "nombre": "REEBOK Flexagon Energy TR 4 - Mens"
+ },
+ {
   "codigo": "DOM-3212",
   "nombre": "adidas Stan Smith Shoes — Blue"
  },
@@ -94789,6 +94793,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Diadora Game L Low Waxed Lace Up Sneakers — White"
  },
  {
+  "codigo": "DOM-32153",
+  "nombre": "Nike Reactx Rejuven8 Camo (Filbert/Anthracite-Dark Hazel)"
+ },
+ {
   "codigo": "DOM-3216",
   "nombre": "Diadora Game L Low Icona Lace Up Sneakers — White"
  },
@@ -94803,6 +94811,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3219",
   "nombre": "Diadora Equip H Dirty Stone Wash Evo Lace Up Sneakers — Black"
+ },
+ {
+  "codigo": "DOM-32193",
+  "nombre": "Nike Air Force 1 ‘07 (Black/Black)"
  },
  {
   "codigo": "DOM-322",
@@ -94855,6 +94867,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3230",
   "nombre": "ASICS GEL-Dedicate 8 Tennis Shoe — White/Ironclad"
+ },
+ {
+  "codigo": "DOM-32306",
+  "nombre": "TIMBERLAND Westmore Chukka - Mens"
  },
  {
   "codigo": "DOM-3231",
