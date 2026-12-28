@@ -84841,6 +84841,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Air Force 1 Low 07 — (Halloween) Black/Safety Orange"
  },
  {
+  "codigo": "DOM-31100",
+  "nombre": "Jordan Air Jordan 1 Retro High OG 'Psychic Blue and Pale Ivory’ Toddler"
+ },
+ {
   "codigo": "DOM-3111",
   "nombre": "adidas Skateboarding Gazelle ADV Shoes — Yellow"
  },
