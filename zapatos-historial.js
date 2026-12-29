@@ -94693,6 +94693,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Avia Move — Blue/Red"
  },
  {
+  "codigo": "DOM-31939",
+  "nombre": "Reebok x F45 Training Coach Nano X5 Edge"
+ },
+ {
   "codigo": "DOM-3194",
   "nombre": "Lee Roland — Black/Black"
  },
@@ -94781,12 +94785,20 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Stan Smith Shoes — Blue"
  },
  {
+  "codigo": "DOM-32128",
+  "nombre": "REEBOK Club C 85 Vintage - Mens"
+ },
+ {
   "codigo": "DOM-3213",
   "nombre": "adidas Pureboost 22 Shoes — White"
  },
  {
   "codigo": "DOM-3214",
   "nombre": "Diadora B.Elite H Leather Dirty Perforated Lace Up Sneakers — White"
+ },
+ {
+  "codigo": "DOM-32142",
+  "nombre": "REEBOK Work N Cushion 4.0 - Mens"
  },
  {
   "codigo": "DOM-3215",
@@ -94859,6 +94871,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3229",
   "nombre": "Diadora B.Elite Tourney Pigskin Italia Lace Up Sneakers — Beige"
+ },
+ {
+  "codigo": "DOM-32298",
+  "nombre": "L.L.Bean Stonington Chelsea Boot Suede — Brown"
  },
  {
   "codigo": "DOM-323",
@@ -94973,6 +94989,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Steve Madden Lydell — Black"
  },
  {
+  "codigo": "DOM-32530",
+  "nombre": "Nike ReactX Phantom 6 Low Pro Turf Soccer Shoes - Attack Pack (SP26)"
+ },
+ {
   "codigo": "DOM-3254",
   "nombre": "Salt Life The Harbor — Navy"
  },
@@ -95029,8 +95049,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Dockers Byrd — Dark Brown/Black"
  },
  {
+  "codigo": "DOM-32667",
+  "nombre": "SKECHERS WOMENS SLIP-INS SUMMITS RUNNING SHOE - BLACK"
+ },
+ {
   "codigo": "DOM-3267",
   "nombre": "Tommy Hilfiger Radden — Dark Blue"
+ },
+ {
+  "codigo": "DOM-32670",
+  "nombre": "SKECHERS WOMENS SLIP-INS GO RUN CONSISTENT 2.0 RUNNING SHOE - WHITE"
  },
  {
   "codigo": "DOM-3268",
@@ -95047,6 +95075,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3270",
   "nombre": "Crocs Classic Crafted Canvas Clogs — Floral Cotton Candy"
+ },
+ {
+  "codigo": "DOM-32703",
+  "nombre": "LIMELIGHT WOMENS LACY SNEAKER - WHITE"
  },
  {
   "codigo": "DOM-3271",

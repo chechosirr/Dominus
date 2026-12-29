@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "28 de diciembre de 2026";
+var ZAP_VERIFICADO = "29 de diciembre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -592,7 +592,6 @@ var ZAPATOS = [
    "07.5",
    "08.0",
    "08.5",
-   "09.0",
    "09.5"
   ],
   "categoria": "Casuales"
@@ -1009,7 +1008,6 @@ var ZAPATOS = [
    "6",
    "6.5",
    "8",
-   "8.5",
    "14"
   ],
   "categoria": "Casuales"
@@ -2985,7 +2983,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "6"
+   "6.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -3431,8 +3429,7 @@ var ZAPATOS = [
    "12.0",
    "03.0",
    "01.0",
-   "02.0",
-   "13.0"
+   "02.0"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -4269,7 +4266,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "9.5",
+   "8.5",
    "10",
    "11.5"
   ],
@@ -4292,6 +4289,8 @@ var ZAPATOS = [
    "Capellada transpirable"
   ],
   "tallas": [
+   "9.5",
+   "10",
    "10.5",
    "11"
   ],
@@ -4359,7 +4358,7 @@ var ZAPATOS = [
    "Calzado de senderismo/trail"
   ],
   "tallas": [
-   "6.5",
+   "9.5",
    "10",
    "10.5"
   ],
@@ -4412,7 +4411,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "6.5",
    "7.5",
    "10.5",
    "11"
@@ -4467,7 +4465,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "10.5",
-   "12",
    "12.5",
    "13",
    "14"
@@ -4566,7 +4563,6 @@ var ZAPATOS = [
    "Calzado de senderismo/trail"
   ],
   "tallas": [
-   "11",
    "14"
   ],
   "categoria": "Deportivos"
@@ -6314,8 +6310,7 @@ var ZAPATOS = [
    "12",
    "13",
    "11",
-   "10.5",
-   "12.5"
+   "10.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -9331,7 +9326,6 @@ var ZAPATOS = [
   "tallas": [
    "13",
    "10",
-   "14",
    "11",
    "9",
    "10.5",
@@ -10907,8 +10901,8 @@ var ZAPATOS = [
   "marca": "Birkenstock",
   "nombre": "Birkenstock Boston Chunky Shearling Suede Clog — black",
   "genero": "Mujer",
-  "precio": 186.53,
-  "precio_c": 6859,
+  "precio": 169.38,
+  "precio_c": 6229,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7f1a0459e2a547058566614ef61017c2.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/605f49066d774a5d920712ce9cf28fd6.jpg",
@@ -11113,7 +11107,6 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
-   "7.5",
    "5.5",
    "6"
   ],
@@ -12175,6 +12168,7 @@ var ZAPATOS = [
    "3.5",
    "4",
    "4.5",
+   "5",
    "5.5",
    "6",
    "6.5",
@@ -13490,6 +13484,7 @@ var ZAPATOS = [
    "5.5",
    "6",
    "6.5",
+   "7.5",
    "9",
    "9.5",
    "10",
@@ -13601,8 +13596,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Sabrina",
   "genero": "Mujer",
-  "precio": 112.05,
-  "precio_c": 4121,
+  "precio": 146.71,
+  "precio_c": 5395,
   "fotos": [
    "https://m.media-amazon.com/images/I/71Fof4BMRQL._SX700_.jpg"
   ],
@@ -13797,8 +13792,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "327",
   "genero": "Mujer",
-  "precio": 88.79,
-  "precio_c": 3265,
+  "precio": 90.38,
+  "precio_c": 3324,
   "fotos": [
    "https://m.media-amazon.com/images/I/71J6XTw6yQL._SX700_.jpg"
   ],
@@ -13809,21 +13804,7 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12"
+   "11.5"
   ],
   "categoria": "Casuales"
  },
@@ -13953,7 +13934,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "14.5",
    "15.5"
@@ -14095,7 +14075,6 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "4",
    "4.5",
    "5",
    "5.5",
@@ -15308,6 +15287,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "9",
+   "10",
    "12",
    "13"
   ],
@@ -16118,8 +16098,13 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
+   "6.5",
+   "7",
    "7.5",
+   "8",
    "8.5",
+   "9",
+   "9.5",
    "10.5",
    "11",
    "11.5",
@@ -16173,6 +16158,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
+   "6",
    "6.5",
    "7",
    "8.5",
@@ -16360,7 +16346,7 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "10.5",
+   "7.5",
    "11.5",
    "13.5",
    "14.5",
@@ -16444,7 +16430,8 @@ var ZAPATOS = [
    "7.5",
    "8.5",
    "9.5",
-   "10.5"
+   "10.5",
+   "11.5"
   ],
   "categoria": "Sandalias"
  },
@@ -16806,7 +16793,6 @@ var ZAPATOS = [
    "4.5",
    "5",
    "5.5",
-   "6",
    "7"
   ],
   "categoria": "Deportivos"
@@ -17023,7 +17009,6 @@ var ZAPATOS = [
    "12.5",
    "13",
    "13.5",
-   "1.5",
    "2",
    "2.5"
   ],
@@ -17526,6 +17511,7 @@ var ZAPATOS = [
    "En descuento verificado en ShopWSS"
   ],
   "tallas": [
+   "07.0",
    "08.5",
    "09.0",
    "10.0",
@@ -17555,6 +17541,7 @@ var ZAPATOS = [
    "En descuento verificado en ShopWSS"
   ],
   "tallas": [
+   "07.0",
    "08.0"
   ],
   "categoria": "Deportivos"
@@ -17587,7 +17574,6 @@ var ZAPATOS = [
    "10.0",
    "10.5",
    "11.5",
-   "12.0",
    "13.0",
    "13.5"
   ],
@@ -17618,7 +17604,6 @@ var ZAPATOS = [
    "10.5",
    "11.0",
    "11.5",
-   "12.0",
    "13.0"
   ],
   "categoria": "Deportivos"
@@ -17720,8 +17705,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "05.0",
-   "06.0",
-   "08.0"
+   "06.0"
   ],
   "categoria": "Chanclas"
  },
@@ -17804,6 +17788,7 @@ var ZAPATOS = [
    "07.0",
    "07.5",
    "08.0",
+   "08.5",
    "10.0"
   ],
   "categoria": "Deportivos"
@@ -18122,6 +18107,7 @@ var ZAPATOS = [
    "7",
    "8",
    "8.5",
+   "9",
    "12.5"
   ],
   "categoria": "Deportivos"
@@ -18336,7 +18322,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-14"
   ],
   "tallas": [
-   "10.5",
    "12",
    "7",
    "7.5",
@@ -18345,6 +18330,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
+   "10.5",
    "11",
    "11.5",
    "12.5",
@@ -18600,8 +18586,7 @@ var ZAPATOS = [
   "tallas": [
    "9.5",
    "10",
-   "10.5",
-   "11"
+   "10.5"
   ],
   "categoria": "Botas"
  },
@@ -18627,7 +18612,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7.5",
-   "8.5",
    "9"
   ],
   "categoria": "Deportivos"
@@ -18736,7 +18720,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-17"
   ],
   "tallas": [
-   "9",
    "9.5",
    "12",
    "12.5"
@@ -19269,6 +19252,7 @@ var ZAPATOS = [
    "7",
    "8",
    "8.5",
+   "9",
    "12.5"
   ],
   "categoria": "Deportivos"
@@ -19924,7 +19908,6 @@ var ZAPATOS = [
   "descripcion": "",
   "detalles": [],
   "tallas": [
-   "08.5",
    "13.0"
   ],
   "categoria": "Casuales"
@@ -19951,8 +19934,7 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "9.5",
-   "10"
+   "9.5"
   ],
   "categoria": "Botas"
  },
@@ -19977,6 +19959,7 @@ var ZAPATOS = [
    "Cuello acolchado y suela de goma"
   ],
   "tallas": [
+   "5",
    "6",
    "7"
   ],
@@ -20014,8 +19997,8 @@ var ZAPATOS = [
   "marca": "Salomon",
   "nombre": "Salomon Aero Glide — Astral Aura / Vanilla Ice / Haute Red",
   "genero": "Hombre",
-  "precio": 107.6,
-  "precio_c": 3957,
+  "precio": 100.09,
+  "precio_c": 3681,
   "fotos": [
    "https://m.media-amazon.com/images/I/71vNkva0pzL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71q8cGBCk7L._AC_SX1024_.jpg",
@@ -20688,8 +20671,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5"
+   "9"
   ],
   "categoria": "Deportivos"
  },
@@ -20944,6 +20926,7 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
+   "13",
    "14"
   ],
   "categoria": "Deportivos"
@@ -21047,8 +21030,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "11",
-   "13"
+   "11"
   ],
   "categoria": "Deportivos"
  },
@@ -21405,53 +21387,6 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-31939",
-  "marca": "Reebok",
-  "nombre": "Reebok x F45 Training Coach Nano X5 Edge",
-  "genero": "Hombre",
-  "precio": 90.44,
-  "precio_c": 3326,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100274743_SLC_eCom.jpg"
-  ],
-  "descripcion": "Reebok x F45 Training Coach Nano X5 Edge: Diseñado para entrenar y correr con una pisada cómoda y segura durante todo el día.",
-  "detalles": [
-   "Capellada ligera y transpirable",
-   "Amortiguación cómoda en cada paso",
-   "Suela de goma con buena tracción",
-   "Ajuste seguro para entrenar o correr"
-  ],
-  "tallas": [
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3",
-   "3.5",
-   "4",
-   "4.5",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5"
   ],
   "categoria": "Deportivos"
  },
@@ -21998,6 +21933,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
+   "11",
    "11.5",
    "12"
   ],
@@ -22227,7 +22163,9 @@ var ZAPATOS = [
    "6",
    "6.5",
    "7",
-   "7.5"
+   "7.5",
+   "9.5",
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -22250,7 +22188,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8.5",
-   "10",
    "11.5",
    "12",
    "12.5",
@@ -22284,8 +22221,7 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -22377,7 +22313,8 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "8"
+   "8",
+   "9"
   ],
   "categoria": "Deportivos"
  },
@@ -23013,6 +22950,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "9",
+   "9.5",
    "11",
    "11.5",
    "12"
@@ -23447,7 +23385,8 @@ var ZAPATOS = [
    "9.5",
    "10",
    "11",
-   "11.5"
+   "11.5",
+   "12"
   ],
   "categoria": "Formales"
  },
@@ -23782,7 +23721,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -23875,7 +23813,6 @@ var ZAPATOS = [
   "tallas": [
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -24125,7 +24062,6 @@ var ZAPATOS = [
    "Suela elegante de perfil bajo"
   ],
   "tallas": [
-   "9",
    "11",
    "11.5"
   ],
@@ -24236,7 +24172,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11.5",
-   "13",
    "14",
    "15"
   ],
@@ -25170,7 +25105,6 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "13",
    "14"
   ],
   "categoria": "Formales"
@@ -26273,6 +26207,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
+   "07.5",
    "10.0",
    "11.0"
   ],
@@ -26430,7 +26365,6 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.5",
    "09.5",
    "12.0"
   ],
@@ -26771,30 +26705,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-32128",
-  "marca": "REEBOK",
-  "nombre": "REEBOK Club C 85 Vintage - Mens",
-  "genero": "Hombre",
-  "precio": 47.82,
-  "precio_c": 1759,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100074163_2.jpg",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100074163_3.jpg",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100074163_4.jpg"
-  ],
-  "descripcion": "REEBOK Club C 85 Vintage - Mens: Estilo versátil para el día a día, fácil de combinar y cómodo desde la primera puesta.",
-  "detalles": [
-   "Diseño fácil de combinar",
-   "Capellada cómoda para uso diario",
-   "Suela flexible de goma",
-   "Estilo urbano atemporal"
-  ],
-  "tallas": [
-   "08.5"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-32129",
   "marca": "EUROSTAR",
   "nombre": "EUROSTAR Marshall Low SR - Mens",
@@ -27068,8 +26978,8 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
    "08.0",
+   "09.5",
    "10.0",
    "12.0"
   ],
@@ -27125,30 +27035,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "13.0"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-32142",
-  "marca": "REEBOK",
-  "nombre": "REEBOK Work N Cushion 4.0 - Mens",
-  "genero": "Hombre",
-  "precio": 52.13,
-  "precio_c": 1917,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100001162_2.jpg",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100001162_3.jpg",
-   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100001162_4.jpg"
-  ],
-  "descripcion": "REEBOK Work N Cushion 4.0 - Mens: Estilo versátil para el día a día, fácil de combinar y cómodo desde la primera puesta.",
-  "detalles": [
-   "Diseño fácil de combinar",
-   "Capellada cómoda para uso diario",
-   "Suela flexible de goma",
-   "Estilo urbano atemporal"
-  ],
-  "tallas": [
-   "07.0"
   ],
   "categoria": "Casuales"
  },
@@ -28021,8 +27907,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "8",
-   "13"
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -28128,7 +28013,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "10.5",
-   "12",
    "12.5",
    "13",
    "14"
@@ -28176,7 +28060,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7.5",
-   "8.5",
    "9"
   ],
   "categoria": "Casuales"
@@ -28200,7 +28083,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "9.5",
+   "8.5",
    "10",
    "11.5"
   ],
@@ -28246,7 +28129,6 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "11",
    "14"
   ],
   "categoria": "Casuales"
@@ -28351,8 +28233,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "8",
-   "11"
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -28626,7 +28507,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "06.5",
-   "07.0",
    "08.5",
    "09.0",
    "12.0",
@@ -28796,8 +28676,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "categoria": "Elegantes"
  },
@@ -29470,6 +29349,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
+   "10.5",
    "11",
    "11.5",
    "12",
@@ -30024,7 +29904,6 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "14",
    "15"
   ],
   "categoria": "Elegantes"
@@ -30168,7 +30047,6 @@ var ZAPATOS = [
    "Suela de vestir con buen agarre"
   ],
   "tallas": [
-   "9",
    "10",
    "10.5",
    "11",
@@ -30276,7 +30154,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8",
    "10",
    "11.5",
    "13",
@@ -30460,8 +30337,8 @@ var ZAPATOS = [
   "marca": "Cole Haan",
   "nombre": "Cole Haan Grand Remix Wing Tip — Black",
   "genero": "Hombre",
-  "precio": 113.85,
-  "precio_c": 4187,
+  "precio": 113.31,
+  "precio_c": 4167,
   "fotos": [
    "https://m.media-amazon.com/images/I/71mOT3igxCL._AC_SX500_.jpg"
   ],
@@ -30680,6 +30557,7 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
+   "10.5",
    "13"
   ],
   "categoria": "Elegantes"
@@ -30823,7 +30701,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -31498,38 +31375,6 @@ var ZAPATOS = [
   "categoria": "Elegantes"
  },
  {
-  "codigo": "DOM-32298",
-  "marca": "L.L.Bean",
-  "nombre": "L.L.Bean Stonington Chelsea Boot Suede — Brown",
-  "genero": "Hombre",
-  "precio": 39.82,
-  "precio_c": 1464,
-  "fotos": [
-   "https://m.media-amazon.com/images/I/71v2xGEV-2L._AC_SX500_.jpg"
-  ],
-  "descripcion": "L.L.Bean Stonington Chelsea Boot Suede — Brown: Construcción resistente y soporte firme, lista para el trabajo, la ciudad o el aire libre.",
-  "detalles": [
-   "Caña con soporte para el tobillo",
-   "Materiales resistentes al uso diario",
-   "Suela con tracción reforzada",
-   "Interior acolchado y cómodo"
-  ],
-  "tallas": [
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "10.5",
-   "11",
-   "12",
-   "13"
-  ],
-  "categoria": "Botas"
- },
- {
   "codigo": "DOM-32299",
   "marca": "VANS",
   "nombre": "VANS Chukka Push - Mens",
@@ -31995,7 +31840,8 @@ var ZAPATOS = [
    "Interior acolchado y cómodo"
   ],
   "tallas": [
-   "10"
+   "10",
+   "14"
   ],
   "categoria": "Botas"
  },
@@ -32537,6 +32383,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
+   "10.5",
    "11",
    "11.5",
    "12",
@@ -32564,7 +32411,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "9",
    "11.5",
    "12"
   ],
@@ -32588,7 +32434,6 @@ var ZAPATOS = [
    "Interior acolchado y cómodo"
   ],
   "tallas": [
-   "11",
    "9.5"
   ],
   "categoria": "Botas"
@@ -32708,7 +32553,6 @@ var ZAPATOS = [
    "7",
    "8",
    "8.5",
-   "9",
    "11.5",
    "14",
    "15"
@@ -33010,6 +32854,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "10",
+   "12",
    "13"
   ],
   "categoria": "Botas"
@@ -33240,6 +33085,7 @@ var ZAPATOS = [
    "5.5",
    "7.5",
    "8.5",
+   "9.5",
    "10.5",
    "12.5"
   ],
@@ -33398,7 +33244,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "9",
    "9.5",
    "13"
   ],
@@ -33570,9 +33415,7 @@ var ZAPATOS = [
    "Interior acolchado y cómodo"
   ],
   "tallas": [
-   "6",
-   "7",
-   "10"
+   "7"
   ],
   "categoria": "Botas"
  },
@@ -33834,9 +33677,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "9.5",
-   "10",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Botas"
  },
@@ -34381,7 +34222,6 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "11",
    "12",
    "12.5"
   ],
@@ -34429,7 +34269,8 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "7"
+   "7",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -34534,8 +34375,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas Kosail Thong Sandals",
   "genero": "Hombre",
-  "precio": 32.84,
-  "precio_c": 1208,
+  "precio": 32.83,
+  "precio_c": 1207,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0265/3719/7591/products/1_1b7aa112-e671-438a-ac42-2a03f042db32.png"
   ],
@@ -34772,7 +34613,8 @@ var ZAPATOS = [
    "8",
    "9",
    "10",
-   "11"
+   "11",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -34936,8 +34778,7 @@ var ZAPATOS = [
    "9",
    "10",
    "11",
-   "12",
-   "13"
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -35406,7 +35247,8 @@ var ZAPATOS = [
    "11",
    "12",
    "13",
-   "14"
+   "14",
+   "16"
   ],
   "categoria": "Chanclas"
  },
@@ -35457,8 +35299,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "6",
-   "8"
+   "8",
+   "10"
   ],
   "categoria": "Chanclas"
  },
@@ -35744,7 +35586,8 @@ var ZAPATOS = [
    "4",
    "5",
    "6",
-   "7"
+   "7",
+   "9"
   ],
   "categoria": "Chanclas"
  },
@@ -36313,7 +36156,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "8"
+   "8",
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -36337,7 +36181,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "8",
-   "10",
    "12"
   ],
   "categoria": "Chanclas"
@@ -36465,6 +36308,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
+   "9",
    "11"
   ],
   "categoria": "Chanclas"
@@ -36632,7 +36476,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "11"
+   "7"
   ],
   "categoria": "Chanclas"
  },
@@ -36715,8 +36559,7 @@ var ZAPATOS = [
    "11.5",
    "12",
    "13",
-   "14",
-   "15"
+   "14"
   ],
   "categoria": "Chanclas"
  },
@@ -37765,28 +37608,6 @@ var ZAPATOS = [
   "categoria": "Tacos para fútbol"
  },
  {
-  "codigo": "DOM-32530",
-  "marca": "Nike",
-  "nombre": "Nike ReactX Phantom 6 Low Pro Turf Soccer Shoes - Attack Pack (SP26)",
-  "genero": "Hombre",
-  "precio": 135.48,
-  "precio_c": 4982,
-  "fotos": [
-   "https://cdn.shopify.com/s/files/1/0613/0427/5199/files/nike-reactx-phantom-6-low-pro-turf-soccer-shoes-attack-pack-sp26-6441262.webp"
-  ],
-  "descripcion": "Nike ReactX Phantom 6 Low Pro Turf Soccer Shoes - Attack Pack (SP26): Tacos de fútbol de gama alta para máximo control, tracción y velocidad sobre la cancha.",
-  "detalles": [
-   "Gama alta oficial de la línea",
-   "Placa y tacos para tracción en cancha",
-   "Capellada de control y ajuste preciso",
-   "Construidos para partidos exigentes"
-  ],
-  "tallas": [
-   "8"
-  ],
-  "categoria": "Tacos para fútbol"
- },
- {
   "codigo": "DOM-32531",
   "marca": "adidas",
   "nombre": "adidas Predator Pro Fold-Over Tongue Firm Ground Soccer Cleats - Ice Cold Precision Pack (SP26)",
@@ -38149,7 +37970,7 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas F50 Pro FG Cleats",
   "genero": "Hombre",
-  "precio": 154.74,
+  "precio": 154.72,
   "precio_c": 5690,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/adidas-f50-pro-fg-1.png",
@@ -38181,7 +38002,7 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Tiempo Legend 10 Pro Turf Shoes",
   "genero": "Hombre",
-  "precio": 154.74,
+  "precio": 154.72,
   "precio_c": 5690,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/nike-legend-10-pro-turf.png"
@@ -38207,7 +38028,7 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Tiempo Legend 10 Pro FG Cleats",
   "genero": "Hombre",
-  "precio": 154.74,
+  "precio": 154.72,
   "precio_c": 5690,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/niketiempolegend10profg.png"
@@ -38240,7 +38061,7 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "adidas X Crazyfast Pro FG Cleats",
   "genero": "Hombre",
-  "precio": 154.74,
+  "precio": 154.72,
   "precio_c": 5690,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/adidas-x-crazyfast-pro-cleats_4.png",
@@ -39526,8 +39347,8 @@ var ZAPATOS = [
   "marca": "Puma",
   "nombre": "Puma King Ultimate FG/AG Cleats",
   "genero": "Hombre",
-  "precio": 219.77,
-  "precio_c": 8082,
+  "precio": 211.92,
+  "precio_c": 7793,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/puma-king-ultimate-fg-ag-cleats_dcf1dd64-6e93-43bc-b5d8-baa2974d269f.png"
   ],
@@ -39555,8 +39376,8 @@ var ZAPATOS = [
   "marca": "Puma",
   "nombre": "Puma Ultra Ultimate FG/AG Cleats",
   "genero": "Hombre",
-  "precio": 227.38,
-  "precio_c": 8362,
+  "precio": 219.55,
+  "precio_c": 8074,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0265/3719/7591/files/pumaultraultimatefg.png"
   ],
@@ -41153,7 +40974,6 @@ var ZAPATOS = [
    "5",
    "5.5",
    "7.5",
-   "8",
    "9.5"
   ],
   "categoria": "Deportivos"
@@ -41607,39 +41427,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-32667",
-  "marca": "SKECHERS",
-  "nombre": "SKECHERS WOMENS SLIP-INS SUMMITS RUNNING SHOE - BLACK",
-  "genero": "Mujer",
-  "precio": 84.29,
-  "precio_c": 3100,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_402917_01"
-  ],
-  "descripcion": "El SKECHERS WOMENS SLIP-INS SUMMITS RUNNING SHOE - BLACK de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color BLACK.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-32668",
   "marca": "PUMA",
   "nombre": "PUMA WOMENS VOLTAIC EVO RUNNING SHOE - WHITE",
@@ -41683,39 +41470,6 @@ var ZAPATOS = [
    "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403217_01"
   ],
   "descripcion": "El NEW BALANCE WOMENS CTLYST RUNNING SHOE - OFF WHITE de NEW BALANCE está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color OFF WHITE.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32670",
-  "marca": "SKECHERS",
-  "nombre": "SKECHERS WOMENS SLIP-INS GO RUN CONSISTENT 2.0 RUNNING SHOE - WHITE",
-  "genero": "Mujer",
-  "precio": 84.29,
-  "precio_c": 3100,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403227_01"
-  ],
-  "descripcion": "El SKECHERS WOMENS SLIP-INS GO RUN CONSISTENT 2.0 RUNNING SHOE - WHITE de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color WHITE.",
   "detalles": [
    "Amortiguación cómoda para entrenar o correr a diario",
    "Parte superior de materiales resistentes que deja respirar el pie",
@@ -42048,6 +41802,8 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
+   "9.5",
+   "10",
    "10.5",
    "11"
   ],
@@ -42129,7 +41885,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "6.5",
    "7.5",
    "10.5",
    "11"
@@ -42730,39 +42485,6 @@ var ZAPATOS = [
   "categoria": "Casuales"
  },
  {
-  "codigo": "DOM-32703",
-  "marca": "LIMELIGHT",
-  "nombre": "LIMELIGHT WOMENS LACY SNEAKER - WHITE",
-  "genero": "Mujer",
-  "precio": 41.39,
-  "precio_c": 1522,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_113804_01"
-  ],
-  "descripcion": "El LIMELIGHT WOMENS LACY SNEAKER - WHITE de LIMELIGHT es un tenis casual de perfil versátil, con materiales resistentes y un estilo fácil de combinar con jeans, faldas y conjuntos relajados. Color WHITE.",
-  "detalles": [
-   "Parte superior de materiales resistentes de acabado cuidado",
-   "Plantilla acolchada para comodidad durante todo el día",
-   "Suela de goma con tracción para uso diario",
-   "Cierre con cordones y calce regular"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
   "codigo": "DOM-32704",
   "marca": "LIMELIGHT",
   "nombre": "LIMELIGHT WOMENS TALLY PLATFORM SNEAKER - SILVER",
@@ -43158,7 +42880,8 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "5"
+   "5",
+   "8.5"
   ],
   "categoria": "Casuales"
  },
@@ -43553,6 +43276,7 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
+   "6",
    "10",
    "11"
   ],
@@ -44475,7 +44199,6 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
    "9",
    "9.5"
   ],
@@ -44564,7 +44287,9 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10"
+   "10",
+   "10.5",
+   "11"
   ],
   "categoria": "Casuales"
  },
@@ -45928,6 +45653,7 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
+   "5",
    "6.5",
    "7",
    "7.5",
@@ -46039,7 +45765,6 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
    "11",
    "12"
   ],
@@ -48311,10 +48036,6 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
-   "6",
-   "7",
-   "8",
-   "9",
    "10",
    "11"
   ],
@@ -48395,11 +48116,12 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
+   "7",
    "7.5",
    "8",
    "8.5",
-   "9",
-   "9.5"
+   "9.5",
+   "10"
   ],
   "categoria": "Botines"
  },
@@ -48424,11 +48146,11 @@ var ZAPATOS = [
    "Suela resistente con buena tracción"
   ],
   "tallas": [
-   "7.5",
    "8",
    "8.5",
    "9",
    "9.5",
+   "10",
    "11"
   ],
   "categoria": "Botines"
@@ -48693,6 +48415,7 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
+   "8.5",
    "9",
    "9.5",
    "10",
@@ -49060,13 +48783,9 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "7",
-   "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
-   "10",
-   "11",
    "12"
   ],
   "categoria": "Elegantes"
@@ -49093,7 +48812,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
@@ -49163,8 +48881,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "categoria": "Elegantes"
  },
@@ -49284,8 +49001,7 @@ var ZAPATOS = [
    "Acabado pulido de vestir"
   ],
   "tallas": [
-   "5",
-   "9"
+   "5"
   ],
   "categoria": "Elegantes"
  },
@@ -49311,6 +49027,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
+   "7",
    "8"
   ],
   "categoria": "Elegantes"
@@ -51064,14 +50781,11 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
-   "5.5",
    "6",
    "6.5",
    "7",
    "7.5",
-   "8",
-   "8.5",
-   "9"
+   "8"
   ],
   "categoria": "Elegantes"
  },
@@ -51252,14 +50966,14 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
+   "10",
+   "5.5",
    "6.5",
    "7",
    "7.5",
    "8",
    "8.5",
-   "9",
-   "10",
-   "5.5"
+   "9"
   ],
   "categoria": "Elegantes"
  },
@@ -51456,6 +51170,7 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "6",
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -51524,7 +51239,6 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
-   "8",
    "9.5"
   ],
   "categoria": "Elegantes"
@@ -52112,7 +51826,6 @@ var ZAPATOS = [
   "tallas": [
    "6.5",
    "7",
-   "8",
    "8.5",
    "9",
    "9.5",
@@ -54753,7 +54466,6 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "6.5",
-   "7.5",
    "10"
   ],
   "categoria": "Sandalias"
@@ -55851,7 +55563,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "9",
    "10"
   ],
   "categoria": "Formales"
@@ -57491,7 +57202,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "9",
    "10"
   ],
   "categoria": "Formales"
@@ -57838,7 +57548,6 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
    "11"
   ],
   "categoria": "Formales"
@@ -58533,7 +58242,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "10",
    "11",
    "12"
   ],
@@ -58800,8 +58508,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "categoria": "Chanclas"
  },
@@ -58913,7 +58620,6 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "8",
    "10"
   ],
   "categoria": "Chanclas"
@@ -59946,7 +59652,6 @@ var ZAPATOS = [
    "Suela flexible con buena tracción"
   ],
   "tallas": [
-   "6",
    "7",
    "8",
    "9",
@@ -60407,8 +60112,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
-   "9",
    "10"
   ],
   "categoria": "Chanclas"
@@ -61106,7 +60809,7 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "12.0",
+   "11.0",
    "01.0"
   ],
   "categoria": "Deportivos",
@@ -61497,7 +61200,6 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "06.0",
    "04.5",
    "03.5"
   ],
@@ -63342,8 +63044,7 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "5",
-   "6.5"
+   "5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -63564,12 +63265,12 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
-   "4 / Medium",
-   "4.5 / Medium",
-   "5 / Medium",
-   "5.5 / Medium",
-   "6 / Medium",
-   "6.5 / Medium"
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -63694,6 +63395,7 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
+   "5.5",
    "6.5"
   ],
   "categoria": "Deportivos",
@@ -66195,28 +65897,8 @@ var ZAPATOS = [
    "Suela formal con buena presentación"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C",
-   "1Y",
-   "1.5Y",
-   "2Y",
-   "2.5Y",
-   "3Y"
+   "9",
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -72864,6 +72546,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
+   "7",
+   "8",
    "9",
    "10"
   ],
@@ -73080,7 +72764,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "11.5",
    "12",
    "13",
    "1",
@@ -73110,6 +72793,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "11",
+   "1",
    "2",
    "2.5",
    "3"
@@ -73244,7 +72929,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
-   "12",
    "1"
   ],
   "categoria": "Deportivos",
@@ -73737,8 +73421,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "12",
-   "13.5",
-   "1",
    "2",
    "2.5",
    "3"
@@ -73961,6 +73643,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "2.5",
    "3"
   ],
   "categoria": "Deportivos",
@@ -74099,7 +73782,7 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "13"
+   "13.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -74660,7 +74343,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "4",
+   "3.5",
    "4.5",
    "5",
    "5.5",
@@ -75124,7 +74807,8 @@ var ZAPATOS = [
    "13.5",
    "1",
    "1.5",
-   "2"
+   "2",
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -75586,7 +75270,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "3.5",
    "4.5",
    "5",
    "5.5",
@@ -75777,7 +75460,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "7",
    "8",
    "9",
    "10"
@@ -76610,7 +76292,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "4"
+   "4",
+   "5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -77403,7 +77086,18 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "13"
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -77546,7 +77240,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "1",
-   "5"
+   "4"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -78040,7 +77734,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "4.5"
+   "4.5",
+   "5"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -78365,8 +78060,12 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "11",
+   "12",
+   "13",
    "1",
-   "2"
+   "2",
+   "3"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -79295,8 +78994,8 @@ var ZAPATOS = [
   "marca": "Under Armour",
   "nombre": "Under Armour Pre School Surge 4 Alternate Closure (Little Kid) — Black/Anthracite/White",
   "genero": "Niños",
-  "precio": 52.9,
-  "precio_c": 1945,
+  "precio": 59.2,
+  "precio_c": 2177,
   "fotos": [
    "https://m.media-amazon.com/images/I/610zFd8yioL._AC_SX1024_.jpg"
   ],
@@ -79335,7 +79034,17 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
    "1",
+   "1.5",
+   "2",
+   "2.5",
    "3"
   ],
   "categoria": "Formales",
@@ -80443,7 +80152,8 @@ var ZAPATOS = [
    "12",
    "13",
    "1",
-   "2"
+   "2",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -81616,7 +81326,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "5"
+   "12"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -81898,6 +81608,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "4",
+   "5",
    "7",
    "8",
    "9",
@@ -81950,8 +81662,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -82361,8 +82072,7 @@ var ZAPATOS = [
    "13",
    "13.5",
    "1.5",
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -82940,7 +82650,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "11.5"
+   "11.5",
+   "12"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -83078,7 +82789,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "13",
-   "1",
    "1.5",
    "2.5",
    "3"
@@ -83756,6 +83466,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "5.5",
    "6.5"
   ],
   "categoria": "Casuales",
@@ -84113,8 +83824,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -85184,8 +84894,10 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "11",
    "1",
-   "2"
+   "2",
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -86283,6 +85995,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "13",
    "2"
   ],
   "categoria": "Chanclas",
@@ -86492,6 +86205,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "9",
    "10"
   ],
   "categoria": "Chanclas",
@@ -86573,6 +86287,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "6",
    "9"
   ],
   "categoria": "Sandalias",
@@ -89156,16 +88871,12 @@ var ZAPATOS = [
    "Por encargo: confirmamos tu talla antes de cobrar"
   ],
   "tallas": [
-   "6.5",
-   "7",
    "7.5",
-   "8.5",
-   "9",
-   "9.5",
+   "7",
    "12",
    "12.5",
-   "13",
-   "14"
+   "14",
+   "13"
   ],
   "categoria": "Deportivos"
  },
@@ -89195,5 +88906,1467 @@ var ZAPATOS = [
    "8.5"
   ],
   "categoria": "Botas"
+ },
+ {
+  "codigo": "DOM-34311",
+  "marca": "Diamond Supply Co.",
+  "nombre": "Diamond Supply Co. YC Runner Skate Shoe — Black",
+  "genero": "Hombre",
+  "precio": 25.95,
+  "precio_c": 954,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/A16DMFB53-BLK_1l.jpg?v=1794968171",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/A16DMFB53-BLK_2l.jpg?v=1794968174",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/A16DMFB53-BLK_3l.jpg?v=1794968171",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/A16DMFB53-BLK_4l.jpg?v=1794968171"
+  ],
+  "descripcion": "Diamond Supply Co. YC Runner Skate Shoe — Black. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Diamond Supply Co.",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "7",
+   "8",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34312",
+  "marca": "Lugz",
+  "nombre": "Lugz Lear Lace Up Sneakers — Black",
+  "genero": "Hombre",
+  "precio": 36.78,
+  "precio_c": 1353,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/MLEARC-002_1l.jpg?v=1794662349",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/MLEARC-002_2l.jpg?v=1794662349",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/MLEARC-002_3l.jpg?v=1794662349",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/MLEARC-002_4l.jpg?v=1794662349"
+  ],
+  "descripcion": "Lugz Lear Lace Up Sneakers — Black. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Lugz",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "9",
+   "9.5",
+   "10",
+   "10.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34313",
+  "marca": "diadora",
+  "nombre": "diadora Brasil GR LT Plus MDPU Soccer Cleat — White",
+  "genero": "Hombre",
+  "precio": 47.48,
+  "precio_c": 1746,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/180196-C2433_1l.jpg?v=1792996527",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/180196-C2433_2l.jpg?v=1792996528",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/180196-C2433_3l.jpg?v=1792996528",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/180196-C2433_4l.jpg?v=1792996527"
+  ],
+  "descripcion": "diadora Brasil GR LT Plus MDPU Soccer Cleat — White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original diadora",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5"
+  ],
+  "categoria": "Tacos para fútbol"
+ },
+ {
+  "codigo": "DOM-34314",
+  "marca": "PUMA",
+  "nombre": "PUMA Easy Rider Pride Lace Up Sneakers — White",
+  "genero": "Hombre",
+  "precio": 47.48,
+  "precio_c": 1746,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40352701_1l.jpg?v=1792920801",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40352701_2l.jpg?v=1792920801",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40352701_3l.jpg?v=1792920801",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40352701_4l.jpg?v=1792920801"
+  ],
+  "descripcion": "PUMA Easy Rider Pride Lace Up Sneakers — White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original PUMA",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13",
+   "14"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34315",
+  "marca": "adidas",
+  "nombre": "adidas Jabbar Hi Shoes — White",
+  "genero": "Hombre",
+  "precio": 47.48,
+  "precio_c": 1746,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI3445_1l.jpg?v=1788506256",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI3445_2l.jpg?v=1788506256",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI3445_3l.jpg?v=1788506257",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/JI3445_4l.jpg?v=1788506256"
+  ],
+  "descripcion": "adidas Jabbar Hi Shoes — White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original adidas",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13",
+   "14"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34316",
+  "marca": "Journee Signature",
+  "nombre": "Journee Signature LENONN STRAPPY BLOCK HEELS IN LEATHER — Off White",
+  "genero": "Mujer",
+  "precio": 42.93,
+  "precio_c": 1579,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/ptrn6umvrcrh8vfh6kkb_d6604fd9-a3e9-40f6-96dd-b85c09eb6296.jpg?v=1766026429"
+  ],
+  "descripcion": "Journee Signature LENONN STRAPPY BLOCK HEELS IN LEATHER — Off White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Journee Signature",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
+  ],
+  "categoria": "Elegantes"
+ },
+ {
+  "codigo": "DOM-34317",
+  "marca": "Journee Collection",
+  "nombre": "Journee Collection LAKENN RUCHED LOAFER FLAT IN VEGAN LEATHER — Stone",
+  "genero": "Mujer",
+  "precio": 39.47,
+  "precio_c": 1451,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/LAKENN-STN_1_4de552b9-8cf3-4d54-8121-9c631527aa28.jpg?v=1766026461",
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/LAKENN-STN_2_45b84924-deb2-4b92-b5bb-79d895ceb605.jpg?v=1766026461",
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/LAKENN-STN_3_03552fd1-5af8-4b5f-9b50-b8813e87fbd9.jpg?v=1766026461",
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/LAKENN-STN_4_c64d7639-7bfb-43d0-89d1-c756c58042ad.jpg?v=1766026461"
+  ],
+  "descripcion": "Journee Collection LAKENN RUCHED LOAFER FLAT IN VEGAN LEATHER — Stone. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Journee Collection",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34318",
+  "marca": "Journee Collection",
+  "nombre": "Journee Collection DEBBY DOUBLE STRAP SANDALS IN VEGAN LEATHER — Blush",
+  "genero": "Mujer",
+  "precio": 39.47,
+  "precio_c": 1451,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/DEBBY-BSH_1_04ae2b09-f5bc-4823-b4a6-f5e1f437981f.jpg?v=1762461547",
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/DEBBY_SJ_a63963b3-ab96-4120-8339-e4715fe189f8.jpg?v=1762461549",
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/DEBBY-BSH_2_75b8afa5-583b-4a4e-a992-63fffbc6c8e9.jpg?v=1762461551",
+   "https://cdn.shopify.com/s/files/1/2100/4797/files/DEBBY-BSH_3_e2556ec1-96fa-409e-94d7-e0af61925be6.jpg?v=1762461553"
+  ],
+  "descripcion": "Journee Collection DEBBY DOUBLE STRAP SANDALS IN VEGAN LEATHER — Blush. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Journee Collection",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12"
+  ],
+  "categoria": "Sandalias"
+ },
+ {
+  "codigo": "DOM-34319",
+  "marca": "Salomon",
+  "nombre": "Salomon X Ultra 360 Edge GORE-TEX — Tea",
+  "genero": "Mujer",
+  "precio": 159.61,
+  "precio_c": 5869,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81G3QGTtfNL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/81yOTjY-RSL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/91q3GX90-XL._AC_SX1024_.jpg",
+   "https://m.media-amazon.com/images/I/716m3IYiVDL._AC_SX1024_.jpg"
+  ],
+  "descripcion": "Salomon X Ultra 360 Edge GORE-TEX — Tea. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Salomon",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34320",
+  "marca": "Crocs",
+  "nombre": "Classic Clog- Mens — (South Park Cartman) Multi",
+  "genero": "Hombre",
+  "precio": 63.93,
+  "precio_c": 2351,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/21150090H_1_87b8ff0c-0dea-4b70-ba5c-7a5512117ab1.jpg?v=1797632061",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/21150090H_2_5d96da74-4528-4e71-ab60-35083b585d66.jpg?v=1797632062",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/21150090H_3_459c5a94-9aed-4b84-9830-0cad505132dc.jpg?v=1797632062",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/21150090H_4_246db5a9-e3c2-40d3-8e27-4ee4251415fb.jpg?v=1797632062"
+  ],
+  "descripcion": "Classic Clog- Mens — (South Park Cartman) Multi. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Crocs",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-34321",
+  "marca": "Nike",
+  "nombre": "Nike Air Force 1 '07 LV8 'Denim' — Navy/Worn Blue",
+  "genero": "Hombre",
+  "precio": 93.73,
+  "precio_c": 3447,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR0951-400_PHSLH000-2000.jpg?v=1779817132",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR0951-400_PHCFH001-2000.jpg?v=1779817133",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR0951-400_PHSRH001-2000_1.jpg?v=1779817133",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR0951-400_PHCTH001-2000.jpg?v=1779817133"
+  ],
+  "descripcion": "Nike Air Force 1 '07 LV8 'Denim' — Navy/Worn Blue. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34322",
+  "marca": "Vans",
+  "nombre": "Vans Old Skool — Black/Camo",
+  "genero": "Hombre",
+  "precio": 64.98,
+  "precio_c": 2390,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000E9TBLR_1_233a1175-a86d-4949-9764-638876fbf220.jpg?v=1797632097",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000E9TBLR_2_3bf9c6e8-10b4-41d8-88a5-f74edb2ead8d.jpg?v=1797632097",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000E9TBLR_3_a4510ad7-71c5-40bb-8b36-1f2729178b69.jpg?v=1797632097",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000E9TBLR_4_6e97416c-7d56-4393-b582-f0b588b10ac5.jpg?v=1797632097"
+  ],
+  "descripcion": "Vans Old Skool — Black/Camo. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Vans",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34323",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 1 Retro High OG Love Letter Mens Lifestyle Shoes — Shadow Brown/Team Red/Light British Tan",
+  "genero": "Hombre",
+  "precio": 137.89,
+  "precio_c": 5071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/19efa25229a472343a30d68219ccd65b.jpg?v=1785167982",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/be26fb182877610a025e038f94d43b96.jpg?v=1785167983",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/a9761fc6654806c8fe3dd79b3065e73a.jpg?v=1785167983",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/bb6d1b172a0f0337ff4dd6052c0416a3.jpg?v=1785167983"
+  ],
+  "descripcion": "Air Jordan 1 Retro High OG Love Letter Mens Lifestyle Shoes — Shadow Brown/Team Red/Light British Tan. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34324",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Ox Core — Charcoal",
+  "genero": "Hombre",
+  "precio": 60.71,
+  "precio_c": 2233,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/M1J794_1.jpg?v=1763079552",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/M1J794_2.jpg?v=1763079552",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/M1J794_3.jpg?v=1763079552",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/M1J794_4.jpg?v=1763079552"
+  ],
+  "descripcion": "Converse Chuck Taylor All Star Ox Core — Charcoal. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Converse",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34325",
+  "marca": "Crocs",
+  "nombre": "Super Mario Classic Clog Mens Sandals — Blue/Green",
+  "genero": "Hombre",
+  "precio": 68.19,
+  "precio_c": 2508,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/ab3ffce78f5b3e6ba8040985803b0834_8204e319-9c3d-4566-94e7-664248363209.jpg?v=1783525013",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/fda4383617cdad76ea0d86405d44d222_ecb3e0d3-03db-4a63-9324-6b68028ae347.jpg?v=1783525013",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/e8f0d4840f2d561545803e01b9404b67_e5bd3c58-f5b4-4971-b8a3-293e7888c102.jpg?v=1783525013",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/c76b0d2a3cf9fbcb6595ff165cf96be3_c45b6396-0141-4938-a89f-75532384ec05.jpg?v=1783525013"
+  ],
+  "descripcion": "Super Mario Classic Clog Mens Sandals — Blue/Green. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Crocs",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-34326",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Hi — Vintage Cargo/White/Black",
+  "genero": "Hombre",
+  "precio": 65.0,
+  "precio_c": 2390,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A11753F_1.jpg?v=1745516339",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A11753F_2.jpg?v=1745516339",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A11753F_3.jpg?v=1745516339",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A11753F_4.jpg?v=1745516339"
+  ],
+  "descripcion": "Converse Chuck Taylor All Star Hi — Vintage Cargo/White/Black. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Converse",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6.5",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34327",
+  "marca": "adidas",
+  "nombre": "adidas Samba OG — White/Green/Collegiate Green",
+  "genero": "Hombre",
+  "precio": 90.74,
+  "precio_c": 3337,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JI3202_1.jpg?v=1746122948",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JI3202_2.jpg?v=1746122948",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JI3202_3.jpg?v=1746122948",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JI3202_4.jpg?v=1746122948"
+  ],
+  "descripcion": "adidas Samba OG — White/Green/Collegiate Green. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original adidas",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "7.5",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34328",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 1 Retro Low OG Laser Black And Varsity Red Mens Lifestyle Shoes — Black/Varsity Red/Summit White",
+  "genero": "Hombre",
+  "precio": 137.89,
+  "precio_c": 5071,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/01b83ad6bac1c41a5252cfbcd97cb1d1.jpg?v=1786979914",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/6a78630d2c8dcc881bb5e82a59ebfe88.jpg?v=1786979914",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/829f4b0d12b4a7cf385857bf2154109e.jpg?v=1786979914",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/5e3f7a3fc9f3a438a17613c490243f6e.jpg?v=1786979914"
+  ],
+  "descripcion": "Air Jordan 1 Retro Low OG Laser Black And Varsity Red Mens Lifestyle Shoes — Black/Varsity Red/Summit White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34329",
+  "marca": "Nike",
+  "nombre": "Air Foamposite Pro Gym Red Mens Basketball Shoes — Gym Red/Black",
+  "genero": "Hombre",
+  "precio": 191.53,
+  "precio_c": 7043,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/c2163067543b9cad389fcdb48a997029.jpg?v=1779469109",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/63d6fa2fee07994d6dee5b0815f8a31c.jpg?v=1779469109",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/8f7b538ffe100ea22953cf494773818f.jpg?v=1779469109",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/ae6f2333464321ce5905e649f7250e82.jpg?v=1779469109"
+  ],
+  "descripcion": "Air Foamposite Pro Gym Red Mens Basketball Shoes — Gym Red/Black. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34330",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 4 Retro Comic Mens Lifestyle Shoes — Off White/Fire Pink/Anthracite",
+  "genero": "Hombre",
+  "precio": 186.17,
+  "precio_c": 6846,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/5501d74ca9ab2c3abf6d68831c57d9f4.jpg?v=1784563754",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/bf30867da2d687e103d184778f358b2d.jpg?v=1784563754",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/d21ce61da0faa5a057d6a953b5dd09f4.jpg?v=1784563754",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/4ed2d9a45a32f79527813f36569910e4.jpg?v=1784563754"
+  ],
+  "descripcion": "Air Jordan 4 Retro Comic Mens Lifestyle Shoes — Off White/Fire Pink/Anthracite. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34331",
+  "marca": "Nike",
+  "nombre": "Air Force 1 Low Protro 'Denim' Men's Shoes",
+  "genero": "Hombre",
+  "precio": 132.55,
+  "precio_c": 4874,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IM1980-400_PHSRH000-2000.jpg?v=1778701849",
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IM1980-400_PHCFH001-2000.jpg?v=1778701849",
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IM1980-400_PHSLH001-2000.jpg?v=1778701849"
+  ],
+  "descripcion": "Air Force 1 Low Protro 'Denim' Men's Shoes. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34332",
+  "marca": "Nike",
+  "nombre": "Nike Dunk Low Retro 'Black White University Red' Men's Shoes",
+  "genero": "Hombre",
+  "precio": 110.03,
+  "precio_c": 4046,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IV2706-010_PHSRH000-2000.jpg?v=1778013216",
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IV2706-010_PHCFH001-2000.jpg?v=1778013216",
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IV2706-010_PHSLH001-2000.jpg?v=1778013217"
+  ],
+  "descripcion": "Nike Dunk Low Retro 'Black White University Red' Men's Shoes. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34333",
+  "marca": "Nike",
+  "nombre": "Nike Air Force 1 '07 Premium — Premium (colorway en ficha Millennium)",
+  "genero": "Hombre",
+  "precio": 117.54,
+  "precio_c": 4322,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IQ3472-298_PHSRH000-2000_9e861de1-2840-4721-a584-0c4670b354eb.jpg?v=1772071674",
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IQ3472-298_PHCFH001-2000_023df351-4347-4a55-aa0c-fcdcc441ddd2.jpg?v=1772071674",
+   "https://cdn.shopify.com/s/files/1/0297/2762/1253/files/AURORA_IQ3472-298_PHSLH001-2000_97839a06-b005-44e5-b6ae-571b2b8cc44f.jpg?v=1772071674"
+  ],
+  "descripcion": "Nike Air Force 1 '07 Premium — Premium (colorway en ficha Millennium). Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34334",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 4 Retro Rare Air Tour Yellow Mens Lifestyle Shoes — White/Dark Blue Grey/Black/Tour Yellow",
+  "genero": "Hombre",
+  "precio": 186.17,
+  "precio_c": 6846,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/86ee2dd7a876c767e92c5e916dff4a19.jpg?v=1788220873",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/ab215111ff7a72c7a0228d12e09224ad.jpg?v=1788220873",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/22a2c26a58c16d311439ebba3b2f6c55.jpg?v=1788220873",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/e8d3cfea86a303f1a8eabd10e2127ef7.jpg?v=1788220873"
+  ],
+  "descripcion": "Air Jordan 4 Retro Rare Air Tour Yellow Mens Lifestyle Shoes — White/Dark Blue Grey/Black/Tour Yellow. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34335",
+  "marca": "Nike",
+  "nombre": "Air Force 1 Luxe Black Mens Lifestyle Shoes — Black/Anthracite/Metallic Silver",
+  "genero": "Hombre",
+  "precio": 127.18,
+  "precio_c": 4677,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/9f326cd1a1d389dcd816e23ecb6331f5.jpg?v=1787853519",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/c02daf46d8be8eab30327e17f3aa9baa.jpg?v=1787853519",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/ba27fc17cd6f8496f90d182ae5a68ab5.jpg?v=1787853519",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/5f205b745d67a05a185648e67d845bf4.jpg?v=1787853519"
+  ],
+  "descripcion": "Air Force 1 Luxe Black Mens Lifestyle Shoes — Black/Anthracite/Metallic Silver. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34336",
+  "marca": "Nike",
+  "nombre": "Kobe Air Force 1 Low Mens Lifestyle Shoes — Vast Grey/Electric Green/White",
+  "genero": "Hombre",
+  "precio": 116.45,
+  "precio_c": 4282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/a95930853b141aac9508da0089e6180c.jpg?v=1785168120",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/ae72037e518ac8c06e5d82815f5f694a.jpg?v=1785168120",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/3f34b9bdf5f6d5e8755ca835451f3ce8.jpg?v=1785168121",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/c4057cb953e9a9f28c745c5989145ca4.jpg?v=1785168121"
+  ],
+  "descripcion": "Kobe Air Force 1 Low Mens Lifestyle Shoes — Vast Grey/Electric Green/White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34337",
+  "marca": "Nike",
+  "nombre": "Air Force 1 '07 LV8 Mens Lifestyle Shoes — University Red/Black/Sail",
+  "genero": "Hombre",
+  "precio": 116.44,
+  "precio_c": 4282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/543895efc5c9e2cad916c7551de9c434.jpg?v=1782751860",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/5ba11708d23293a52fd6191196f10a5c.jpg?v=1782751860",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/5832019644e0b7de15e8e108feb3227d.jpg?v=1782751860",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/2ddbf520e6bb8a3202d26df9e7e9a57a.jpg?v=1782751860"
+  ],
+  "descripcion": "Air Force 1 '07 LV8 Mens Lifestyle Shoes — University Red/Black/Sail. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34338",
+  "marca": "Nike",
+  "nombre": "Air Force 1 '07 LV8 Mens Lifestyle Shoes — Old Royal/Black/White/Metallic Silver",
+  "genero": "Hombre",
+  "precio": 116.45,
+  "precio_c": 4282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/67eed83773881bd561e97050f8161644.jpg?v=1782329299",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/aafdeb00b31f6d8b87fef78392de9b35.jpg?v=1782329299",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/1ff5aa114e9262e242d54fc02451b0ff.jpg?v=1782329299",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/2e8bc35e0d10683b9c1b5b2ea33be6f6.jpg?v=1782329299"
+  ],
+  "descripcion": "Air Force 1 '07 LV8 Mens Lifestyle Shoes — Old Royal/Black/White/Metallic Silver. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34339",
+  "marca": "Nike",
+  "nombre": "Air Force 1 '07 Team USA Mens Lifestyle Shoes — Multi-Colour/Obsidian/University Red/White",
+  "genero": "Hombre",
+  "precio": 116.45,
+  "precio_c": 4282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/975487b1b8b4e70e2323f6938177066a.jpg?v=1780330995",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/bc53aa91c2edf86324a4f6f36a95ed2b.jpg?v=1780330995",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/e18937bdf0d618102eb9c2c0830ab24e.jpg?v=1780330995",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/51f5dbd8b174a46504c7013d7200ccb7.jpg?v=1780330995"
+  ],
+  "descripcion": "Air Force 1 '07 Team USA Mens Lifestyle Shoes — Multi-Colour/Obsidian/University Red/White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34340",
+  "marca": "Nike",
+  "nombre": "Nike Air Force 1 Low '07 LV8 — Phantom/Flat Pewter/Copper Moon",
+  "genero": "Hombre",
+  "precio": 114.34,
+  "precio_c": 4205,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/IB7718030_1.jpg?v=1777050336",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/IB7718030_2.jpg?v=1777050336",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/IB7718030_3.jpg?v=1777050336",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/IB7718030_4.jpg?v=1777050336"
+  ],
+  "descripcion": "Nike Air Force 1 Low '07 LV8 — Phantom/Flat Pewter/Copper Moon. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34341",
+  "marca": "Nike",
+  "nombre": "Nike Court Vision Low — Black/Black/Gum Light Brown",
+  "genero": "Hombre",
+  "precio": 83.24,
+  "precio_c": 3061,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/CD5463008_1.jpg?v=1734995889",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/CD5463008_2.jpg?v=1734995889",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/CD5463008_3.jpg?v=1734995890",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/CD5463008_4.jpg?v=1734995889"
+  ],
+  "descripcion": "Nike Court Vision Low — Black/Black/Gum Light Brown. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34342",
+  "marca": "Nike",
+  "nombre": "Nike Court Vision Mid — Baroque Brown/Light Bone/Mink Brown",
+  "genero": "Hombre",
+  "precio": 95.03,
+  "precio_c": 3495,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/DN3577200_1.jpg?v=1776791733",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/DN3577200_2.jpg?v=1776791733",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/DN3577200_3.jpg?v=1776791733",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/DN3577200_4.jpg?v=1776791733"
+  ],
+  "descripcion": "Nike Court Vision Mid — Baroque Brown/Light Bone/Mink Brown. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "7",
+   "7.5",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34343",
+  "marca": "Nike",
+  "nombre": "Dunk Low Mens Lifestyle Shoes — White/Black/Wolf Grey/Gum Light Brown",
+  "genero": "Hombre",
+  "precio": 116.44,
+  "precio_c": 4282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/c9fd4fa5216fd93aae59c7730890b31e.jpg?v=1798061469",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/3cff002bd6d1b6970e217c5fc870e80d.jpg?v=1798061469",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/3ff2a82e34741429b82754bccfd63fc2.jpg?v=1798061469",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/6c9f924917a55932d6be31db29963ac8.jpg?v=1798061469"
+  ],
+  "descripcion": "Dunk Low Mens Lifestyle Shoes — White/Black/Wolf Grey/Gum Light Brown. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34344",
+  "marca": "Nike",
+  "nombre": "Kobe Air Force 1 Low Daybreak Mens Lifestyle Shoes — Summit White/Daybreak",
+  "genero": "Hombre",
+  "precio": 116.44,
+  "precio_c": 4282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/4c5a3c7e90376a3d1d2549dcfdda9eaf.jpg?v=1778779470",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/6dc78c8890c419d3be3359d29c1352ed.jpg?v=1778779470",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/f3f377a9eaae0b32782d08f82555be78.jpg?v=1778779470",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/79649ca99be491710454952581d834de.jpg?v=1778779470"
+  ],
+  "descripcion": "Kobe Air Force 1 Low Daybreak Mens Lifestyle Shoes — Summit White/Daybreak. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34345",
+  "marca": "PUMA",
+  "nombre": "WMNS Puma Speedcat Go — For all time Red-Puma White",
+  "genero": "Mujer",
+  "precio": 52.12,
+  "precio_c": 1917,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSPumaSpeedcatGo_ForalltimeRed-PumaWhite_403589-021.jpg?v=1744917307",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSPumaSpeedcatGo_ForalltimeRed-PumaWhite_403589-022.jpg?v=1744917307",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSPumaSpeedcatGo_ForalltimeRed-PumaWhite_403589-023.jpg?v=1744917307",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSPumaSpeedcatGo_ForalltimeRed-PumaWhite_403589-024.jpg?v=1744917307"
+  ],
+  "descripcion": "WMNS Puma Speedcat Go — For all time Red-Puma White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original PUMA",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "5.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34346",
+  "marca": "Nike",
+  "nombre": "WMNS Nike Dunk Low SS — Black/Black-Metallic Gold",
+  "genero": "Mujer",
+  "precio": 73.58,
+  "precio_c": 2706,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSNikeDunkLowSS_Black_Black-MetallicGold_HV4388-0011.jpg?v=1763567172",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSNikeDunkLowSS_Black_Black-MetallicGold_HV4388-0012.jpg?v=1763567172",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSNikeDunkLowSS_Black_Black-MetallicGold_HV4388-0013.jpg?v=1763567172",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSNikeDunkLowSS_Black_Black-MetallicGold_HV4388-0014.jpg?v=1763567172"
+  ],
+  "descripcion": "WMNS Nike Dunk Low SS — Black/Black-Metallic Gold. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "5.5",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34347",
+  "marca": "Crocs",
+  "nombre": "Crocs Classic Clog — (The Powerpuff Girls) Blossom Pink",
+  "genero": "Mujer",
+  "precio": 59.64,
+  "precio_c": 2193,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/21151290H_1.jpg?v=1758926939",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/21151290H_2.jpg?v=1758926939",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/21151290H_3.jpg?v=1758926939",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/21151290H_4.jpg?v=1758926939"
+  ],
+  "descripcion": "Crocs Classic Clog — (The Powerpuff Girls) Blossom Pink. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Crocs",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6"
+  ],
+  "categoria": "Chanclas"
+ },
+ {
+  "codigo": "DOM-34348",
+  "marca": "Jordan",
+  "nombre": "WMNS Air Jordan 1 Elevate Low — Iced Lilac/Black-Sail",
+  "genero": "Mujer",
+  "precio": 92.34,
+  "precio_c": 3396,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/WMNSAirJordan1ElevateLow_IcedLilac_Black-Sail_DH7004-5011.jpg?v=1681823055",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/WMNSAirJordan1ElevateLow_IcedLilac_Black-Sail_DH7004-5012.jpg?v=1681823055",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/WMNSAirJordan1ElevateLow_IcedLilac_Black-Sail_DH7004-5013.jpg?v=1681823056",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/WMNSAirJordan1ElevateLow_IcedLilac_Black-Sail_DH7004-5014.jpg?v=1681823055"
+  ],
+  "descripcion": "WMNS Air Jordan 1 Elevate Low — Iced Lilac/Black-Sail. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "5.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34349",
+  "marca": "Jordan",
+  "nombre": "Air Jordan 1 Retro High OG Khaki Womens Lifestyle Shoes — Khaki/Multicolor/Sail/Cargo Khaki",
+  "genero": "Mujer",
+  "precio": 117.22,
+  "precio_c": 4311,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/c7a96454892098837046f8483ae9f9fe.jpg?v=1778942363",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/4c477a1b33e70be88580261fe0ea12fb.jpg?v=1778942363",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/ab67658fc3bf12d6432b7eb1fc7ecb1b.jpg?v=1778942363",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/d2c8ff848df3b1dcf8692b0e0b0e1a08.jpg?v=1778942363"
+  ],
+  "descripcion": "Air Jordan 1 Retro High OG Khaki Womens Lifestyle Shoes — Khaki/Multicolor/Sail/Cargo Khaki. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34350",
+  "marca": "Jordan",
+  "nombre": "Women's Air Jordan 1 Low 'Tiempo' — Gold/White",
+  "genero": "Mujer",
+  "precio": 102.58,
+  "precio_c": 3772,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR2304-703_PHSLH000-2000.jpg?v=1776359077",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR2304-703_PHCFH001-2000.jpg?v=1776359077",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR2304-703_PHSRH001-2000.jpg?v=1776359077",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR2304-703_PHCTH001-2000.jpg?v=1776359077"
+  ],
+  "descripcion": "Women's Air Jordan 1 Low 'Tiempo' — Gold/White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34351",
+  "marca": "Jordan",
+  "nombre": "Women's Air Jordan 1 Mid SE — Off Noir/Chalk",
+  "genero": "Mujer",
+  "precio": 102.58,
+  "precio_c": 3772,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IO0760-001_PHSLH000-2000.jpg?v=1784055947",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IO0760-001_PHCFH001-2000.jpg?v=1784055947",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IO0760-001_PHSRH001-2000.jpg?v=1784055947",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IO0760-001_PHCTH001-2000.jpg?v=1784055947"
+  ],
+  "descripcion": "Women's Air Jordan 1 Mid SE — Off Noir/Chalk. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34352",
+  "marca": "Jordan",
+  "nombre": "Women's Air Jordan 1 Low SE — White/Metallic Silver",
+  "genero": "Mujer",
+  "precio": 96.68,
+  "precio_c": 3555,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ9381-100_PHSLH000-2000.jpg?v=1771348636",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ9381-100_PHCFH001-2000.jpg?v=1771348636",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ9381-100_PHSRH001-2000.jpg?v=1771348636",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ9381-100_PHCTH001-2000.jpg?v=1771348636"
+  ],
+  "descripcion": "Women's Air Jordan 1 Low SE — White/Metallic Silver. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Jordan",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6",
+   "7",
+   "7.5",
+   "11",
+   "11.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34353",
+  "marca": "PUMA",
+  "nombre": "Women's Puma Speedcat Metallic — Black/Warm White",
+  "genero": "Mujer",
+  "precio": 78.99,
+  "precio_c": 2905,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-PUMA-SPEEDCAT-40535702-WB-1_eb826366-c3c3-42d6-813e-a55d4d22ad3f.jpg?v=1761802920",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-PUMA-SPEEDCAT-40535702-WB-6_c8fe3eb9-4abc-4742-8acc-9134cec1266f.jpg?v=1761802920",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-PUMA-SPEEDCAT-40535702-WB-2_bd35704f-0d31-4c1c-8d3a-c3581b9c854e.jpg?v=1761802920",
+   "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-PUMA-SPEEDCAT-40535702-WB-5_c96bc07b-51ea-48be-9cb5-7f7ced612bf4.jpg?v=1761802920"
+  ],
+  "descripcion": "Women's Puma Speedcat Metallic — Black/Warm White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original PUMA",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34354",
+  "marca": "adidas",
+  "nombre": "adidas Sambae — White/White/Black",
+  "genero": "Mujer",
+  "precio": 87.53,
+  "precio_c": 3219,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JI1349_1.jpg?v=1719873326",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JI1349_2.jpg?v=1719873326",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JI1349_3.jpg?v=1719873326",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JI1349_4.jpg?v=1719873326"
+  ],
+  "descripcion": "adidas Sambae — White/White/Black. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original adidas",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34355",
+  "marca": "Nike",
+  "nombre": "WMNS Nike Air Force 1 ‘07 Mid LX — Viotech/Viotech-Summit White",
+  "genero": "Mujer",
+  "precio": 105.75,
+  "precio_c": 3889,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/WMNSNikeAirForce1_07MidLX_Viotech_Viotech-SummitWhite_DZ4865-5031.jpg?v=1673500097",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/WMNSNikeAirForce1_07MidLX_Viotech_Viotech-SummitWhite_DZ4865-5032.jpg?v=1673500097",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/WMNSNikeAirForce1_07MidLX_Viotech_Viotech-SummitWhite_DZ4865-5033.jpg?v=1673500096",
+   "https://cdn.shopify.com/s/files/1/0208/4764/products/WMNSNikeAirForce1_07MidLX_Viotech_Viotech-SummitWhite_DZ4865-5034.jpg?v=1673500096"
+  ],
+  "descripcion": "WMNS Nike Air Force 1 ‘07 Mid LX — Viotech/Viotech-Summit White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6",
+   "6.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34356",
+  "marca": "Nike",
+  "nombre": "Women's Nike Dunk Low Disrupt — Disrupt (colorway en ficha Oneness)",
+  "genero": "Mujer",
+  "precio": 95.08,
+  "precio_c": 3496,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0187/5180/products/ONENESS_0005_WOMENS-NIKE-DUNK-LOW-DISRUPT-LIGHT-SOFT-PINK_PALE-CORAL-CK6654-602.jpg?v=1629767109",
+   "https://cdn.shopify.com/s/files/1/0187/5180/products/ONENESS_0009_WOMENS-NIKE-DUNK-LOW-DISRUPT-LIGHT-SOFT-PINK_PALE-CORAL-CK6654-602.jpg?v=1629767109",
+   "https://cdn.shopify.com/s/files/1/0187/5180/products/ONENESS_0008_WOMENS-NIKE-DUNK-LOW-DISRUPT-LIGHT-SOFT-PINK_PALE-CORAL-CK6654-602.jpg?v=1629767109",
+   "https://cdn.shopify.com/s/files/1/0187/5180/products/ONENESS_0007_WOMENS-NIKE-DUNK-LOW-DISRUPT-LIGHT-SOFT-PINK_PALE-CORAL-CK6654-602.jpg?v=1629767109"
+  ],
+  "descripcion": "Women's Nike Dunk Low Disrupt — Disrupt (colorway en ficha Oneness). Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "5.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34357",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star Double Stack Ox — Black/White/Black",
+  "genero": "Mujer",
+  "precio": 74.66,
+  "precio_c": 2746,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A15490C_1.jpg?v=1751044088",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A15490C_2.jpg?v=1751044088",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A15490C_3.jpg?v=1751044088",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A15490C_4.jpg?v=1751044088"
+  ],
+  "descripcion": "Converse Chuck Taylor All Star Double Stack Ox — Black/White/Black. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Converse",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "8",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34358",
+  "marca": "Vans",
+  "nombre": "Vans Old Skool Lowpro — Lowpro (colorway en ficha ShopWSS)",
+  "genero": "Mujer",
+  "precio": 68.22,
+  "precio_c": 2509,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000D0EMCG_1.jpg?v=1740524284",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000D0EMCG_2.jpg?v=1740524284",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000D0EMCG_3.jpg?v=1740524284",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000D0EMCG_4.jpg?v=1740524284"
+  ],
+  "descripcion": "Vans Old Skool Lowpro — Lowpro (colorway en ficha ShopWSS). Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Vans",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34359",
+  "marca": "Vans",
+  "nombre": "Vans Old Skool — Pink Dawn/White",
+  "genero": "Mujer",
+  "precio": 68.22,
+  "precio_c": 2509,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000E8WGMY_1.jpg?v=1758727488",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000E8WGMY_2.jpg?v=1758727487",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000E8WGMY_3.jpg?v=1758727490",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/VN000E8WGMY_4.jpg?v=1758727488"
+  ],
+  "descripcion": "Vans Old Skool — Pink Dawn/White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Vans",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "3.5",
+   "4",
+   "4.5",
+   "5",
+   "6"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34360",
+  "marca": "adidas",
+  "nombre": "adidas Superstar II — (Patent Leather) Black/White/Black/Gold",
+  "genero": "Mujer",
+  "precio": 89.67,
+  "precio_c": 3298,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JS4009_1.jpg?v=1756400462",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JS4009_2.jpg?v=1756400462",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JS4009_3.jpg?v=1756400462",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JS4009_4.jpg?v=1756400462"
+  ],
+  "descripcion": "adidas Superstar II — (Patent Leather) Black/White/Black/Gold. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original adidas",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34361",
+  "marca": "New Balance",
+  "nombre": "New Balance 530 Wide — Rose Sugar",
+  "genero": "Mujer",
+  "precio": 97.18,
+  "precio_c": 3574,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/U530TBD_1.jpg?v=1746122949",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/U530TBD_2.jpg?v=1746122949",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/U530TBD_3.jpg?v=1746122949",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/U530TBD_4.jpg?v=1746122949"
+  ],
+  "descripcion": "New Balance 530 Wide — Rose Sugar. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original New Balance",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "4",
+   "4.5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34362",
+  "marca": "Nike",
+  "nombre": "Air Force 1 '07 Low White Roses Womens Lifestyle Shoes — White",
+  "genero": "Mujer",
+  "precio": 116.45,
+  "precio_c": 4282,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/30f58280211ec9b7884e1f78b65c01f7.jpg?v=1736879844",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/78e7d1d6c4f6b6e49611497f9b5cda11.jpg?v=1736879844",
+   "https://cdn.shopify.com/s/files/1/0852/3376/files/8970324d3e63c916ccd56cc839016750.jpg?v=1736879844"
+  ],
+  "descripcion": "Air Force 1 '07 Low White Roses Womens Lifestyle Shoes — White. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34363",
+  "marca": "Nike",
+  "nombre": "WMNS Nike Dunk Low — Pink Blast/Black-Pink Blast",
+  "genero": "Mujer",
+  "precio": 105.75,
+  "precio_c": 3889,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSNikeDunkLow_PinkBlast_Black-PinkBlast_IV2040-6001.jpg?v=1777406212",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSNikeDunkLow_PinkBlast_Black-PinkBlast_IV2040-6002.jpg?v=1777406212",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSNikeDunkLow_PinkBlast_Black-PinkBlast_IV2040-6003.jpg?v=1777406212",
+   "https://cdn.shopify.com/s/files/1/0208/4764/files/WMNSNikeDunkLow_PinkBlast_Black-PinkBlast_IV2040-6004.jpg?v=1777406212"
+  ],
+  "descripcion": "WMNS Nike Dunk Low — Pink Blast/Black-Pink Blast. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Nike",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34364",
+  "marca": "Converse",
+  "nombre": "Converse Chuck Taylor All Star — (Chain) Black/Silver/Egret",
+  "genero": "Mujer",
+  "precio": 77.87,
+  "precio_c": 2864,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A16409C_1.jpg?v=1761346473",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A16409C_2.jpg?v=1761346473",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A16409C_3.jpg?v=1761346473",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/A16409C_4.jpg?v=1761346473"
+  ],
+  "descripcion": "Converse Chuck Taylor All Star — (Chain) Black/Silver/Egret. Lo compramos por encargo en tienda oficial y te lo entregamos en Nicaragua.",
+  "detalles": [
+   "Producto original Converse",
+   "Por encargo: confirmamos tu talla antes de cobrar"
+  ],
+  "tallas": [
+   "7.5",
+   "8",
+   "8.5",
+   "10"
+  ],
+  "categoria": "Casuales"
  }
 ];
