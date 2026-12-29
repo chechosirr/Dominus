@@ -68769,6 +68769,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Fast Break Low X Lace - Kids"
  },
  {
+  "codigo": "DOM-25482",
+  "nombre": "Zig Dynamica - Youth"
+ },
+ {
   "codigo": "DOM-25483",
   "nombre": "Fast Break Low X - Kids"
  },
@@ -71383,6 +71387,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-2612",
   "nombre": "Flat ballet tejido Kayleen — Dorado"
+ },
+ {
+  "codigo": "DOM-26129",
+  "nombre": "Salomon X Ultra 360 Edge GORE-TEX — Peat / Olive Night / Endive"
  },
  {
   "codigo": "DOM-2613",
@@ -94629,6 +94637,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Reebok Dash Pro — Grey/Vector Navy"
  },
  {
+  "codigo": "DOM-31881",
+  "nombre": "Salomon Elixir Activ — Sharkskin / Glacier Gray / Orchid Petal"
+ },
+ {
   "codigo": "DOM-31883",
   "nombre": "PUMA SOFTRIDE Enzo 5 Lyfe Running Shoes — Grey"
  },
@@ -94773,6 +94785,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Clyde Embroidered Vegas Flagship Lace Up Sneakers — White"
  },
  {
+  "codigo": "DOM-32102",
+  "nombre": "FILA Change The Game - Mens"
+ },
+ {
   "codigo": "DOM-3211",
   "nombre": "Diadora Brasil Elite 2 Lightweight MPH Firm Ground Soccer Cleats — White"
  },
@@ -94813,12 +94829,24 @@ var ZAP_HISTORIAL = [
   "nombre": "Diadora Game L Low Icona Lace Up Sneakers — White"
  },
  {
+  "codigo": "DOM-32162",
+  "nombre": "REEBOK Cityride - Mens"
+ },
+ {
+  "codigo": "DOM-32164",
+  "nombre": "FILA Vulc 13 Hi SR - Mens"
+ },
+ {
   "codigo": "DOM-3217",
   "nombre": "Diadora B. Elite Perforated Lace Up Sneakers — White"
  },
  {
   "codigo": "DOM-3218",
   "nombre": "Diadora Action Perforated Lace Up Sneakers — White"
+ },
+ {
+  "codigo": "DOM-32184",
+  "nombre": "Salomon X ULTRA 360 EDGE GORE-TEX — Olive"
  },
  {
   "codigo": "DOM-3219",
@@ -94923,6 +94951,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3239",
   "nombre": "L.L.Bean Mountain Slipper Scuff — Bean Boot Brown"
+ },
+ {
+  "codigo": "DOM-32399",
+  "nombre": "LEOR Classic Corduroy Slipper - Mens"
  },
  {
   "codigo": "DOM-324",
@@ -95041,12 +95073,28 @@ var ZAP_HISTORIAL = [
   "nombre": "Tommy Hilfiger Rosell — Brown"
  },
  {
+  "codigo": "DOM-32640",
+  "nombre": "SKECHERS WOMENS SUMMITS RUNNING SHOE - BLACK"
+ },
+ {
+  "codigo": "DOM-32646",
+  "nombre": "SKECHERS WOMENS SKECH CLOUD SLIP ON RUNNING SHOE - BLACK"
+ },
+ {
   "codigo": "DOM-3265",
   "nombre": "Ariat Logo Hooded Clogs — Hashbrown"
  },
  {
+  "codigo": "DOM-32654",
+  "nombre": "NIKE WOMENS REVOLUTION 8 RUNNING SHOE - BLACK"
+ },
+ {
   "codigo": "DOM-3266",
   "nombre": "Dockers Byrd — Dark Brown/Black"
+ },
+ {
+  "codigo": "DOM-32666",
+  "nombre": "BROOKS WOMENS ANTHEM 7 RUNNING SHOE - BLACK"
  },
  {
   "codigo": "DOM-32667",
@@ -95061,12 +95109,24 @@ var ZAP_HISTORIAL = [
   "nombre": "SKECHERS WOMENS SLIP-INS GO RUN CONSISTENT 2.0 RUNNING SHOE - WHITE"
  },
  {
+  "codigo": "DOM-32671",
+  "nombre": "BROOKS WOMENS ANTHEM 7 RUNNING SHOE - DARK GREY"
+ },
+ {
+  "codigo": "DOM-32674",
+  "nombre": "SKECHERS WOMENS GO WALK FLEX RUNNING SHOE - WHITE"
+ },
+ {
   "codigo": "DOM-3268",
   "nombre": "Crocs Classic Buckle Clogs — Metallic Sepia"
  },
  {
   "codigo": "DOM-3269",
   "nombre": "Deer Stags Spun — Navy"
+ },
+ {
+  "codigo": "DOM-32691",
+  "nombre": "ASICS WOMENS GEL-EXCITE 11 RUNNING SHOE - LIGHT BLUE"
  },
  {
   "codigo": "DOM-327",
@@ -95097,8 +95157,48 @@ var ZAP_HISTORIAL = [
   "nombre": "Crocs Mickey Off Court Clog — White"
  },
  {
+  "codigo": "DOM-32745",
+  "nombre": "BLOWFISH MALIBU WOMENS ALEX SLIP ON SNEAKER - BLUE"
+ },
+ {
+  "codigo": "DOM-32746",
+  "nombre": "BLOWFISH MALIBU WOMENS SADIE SUN PLATFORM SNEAKER - BLUSH"
+ },
+ {
+  "codigo": "DOM-32747",
+  "nombre": "BLOWFISH MALIBU WOMENS BUENOS SNEAKER - RED"
+ },
+ {
+  "codigo": "DOM-32748",
+  "nombre": "BLOWFISH MALIBU WOMENS SHADE SNEAKER - YELLOW"
+ },
+ {
+  "codigo": "DOM-32749",
+  "nombre": "LIMELIGHT WOMENS ZOEY PLATFORM SNEAKER - WHITE"
+ },
+ {
   "codigo": "DOM-3275",
   "nombre": "Teva ApreAqua Drift — Blue Opal/Tradewinds"
+ },
+ {
+  "codigo": "DOM-32750",
+  "nombre": "LIMELIGHT WOMENS ZOEY PLATFORM SNEAKER - BLUSH"
+ },
+ {
+  "codigo": "DOM-32751",
+  "nombre": "MADDEN GIRL WOMENS GIIA SNEAKER - TAUPE"
+ },
+ {
+  "codigo": "DOM-32757",
+  "nombre": "DV BY DOLCE VITA WOMENS VOYAGE SNEAKER - LEOPARD"
+ },
+ {
+  "codigo": "DOM-32758",
+  "nombre": "MADDEN GIRL WOMENS GIIA-CB SNEAKER - RED"
+ },
+ {
+  "codigo": "DOM-32759",
+  "nombre": "MADDEN GIRL WOMENS GIIA-CB SNEAKER - TAUPE"
  },
  {
   "codigo": "DOM-3276",
@@ -95111,6 +95211,18 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3278",
   "nombre": "Crocs Work Classic Work Clog — Meteor"
+ },
+ {
+  "codigo": "DOM-32782",
+  "nombre": "NEW BALANCE WOMENS 370 SNEAKER - GREY"
+ },
+ {
+  "codigo": "DOM-32783",
+  "nombre": "NEW BALANCE WOMENS 370 SNEAKER - OFF WHITE"
+ },
+ {
+  "codigo": "DOM-32784",
+  "nombre": "NIKE WOMENS AIR MAX FIRE SNEAKER - OFF WHITE"
  },
  {
   "codigo": "DOM-3279",
@@ -95137,8 +95249,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Tommy Hilfiger Atino — Cognac"
  },
  {
+  "codigo": "DOM-32835",
+  "nombre": "Public Desire UK Benjamin Brown Buckle Detail Fold Over Ankle Boots"
+ },
+ {
   "codigo": "DOM-3284",
   "nombre": "Under Armour Locker V — Academy/Academy/Academy"
+ },
+ {
+  "codigo": "DOM-32846",
+  "nombre": "BJORNDAL WOMENS TERRA BOOTIE - BLACK"
  },
  {
   "codigo": "DOM-3285",
@@ -95147,6 +95267,22 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3286",
   "nombre": "Reef The Groundswell — Black/Tan"
+ },
+ {
+  "codigo": "DOM-32861",
+  "nombre": "LAUREN BLAKWELL WOMENS LYLA BOOTIE - BROWN"
+ },
+ {
+  "codigo": "DOM-32865",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS SIMONE BOOTIE - BLACK"
+ },
+ {
+  "codigo": "DOM-32866",
+  "nombre": "XAPPEAL WOMENS AYLA BOOTIE - BLACK"
+ },
+ {
+  "codigo": "DOM-32867",
+  "nombre": "XAPPEAL WOMENS AYLA BOOTIE - BROWN"
  },
  {
   "codigo": "DOM-3287",
@@ -95189,8 +95325,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Reebok Dash Pro — Black/White/Black"
  },
  {
+  "codigo": "DOM-32959",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS BLAISE PUMP - SNAKE"
+ },
+ {
   "codigo": "DOM-3296",
   "nombre": "Diadora Game L Low Waxed Lace Up Sneakers — Green/White"
+ },
+ {
+  "codigo": "DOM-32961",
+  "nombre": "BEACH by Matisse Monroe Pointed Toe Mule Pump"
  },
  {
   "codigo": "DOM-3297",
@@ -95225,20 +95369,84 @@ var ZAP_HISTORIAL = [
   "nombre": "Diadora B.Elite H Leather Dirty Perforated Lace Up Sneakers — Off White"
  },
  {
+  "codigo": "DOM-33039",
+  "nombre": "BJORNDAL WOMENS SAMI FOOTBED SANDAL - GOLD"
+ },
+ {
   "codigo": "DOM-3304",
   "nombre": "Men's HOKA Arahi 8 — Black / White"
+ },
+ {
+  "codigo": "DOM-33045",
+  "nombre": "MARIPE WOMENS LEILANI PLATFORM SANDAL - BLACK"
+ },
+ {
+  "codigo": "DOM-33046",
+  "nombre": "MARIPE WOMENS LILYANA SANDAL - GOLD"
+ },
+ {
+  "codigo": "DOM-33048",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS SEREN SANDAL - BLACK"
+ },
+ {
+  "codigo": "DOM-33049",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS SEREN SANDAL - NUDE"
  },
  {
   "codigo": "DOM-3305",
   "nombre": "Puma Easy Rider Gentle Meld Lace Up Sneakers — Grey"
  },
  {
+  "codigo": "DOM-33050",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS STELLA SANDAL - NUDE"
+ },
+ {
+  "codigo": "DOM-33051",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS STELLA SANDAL - RED"
+ },
+ {
   "codigo": "DOM-3306",
   "nombre": "Journee Collection Meeya Casual Lace Up Sneakers - Brown"
  },
  {
+  "codigo": "DOM-33064",
+  "nombre": "BEACH by Matisse Crystal Heeled Sandal"
+ },
+ {
+  "codigo": "DOM-33065",
+  "nombre": "BEACH by Matisse Crystal Heeled Sandal"
+ },
+ {
+  "codigo": "DOM-33066",
+  "nombre": "BEACH by Matisse Echo Block Heel Platform Sandal"
+ },
+ {
+  "codigo": "DOM-33067",
+  "nombre": "BEACH by Matisse Julian Platform Sandal"
+ },
+ {
+  "codigo": "DOM-33068",
+  "nombre": "BEACH by Matisse Lagos Slingback Sandal"
+ },
+ {
+  "codigo": "DOM-33069",
+  "nombre": "BEACH by Matisse Lagos Slingback Sandal"
+ },
+ {
   "codigo": "DOM-3307",
   "nombre": "Mia Town Lace Up Sneakers — Off White"
+ },
+ {
+  "codigo": "DOM-33070",
+  "nombre": "BEACH by Matisse Ocean Ave Platform Block Heel Sandal"
+ },
+ {
+  "codigo": "DOM-33071",
+  "nombre": "BEACH by Matisse Ocean Ave Platform Block Heel Sandal"
+ },
+ {
+  "codigo": "DOM-33072",
+  "nombre": "BEACH by Matisse Pismo Platform Sandal"
  },
  {
   "codigo": "DOM-3308",
@@ -95277,12 +95485,56 @@ var ZAP_HISTORIAL = [
   "nombre": "Fila Boarder Fx1 Lace Up Sneakers — Black"
  },
  {
+  "codigo": "DOM-33155",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS MARGARET FLAT - BLACK"
+ },
+ {
+  "codigo": "DOM-33156",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS MARGARET FLAT - LEOPARD"
+ },
+ {
+  "codigo": "DOM-33158",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS MERADITH FLAT - BURGUNDY"
+ },
+ {
+  "codigo": "DOM-33159",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS MILLER FLAT - NUDE"
+ },
+ {
   "codigo": "DOM-3316",
   "nombre": "Puma Ca Pro Lux III Lace Up Sneakers — White"
  },
  {
+  "codigo": "DOM-33160",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS MINA FLAT - LEOPARD"
+ },
+ {
+  "codigo": "DOM-33161",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS SHERRILL LOAFER - COGNAC"
+ },
+ {
+  "codigo": "DOM-33166",
+  "nombre": "XAPPEAL WOMENS FREYA FLAT - BLACK"
+ },
+ {
   "codigo": "DOM-3317",
   "nombre": "Diadora x ACBC Mythos Blushield Volo 3 Running Shoes — Blue"
+ },
+ {
+  "codigo": "DOM-33170",
+  "nombre": "COCONUTS by Matisse Mercy Mesh Mule"
+ },
+ {
+  "codigo": "DOM-33171",
+  "nombre": "COCONUTS by Matisse Mercy Mesh Mule"
+ },
+ {
+  "codigo": "DOM-33172",
+  "nombre": "COCONUTS by Matisse Pierre Mule Flat"
+ },
+ {
+  "codigo": "DOM-33173",
+  "nombre": "COCONUTS by Matisse Pierre Mule Flat"
  },
  {
   "codigo": "DOM-3318",
@@ -95317,6 +95569,14 @@ var ZAP_HISTORIAL = [
   "nombre": "Keds Point Glitter Celebrations Lace Up Sneakers — Silver/White"
  },
  {
+  "codigo": "DOM-33240",
+  "nombre": "CROCS WOMENS CLASSIC LINED CLOG - WHITE"
+ },
+ {
+  "codigo": "DOM-33244",
+  "nombre": "MICHAEL BY MICHAEL SHANNON WOMENS DAVIANA THONG SANDAL - PALE PINK"
+ },
+ {
   "codigo": "DOM-3325",
   "nombre": "Corkys Jay Walking Platform Lace Up Sneakers — Brown"
  },
@@ -95325,8 +95585,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Lugz Clipper LX Slip On Sneakers — White"
  },
  {
+  "codigo": "DOM-33269",
+  "nombre": "COCONUTS by Matisse Kannon Thong Sandal"
+ },
+ {
   "codigo": "DOM-3327",
   "nombre": "Diadora Mythos Blushield Volo 2 Running Shoes — White"
+ },
+ {
+  "codigo": "DOM-33270",
+  "nombre": "COCONUTS by Matisse Kannon Thong Sandal"
  },
  {
   "codigo": "DOM-3328",
@@ -95337,12 +95605,24 @@ var ZAP_HISTORIAL = [
   "nombre": "Propet TravelBound Slip On Sneakers — Beige"
  },
  {
+  "codigo": "DOM-33298",
+  "nombre": "NIKE BOYS INFANT-TODDLER COSMIC RUNNER SNEAKER - BLACK — BLACK"
+ },
+ {
+  "codigo": "DOM-33299",
+  "nombre": "NIKE BOYS LITTLE KID GIANNIS IMMORTALITY IV BASKETBALL SHOE - BLUE — BLUE"
+ },
+ {
   "codigo": "DOM-333",
   "nombre": "adidas Questar 3 Running (Men)"
  },
  {
   "codigo": "DOM-3330",
   "nombre": "Blowfish Malibu Leotina — Pink"
+ },
+ {
+  "codigo": "DOM-33305",
+  "nombre": "Rush Runner Slip-On - Kids"
  },
  {
   "codigo": "DOM-3331",
@@ -95361,6 +95641,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Very G Aman Prints — Multi"
  },
  {
+  "codigo": "DOM-33348",
+  "nombre": "NIKE BOYS LITTLE KID HUSTLE D 12 BASKETBALL SHOE - BLACK — BLACK"
+ },
+ {
   "codigo": "DOM-3335",
   "nombre": "Shu Shop Shirley Lace Up Platform Sneakers — Red/White"
  },
@@ -95369,8 +95653,20 @@ var ZAP_HISTORIAL = [
   "nombre": "Fila FX-2 CASA Lace Up Sneakers — Beige"
  },
  {
+  "codigo": "DOM-33360",
+  "nombre": "ADIDAS BOYS BIG KID DAME X BASKETBALL SHOE - LIME — LIME"
+ },
+ {
+  "codigo": "DOM-33361",
+  "nombre": "PUMA BOYS BIG KID PROFOAM COURT PRO 2.O BASKETBALL SHOE - WHITE — WHITE"
+ },
+ {
   "codigo": "DOM-3337",
   "nombre": "Mia Dice Leopard Perforated Lace Up Sneakers — White"
+ },
+ {
+  "codigo": "DOM-33371",
+  "nombre": "NIKE BOYS BIG KID HUSTLE D 12 BASKETBALL SHOE - BLACK — BLACK"
  },
  {
   "codigo": "DOM-3338",
@@ -95389,8 +95685,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Lugz Amor Lace Up Sneakers — Pink"
  },
  {
+  "codigo": "DOM-33407",
+  "nombre": "KENNETH COLE BOYS TODDLER-LITTLE KID KLAY FLEX DRESS SHOE - BLACK — BLACK"
+ },
+ {
   "codigo": "DOM-3341",
   "nombre": "Diadora Mythos Blushield 7 Vortice Hip Running Shoes — Black"
+ },
+ {
+  "codigo": "DOM-33419",
+  "nombre": "KENNETH COLE BOYS LITTLE-BIG KID KLAY FLEX DRESS SHOE - BLACK — BLACK"
  },
  {
   "codigo": "DOM-3342",
@@ -95441,12 +95745,36 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Exhibit Select Mid Trainers — Black/White"
  },
  {
+  "codigo": "DOM-33527",
+  "nombre": "WEST HARRIS BOYS LITTLE-BIG KID KANE BOAT SHOE - NAVY — NAVY"
+ },
+ {
+  "codigo": "DOM-33529",
+  "nombre": "WEST HARRIS BOYS TODDLER-LITTLE KID LIL KANE BOAT SHOE - NAVY — NAVY"
+ },
+ {
   "codigo": "DOM-3353",
   "nombre": "adidas Sleek Shoes — Pink"
  },
  {
   "codigo": "DOM-3354",
   "nombre": "Diadora Mythos Blushield Vigore 2 Running Shoes — Black/Pink"
+ },
+ {
+  "codigo": "DOM-33541",
+  "nombre": "VANS BOYS LITTLE-BIG KID ATWOOD SKATE SHOE - BLACK — BLACK"
+ },
+ {
+  "codigo": "DOM-33543",
+  "nombre": "CONVERSE BOYS TODDLER CHUCK TAYLOR ALL STAR CLASSIC LOW SNEAKER - BLACK — BLACK"
+ },
+ {
+  "codigo": "DOM-33545",
+  "nombre": "VANS BOYS LITTLE-BIG KID ATWOOD SKATE SHOE - NAVY — NAVY"
+ },
+ {
+  "codigo": "DOM-33546",
+  "nombre": "HEYDUDE BOYS WALLY TODDLER SLIP ON SNEAKER - NAVY — NAVY"
  },
  {
   "codigo": "DOM-3355",
@@ -95493,6 +95821,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Indoor Quiet Lux Lace Up Sneakers — Black/White"
  },
  {
+  "codigo": "DOM-33646",
+  "nombre": "CROCS BOYS LITTLE-BIG KID CLASSIC MARBLE CLOG - NAVY — NAVY"
+ },
+ {
   "codigo": "DOM-3365",
   "nombre": "adidas Adizero Adios OG Shoes — Green"
  },
@@ -95501,8 +95833,24 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Court Heritage SL — Black/White/White"
  },
  {
+  "codigo": "DOM-33662",
+  "nombre": "CROCS BOYS LITTLE-BIG KID CLASSIC MARBLE CLOG - BLUE — BLUE"
+ },
+ {
+  "codigo": "DOM-33663",
+  "nombre": "CROCS BOYS TODDLER THE GRINCH CLASSIC LINED CLOG - GREEN — GREEN"
+ },
+ {
+  "codigo": "DOM-33664",
+  "nombre": "CROCS BOYS LITTLE-BIG KID THE GRINCH CLASSIC LINED CLOG - GREEN — GREEN"
+ },
+ {
   "codigo": "DOM-3367",
   "nombre": "adidas Lightshift 2.0 — Carbon/Black/Iron Metallic"
+ },
+ {
+  "codigo": "DOM-33679",
+  "nombre": "CROCS BOYS TODDLER CLASSIC LINED CLOG - BLACK — BLACK"
  },
  {
   "codigo": "DOM-3368",
