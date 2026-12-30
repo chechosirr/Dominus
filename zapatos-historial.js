@@ -83841,6 +83841,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Jordan Retro 1 High OG (Big Kid) — Negro / Azul Real Azul"
  },
  {
+  "codigo": "DOM-29400",
+  "nombre": "Salomon X-Adventure — Etherea / Iron / Mahogany Rose"
+ },
+ {
   "codigo": "DOM-29405",
   "nombre": "Carter's Mary Jane - Toddler — Black"
  },
@@ -83867,6 +83871,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-29410",
   "nombre": "Reebok DMX Recovery Walking Slides - Washed Black"
+ },
+ {
+  "codigo": "DOM-29411",
+  "nombre": "Salomon X-Adventure — Castlerock / Black / Phantom"
  },
  {
   "codigo": "DOM-29417",
@@ -94789,6 +94797,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Clyde Embroidered Vegas Flagship Lace Up Sneakers — White"
  },
  {
+  "codigo": "DOM-32101",
+  "nombre": "EUROSTAR Mitch SR - Mens"
+ },
+ {
   "codigo": "DOM-32102",
   "nombre": "FILA Change The Game - Mens"
  },
@@ -95081,6 +95093,10 @@ var ZAP_HISTORIAL = [
   "nombre": "SKECHERS WOMENS SUMMITS RUNNING SHOE - BLACK"
  },
  {
+  "codigo": "DOM-32641",
+  "nombre": "SKECHERS WOMENS SOFT STRIDE TRACK RUNNING SHOE - BLACK"
+ },
+ {
   "codigo": "DOM-32644",
   "nombre": "NIKE WOMENS RUN DEFY RUNNING SHOE - TAN"
  },
@@ -95107,6 +95123,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-32655",
   "nombre": "SKECHERS WOMENS SLIP-INS SUMMITS RUNNING SHOE - NATURAL"
+ },
+ {
+  "codigo": "DOM-32656",
+  "nombre": "SKECHERS WOMENS SLIP-INS EDGERIDE RUNNING SHOE - GREY"
  },
  {
   "codigo": "DOM-32657",
@@ -95177,6 +95197,10 @@ var ZAP_HISTORIAL = [
   "nombre": "ASICS WOMENS GEL-EXCITE 11 RUNNING SHOE - LIGHT BLUE"
  },
  {
+  "codigo": "DOM-32692",
+  "nombre": "BROOKS WOMENS LAUNCH 11 RUNNING SHOE - YELLOW"
+ },
+ {
   "codigo": "DOM-32693",
   "nombre": "SKECHERS WOMENS SLIP-INS GO RUN ELEVATE 2.0 SNEAKER - GREY"
  },
@@ -95197,12 +95221,20 @@ var ZAP_HISTORIAL = [
   "nombre": "LIMELIGHT WOMENS TALLY PLATFORM SNEAKER - SILVER"
  },
  {
+  "codigo": "DOM-32707",
+  "nombre": "Antilles II — Brown"
+ },
+ {
   "codigo": "DOM-3271",
   "nombre": "Tommy Hilfiger Recoup — Dark Blue"
  },
  {
   "codigo": "DOM-3272",
   "nombre": "Crocs Classic Crafted Vegan Suede Clogs — Army Green Suede"
+ },
+ {
+  "codigo": "DOM-32721",
+  "nombre": "On-The-Go Hands Free Slip-Ins On-The-Go Flex Radiant - Leilan — Neutral"
  },
  {
   "codigo": "DOM-3273",
@@ -95341,6 +95373,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Marina — Light Smoke Grey/Black"
  },
  {
+  "codigo": "DOM-32850",
+  "nombre": "DR.MARTENS WOMENS EMBURY CHELSEA BOOT - BLACK"
+ },
+ {
   "codigo": "DOM-3286",
   "nombre": "Reef The Groundswell — Black/Tan"
  },
@@ -95395,6 +95431,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3294",
   "nombre": "Dockers Energy Lo — White/Gum"
+ },
+ {
+  "codigo": "DOM-32949",
+  "nombre": "JOURNEE COLLECTION WOMENS FOSTER PUMP - NAVY"
  },
  {
   "codigo": "DOM-3295",
@@ -95459,6 +95499,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-33046",
   "nombre": "MARIPE WOMENS LILYANA SANDAL - GOLD"
+ },
+ {
+  "codigo": "DOM-33047",
+  "nombre": "MARIPE WOMENS LILYANA SANDAL - SILVER"
  },
  {
   "codigo": "DOM-33048",
@@ -95865,6 +95909,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Starter Star Light X — Skyway/Blue"
  },
  {
+  "codigo": "DOM-33556",
+  "nombre": "New Balance 480 Pre-School"
+ },
+ {
   "codigo": "DOM-3356",
   "nombre": "Journee Collection Flow Casual Lace Up Sneakers - Cognac"
  },
@@ -95895,6 +95943,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3362",
   "nombre": "Journee Collection Meeya Casual Lace Up Sneakers - Natural"
+ },
+ {
+  "codigo": "DOM-33627",
+  "nombre": "NIKE BOYS INFANT-TODDLER SUNRAY PROTECT 2 OUTDOOR SANDAL - BLACK — BLACK"
  },
  {
   "codigo": "DOM-3363",
@@ -95989,6 +96041,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Mostro OG Prime Slip On Sneakers — Off White"
  },
  {
+  "codigo": "DOM-33798",
+  "nombre": "Under Armour Rogue 5 (Big Kid) — Halo Gray/White/Metallic Silver"
+ },
+ {
   "codigo": "DOM-338",
   "nombre": "Reebok Fulgere Slide (Men) - Vector Navy/White/Vector Red"
  },
@@ -96077,6 +96133,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Court Vision Low — Sail/Cacao Wow/Coconut Milk/Sail"
  },
  {
+  "codigo": "DOM-33997",
+  "nombre": "Janie and Jack Rosette Flats (Toddler/Little Kid/Big Kid) — Red"
+ },
+ {
   "codigo": "DOM-340",
   "nombre": "adidas Adilette Shower Slide (Men) - Ink/White/Ink"
  },
@@ -96085,8 +96145,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Zoom Skylon 11 — Bright Green"
  },
  {
+  "codigo": "DOM-34007",
+  "nombre": "Under Armour Fish Logo Set (Little Kid) — Neutral"
+ },
+ {
   "codigo": "DOM-3401",
   "nombre": "Skechers Go Run Consistent Wide 2.0 — Black"
+ },
+ {
+  "codigo": "DOM-34010",
+  "nombre": "Hey Dude LILDUDE Slip-On Novelty (Infant/Toddler) — Ivory/Multi"
  },
  {
   "codigo": "DOM-3402",
@@ -96143,6 +96211,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3414",
   "nombre": "adidas Superstar II Leopard Womens Lifestyle Shoes (Dark Brown/Ivory/Gold Metallic)"
+ },
+ {
+  "codigo": "DOM-34142",
+  "nombre": "Josmo Minnie Mouse Molded Clogs (Toddler/Little Kid) — Pink"
  },
  {
   "codigo": "DOM-3415",
