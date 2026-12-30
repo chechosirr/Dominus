@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "26 de octubre de 2026";
+var ZAP_VERIFICADO = "29 de diciembre de 2026";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -1151,39 +1151,6 @@ var ZAPATOS = [
    "11"
   ],
   "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-24574",
-  "marca": "CONVERSE",
-  "nombre": "CONVERSE WOMENS CHUCK TAYLOR ALL STAR LOW TOP SNEAKER - NATURAL",
-  "genero": "Mujer",
-  "precio": 62.82,
-  "precio_c": 2310,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_400575_01"
-  ],
-  "descripcion": "El CONVERSE WOMENS CHUCK TAYLOR ALL STAR LOW TOP SNEAKER - NATURAL de CONVERSE es un tenis casual de perfil versátil, con materiales resistentes y un estilo fácil de combinar con jeans, faldas y conjuntos relajados. Color NATURAL.",
-  "detalles": [
-   "Parte superior de materiales resistentes de acabado cuidado",
-   "Plantilla acolchada para comodidad durante todo el día",
-   "Suela de goma con tracción para uso diario",
-   "Cierre con cordones y calce regular"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
  },
  {
   "codigo": "DOM-24876",
@@ -2938,8 +2905,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Star Runner 5 (Big Kid) — Soft Pearl/Washed Teal/Cannon/Sail",
   "genero": "Niños",
-  "precio": 59.6,
-  "precio_c": 2192,
+  "precio": 64.31,
+  "precio_c": 2365,
   "fotos": [
    "https://m.media-amazon.com/images/I/71axaG++w-L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71cQ1XjZJ8L._AC_SX1024_.jpg",
@@ -4243,7 +4210,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "8.5",
    "11.5"
   ],
   "categoria": "Deportivos"
@@ -4265,7 +4231,6 @@ var ZAPATOS = [
    "Capellada transpirable"
   ],
   "tallas": [
-   "9.5",
    "10.5",
    "11"
   ],
@@ -4333,8 +4298,6 @@ var ZAPATOS = [
    "Calzado de senderismo/trail"
   ],
   "tallas": [
-   "6.5",
-   "10",
    "10.5"
   ],
   "categoria": "Botas"
@@ -4344,8 +4307,8 @@ var ZAPATOS = [
   "marca": "Salomon",
   "nombre": "Salomon Aero Blaze GRVL — Astral Aura / Maritime Blue / Haute Red",
   "genero": "Mujer",
-  "precio": 85.08,
-  "precio_c": 3129,
+  "precio": 107.6,
+  "precio_c": 3957,
   "fotos": [
    "https://m.media-amazon.com/images/I/71A0xcdYXML._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/718byI5ReIL._AC_SX1024_.jpg",
@@ -4359,9 +4322,8 @@ var ZAPATOS = [
    "Calzado de senderismo/trail"
   ],
   "tallas": [
-   "5",
-   "8.5",
-   "10"
+   "7.5",
+   "9"
   ],
   "categoria": "Deportivos"
  },
@@ -4385,7 +4347,6 @@ var ZAPATOS = [
    "Calzado de senderismo/trail"
   ],
   "tallas": [
-   "6",
    "7.5",
    "10.5",
    "11"
@@ -4442,7 +4403,6 @@ var ZAPATOS = [
    "10.5",
    "12",
    "12.5",
-   "13",
    "14"
   ],
   "categoria": "Deportivos"
@@ -4502,8 +4462,8 @@ var ZAPATOS = [
   "marca": "Salomon",
   "nombre": "Salomon X-Adventure — Kelp / Black / Pewter",
   "genero": "Hombre",
-  "precio": 130.12,
-  "precio_c": 4785,
+  "precio": 160.15,
+  "precio_c": 5889,
   "fotos": [
    "https://m.media-amazon.com/images/I/71RVwWF-CbL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71ghOmyeHaL._AC_SX1024_.jpg",
@@ -4517,7 +4477,7 @@ var ZAPATOS = [
    "Calzado de senderismo/trail"
   ],
   "tallas": [
-   "11.5"
+   "8"
   ],
   "categoria": "Deportivos"
  },
@@ -12299,7 +12259,6 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -13434,10 +13393,8 @@ var ZAPATOS = [
    "5.5",
    "6",
    "6.5",
-   "7",
    "9",
    "9.5",
-   "10",
    "10.5",
    "11"
   ],
@@ -13732,8 +13689,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "327",
   "genero": "Mujer",
-  "precio": 90.38,
-  "precio_c": 3324,
+  "precio": 88.79,
+  "precio_c": 3265,
   "fotos": [
    "https://m.media-amazon.com/images/I/71J6XTw6yQL._SX700_.jpg"
   ],
@@ -13744,7 +13701,21 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "11.5"
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -13833,8 +13804,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "327 New-B (Infant/Toddler)",
   "genero": "Mujer",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 79.7,
+  "precio_c": 2931,
   "fotos": [
    "https://m.media-amazon.com/images/I/81RHT0ddGhL._SX700_.jpg"
   ],
@@ -13874,7 +13845,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9.5",
    "14.5",
    "15.5"
   ],
@@ -14507,7 +14477,6 @@ var ZAPATOS = [
    "11.5",
    "12",
    "12.5",
-   "13",
    "13.5",
    "1",
    "1.5",
@@ -14535,7 +14504,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11.5",
-   "1",
    "1.5",
    "2",
    "2.5",
@@ -15201,7 +15169,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "9",
    "9.5"
   ],
   "categoria": "Casuales"
@@ -15271,7 +15238,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "8.5",
    "9",
    "10",
    "10.5",
@@ -15333,7 +15299,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7.5",
-   "8"
+   "8",
+   "11.5"
   ],
   "categoria": "Casuales"
  },
@@ -15504,7 +15471,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "8.5",
    "9",
    "9.5",
    "12",
@@ -16031,9 +15997,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "6.5",
    "7.5",
    "8",
+   "8.5",
    "9.5",
    "10.5",
    "11",
@@ -16130,7 +16096,6 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "13.5",
    "14.5",
    "15.5"
   ],
@@ -16176,8 +16141,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "327 New-B (Infant/Toddler)",
   "genero": "Mujer",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 79.7,
+  "precio_c": 2931,
   "fotos": [
    "https://m.media-amazon.com/images/I/81RHT0ddGhL._SX700_.jpg"
   ],
@@ -16277,7 +16242,9 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
+   "6.5",
    "7.5",
+   "9.5",
    "11.5",
    "13.5",
    "14.5",
@@ -16331,6 +16298,8 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "6",
+   "6.5",
+   "7",
    "9.5",
    "10",
    "10.5",
@@ -16392,7 +16361,7 @@ var ZAPATOS = [
   "marca": "Birkenstock",
   "nombre": "Boston Clog Rivets - Suede",
   "genero": "Mujer",
-  "precio": 141.35,
+  "precio": 141.34,
   "precio_c": 5198,
   "fotos": [
    "https://m.media-amazon.com/images/I/71vh+-r8SBL._SX700_.jpg"
@@ -16404,6 +16373,7 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
+   "5.5",
    "11.5"
   ],
   "categoria": "Chanclas"
@@ -16698,7 +16668,6 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "1.5",
    "2.5"
   ],
   "categoria": "Casuales"
@@ -16724,8 +16693,7 @@ var ZAPATOS = [
    "4.5",
    "5",
    "5.5",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Deportivos"
  },
@@ -16941,8 +16909,7 @@ var ZAPATOS = [
    "12.5",
    "13",
    "13.5",
-   "2",
-   "2.5"
+   "2"
   ],
   "categoria": "Deportivos"
  },
@@ -18067,7 +18034,6 @@ var ZAPATOS = [
    "10.5",
    "12",
    "12.5",
-   "13",
    "14"
   ],
   "categoria": "Deportivos"
@@ -18320,7 +18286,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "7",
    "8",
    "11"
   ],
@@ -18378,8 +18343,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-16"
   ],
   "tallas": [
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -19162,7 +19126,6 @@ var ZAPATOS = [
    "10.5",
    "12",
    "12.5",
-   "13",
    "14"
   ],
   "categoria": "Deportivos"
@@ -19235,13 +19198,13 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "04.0",
-   "05.0",
-   "06.0",
-   "07.0",
-   "08.0",
-   "09.0",
-   "10.0"
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -19300,11 +19263,11 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-21"
   ],
   "tallas": [
-   "04.0",
-   "05.0",
-   "06.0",
-   "04.5",
-   "03.5"
+   "4",
+   "5",
+   "6",
+   "4.5",
+   "3.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -20195,7 +20158,9 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11"
+   "11",
+   "11.5",
+   "12"
   ],
   "categoria": "Deportivos"
  },
@@ -20291,10 +20256,7 @@ var ZAPATOS = [
    "6",
    "6.5",
    "8",
-   "9.5",
-   "11",
-   "11.5",
-   "12"
+   "11"
   ],
   "categoria": "Deportivos"
  },
@@ -20326,9 +20288,7 @@ var ZAPATOS = [
    "9.5",
    "10",
    "10.5",
-   "11",
-   "11.5",
-   "12.5"
+   "11.5"
   ],
   "categoria": "Deportivos"
  },
@@ -20769,6 +20729,7 @@ var ZAPATOS = [
    "8",
    "8.5",
    "10",
+   "11",
    "11.5",
    "12",
    "13",
@@ -21113,6 +21074,7 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
+   "10",
    "10.5",
    "11",
    "11.5",
@@ -21171,7 +21133,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "9",
-   "9.5"
+   "9.5",
+   "11"
   ],
   "categoria": "Deportivos"
  },
@@ -21409,7 +21372,6 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -21947,7 +21909,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
-   "7",
    "8",
    "9.5",
    "10",
@@ -23168,8 +23129,7 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "11.5",
-   "13"
+   "11.5"
   ],
   "categoria": "Formales"
  },
@@ -23226,7 +23186,6 @@ var ZAPATOS = [
    "8",
    "9",
    "9.5",
-   "10.5",
    "11"
   ],
   "categoria": "Formales"
@@ -23746,6 +23705,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
+   "9",
    "9.5",
    "10.5",
    "11",
@@ -23901,7 +23861,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -24375,7 +24334,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "8",
-   "8.5",
    "9",
    "10",
    "10.5",
@@ -24718,8 +24676,8 @@ var ZAPATOS = [
   "marca": "Lacoste",
   "nombre": "Lacoste Cochet Winter Leather Loafers — Beige",
   "genero": "Hombre",
-  "precio": 102.5,
-  "precio_c": 3769,
+  "precio": 107.6,
+  "precio_c": 3957,
   "fotos": [
    "https://m.media-amazon.com/images/I/617IO2N7n9L._AC_SX500_.jpg"
   ],
@@ -24858,7 +24816,6 @@ var ZAPATOS = [
    "Suela elegante de perfil bajo"
   ],
   "tallas": [
-   "9",
    "10",
    "10.5",
    "11",
@@ -25537,6 +25494,7 @@ var ZAPATOS = [
   "tallas": [
    "7.5",
    "8",
+   "8.5",
    "9",
    "11.5"
   ],
@@ -25707,8 +25665,8 @@ var ZAPATOS = [
   "marca": "ECCO",
   "nombre": "ECCO Milan Plain Toe Oxford — Brown",
   "genero": "Hombre",
-  "precio": 256.62,
-  "precio_c": 9437,
+  "precio": 213.78,
+  "precio_c": 7862,
   "fotos": [
    "https://m.media-amazon.com/images/I/61PMIoV3TCL._AC_SX500_.jpg"
   ],
@@ -25880,10 +25838,10 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5"
+   "8",
+   "8.5",
+   "9",
+   "9.5"
   ],
   "categoria": "Casuales"
  },
@@ -25907,7 +25865,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "12.0"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -25931,7 +25889,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "13.0"
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -25955,7 +25913,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0"
+   "7"
   ],
   "categoria": "Casuales"
  },
@@ -26056,9 +26014,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "08.0",
-   "10.0",
-   "13.0"
+   "8",
+   "10",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26082,9 +26040,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.5",
-   "10.0",
-   "11.0"
+   "7.5",
+   "10",
+   "11"
   ],
   "categoria": "Casuales"
  },
@@ -26108,9 +26066,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.0",
-   "06.5",
-   "13.0"
+   "6",
+   "6.5",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26216,7 +26174,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "14.0"
+   "14"
   ],
   "categoria": "Casuales"
  },
@@ -26240,8 +26198,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "09.5",
-   "12.0"
+   "7.5",
+   "9.5",
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -26265,8 +26224,8 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "08.0"
+   "6.5",
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -26290,9 +26249,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "10.0",
-   "13.0"
+   "6.5",
+   "10",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26340,7 +26299,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "10.0"
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -26364,7 +26323,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "11.0"
+   "11"
   ],
   "categoria": "Casuales"
  },
@@ -26388,8 +26347,8 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "08.5",
-   "10.0"
+   "8.5",
+   "10"
   ],
   "categoria": "Casuales"
  },
@@ -26413,11 +26372,11 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "09.0",
-   "13.0"
+   "7",
+   "7.5",
+   "8",
+   "9",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26441,9 +26400,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
+   "7",
    "10.5",
-   "11.0"
+   "11"
   ],
   "categoria": "Casuales"
  },
@@ -26467,13 +26426,13 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
-   "08.0",
-   "09.0",
-   "10.0",
-   "11.0",
-   "12.0",
-   "13.0"
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26497,15 +26456,15 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
-   "12.0",
-   "13.0"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26529,17 +26488,17 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
-   "12.0",
-   "13.0"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26563,19 +26522,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26599,10 +26558,10 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "08.5",
-   "11.0",
-   "13.0"
+   "6.5",
+   "8.5",
+   "11",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26831,7 +26790,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "13.0"
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26855,10 +26814,10 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "08.0",
-   "09.5",
-   "10.0",
-   "12.0"
+   "8",
+   "9.5",
+   "10",
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -26882,12 +26841,12 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "10.0",
-   "13.0"
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26911,7 +26870,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "13.0"
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26935,9 +26894,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "10.0",
+   "10",
    "10.5",
-   "12.0"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -26961,7 +26920,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "13.0"
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -26985,11 +26944,11 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "08.0",
-   "08.5",
-   "13.0"
+   "6.5",
+   "7",
+   "8",
+   "8.5",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27037,17 +26996,17 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
-   "12.0",
-   "13.0"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27071,18 +27030,18 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27106,18 +27065,18 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
-   "12.0",
-   "13.0"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27141,18 +27100,18 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
-   "12.0",
-   "13.0"
+   "11",
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27176,18 +27135,18 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27211,19 +27170,19 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27421,10 +27380,10 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "10.0",
-   "12.0",
-   "13.0",
-   "07.5"
+   "10",
+   "12",
+   "13",
+   "7.5"
   ],
   "categoria": "Casuales"
  },
@@ -27448,17 +27407,17 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "10.0",
+   "10",
    "10.5",
-   "11.0",
-   "12.0",
-   "06.5",
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5"
+   "11",
+   "12",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5"
   ],
   "categoria": "Casuales"
  },
@@ -27482,9 +27441,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "10.0",
-   "09.0",
-   "09.5"
+   "10",
+   "9",
+   "9.5"
   ],
   "categoria": "Casuales"
  },
@@ -27508,8 +27467,8 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "13.0",
-   "06.5"
+   "13",
+   "6.5"
   ],
   "categoria": "Casuales"
  },
@@ -27533,8 +27492,8 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.5",
-   "13.0"
+   "7.5",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27558,7 +27517,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
+   "6.5",
    "11.5"
   ],
   "categoria": "Casuales"
@@ -27583,14 +27542,15 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "10.0",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
-   "13.0"
+   "11",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27641,9 +27601,9 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.0",
-   "07.5",
-   "08.5"
+   "6",
+   "7.5",
+   "8.5"
   ],
   "categoria": "Casuales"
  },
@@ -27667,18 +27627,18 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0",
-   "13.0"
+   "12",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27702,17 +27662,17 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "07.0",
-   "07.5",
-   "08.0",
-   "08.5",
-   "09.0",
-   "09.5",
-   "10.0",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
    "10.5",
-   "11.0",
+   "11",
    "11.5",
-   "12.0"
+   "12"
   ],
   "categoria": "Casuales"
  },
@@ -27735,7 +27695,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "8"
+   "8",
+   "13"
   ],
   "categoria": "Casuales"
  },
@@ -27843,7 +27804,6 @@ var ZAPATOS = [
    "10.5",
    "12",
    "12.5",
-   "13",
    "14"
   ],
   "categoria": "Casuales"
@@ -27914,7 +27874,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8",
-   "8.5",
    "11.5"
   ],
   "categoria": "Casuales"
@@ -28460,8 +28419,7 @@ var ZAPATOS = [
    "11.5",
    "12",
    "13",
-   "14",
-   "15"
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -29596,7 +29554,6 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "13",
    "14"
   ],
   "categoria": "Elegantes"
@@ -30254,7 +30211,6 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
    "13",
    "14"
   ],
@@ -30711,6 +30667,7 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
+   "9",
    "11",
    "11.5",
    "12",
@@ -30922,8 +30879,7 @@ var ZAPATOS = [
    "11.5",
    "12",
    "13",
-   "14",
-   "15"
+   "14"
   ],
   "categoria": "Elegantes"
  },
@@ -31090,7 +31046,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "11.5",
    "12",
    "13"
   ],
@@ -31646,6 +31601,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10",
+   "11",
    "14"
   ],
   "categoria": "Botas"
@@ -32413,7 +32369,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
    "14"
   ],
   "categoria": "Botas"
@@ -32531,7 +32486,6 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
    "13",
    "14"
   ],
@@ -32659,6 +32613,7 @@ var ZAPATOS = [
    "8",
    "10",
    "11.5",
+   "12",
    "13"
   ],
   "categoria": "Botas"
@@ -32806,7 +32761,6 @@ var ZAPATOS = [
    "8",
    "8.5",
    "9",
-   "10",
    "10.5",
    "11"
   ],
@@ -33219,8 +33173,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "12",
-   "13"
+   "8",
+   "9",
+   "12"
   ],
   "categoria": "Botas"
  },
@@ -33583,6 +33538,7 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
+   "8",
    "9.5",
    "10",
    "10.5",
@@ -34050,9 +34006,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "7",
-   "8",
-   "9"
+   "7"
   ],
   "categoria": "Chanclas"
  },
@@ -34222,8 +34176,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "7",
-   "8"
+   "7"
   ],
   "categoria": "Chanclas"
  },
@@ -35429,8 +35382,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "5",
-   "7"
+   "5"
   ],
   "categoria": "Chanclas"
  },
@@ -35560,7 +35512,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "11"
+   "13"
   ],
   "categoria": "Chanclas"
  },
@@ -35931,8 +35883,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "8",
-   "12"
+   "8"
   ],
   "categoria": "Chanclas"
  },
@@ -35954,8 +35905,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "8",
-   "12"
+   "8"
   ],
   "categoria": "Chanclas"
  },
@@ -39196,9 +39146,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "6.5",
-   "7",
-   "7.5"
+   "6.5"
   ],
   "categoria": "Deportivos"
  },
@@ -40430,72 +40378,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-32644",
-  "marca": "NIKE",
-  "nombre": "NIKE WOMENS RUN DEFY RUNNING SHOE - TAN",
-  "genero": "Mujer",
-  "precio": 73.54,
-  "precio_c": 2704,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403489_01"
-  ],
-  "descripcion": "El NIKE WOMENS RUN DEFY RUNNING SHOE - TAN de NIKE está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color TAN.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32645",
-  "marca": "NEW BALANCE",
-  "nombre": "NEW BALANCE WOMENS FRESH FOAM ARISHI V4 RUNNING SHOE - PALE GREY",
-  "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_401404_01"
-  ],
-  "descripcion": "El NEW BALANCE WOMENS FRESH FOAM ARISHI V4 RUNNING SHOE - PALE GREY de NEW BALANCE está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color PALE GREY.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-32647",
   "marca": "SKECHERS",
   "nombre": "SKECHERS WOMENS VIRTUE SHOW RUNNER SLIP ON SNEAKER - WHITE",
@@ -40506,39 +40388,6 @@ var ZAPATOS = [
    "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_113724_01"
   ],
   "descripcion": "El SKECHERS WOMENS VIRTUE SHOW RUNNER SLIP ON SNEAKER - WHITE de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color WHITE.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32648",
-  "marca": "NEW BALANCE",
-  "nombre": "NEW BALANCE WOMENS CTLYST RUNNING SHOE - BLACK",
-  "genero": "Mujer",
-  "precio": 73.56,
-  "precio_c": 2705,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403216_01"
-  ],
-  "descripcion": "El NEW BALANCE WOMENS CTLYST RUNNING SHOE - BLACK de NEW BALANCE está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color BLACK.",
   "detalles": [
    "Amortiguación cómoda para entrenar o correr a diario",
    "Parte superior de materiales resistentes que deja respirar el pie",
@@ -40683,8 +40532,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "7.5",
-   "9.5"
+   "7.5"
   ],
   "categoria": "Deportivos"
  },
@@ -40711,40 +40559,6 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "7.5",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32655",
-  "marca": "SKECHERS",
-  "nombre": "SKECHERS WOMENS SLIP-INS SUMMITS RUNNING SHOE - NATURAL",
-  "genero": "Mujer",
-  "precio": 78.93,
-  "precio_c": 2903,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_402916_01"
-  ],
-  "descripcion": "El SKECHERS WOMENS SLIP-INS SUMMITS RUNNING SHOE - NATURAL de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color NATURAL.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
    "11"
   ],
   "categoria": "Deportivos"
@@ -40760,72 +40574,6 @@ var ZAPATOS = [
    "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_402930_01"
   ],
   "descripcion": "El SKECHERS WOMENS SLIP-INS EDGERIDE RUNNING SHOE - GREY de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color GREY.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32657",
-  "marca": "PUMA",
-  "nombre": "PUMA WOMENS ST MILER ROSE SQUISHMALLOW RUNNING SHOE - OFF WHITE",
-  "genero": "Mujer",
-  "precio": 78.93,
-  "precio_c": 2903,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403134_01"
-  ],
-  "descripcion": "El PUMA WOMENS ST MILER ROSE SQUISHMALLOW RUNNING SHOE - OFF WHITE de PUMA está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color OFF WHITE.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32658",
-  "marca": "PUMA",
-  "nombre": "PUMA WOMENS SOFTRIDE FREQUENCE STREET RUNNING SHOE - OFF WHITE",
-  "genero": "Mujer",
-  "precio": 78.93,
-  "precio_c": 2903,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403197_01"
-  ],
-  "descripcion": "El PUMA WOMENS SOFTRIDE FREQUENCE STREET RUNNING SHOE - OFF WHITE de PUMA está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color OFF WHITE.",
   "detalles": [
    "Amortiguación cómoda para entrenar o correr a diario",
    "Parte superior de materiales resistentes que deja respirar el pie",
@@ -41071,138 +40819,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-32668",
-  "marca": "PUMA",
-  "nombre": "PUMA WOMENS VOLTAIC EVO RUNNING SHOE - WHITE",
-  "genero": "Mujer",
-  "precio": 84.29,
-  "precio_c": 3100,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403201_01"
-  ],
-  "descripcion": "El PUMA WOMENS VOLTAIC EVO RUNNING SHOE - WHITE de PUMA está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color WHITE.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32669",
-  "marca": "NEW BALANCE",
-  "nombre": "NEW BALANCE WOMENS CTLYST RUNNING SHOE - OFF WHITE",
-  "genero": "Mujer",
-  "precio": 84.29,
-  "precio_c": 3100,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403217_01"
-  ],
-  "descripcion": "El NEW BALANCE WOMENS CTLYST RUNNING SHOE - OFF WHITE de NEW BALANCE está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color OFF WHITE.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32672",
-  "marca": "SKECHERS",
-  "nombre": "SKECHERS WOMENS GO WALK FLEX RUNNING SHOE - NAVY",
-  "genero": "Mujer",
-  "precio": 84.29,
-  "precio_c": 3100,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403255_01"
-  ],
-  "descripcion": "El SKECHERS WOMENS GO WALK FLEX RUNNING SHOE - NAVY de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color NAVY.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32673",
-  "marca": "SKECHERS",
-  "nombre": "SKECHERS WOMENS SLIP-INS GLIDE STEP SOLE RUNNING SHOE - NATURAL",
-  "genero": "Mujer",
-  "precio": 84.29,
-  "precio_c": 3100,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403299_01"
-  ],
-  "descripcion": "El SKECHERS WOMENS SLIP-INS GLIDE STEP SOLE RUNNING SHOE - NATURAL de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color NATURAL.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-32675",
   "marca": "SKECHERS",
   "nombre": "SKECHERS WOMENS GLIDE-STEP SOLE RUNNING SHOE - GREY",
@@ -41380,7 +40996,6 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
-   "9.5",
    "10.5",
    "11"
   ],
@@ -41461,7 +41076,6 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
-   "6",
    "7.5",
    "10.5",
    "11"
@@ -41660,39 +41274,6 @@ var ZAPATOS = [
   "categoria": "Deportivos"
  },
  {
-  "codigo": "DOM-32690",
-  "marca": "SKECHERS",
-  "nombre": "SKECHERS WOMENS SLIP-INS GLIDE STEP ALTUS RUNNING SHOE - MAUVE",
-  "genero": "Mujer",
-  "precio": 100.38,
-  "precio_c": 3691,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403105_01"
-  ],
-  "descripcion": "El SKECHERS WOMENS SLIP-INS GLIDE STEP ALTUS RUNNING SHOE - MAUVE de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color MAUVE.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
   "codigo": "DOM-32692",
   "marca": "BROOKS",
   "nombre": "BROOKS WOMENS LAUNCH 11 RUNNING SHOE - YELLOW",
@@ -41703,39 +41284,6 @@ var ZAPATOS = [
    "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403241_01"
   ],
   "descripcion": "El BROOKS WOMENS LAUNCH 11 RUNNING SHOE - YELLOW de BROOKS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color YELLOW.",
-  "detalles": [
-   "Amortiguación cómoda para entrenar o correr a diario",
-   "Parte superior de materiales resistentes que deja respirar el pie",
-   "Suela de goma con buen agarre en distintas superficies",
-   "Cierre con cordones para un ajuste seguro"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Deportivos"
- },
- {
-  "codigo": "DOM-32693",
-  "marca": "SKECHERS",
-  "nombre": "SKECHERS WOMENS SLIP-INS GO RUN ELEVATE 2.0 SNEAKER - GREY",
-  "genero": "Mujer",
-  "precio": 100.38,
-  "precio_c": 3691,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_403250_01"
-  ],
-  "descripcion": "El SKECHERS WOMENS SLIP-INS GO RUN ELEVATE 2.0 SNEAKER - GREY de SKECHERS está pensado para entrenar con comodidad, con materiales resistentes y una pisada suave que acompaña cada movimiento. Color GREY.",
   "detalles": [
    "Amortiguación cómoda para entrenar o correr a diario",
    "Parte superior de materiales resistentes que deja respirar el pie",
@@ -42021,41 +41569,9 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "8",
-   "9",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-32704",
-  "marca": "LIMELIGHT",
-  "nombre": "LIMELIGHT WOMENS TALLY PLATFORM SNEAKER - SILVER",
-  "genero": "Mujer",
-  "precio": 41.39,
-  "precio_c": 1522,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_113803_01"
-  ],
-  "descripcion": "El LIMELIGHT WOMENS TALLY PLATFORM SNEAKER - SILVER de LIMELIGHT es un tenis casual de perfil versátil, con materiales resistentes y un estilo fácil de combinar con jeans, faldas y conjuntos relajados. Color SILVER.",
-  "detalles": [
-   "Parte superior de materiales resistentes de acabado cuidado",
-   "Plantilla acolchada para comodidad durante todo el día",
-   "Suela de goma con tracción para uso diario",
-   "Cierre con cordones y calce regular"
-  ],
-  "tallas": [
    "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
    "8",
-   "8.5",
    "9",
-   "9.5",
    "10",
    "11"
   ],
@@ -42424,8 +41940,7 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "5",
-   "8"
+   "5"
   ],
   "categoria": "Casuales"
  },
@@ -43029,171 +42544,6 @@ var ZAPATOS = [
    "6",
    "10",
    "10.5"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-32740",
-  "marca": "MADDEN GIRL",
-  "nombre": "MADDEN GIRL WOMENS GIIA SNEAKER - GREEN",
-  "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_113373_01"
-  ],
-  "descripcion": "El MADDEN GIRL WOMENS GIIA SNEAKER - GREEN de MADDEN GIRL es un tenis casual de perfil versátil, con materiales resistentes y un estilo fácil de combinar con jeans, faldas y conjuntos relajados. Color GREEN.",
-  "detalles": [
-   "Parte superior de materiales resistentes de acabado cuidado",
-   "Plantilla acolchada para comodidad durante todo el día",
-   "Suela de goma con tracción para uso diario",
-   "Cierre con cordones y calce regular"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-32741",
-  "marca": "LIMELIGHT",
-  "nombre": "LIMELIGHT WOMENS KHLOEE SNEAKER - OFF WHITE",
-  "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_113756_01"
-  ],
-  "descripcion": "El LIMELIGHT WOMENS KHLOEE SNEAKER - OFF WHITE de LIMELIGHT es un tenis casual de perfil versátil, con materiales resistentes y un estilo fácil de combinar con jeans, faldas y conjuntos relajados. Color OFF WHITE.",
-  "detalles": [
-   "Parte superior de materiales resistentes de acabado cuidado",
-   "Plantilla acolchada para comodidad durante todo el día",
-   "Suela de goma con tracción para uso diario",
-   "Cierre con cordones y calce regular"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-32742",
-  "marca": "BLOWFISH MALIBU",
-  "nombre": "BLOWFISH MALIBU WOMENS MOON 2 SLIP ON SNEAKER - WHITE",
-  "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_113771_01"
-  ],
-  "descripcion": "El BLOWFISH MALIBU WOMENS MOON 2 SLIP ON SNEAKER - WHITE de BLOWFISH MALIBU es un tenis casual de perfil versátil, con materiales resistentes y un estilo fácil de combinar con jeans, faldas y conjuntos relajados. Color WHITE.",
-  "detalles": [
-   "Parte superior de materiales resistentes de acabado cuidado",
-   "Plantilla acolchada para comodidad durante todo el día",
-   "Suela de goma con tracción para uso diario",
-   "Cierre con cordones y calce regular"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-32743",
-  "marca": "LIMELIGHT",
-  "nombre": "LIMELIGHT WOMENS KHLOEE SNEAKER - TAUPE",
-  "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_113757_01"
-  ],
-  "descripcion": "El LIMELIGHT WOMENS KHLOEE SNEAKER - TAUPE de LIMELIGHT es un tenis casual de perfil versátil, con materiales resistentes y un estilo fácil de combinar con jeans, faldas y conjuntos relajados. Color TAUPE.",
-  "detalles": [
-   "Parte superior de materiales resistentes de acabado cuidado",
-   "Plantilla acolchada para comodidad durante todo el día",
-   "Suela de goma con tracción para uso diario",
-   "Cierre con cordones y calce regular"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "categoria": "Casuales"
- },
- {
-  "codigo": "DOM-32744",
-  "marca": "BLOWFISH MALIBU",
-  "nombre": "BLOWFISH MALIBU WOMENS SHADE SNEAKER - WHITE",
-  "genero": "Mujer",
-  "precio": 52.11,
-  "precio_c": 1916,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_113776_01"
-  ],
-  "descripcion": "El BLOWFISH MALIBU WOMENS SHADE SNEAKER - WHITE de BLOWFISH MALIBU es un tenis casual de perfil versátil, con materiales resistentes y un estilo fácil de combinar con jeans, faldas y conjuntos relajados. Color WHITE.",
-  "detalles": [
-   "Parte superior de materiales resistentes de acabado cuidado",
-   "Plantilla acolchada para comodidad durante todo el día",
-   "Suela de goma con tracción para uso diario",
-   "Cierre con cordones y calce regular"
-  ],
-  "tallas": [
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
   ],
   "categoria": "Casuales"
  },
@@ -47055,7 +46405,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -47284,8 +46633,7 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Botines"
  },
@@ -50020,6 +49368,7 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
+   "10.5",
    "11"
   ],
   "categoria": "Elegantes"
@@ -50171,7 +49520,6 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
-   "6",
    "6.5",
    "7",
    "7.5",
@@ -55475,6 +54823,7 @@ var ZAPATOS = [
    "Suela duradera y estable"
   ],
   "tallas": [
+   "7.5",
    "8",
    "8.5",
    "9"
@@ -58214,8 +57563,8 @@ var ZAPATOS = [
   "marca": "Dr. Scholl's",
   "nombre": "Dr. Scholl's Chill Out Iconic Stud Mule/Clog Shoes — Black",
   "genero": "Mujer",
-  "precio": 68.98,
-  "precio_c": 2537,
+  "precio": 74.35,
+  "precio_c": 2734,
   "fotos": [
    "https://m.media-amazon.com/images/I/71V2TMDMs8L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71SfNgA3UYL._AC_SX1024_.jpg",
@@ -58492,40 +57841,6 @@ var ZAPATOS = [
    "12"
   ],
   "categoria": "Chanclas"
- },
- {
-  "codigo": "DOM-33300",
-  "marca": "UNDER ARMOUR",
-  "nombre": "UNDER ARMOUR BOYS LOCKDOWN 7 BASKETBALL SHOE - BLACK — BLACK",
-  "genero": "Niños",
-  "precio": 47.53,
-  "precio_c": 1748,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_809323_01"
-  ],
-  "descripcion": "Tenis deportivos UNDER ARMOUR para niño, ligeros y con buena amortiguación para correr, entrenar y jugar todo el día.",
-  "detalles": [
-   "Capellada ligera y transpirable",
-   "Suela de goma con buena tracción",
-   "Amortiguación cómoda para el juego diario",
-   "Cierre seguro de cordones o velcro según la talla"
-  ],
-  "tallas": [
-   "1",
-   "1.5",
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "2",
-   "2.5",
-   "3"
-  ],
-  "categoria": "Deportivos",
-  "subcat": "niño"
  },
  {
   "codigo": "DOM-33301",
@@ -61263,28 +60578,7 @@ var ZAPATOS = [
    "Suela flexible para niños"
   ],
   "tallas": [
-   "5C",
-   "5.5C",
-   "6C",
-   "6.5C",
-   "7C",
-   "7.5C",
-   "8C",
-   "8.5C",
-   "9C",
-   "9.5C",
-   "10C",
-   "10.5C",
-   "11C",
-   "11.5C",
-   "12C",
-   "12.5C",
-   "13C",
-   "1Y",
-   "1.5Y",
-   "2Y",
-   "2.5Y",
-   "3Y"
+   "4"
   ],
   "categoria": "Elegantes",
   "subcat": "niño"
@@ -61524,7 +60818,6 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "13.5",
    "1.5",
    "2.5"
   ],
@@ -61762,7 +61055,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12",
    "13",
    "1"
   ],
@@ -65090,8 +64382,8 @@ var ZAPATOS = [
   "marca": "TOMS",
   "nombre": "TOMS Oliver (Toddler/Little Kid/Big Kid) — Navy",
   "genero": "Niños",
-  "precio": 68.99,
-  "precio_c": 2537,
+  "precio": 52.9,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/61Wt0q2Iz1L._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61BqQGJsbQL._AC_SX1024_.jpg"
@@ -65222,8 +64514,8 @@ var ZAPATOS = [
   "marca": "Josmo",
   "nombre": "Josmo Reebok Club C (Little Kid/Big Kid/Adult) — Black",
   "genero": "Niños",
-  "precio": 85.08,
-  "precio_c": 3129,
+  "precio": 77.57,
+  "precio_c": 2853,
   "fotos": [
    "https://m.media-amazon.com/images/I/71bIF8pNgML._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71X3C0gujoL._AC_SX1024_.jpg"
@@ -65272,8 +64564,8 @@ var ZAPATOS = [
   "marca": "Josmo",
   "nombre": "Josmo Teenage Mutant Ninja Turtles High-Top Sneakers (Little Kid/Big Kid) — Green",
   "genero": "Niños",
-  "precio": 66.31,
-  "precio_c": 2438,
+  "precio": 52.85,
+  "precio_c": 1944,
   "fotos": [
    "https://m.media-amazon.com/images/I/71HdK6EnaGL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/714UzHLhG8L._AC_SX1024_.jpg"
@@ -65422,34 +64714,6 @@ var ZAPATOS = [
    "4",
    "5",
    "6"
-  ],
-  "categoria": "Casuales",
-  "subcat": "niño"
- },
- {
-  "codigo": "DOM-33544",
-  "marca": "CONVERSE",
-  "nombre": "CONVERSE BOYS CHUCK TAYLOR ALL STAR CLASSIC LOW SNEAKER - RED — RED",
-  "genero": "Niños",
-  "precio": 42.14,
-  "precio_c": 1550,
-  "fotos": [
-   "https://assets.rackroomshoes.com/image/upload/t_cart/f_auto/q_auto/US_01_808953_01"
-  ],
-  "descripcion": "Tenis casuales CONVERSE para niño, de estilo urbano y cómodos para la escuela y el uso diario.",
-  "detalles": [
-   "Diseño urbano fácil de combinar",
-   "Interior acolchado y cómodo",
-   "Suela resistente para el uso diario",
-   "Cierre de cordones o velcro según la talla"
-  ],
-  "tallas": [
-   "1",
-   "11",
-   "12",
-   "13",
-   "2",
-   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -69778,8 +69042,8 @@ var ZAPATOS = [
   "marca": "UGG",
   "nombre": "UGG Hop Slippers (Infant) — Gray",
   "genero": "Niños",
-  "precio": 83.16,
-  "precio_c": 3058,
+  "precio": 69.78,
+  "precio_c": 2566,
   "fotos": [
    "https://m.media-amazon.com/images/I/81lUiJvrpDL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81rprKEiTtL._AC_SX1024_.jpg"
@@ -72083,8 +71347,7 @@ var ZAPATOS = [
    "13.5",
    "1",
    "1.5",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -72473,8 +71736,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "New Balance 327 New-B (Infant/Toddler) — Pink Haze/White",
   "genero": "Niños",
-  "precio": 74.3,
-  "precio_c": 2732,
+  "precio": 79.7,
+  "precio_c": 2931,
   "fotos": [
    "https://m.media-amazon.com/images/I/71A272EgUdL._AC_SX1024_.jpg"
   ],
@@ -73148,19 +72411,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "4 Toddler",
-   "5 Toddler",
-   "6 Toddler",
-   "7 Toddler",
-   "8 Toddler",
-   "9 Toddler",
-   "10 Toddler",
-   "11 Little Kid",
-   "12 Little Kid",
-   "13 Little Kid",
-   "1 Little Kid",
-   "2 Little Kid",
-   "3 Little Kid"
+   "4"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -73522,7 +72773,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -74139,6 +73389,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "11.5",
    "1.5",
    "2.5",
    "3"
@@ -74504,7 +73755,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "5"
+   "2"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -74579,7 +73830,6 @@ var ZAPATOS = [
   "tallas": [
    "11",
    "12",
-   "12.5",
    "13",
    "1",
    "2",
@@ -75003,9 +74253,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "4",
-   "4.5",
-   "5"
+   "4"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -75031,6 +74279,7 @@ var ZAPATOS = [
    "3.5",
    "4",
    "5",
+   "5.5",
    "6",
    "6.5",
    "7"
@@ -75502,8 +74751,6 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "13.5",
-   "1.5",
    "2.5"
   ],
   "categoria": "Formales",
@@ -75897,7 +75144,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "1",
-   "2",
    "3"
   ],
   "categoria": "Formales",
@@ -76080,8 +75326,7 @@ var ZAPATOS = [
    "4",
    "5",
    "5.5",
-   "6",
-   "6.5"
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -76104,8 +75349,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -76280,7 +75524,8 @@ var ZAPATOS = [
    "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -76743,8 +75988,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "13",
-   "3"
+   "13"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -77497,7 +76741,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "13",
-   "1"
+   "1",
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -77791,7 +77036,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "4"
+   "4",
+   "6"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -78505,8 +77751,8 @@ var ZAPATOS = [
   "marca": "Converse",
   "nombre": "Converse Chuck Taylor&#174; All Star&#174; Hi (Big Kid) — Egret/All Heat/Sunny Outlook",
   "genero": "Niños",
-  "precio": 52.9,
-  "precio_c": 1945,
+  "precio": 63.62,
+  "precio_c": 2340,
   "fotos": [
    "https://m.media-amazon.com/images/I/7165R6B7hfL._AC_SX1024_.jpg"
   ],
@@ -78518,11 +77764,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "3.5",
-   "5",
-   "5.5",
-   "6",
-   "7"
+   "3.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -78595,7 +77837,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "3"
+   "12"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -78700,7 +77942,11 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "2.5"
+   "4.5",
+   "6",
+   "7",
+   "8.5",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -78877,7 +78123,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "4",
    "5",
    "7",
    "8",
@@ -78982,18 +78227,16 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "0 Infant",
-   "1 Infant",
-   "2 Infant",
-   "3 Infant",
-   "4 Infant",
-   "4 Toddler",
-   "5 Toddler",
-   "6 Toddler",
-   "7 Toddler",
-   "8 Toddler",
-   "9 Toddler",
-   "10 Toddler"
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "9.5",
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -79016,7 +78259,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "7.5",
    "8.5",
    "9",
    "9.5",
@@ -79045,7 +78287,6 @@ var ZAPATOS = [
   "tallas": [
    "10.5",
    "11",
-   "12.5",
    "13.5",
    "2.5",
    "3"
@@ -79120,7 +78361,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "8",
    "9",
    "10"
   ],
@@ -79333,7 +78573,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "10.5",
    "11.5",
    "12",
    "12.5",
@@ -79843,7 +79082,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "1.5"
+   "1.5",
+   "2.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -79918,7 +79158,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "11.5",
    "12",
    "3"
   ],
@@ -81663,6 +80902,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
+   "7",
    "8",
    "9",
    "10"
@@ -81715,6 +80955,7 @@ var ZAPATOS = [
   "tallas": [
    "11",
    "12",
+   "13",
    "1",
    "2",
    "3"
@@ -82776,7 +82017,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "13",
+   "10.5",
    "13.5",
    "1.5",
    "2",
@@ -87710,7 +86951,6 @@ var ZAPATOS = [
    "Tallas US de mujer verificadas con stock en la tienda"
   ],
   "tallas": [
-   "6",
    "8.5",
    "9",
    "9.5"
@@ -88049,8 +87289,6 @@ var ZAPATOS = [
    "Tallas US de mujer verificadas con stock en la tienda"
   ],
   "tallas": [
-   "4",
-   "4.5",
    "6.5",
    "7"
   ],
@@ -88077,6 +87315,7 @@ var ZAPATOS = [
    "Capellada de malla transpirable"
   ],
   "tallas": [
+   "5",
    "6.5",
    "7",
    "8",
@@ -88266,6 +87505,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
+   "7",
    "8.5",
    "9",
    "10",
@@ -89351,7 +88591,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "6.5",
    "7",
    "7.5",
    "8",
@@ -89411,10 +88650,7 @@ var ZAPATOS = [
    "Ajuste seguro para el pie infantil"
   ],
   "tallas": [
-   "5",
-   "10.5",
-   "12.5",
-   "13"
+   "5"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -89470,10 +88706,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "9",
-   "10",
-   "11",
-   "12",
-   "13"
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -89505,13 +88738,7 @@ var ZAPATOS = [
    "8",
    "9",
    "9.5",
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13"
+   "10"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -89570,18 +88797,7 @@ var ZAPATOS = [
   "tallas": [
    "2",
    "3",
-   "4",
-   "5",
-   "5.5",
-   "6",
-   "6.5",
-   "7",
-   "7.5",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10"
+   "4"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -89607,9 +88823,7 @@ var ZAPATOS = [
    "Ajuste seguro para el pie infantil"
   ],
   "tallas": [
-   "3",
-   "4",
-   "6"
+   "3"
   ],
   "categoria": "Deportivos",
   "subcat": "niño"
@@ -89640,12 +88854,7 @@ var ZAPATOS = [
    "6.5",
    "7.5",
    "8",
-   "9",
-   "10.5",
-   "11",
-   "1.5",
-   "2.5",
-   "3"
+   "9"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -89671,13 +88880,11 @@ var ZAPATOS = [
    "Fácil de poner y quitar"
   ],
   "tallas": [
-   "11",
    "11.5",
    "12",
    "12.5",
    "13",
    "13.5",
-   "1",
    "1.5"
   ],
   "categoria": "Casuales",
@@ -89792,9 +88999,7 @@ var ZAPATOS = [
    "7",
    "8",
    "9",
-   "10",
-   "11",
-   "13"
+   "10"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -89821,9 +89026,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "2",
-   "3",
-   "5",
-   "6"
+   "3"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -89883,8 +89086,7 @@ var ZAPATOS = [
    "7",
    "8",
    "9",
-   "10",
-   "11"
+   "10"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -89967,23 +89169,7 @@ var ZAPATOS = [
    "Acabado formal y pulido"
   ],
   "tallas": [
-   "10",
-   "10.5",
-   "11",
-   "11.5",
-   "12",
-   "12.5",
-   "13",
-   "13.5",
-   "1",
-   "1.5",
-   "2",
-   "2.5",
-   "3.5",
-   "4",
-   "4.5",
-   "5.5",
-   "6"
+   "10"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -90013,9 +89199,7 @@ var ZAPATOS = [
    "13",
    "1",
    "2",
-   "3",
-   "4",
-   "5"
+   "3"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -90043,7 +89227,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "7.5",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -90082,7 +89265,6 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
    "11.5"
   ],
@@ -90178,7 +89360,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
+   "9.5",
    "10",
    "11"
   ],
@@ -90325,9 +89507,6 @@ var ZAPATOS = [
    "Tallas reales disponibles en la ficha (JSON-LD InStock)"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -90343,7 +89522,10 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "13"
+   "12.5",
+   "13",
+   "13.5",
+   "14.5"
   ],
   "categoria": "Casuales"
  },
@@ -90420,8 +89602,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
-   "10"
+   "9"
   ],
   "categoria": "Casuales"
  },
@@ -90470,7 +89651,6 @@ var ZAPATOS = [
    "Tallas reales disponibles en la ficha (JSON-LD InStock)"
   ],
   "tallas": [
-   "6",
    "6.5",
    "7",
    "8.5",
@@ -90592,6 +89772,1475 @@ var ZAPATOS = [
    "8.5",
    "9",
    "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34465",
+  "marca": "Reebok",
+  "nombre": "Reebok Cityride 2 Running — Chalk / Gentle Peach / Linen",
+  "genero": "Mujer",
+  "precio": 49.15,
+  "precio_c": 1807,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100263381_SLC_eCom.jpg?v=1784815082",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100263381_TPP_eCom.jpg?v=1784815082",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100263381_BLT_eCom.jpg?v=1784815082",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100263381_FLT_eCom.jpg?v=1784815082"
+  ],
+  "descripcion": "El Reebok Cityride 2 Running en Chalk / Gentle Peach / Linen es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Amortiguación FuelFoam",
+   "Detalles reflectivos",
+   "Pensado para correr y entrenar"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34466",
+  "marca": "Reebok",
+  "nombre": "Reebok Cityride 2 Running — White / Grey / Red",
+  "genero": "Mujer",
+  "precio": 49.15,
+  "precio_c": 1807,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100262816_SLC_eCom.jpg?v=1783079222",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100262816_TPP_eCom.jpg?v=1783079222",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100262816_BLT_eCom.jpg?v=1783079222",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100262816_FLT_eCom.jpg?v=1783079222"
+  ],
+  "descripcion": "El Reebok Cityride 2 Running en White / Grey / Red es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Amortiguación FuelFoam",
+   "Detalles reflectivos",
+   "Pensado para correr y entrenar"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34467",
+  "marca": "Reebok",
+  "nombre": "Reebok NFX Trainer 2 — Black / White",
+  "genero": "Mujer",
+  "precio": 49.15,
+  "precio_c": 1807,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272105_SLC_eCom_ysdtvy.jpg?v=1792844579",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272105_TPP_eCom_qujmb0.jpg?v=1792844579",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272105_BLT_eCom_7qrv9h.jpg?v=1792844579",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272105_FLT_eCom_i9cqm0.jpg?v=1792844579"
+  ],
+  "descripcion": "El Reebok NFX Trainer 2 en Black / White es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Cierre con cordones",
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34468",
+  "marca": "Reebok",
+  "nombre": "Reebok NFX Trainer 2 — Light Cocoa / Elemental Pink / Rose Gold",
+  "genero": "Mujer",
+  "precio": 49.15,
+  "precio_c": 1807,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272103_SLC_eCom.jpg?v=1777035252",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272103_TPP_eCom.jpg?v=1777035252",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272103_BLT_eCom.jpg?v=1777035252",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100272103_FLT_eCom.jpg?v=1777035252"
+  ],
+  "descripcion": "El Reebok NFX Trainer 2 en Light Cocoa / Elemental Pink / Rose Gold es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Cierre con cordones",
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34469",
+  "marca": "Reebok",
+  "nombre": "Reebok Energen Lux Running — White / Barely Grey",
+  "genero": "Mujer",
+  "precio": 49.15,
+  "precio_c": 1807,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100239528_SLC_eCom.jpg?v=1764597031",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100239528_BT_eCom.jpg?v=1764597031",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100239528_TPP_eCom.jpg?v=1764597031",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100239528_BLT_eCom.jpg?v=1764597031"
+  ],
+  "descripcion": "El Reebok Energen Lux Running en White / Barely Grey es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario",
+   "Ajuste cómodo para actividad física"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34470",
+  "marca": "Reebok",
+  "nombre": "Reebok Active Lite — Aqua / Ftwr White",
+  "genero": "Mujer",
+  "precio": 49.15,
+  "precio_c": 1807,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100238729_SLC_eCom.jpg?v=1764595579",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/AHA_Insitu_Image_5cf5a9fd-6755-4ce0-8823-78affc851ece.jpg?v=1769298373",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100238729_TPP_eCom.jpg?v=1764595579",
+   "https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100238729_BLT_eCom.jpg?v=1764595579"
+  ],
+  "descripcion": "El Reebok Active Lite en Aqua / Ftwr White es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario",
+   "Ajuste cómodo para actividad física"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34471",
+  "marca": "AVIA",
+  "nombre": "AVIA Avi-6000 — Dark Purple / Pink / Black",
+  "genero": "Mujer",
+  "precio": 46.79,
+  "precio_c": 1721,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50285WUPB_1.jpg?v=1795561281",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50285WUPB_2.jpg?v=1795561281",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50285WUPB_3.jpg?v=1795561281",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50285WUPB_4.jpg?v=1795561281"
+  ],
+  "descripcion": "El AVIA Avi-6000 en Dark Purple / Pink / Black es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario",
+   "Ajuste cómodo para actividad física"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34472",
+  "marca": "AVIA",
+  "nombre": "AVIA Avi-6000 — Black / Pink",
+  "genero": "Mujer",
+  "precio": 46.79,
+  "precio_c": 1721,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50285WBQ_1.jpg?v=1795561281",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50285WBQ_2.jpg?v=1795561281",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50285WBQ_3.jpg?v=1795561281",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50285WBQ_4.jpg?v=1795561281"
+  ],
+  "descripcion": "El AVIA Avi-6000 en Black / Pink es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario",
+   "Ajuste cómodo para actividad física"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34473",
+  "marca": "AVIA",
+  "nombre": "AVIA Avi-Luz — Country Air / Black",
+  "genero": "Mujer",
+  "precio": 46.79,
+  "precio_c": 1721,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50306WLX_1.jpg?v=1793050744",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50306WLX_2.jpg?v=1793050744",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50306WLX_3.jpg?v=1793050744",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50306WLX_4.jpg?v=1793050744"
+  ],
+  "descripcion": "El AVIA Avi-Luz en Country Air / Black es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Cierre con cordones",
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario",
+   "Ajuste cómodo para actividad física"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34474",
+  "marca": "AVIA",
+  "nombre": "AVIA Avi-Luz — Triple Black",
+  "genero": "Mujer",
+  "precio": 46.79,
+  "precio_c": 1721,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50306WBX_1.jpg?v=1793050740",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50306WBX_2.jpg?v=1793050740",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50306WBX_3.jpg?v=1793050740",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50306WBX_4.jpg?v=1793050740"
+  ],
+  "descripcion": "El AVIA Avi-Luz en Triple Black es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Cierre con cordones",
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario",
+   "Ajuste cómodo para actividad física"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34475",
+  "marca": "AVIA",
+  "nombre": "AVIA Avi-Move Wide — Blush Pink / Black / White",
+  "genero": "Mujer",
+  "precio": 46.79,
+  "precio_c": 1721,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50247WQPB_1.jpg?v=1792792263",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50247WQPB_2.jpg?v=1792792264",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50247WQPB_3.jpg?v=1792792264",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/AA50247WQPB_4.jpg?v=1792792263"
+  ],
+  "descripcion": "El AVIA Avi-Move Wide en Blush Pink / Black / White es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Plantilla de memory foam",
+   "Horma ancha (wide)",
+   "Pensado para correr y entrenar"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34476",
+  "marca": "STARTER",
+  "nombre": "STARTER Star Light X — Lilac / Arctic Dust",
+  "genero": "Mujer",
+  "precio": 46.79,
+  "precio_c": 1721,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/44010968_1.jpg?v=1792532900",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/44010968_2.jpg?v=1792532900",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/44010968_3.jpg?v=1792532901",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/44010968_4.jpg?v=1792532901"
+  ],
+  "descripcion": "El STARTER Star Light X en Lilac / Arctic Dust es un tenis deportivo de mujer pensado para correr, entrenar y mantenerse activa con comodidad. Su construcción ligera y amortiguada ayuda en caminatas y rutinas diarias.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Pensado para correr y entrenar",
+   "Suela con tracción para uso diario",
+   "Ajuste cómodo para actividad física"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "10"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34477",
+  "marca": "PUMA",
+  "nombre": "PUMA Suede XL Braided — Green",
+  "genero": "Mujer",
+  "precio": 42.12,
+  "precio_c": 1549,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40231801_1l.jpg?v=1792943504",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40231801_2l.jpg?v=1792943504",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40231801_3l.jpg?v=1792943504",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40231801_4l.jpg?v=1792943504"
+  ],
+  "descripcion": "El PUMA Suede XL Braided en Green es un zapato casual de mujer, cómodo y fácil de combinar para el día a día. Un clásico versátil para looks relajados.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Capellada con cuero",
+   "Estilo casual para todos los días",
+   "Suela de goma con buen agarre"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34478",
+  "marca": "PUMA",
+  "nombre": "PUMA Palermo Moda NYC Flagship — White",
+  "genero": "Mujer",
+  "precio": 47.48,
+  "precio_c": 1746,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40240001_1l.jpg?v=1791372319",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40240001_2l.jpg?v=1791372317",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40240001_3l.jpg?v=1791372317",
+   "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/40240001_4l.jpg?v=1791372318"
+  ],
+  "descripcion": "El PUMA Palermo Moda NYC Flagship en White es un zapato casual de mujer, cómodo y fácil de combinar para el día a día. Un clásico versátil para looks relajados.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Capellada con cuero",
+   "Estilo casual para todos los días",
+   "Suela de goma con buen agarre"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34479",
+  "marca": "SKECHERS",
+  "nombre": "SKECHERS Bobs Billie Mesh — Off White / White / Gum",
+  "genero": "Mujer",
+  "precio": 46.78,
+  "precio_c": 1720,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/114599OFWT_1.jpg?v=1796857641",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/114599OFWT_2.jpg?v=1796857641",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/114599OFWT_3.jpg?v=1796857641",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/114599OFWT_4.jpg?v=1796857641"
+  ],
+  "descripcion": "El SKECHERS Bobs Billie Mesh en Off White / White / Gum es un zapato casual de mujer, cómodo y fácil de combinar para el día a día. Un clásico versátil para looks relajados.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Plantilla de memory foam",
+   "Capellada de lona",
+   "Cierre con cordones"
+  ],
+  "tallas": [
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34480",
+  "marca": "Reebok",
+  "nombre": "Reebok Court Advance — Chalk / Break Away Green / Earth",
+  "genero": "Mujer",
+  "precio": 42.48,
+  "precio_c": 1562,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100208923_1.jpg?v=1788538830",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100208923_2.jpg?v=1788538830",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100208923_3.jpg?v=1788538830",
+   "https://cdn.shopify.com/s/files/1/0069/3442/9751/files/100208923_4.jpg?v=1788538830"
+  ],
+  "descripcion": "El Reebok Court Advance en Chalk / Break Away Green / Earth es un zapato casual de mujer, cómodo y fácil de combinar para el día a día. Un clásico versátil para looks relajados.",
+  "detalles": [
+   "Estilo casual para todos los días",
+   "Suela de goma con buen agarre",
+   "Combina fácil con jeans y looks relajados"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34481",
+  "marca": "Dolce Vita",
+  "nombre": "Dolce Vita Notice — Cucumber",
+  "genero": "Mujer",
+  "precio": 39.82,
+  "precio_c": 1464,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/61t5ipmG1yL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/61r8kpzg+SL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/61H01DCjuKL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/61t+PYa3dxL._SX700_.jpg"
+  ],
+  "descripcion": "El Dolce Vita Notice en Cucumber es un zapato casual de mujer, cómodo y fácil de combinar para el día a día. Un clásico versátil para looks relajados.",
+  "detalles": [
+   "Estilo casual para todos los días",
+   "Suela de goma con buen agarre",
+   "Combina fácil con jeans y looks relajados"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7.5",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34482",
+  "marca": "Steve Madden",
+  "nombre": "Steve Madden Abbie — Baby Blue Suede Mesh",
+  "genero": "Mujer",
+  "precio": 38.94,
+  "precio_c": 1432,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71EA0ZhMDYL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/61fV37geIxL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71k-2pl533L._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71kW8NvXw4L._SX700_.jpg"
+  ],
+  "descripcion": "El Steve Madden Abbie en Baby Blue Suede Mesh es un zapato casual de mujer, cómodo y fácil de combinar para el día a día. Un clásico versátil para looks relajados.",
+  "detalles": [
+   "Capellada de malla transpirable",
+   "Estilo casual para todos los días",
+   "Suela de goma con buen agarre",
+   "Combina fácil con jeans y looks relajados"
+  ],
+  "tallas": [
+   "6",
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34483",
+  "marca": "Blowfish Malibu",
+  "nombre": "Blowfish Malibu Hangout Slip-On — Newport Navy Canvas",
+  "genero": "Mujer",
+  "precio": 38.95,
+  "precio_c": 1432,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71rS+B7xoML._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71GzvqkxdnL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71UkGbixsvL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71SEsmi2OdL._SX700_.jpg"
+  ],
+  "descripcion": "El Blowfish Malibu Hangout Slip-On en Navy es un zapato casual de mujer, cómodo y fácil de combinar para el día a día. Un clásico versátil para looks relajados.",
+  "detalles": [
+   "Diseño slip-on fácil de poner",
+   "Estilo casual para todos los días",
+   "Suela de goma con buen agarre",
+   "Combina fácil con jeans y looks relajados"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8.5",
+   "9",
+   "10",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34484",
+  "marca": "Skechers",
+  "nombre": "Skechers Microspec Tread 2.0 304060L — Royal/Black",
+  "genero": "Niños",
+  "precio": 40.0,
+  "precio_c": 1471,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/81yCdyq37jL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/81blquy0uLL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71WnwsvxtFL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/81H+ql4lryL._SX700_.jpg"
+  ],
+  "descripcion": "Tenis deportivo ligero para niño con correa ajustable de velcro, ideal para correr y jugar todo el día.",
+  "detalles": [
+   "Parte superior sintética y textil",
+   "Correa de velcro ajustable",
+   "Construcción ultraligera",
+   "Para niño pequeño y grande"
+  ],
+  "tallas": [
+   "1.5",
+   "2.5"
+  ],
+  "categoria": "Deportivos",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-34485",
+  "marca": "Vans",
+  "nombre": "Vans Classic Slip-On — Dinosaur Glow Navy/Gum",
+  "genero": "Niños",
+  "precio": 46.47,
+  "precio_c": 1709,
+  "fotos": [
+   "https://m.media-amazon.com/images/I/71VKJfTb7KL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71B8+6vYwxL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/711w0YO1GVL._SX700_.jpg",
+   "https://m.media-amazon.com/images/I/71KDxFP1gRL._SX700_.jpg"
+  ],
+  "descripcion": "Slip-on clásico para niño con estampado de dinosaurios que brilla, fácil de poner y quitar.",
+  "detalles": [
+   "Diseño slip-on sin agujetas",
+   "Paneles laterales elásticos",
+   "Estampado de dinosaurios",
+   "Suela de goma color gum"
+  ],
+  "tallas": [
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "12.5",
+   "13",
+   "13.5",
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3"
+  ],
+  "categoria": "Casuales",
+  "subcat": "niño"
+ },
+ {
+  "codigo": "DOM-34486",
+  "marca": "Converse",
+  "nombre": "Converse X Undefeated Chuck 70 Mid - Ambergreen/ Semolina/ Egret",
+  "genero": "Hombre",
+  "precio": 48.96,
+  "precio_c": 1800,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_undefeated_chuck-70-mid_172396C.view_1.jpg?v=1634062879",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_undefeated_chuck-70-mid_172396C.view_2.jpg?v=1634062878",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_undefeated_chuck-70-mid_172396C.view_3.jpg?v=1634062879",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_undefeated_chuck-70-mid_172396C.view_4.jpg?v=1634062878"
+  ],
+  "descripcion": "Converse X Undefeated Chuck 70 Mid - Ambergreen/ Semolina/ Egret: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 14",
+   "Precio de tienda $27.00 (antes $100.00)"
+  ],
+  "tallas": [
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "14"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34487",
+  "marca": "Converse",
+  "nombre": "Converse X Undefeated Chuck 70 Mid - Seaspray/ Fossil/ Egret",
+  "genero": "Hombre",
+  "precio": 48.96,
+  "precio_c": 1800,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_undefeated_chuck-70-mid_172397C.view_1.jpg?v=1634062935",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_undefeated_chuck-70-mid_172397C.view_2.jpg?v=1634062935",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_undefeated_chuck-70-mid_172397C.view_3.jpg?v=1634062936",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_undefeated_chuck-70-mid_172397C.view_4.jpg?v=1634062935"
+  ],
+  "descripcion": "Converse X Undefeated Chuck 70 Mid - Seaspray/ Fossil/ Egret: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 11, 12, 13, 14",
+   "Precio de tienda $27.00 (antes $100.00)"
+  ],
+  "tallas": [
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34488",
+  "marca": "Air Jordan",
+  "nombre": "Air Jordan 1 Retro High OG Cool Grey — Cool Grey/Black/Sail/Game Royal/White",
+  "genero": "Hombre",
+  "precio": 116.5,
+  "precio_c": 4284,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/e1fe59964f8c0e8e473aad6d713485c2.jpg?v=1770852768",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/489c1361ca1b80466bd9d8ad0d6ef671.jpg?v=1770852768",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/32284dbbf43b5e0794894f438ffd898c.jpg?v=1770852768",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/ab2974f57c0241ab2d6e3ebc9f040dc8.jpg?v=1770852768"
+  ],
+  "descripcion": "Air Jordan 1 Retro High OG Cool Grey — Cool Grey/Black/Sail/Game Royal/White: variante del modelo Air Jordan 1 Retro del top 30 de moda de Hombre, en descuento verificado en Nice Kicks Shop.",
+  "detalles": [
+   "Modelo top 30: Air Jordan 1 Retro",
+   "Tallas disponibles verificadas: 8, 8.5",
+   "Precio de tienda $89.98 (antes $185.00)"
+  ],
+  "tallas": [
+   "8",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34489",
+  "marca": "Converse",
+  "nombre": "Converse X Cdg Red Sole Chuck 70 High",
+  "genero": "Hombre",
+  "precio": 100.44,
+  "precio_c": 3694,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg_red-sole-chuck-70-high_white_AZ-K124-001.view_1.jpg?v=1651593140",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg_red-sole-chuck-70-high_white_AZ-K124-001.view_2.jpg?v=1651593140",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg_red-sole-chuck-70-high_white_AZ-K124-001.view_3.jpg?v=1651593140",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg_red-sole-chuck-70-high_white_AZ-K124-001.view_4.jpg?v=1651593141"
+  ],
+  "descripcion": "Converse X Cdg Red Sole Chuck 70 High: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 4, 5, 5.5, 6, 7, 8, 8.5, 9, 10, 11, 12",
+   "Precio de tienda $75.00 (antes $150.00)"
+  ],
+  "tallas": [
+   "4",
+   "5",
+   "5.5",
+   "6",
+   "7",
+   "8",
+   "8.5",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34490",
+  "marca": "Converse",
+  "nombre": "Converse X Cdg Black Heart Chuck Taylor All Star '70 High",
+  "genero": "Hombre",
+  "precio": 100.44,
+  "precio_c": 3694,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_cdg_play_converse_black-heart-ctas-70-high_AZ-K122-001.color_blue.view_1.jpg?v=1624375190",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_cdg_play_converse_black-heart-ctas-70-high_AZ-K122-001.color_blue.view_2.jpg?v=1624375190",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_cdg_play_converse_black-heart-ctas-70-high_AZ-K122-001.color_blue.view_3.jpg?v=1624375191",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_cdg_play_converse_black-heart-ctas-70-high_AZ-K122-001.color_blue.view_4.jpg?v=1624375191"
+  ],
+  "descripcion": "Converse X Cdg Black Heart Chuck Taylor All Star '70 High: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 4, 5, 5.5, 6, 8, 8.5",
+   "Precio de tienda $75.00 (antes $150.00)"
+  ],
+  "tallas": [
+   "4",
+   "5",
+   "5.5",
+   "6",
+   "8",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34491",
+  "marca": "Converse",
+  "nombre": "Converse X Cdg Red Sole Chuck 70 Low",
+  "genero": "Hombre",
+  "precio": 100.44,
+  "precio_c": 3694,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg_red-sole-chuck-70-low_white_AZ-K123-001.view_1.jpg?v=1651593359",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg_red-sole-chuck-70-low_white_AZ-K123-001.view_2.jpg?v=1651593359",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg_red-sole-chuck-70-low_white_AZ-K123-001.view_3.jpg?v=1651593360",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg_red-sole-chuck-70-low_white_AZ-K123-001.view_4.jpg?v=1651593360"
+  ],
+  "descripcion": "Converse X Cdg Red Sole Chuck 70 Low: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 4, 5.5, 6, 8, 8.5",
+   "Precio de tienda $75.00 (antes $150.00)"
+  ],
+  "tallas": [
+   "4",
+   "5.5",
+   "6",
+   "8",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34492",
+  "marca": "Converse",
+  "nombre": "Converse X Cdg Play Multi Heart Chuck Taylor All Star '70 High",
+  "genero": "Hombre",
+  "precio": 100.44,
+  "precio_c": 3694,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg-x-play-multi-heart-ctas-70-high_az-k116-001.color_khaki.view_1.jpg?v=1594320689",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg-x-play-multi-heart-ctas-70-high_az-k116-001.color_khaki.view_2.jpg?v=1594320689",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg-x-play-multi-heart-ctas-70-high_az-k116-001.color_khaki.view_3.jpg?v=1594320689",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg-x-play-multi-heart-ctas-70-high_az-k116-001.color_khaki.view_4.jpg?v=1594320689"
+  ],
+  "descripcion": "Converse X Cdg Play Multi Heart Chuck Taylor All Star '70 High: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 8, 8.5, 9, 11",
+   "Precio de tienda $75.00 (antes $150.00)"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "11"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34493",
+  "marca": "Air Jordan",
+  "nombre": "Air Jordan 1 Retro High OG Rare Air Deep Royal Blue — White/Black/Neutral Grey/Deep Royal Blue",
+  "genero": "Hombre",
+  "precio": 116.5,
+  "precio_c": 4284,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/fe4fcbd102f66b381d53ceb5df2eb6d6_8ed1e24c-c736-4a59-b556-9ae9b930c2da.jpg?v=1743435717",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/a0ec18cbe8d9e160d05ba0e255f7b1fc_dec02a6b-9dae-4bcb-b3e3-a4418cf551c8.jpg?v=1743435717",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/dbac8478869eaa864fb4d2e245b43451_61db683a-2e52-4c0f-b3cb-3faa23ab85ac.jpg?v=1743435717",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/66fe4b708f15dff95e0629f98d93b42f_b2753046-e416-4cb5-83ce-48f1bf8fee19.jpg?v=1743435717"
+  ],
+  "descripcion": "Air Jordan 1 Retro High OG Rare Air Deep Royal Blue — White/Black/Neutral Grey/Deep Royal Blue: variante del modelo Air Jordan 1 Retro del top 30 de moda de Hombre, en descuento verificado en Nice Kicks Shop.",
+  "detalles": [
+   "Modelo top 30: Air Jordan 1 Retro",
+   "Tallas disponibles verificadas: 5, 6.5, 9.5",
+   "Precio de tienda $89.98 (antes $180.00)"
+  ],
+  "tallas": [
+   "5",
+   "6.5",
+   "9.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34494",
+  "marca": "Converse",
+  "nombre": "Undefeated X Converse Chuck 70 Mid- Black/ Naturalivory",
+  "genero": "Hombre",
+  "precio": 68.26,
+  "precio_c": 2510,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_undefeated_converse_chuck-70-mid--black_-naturalivory_A00673C.view_1.jpg?v=1691528903",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_undefeated_converse_chuck-70-mid--black_-naturalivory_A00673C.view_2.jpg?v=1691528903",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_undefeated_converse_chuck-70-mid--black_-naturalivory_A00673C.view_3.jpg?v=1691528903",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_undefeated_converse_chuck-70-mid--black_-naturalivory_A00673C.view_4.jpg?v=1691528903"
+  ],
+  "descripcion": "Undefeated X Converse Chuck 70 Mid- Black/ Naturalivory: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 4.5, 5",
+   "Precio de tienda $45.00 (antes $90.00)"
+  ],
+  "tallas": [
+   "4.5",
+   "5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34495",
+  "marca": "Converse",
+  "nombre": "Converse X Cdg Play Multi Heart Chuck Taylor All Star '70 Low",
+  "genero": "Hombre",
+  "precio": 100.44,
+  "precio_c": 3694,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg-x-play-multi-heart-ctas-70-low_az-k117-001.color_khaki.view_1.jpg?v=1583197491",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg-x-play-multi-heart-ctas-70-low_az-k117-001.color_khaki.view_2.jpg?v=1583197491",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg-x-play-multi-heart-ctas-70-low_az-k117-001.color_khaki.view_3.jpg?v=1583197491",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_converse_cdg-x-play-multi-heart-ctas-70-low_az-k117-001.color_khaki.view_4.jpg?v=1583197491"
+  ],
+  "descripcion": "Converse X Cdg Play Multi Heart Chuck Taylor All Star '70 Low: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 8.5",
+   "Precio de tienda $75.00 (antes $150.00)"
+  ],
+  "tallas": [
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34496",
+  "marca": "Vans",
+  "nombre": "Vans OTW Authentic Zip Vibram (Neoprene canary yellow)",
+  "genero": "Hombre",
+  "precio": 84.35,
+  "precio_c": 3102,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0043/5673/5045/files/197805852764-1.jpg?v=1752171244",
+   "https://cdn.shopify.com/s/files/1/0043/5673/5045/files/197805852764-2.jpg?v=1752171244",
+   "https://cdn.shopify.com/s/files/1/0043/5673/5045/files/197805852764-3.jpg?v=1752171244",
+   "https://cdn.shopify.com/s/files/1/0043/5673/5045/files/197805852764-4.jpg?v=1752171244"
+  ],
+  "descripcion": "Vans OTW Authentic Zip Vibram (Neoprene canary yellow): variante del modelo Vans Authentic del top 30 de moda de Hombre, en descuento verificado en Concepts.",
+  "detalles": [
+   "Modelo top 30: Vans Authentic",
+   "Tallas disponibles verificadas: 7",
+   "Precio de tienda $60.00 (antes $110.00)"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34497",
+  "marca": "Saucony",
+  "nombre": "Progrid Omni 9 — Silver/Green",
+  "genero": "Hombre",
+  "precio": 116.49,
+  "precio_c": 4284,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/73c2f8d700e2db3791178db550534eba.jpg?v=1741725670",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/3ad689f2651c0f75154d26a149b345da.jpg?v=1741725670"
+  ],
+  "descripcion": "Progrid Omni 9 — Silver/Green: variante del modelo Saucony ProGrid Omni 9 del top 30 de moda de Hombre, en descuento verificado en Nice Kicks Shop.",
+  "detalles": [
+   "Modelo top 30: Saucony ProGrid Omni 9",
+   "Tallas disponibles verificadas: 8, 9.5, 10, 10.5, 13",
+   "Precio de tienda $89.97 (antes $160.00)"
+  ],
+  "tallas": [
+   "8",
+   "9.5",
+   "10",
+   "10.5",
+   "13"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34498",
+  "marca": "New Balance",
+  "nombre": "New Balance 1906 - White/ Beige",
+  "genero": "Hombre",
+  "precio": 127.25,
+  "precio_c": 4679,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_new_balance-1906_M1906NLY.view_1.jpg?v=1704388221",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_new_balance-1906_M1906NLY.view_2.jpg?v=1704388221",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_new_balance-1906_M1906NLY.view_3.jpg?v=1704388221",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_new_balance-1906_M1906NLY.view_4.jpg?v=1704388221"
+  ],
+  "descripcion": "New Balance 1906 - White/ Beige: variante del modelo New Balance 1906 del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: New Balance 1906",
+   "Tallas disponibles verificadas: 7, 8.5",
+   "Precio de tienda $100.00 (antes $175.00)"
+  ],
+  "tallas": [
+   "7",
+   "8.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34499",
+  "marca": "Air Jordan",
+  "nombre": "Air Jordan 1 Retro High OG Flight Club — Black/University Red/Sail/Gum Medium Brown",
+  "genero": "Hombre",
+  "precio": 137.95,
+  "precio_c": 5073,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/d79a113e3100a675d4b2757f104b45fe.jpg?v=1775606172",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/ca8daafbf2654d90c33d560948bfc886.jpg?v=1775606172",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/074c7a58d8d91fd859365794fadaab8b.jpg?v=1775606172",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/4df88d7e64d3a3db2a8e4223ed679199.jpg?v=1775606172"
+  ],
+  "descripcion": "Air Jordan 1 Retro High OG Flight Club — Black/University Red/Sail/Gum Medium Brown: variante del modelo Air Jordan 1 Retro del top 30 de moda de Hombre, en descuento verificado en Nice Kicks Shop.",
+  "detalles": [
+   "Modelo top 30: Air Jordan 1 Retro",
+   "Tallas disponibles verificadas: 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13",
+   "Precio de tienda $109.98 (antes $185.00)"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34500",
+  "marca": "Nike",
+  "nombre": "Nike Air Force 1 \"Cracked Leather\"",
+  "genero": "Hombre",
+  "precio": 110.09,
+  "precio_c": 4048,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0626/9065/files/AF1CRACKEDLEATHERBLKWHT-1.jpg?v=1790086850",
+   "https://cdn.shopify.com/s/files/1/0626/9065/files/AF1CRACKEDLEATHERBLKWHT-2.jpg?v=1790086850",
+   "https://cdn.shopify.com/s/files/1/0626/9065/files/AF1CRACKEDLEATHERBLKWHT-3.jpg?v=1790086850",
+   "https://cdn.shopify.com/s/files/1/0626/9065/files/AF1CRACKEDLEATHERBLKWHT-4.jpg?v=1790086849"
+  ],
+  "descripcion": "Nike Air Force 1 \"Cracked Leather\": variante del modelo Nike Air Force 1 del top 30 de moda de Hombre, en descuento verificado en A Ma Maniere.",
+  "detalles": [
+   "Modelo top 30: Nike Air Force 1",
+   "Tallas disponibles verificadas: 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 12, 14",
+   "Precio de tienda $84.00 (antes $140.00)"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "12",
+   "14"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34501",
+  "marca": "Converse",
+  "nombre": "Converse Chuck 70 Hi - Egret",
+  "genero": "Hombre",
+  "precio": 97.22,
+  "precio_c": 3575,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_converse_chuck-70-hi_A16402C.view_1.jpg?v=1759957281",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_converse_chuck-70-hi_A16402C.view_2.jpg?v=1759957281",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_converse_chuck-70-hi_A16402C.view_3.jpg?v=1759957281",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_converse_chuck-70-hi_A16402C.view_4.jpg?v=1759957281"
+  ],
+  "descripcion": "Converse Chuck 70 Hi - Egret: variante del modelo Converse Chuck Taylor All Star del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Converse Chuck Taylor All Star",
+   "Tallas disponibles verificadas: 4, 4.5, 5, 5.5, 6, 7, 7.5, 8, 9, 10",
+   "Precio de tienda $72.00 (antes $120.00)"
+  ],
+  "tallas": [
+   "4",
+   "4.5",
+   "5",
+   "5.5",
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "9",
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34502",
+  "marca": "Nike",
+  "nombre": "Nike Sb Dunk Low Pro - Saffron Quartz",
+  "genero": "Hombre",
+  "precio": 103.66,
+  "precio_c": 3812,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_nike_sb-dunk-low-pro_IO0427-300.view_1.jpg?v=1785519840",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_nike_sb-dunk-low-pro_IO0427-300.view_2.jpg?v=1785519839",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_nike_sb-dunk-low-pro_IO0427-300.view_3.jpg?v=1785519840",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_nike_sb-dunk-low-pro_IO0427-300.view_4.jpg?v=1785519839"
+  ],
+  "descripcion": "Nike Sb Dunk Low Pro - Saffron Quartz: variante del modelo Nike Dunk Low del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Nike Dunk Low",
+   "Tallas disponibles verificadas: 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12, 13",
+   "Precio de tienda $78.00 (antes $130.00)"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34503",
+  "marca": "Vans",
+  "nombre": "Vans Premium Old Skool 36 'Knot Soft' - Royal Cobalt",
+  "genero": "Hombre",
+  "precio": 122.96,
+  "precio_c": 4522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_vans_premium-old-skool-36-knot-soft_VN000Y1CHAY.view_1.jpg?v=1780421672",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_vans_premium-old-skool-36-knot-soft_VN000Y1CHAY.view_2.jpg?v=1780421671",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_vans_premium-old-skool-36-knot-soft_VN000Y1CHAY.view_3.jpg?v=1780421671",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_vans_premium-old-skool-36-knot-soft_VN000Y1CHAY.view_4.jpg?v=1780421671"
+  ],
+  "descripcion": "Vans Premium Old Skool 36 'Knot Soft' - Royal Cobalt: variante del modelo Vans Old Skool del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Vans Old Skool",
+   "Tallas disponibles verificadas: 8, 8.5, 9, 9.5, 10, 10.5, 11, 12, 13",
+   "Precio de tienda $96.00 (antes $160.00)"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "13"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34504",
+  "marca": "Vans",
+  "nombre": "Vans Premium Old Skool 36 Knot Soft - Sage Mushroom",
+  "genero": "Hombre",
+  "precio": 122.96,
+  "precio_c": 4522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_vans_premium-old-skool-36-knot-soft_VN000Y1CHAD.view_1.jpg?v=1780421757",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_vans_premium-old-skool-36-knot-soft_VN000Y1CHAD.view_2.jpg?v=1780421757",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_vans_premium-old-skool-36-knot-soft_VN000Y1CHAD.view_3.jpg?v=1780421757",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_vans_premium-old-skool-36-knot-soft_VN000Y1CHAD.view_4.jpg?v=1780421757"
+  ],
+  "descripcion": "Vans Premium Old Skool 36 Knot Soft - Sage Mushroom: variante del modelo Vans Old Skool del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Vans Old Skool",
+   "Tallas disponibles verificadas: 8, 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12",
+   "Precio de tienda $96.00 (antes $160.00)"
+  ],
+  "tallas": [
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34505",
+  "marca": "New Balance",
+  "nombre": "New Balance 1906L - Icewine",
+  "genero": "Hombre",
+  "precio": 122.96,
+  "precio_c": 4522,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_new_balance-1906l_U1906LAU.view_1.jpg?v=1757520433",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_new_balance-1906l_U1906LAU.view_2.jpg?v=1757520433",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_new_balance-1906l_U1906LAU.view_3.jpg?v=1757520433",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_new_balance-1906l_U1906LAU.view_4.jpg?v=1757520433"
+  ],
+  "descripcion": "New Balance 1906L - Icewine: variante del modelo New Balance 1906 del top 30 de moda de Hombre, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: New Balance 1906",
+   "Tallas disponibles verificadas: 8.5, 9, 9.5, 10, 10.5, 11, 11.5, 12",
+   "Precio de tienda $96.00 (antes $160.00)"
+  ],
+  "tallas": [
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5",
+   "12"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34506",
+  "marca": "Nike",
+  "nombre": "Nike Wmns Sabrina 3 - Irongrey/ Aluminum/ Barelyvolt",
+  "genero": "Mujer",
+  "precio": 95.08,
+  "precio_c": 3496,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_nike_wmns-sabrina-3_HF2881-002.view_1.jpg?v=1788194069",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_nike_wmns-sabrina-3_HF2881-002.view_2.jpg?v=1788194069",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_nike_wmns-sabrina-3_HF2881-002.view_3.jpg?v=1788194069",
+   "https://cdn.shopify.com/s/files/1/0282/5850/files/footwear_nike_wmns-sabrina-3_HF2881-002.view_4.jpg?v=1788194069"
+  ],
+  "descripcion": "Nike Wmns Sabrina 3 - Irongrey/ Aluminum/ Barelyvolt: variante del modelo Nike Sabrina 3 del top 30 de moda de Mujer, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Nike Sabrina 3",
+   "Tallas disponibles verificadas: 10.5, 11, 12.5, 13, 13.5, 14.5",
+   "Precio de tienda $70.00 (antes $135.00)"
+  ],
+  "tallas": [
+   "10.5",
+   "11",
+   "12.5",
+   "13",
+   "13.5",
+   "14.5"
+  ],
+  "categoria": "Deportivos"
+ },
+ {
+  "codigo": "DOM-34507",
+  "marca": "Nike",
+  "nombre": "Nike Women'S Dunk Low - White/ Black",
+  "genero": "Mujer",
+  "precio": 86.5,
+  "precio_c": 3181,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_nike_womens-dunk-low_DD1503-101.view_1.jpg?v=1627675604",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_nike_womens-dunk-low_DD1503-101.view_2.jpg?v=1627675603",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_nike_womens-dunk-low_DD1503-101.view_3.jpg?v=1627675604",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_nike_womens-dunk-low_DD1503-101.view_4.jpg?v=1627675604"
+  ],
+  "descripcion": "Nike Women'S Dunk Low - White/ Black: variante del modelo Nike Dunk Low del top 30 de moda de Mujer, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Nike Dunk Low",
+   "Tallas disponibles verificadas: 6, 6.5, 7.5",
+   "Precio de tienda $62.00 (antes $115.00)"
+  ],
+  "tallas": [
+   "6",
+   "6.5",
+   "7.5"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34508",
+  "marca": "adidas",
+  "nombre": "Samba OG — White/Off White/Gum",
+  "genero": "Mujer",
+  "precio": 84.32,
+  "precio_c": 3101,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/7a309c1647d65d4797194a73bcac29ba.jpg?v=1743628655",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/7e355458bc08d2df144e303c4467db7c.jpg?v=1743628655",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/d77be8e0be596620ba82d4818dc6307e.jpg?v=1743628655",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/976b12c8e5930d0f24e6cbdb9ed3d62d.jpg?v=1743628655"
+  ],
+  "descripcion": "Samba OG — White/Off White/Gum: variante del modelo adidas Samba del top 30 de moda de Mujer, en descuento verificado en Nice Kicks Shop.",
+  "detalles": [
+   "Modelo top 30: adidas Samba",
+   "Tallas disponibles verificadas: 10",
+   "Precio de tienda $59.97 (antes $110.00)"
+  ],
+  "tallas": [
+   "10"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34509",
+  "marca": "PUMA",
+  "nombre": "Speedcat Leather — White/Almond",
+  "genero": "Mujer",
+  "precio": 84.32,
+  "precio_c": 3101,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/7870a243be87ddbe4ec345fd2234d48a_91d413ea-b71c-47f9-b0be-27e293a21e3c.jpg?v=1742829301",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/a89279efd41c138048b5e4ca0fc07996_65954e9c-2b0d-430b-b810-acdb28546f17.jpg?v=1742829301",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/40f0a69379e1a0f4974e5e9bdad8c71e_8d5498e5-89cf-4ebf-b838-839575277112.jpg?v=1742829301"
+  ],
+  "descripcion": "Speedcat Leather — White/Almond: variante del modelo PUMA Speedcat del top 30 de moda de Mujer, en descuento verificado en Nice Kicks Shop.",
+  "detalles": [
+   "Modelo top 30: PUMA Speedcat",
+   "Tallas disponibles verificadas: 6.5, 7, 7.5, 8, 9",
+   "Precio de tienda $59.97 (antes $100.00)"
+  ],
+  "tallas": [
+   "6.5",
+   "7",
+   "7.5",
+   "8",
+   "9"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34510",
+  "marca": "Nike",
+  "nombre": "Nike Women'S Air Force 1 '07 Mid - White/ Militaryblue/ Sail",
+  "genero": "Mujer",
+  "precio": 103.66,
+  "precio_c": 3812,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_nike_womens-air-force-1-07-mid_DX3721-100.view_1.jpg?v=1663862944",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_nike_womens-air-force-1-07-mid_DX3721-100.view_2.jpg?v=1663862944",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_nike_womens-air-force-1-07-mid_DX3721-100.view_3.jpg?v=1663862944",
+   "https://cdn.shopify.com/s/files/1/0282/5850/products/footwear_nike_womens-air-force-1-07-mid_DX3721-100.view_4.jpg?v=1663862944"
+  ],
+  "descripcion": "Nike Women'S Air Force 1 '07 Mid - White/ Militaryblue/ Sail: variante del modelo Nike Air Force 1 del top 30 de moda de Mujer, en descuento verificado en Undefeated.",
+  "detalles": [
+   "Modelo top 30: Nike Air Force 1",
+   "Tallas disponibles verificadas: 7",
+   "Precio de tienda $78.00 (antes $130.00)"
+  ],
+  "tallas": [
+   "7"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34511",
+  "marca": "PUMA",
+  "nombre": "Speedcat Leather — White/Silver",
+  "genero": "Mujer",
+  "precio": 84.32,
+  "precio_c": 3101,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/e0a1b1b335635720ac93ffd92cc19905_dade0192-f20e-463c-ac24-fffb8d47f33b.jpg?v=1742829259",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/3abd84e572b85482fe1ba27acdeca2a7_fb836431-4238-43f0-a12b-63c65c3053d3.jpg?v=1742829259",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/ac6314cb839531b4f597d1f200a51caa_446c537d-6c2e-45e4-9f30-b5ec290d6504.jpg?v=1742829259"
+  ],
+  "descripcion": "Speedcat Leather — White/Silver: variante del modelo PUMA Speedcat del top 30 de moda de Mujer, en descuento verificado en Nice Kicks Shop.",
+  "detalles": [
+   "Modelo top 30: PUMA Speedcat",
+   "Tallas disponibles verificadas: 8",
+   "Precio de tienda $59.97 (antes $100.00)"
+  ],
+  "tallas": [
+   "8"
+  ],
+  "categoria": "Casuales"
+ },
+ {
+  "codigo": "DOM-34512",
+  "marca": "Air Jordan",
+  "nombre": "Air Jordan 1 High OG Rare Air Cinnabar — Sail/Cinnabar/Light Bone",
+  "genero": "Mujer",
+  "precio": 148.68,
+  "precio_c": 5468,
+  "fotos": [
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/9ef4915d61ecdfb716b7973a036b707a_e97516e1-495a-4fd1-9766-af707cfe9ad4.jpg?v=1743435634",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/ead55f932c1b5a379468a1f3ea1a9eed_7911681c-41b1-4227-bf0f-fe80e40a0272.jpg?v=1743435634",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/a78630ac47149d5e04dc350a33f2ea75_4f001976-8a9d-4cd9-96e8-6e28e0cabf17.jpg?v=1743435634",
+   "https://cdn.shopify.com/s/files/1/0219/2362/files/98550251c6b823e5a8ffc24e61640f1d_b4d4006f-a842-49a3-a75a-94f0ced343b5.jpg?v=1743435634"
+  ],
+  "descripcion": "Air Jordan 1 High OG Rare Air Cinnabar — Sail/Cinnabar/Light Bone: variante del modelo Air Jordan 1 del top 30 de moda de Mujer, en descuento verificado en Nice Kicks Shop.",
+  "detalles": [
+   "Modelo top 30: Air Jordan 1",
+   "Tallas disponibles verificadas: 5.5, 6, 7, 7.5, 8, 9, 9.5, 10, 10.5, 11, 11.5",
+   "Precio de tienda $119.98 (antes $180.00)"
+  ],
+  "tallas": [
+   "5.5",
+   "6",
+   "7",
+   "7.5",
+   "8",
+   "9",
+   "9.5",
+   "10",
+   "10.5",
+   "11",
+   "11.5"
   ],
   "categoria": "Casuales"
  }

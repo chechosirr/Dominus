@@ -64965,6 +64965,10 @@ var ZAP_HISTORIAL = [
   "nombre": "ADIDAS WOMENS BREAKNET SLEEK SNEAKER - SILVER"
  },
  {
+  "codigo": "DOM-24574",
+  "nombre": "CONVERSE WOMENS CHUCK TAYLOR ALL STAR LOW TOP SNEAKER - NATURAL"
+ },
+ {
   "codigo": "DOM-24575",
   "nombre": "HEYDUDE WOMENS WENDY STRETCH SPECKLE SLIP ON SNEAKER - BLACK"
  },
@@ -95077,8 +95081,20 @@ var ZAP_HISTORIAL = [
   "nombre": "SKECHERS WOMENS SUMMITS RUNNING SHOE - BLACK"
  },
  {
+  "codigo": "DOM-32644",
+  "nombre": "NIKE WOMENS RUN DEFY RUNNING SHOE - TAN"
+ },
+ {
+  "codigo": "DOM-32645",
+  "nombre": "NEW BALANCE WOMENS FRESH FOAM ARISHI V4 RUNNING SHOE - PALE GREY"
+ },
+ {
   "codigo": "DOM-32646",
   "nombre": "SKECHERS WOMENS SKECH CLOUD SLIP ON RUNNING SHOE - BLACK"
+ },
+ {
+  "codigo": "DOM-32648",
+  "nombre": "NEW BALANCE WOMENS CTLYST RUNNING SHOE - BLACK"
  },
  {
   "codigo": "DOM-3265",
@@ -95087,6 +95103,18 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-32654",
   "nombre": "NIKE WOMENS REVOLUTION 8 RUNNING SHOE - BLACK"
+ },
+ {
+  "codigo": "DOM-32655",
+  "nombre": "SKECHERS WOMENS SLIP-INS SUMMITS RUNNING SHOE - NATURAL"
+ },
+ {
+  "codigo": "DOM-32657",
+  "nombre": "PUMA WOMENS ST MILER ROSE SQUISHMALLOW RUNNING SHOE - OFF WHITE"
+ },
+ {
+  "codigo": "DOM-32658",
+  "nombre": "PUMA WOMENS SOFTRIDE FREQUENCE STREET RUNNING SHOE - OFF WHITE"
  },
  {
   "codigo": "DOM-3266",
@@ -95101,6 +95129,14 @@ var ZAP_HISTORIAL = [
   "nombre": "SKECHERS WOMENS SLIP-INS SUMMITS RUNNING SHOE - BLACK"
  },
  {
+  "codigo": "DOM-32668",
+  "nombre": "PUMA WOMENS VOLTAIC EVO RUNNING SHOE - WHITE"
+ },
+ {
+  "codigo": "DOM-32669",
+  "nombre": "NEW BALANCE WOMENS CTLYST RUNNING SHOE - OFF WHITE"
+ },
+ {
   "codigo": "DOM-3267",
   "nombre": "Tommy Hilfiger Radden — Dark Blue"
  },
@@ -95111,6 +95147,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-32671",
   "nombre": "BROOKS WOMENS ANTHEM 7 RUNNING SHOE - DARK GREY"
+ },
+ {
+  "codigo": "DOM-32672",
+  "nombre": "SKECHERS WOMENS GO WALK FLEX RUNNING SHOE - NAVY"
+ },
+ {
+  "codigo": "DOM-32673",
+  "nombre": "SKECHERS WOMENS SLIP-INS GLIDE STEP SOLE RUNNING SHOE - NATURAL"
  },
  {
   "codigo": "DOM-32674",
@@ -95125,8 +95169,16 @@ var ZAP_HISTORIAL = [
   "nombre": "Deer Stags Spun — Navy"
  },
  {
+  "codigo": "DOM-32690",
+  "nombre": "SKECHERS WOMENS SLIP-INS GLIDE STEP ALTUS RUNNING SHOE - MAUVE"
+ },
+ {
   "codigo": "DOM-32691",
   "nombre": "ASICS WOMENS GEL-EXCITE 11 RUNNING SHOE - LIGHT BLUE"
+ },
+ {
+  "codigo": "DOM-32693",
+  "nombre": "SKECHERS WOMENS SLIP-INS GO RUN ELEVATE 2.0 SNEAKER - GREY"
  },
  {
   "codigo": "DOM-327",
@@ -95139,6 +95191,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-32703",
   "nombre": "LIMELIGHT WOMENS LACY SNEAKER - WHITE"
+ },
+ {
+  "codigo": "DOM-32704",
+  "nombre": "LIMELIGHT WOMENS TALLY PLATFORM SNEAKER - SILVER"
  },
  {
   "codigo": "DOM-3271",
@@ -95155,6 +95211,26 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3274",
   "nombre": "Crocs Mickey Off Court Clog — White"
+ },
+ {
+  "codigo": "DOM-32740",
+  "nombre": "MADDEN GIRL WOMENS GIIA SNEAKER - GREEN"
+ },
+ {
+  "codigo": "DOM-32741",
+  "nombre": "LIMELIGHT WOMENS KHLOEE SNEAKER - OFF WHITE"
+ },
+ {
+  "codigo": "DOM-32742",
+  "nombre": "BLOWFISH MALIBU WOMENS MOON 2 SLIP ON SNEAKER - WHITE"
+ },
+ {
+  "codigo": "DOM-32743",
+  "nombre": "LIMELIGHT WOMENS KHLOEE SNEAKER - TAUPE"
+ },
+ {
+  "codigo": "DOM-32744",
+  "nombre": "BLOWFISH MALIBU WOMENS SHADE SNEAKER - WHITE"
  },
  {
   "codigo": "DOM-32745",
@@ -95621,6 +95697,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Blowfish Malibu Leotina — Pink"
  },
  {
+  "codigo": "DOM-33300",
+  "nombre": "UNDER ARMOUR BOYS LOCKDOWN 7 BASKETBALL SHOE - BLACK — BLACK"
+ },
+ {
   "codigo": "DOM-33305",
   "nombre": "Rush Runner Slip-On - Kids"
  },
@@ -95767,6 +95847,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-33543",
   "nombre": "CONVERSE BOYS TODDLER CHUCK TAYLOR ALL STAR CLASSIC LOW SNEAKER - BLACK — BLACK"
+ },
+ {
+  "codigo": "DOM-33544",
+  "nombre": "CONVERSE BOYS CHUCK TAYLOR ALL STAR CLASSIC LOW SNEAKER - RED — RED"
  },
  {
   "codigo": "DOM-33545",
