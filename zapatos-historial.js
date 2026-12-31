@@ -94817,6 +94817,10 @@ var ZAP_HISTORIAL = [
   "nombre": "REEBOK Flexagon Energy TR 4 - Mens"
  },
  {
+  "codigo": "DOM-32118",
+  "nombre": "LEOR Davidson - Mens"
+ },
+ {
   "codigo": "DOM-3212",
   "nombre": "adidas Stan Smith Shoes — Blue"
  },
@@ -95793,6 +95797,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Mia Dice Leopard Perforated Lace Up Sneakers — White"
  },
  {
+  "codigo": "DOM-33370",
+  "nombre": "ADIDAS BOYS BIG KID GALAXY 8 RUNNING SHOE - BLUE — BLUE"
+ },
+ {
   "codigo": "DOM-33371",
   "nombre": "NIKE BOYS BIG KID HUSTLE D 12 BASKETBALL SHOE - BLACK — BLACK"
  },
@@ -95863,6 +95871,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3350",
   "nombre": "Lugz Clipper Splash Slip On Sneakers — Black"
+ },
+ {
+  "codigo": "DOM-33509",
+  "nombre": "Nike Force 1 Low EasyOn Toddler"
  },
  {
   "codigo": "DOM-3351",
@@ -96323,6 +96335,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3434",
   "nombre": "Jordan Air Jordan 1 Low SE 'Lola Bunny' — Multi"
+ },
+ {
+  "codigo": "DOM-34340",
+  "nombre": "Nike Air Force 1 Low '07 LV8 — Phantom/Flat Pewter/Copper Moon"
  },
  {
   "codigo": "DOM-34341",
