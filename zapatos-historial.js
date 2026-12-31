@@ -83821,6 +83821,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Salomon X Ultra 360 Edge — Deep Lichen Green"
  },
  {
+  "codigo": "DOM-29393",
+  "nombre": "Salomon Solamphibian — Walnut"
+ },
+ {
   "codigo": "DOM-29396",
   "nombre": "Reebok Court Advance Ribbon Laces White/Elemental Pink/Gum - Womens"
  },
@@ -96005,6 +96009,10 @@ var ZAP_HISTORIAL = [
   "nombre": "adidas Duramo SL2 — Chalk White/Cyber Metallic/Crystal Linen"
  },
  {
+  "codigo": "DOM-33709",
+  "nombre": "Teva Toachi Hydratrek (Toddler/Little Kid/Big Kid) — Purple Multi"
+ },
+ {
   "codigo": "DOM-3371",
   "nombre": "Skechers Arch Fit N-Joy Lite — Black"
  },
@@ -96055,6 +96063,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3381",
   "nombre": "adidas Gazelle Bold Shoes — Black"
+ },
+ {
+  "codigo": "DOM-33817",
+  "nombre": "Vineyard Vines Metallic Lunch Kids Box — Rose Gold"
  },
  {
   "codigo": "DOM-3382",
@@ -96147,6 +96159,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-34007",
   "nombre": "Under Armour Fish Logo Set (Little Kid) — Neutral"
+ },
+ {
+  "codigo": "DOM-34009",
+  "nombre": "Kamik Raindrops (Little Kid/Big Kid) — Navy/Teal"
  },
  {
   "codigo": "DOM-3401",
@@ -96249,6 +96265,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Puma Speedcat OG II Lace Up Sneaker — Red"
  },
  {
+  "codigo": "DOM-34212",
+  "nombre": "Kurt Geiger London Mini Kensington Flower (Toddler) — Bone Multi"
+ },
+ {
   "codigo": "DOM-3422",
   "nombre": "adidas Samba OG Semi Screaming Green Womens Lifestyle Shoes (Semi Screaming Green/Core Black/Gold Metallic)"
  },
@@ -96303,6 +96323,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3434",
   "nombre": "Jordan Air Jordan 1 Low SE 'Lola Bunny' — Multi"
+ },
+ {
+  "codigo": "DOM-34341",
+  "nombre": "Nike Court Vision Low — Black/Black/Gum Light Brown"
  },
  {
   "codigo": "DOM-3435",
