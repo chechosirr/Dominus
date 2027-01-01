@@ -6,7 +6,7 @@ var ZAP_TC = 36.774;
 var ZAP_ENVIO_STD = 15.0;
 var ZAP_ENVIO_PRIO = 25.0;
 var ZAP_ENVIO_USA = 4.99;
-var ZAP_VERIFICADO = "31 de diciembre de 2026";
+var ZAP_VERIFICADO = "1 de enero de 2027";
 var ZAP_WA = "15704698339";
 var ZAPATOS = [
  {
@@ -347,6 +347,7 @@ var ZAPATOS = [
    "08.0",
    "08.5",
    "11.5",
+   "12.0",
    "13.0"
   ],
   "categoria": "Deportivos"
@@ -588,7 +589,8 @@ var ZAPATOS = [
    "07.0",
    "07.5",
    "08.0",
-   "08.5"
+   "08.5",
+   "09.5"
   ],
   "categoria": "Casuales"
  },
@@ -3338,7 +3340,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "12.0",
-   "13.0",
    "03.0",
    "01.0",
    "02.0"
@@ -3698,9 +3699,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-07"
   ],
   "tallas": [
-   "07.0",
+   "05.0",
    "08.0",
-   "09.0",
    "10.0"
   ],
   "categoria": "Chanclas",
@@ -4295,7 +4295,6 @@ var ZAPATOS = [
    "Calzado de senderismo/trail"
   ],
   "tallas": [
-   "7.5",
    "10.5"
   ],
   "categoria": "Botas"
@@ -4421,7 +4420,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8.5",
-   "9",
    "11"
   ],
   "categoria": "Deportivos"
@@ -5094,7 +5092,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
-   "8",
    "7",
    "7.5",
    "8.5",
@@ -5900,7 +5897,6 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
-   "6.5",
    "7"
   ],
   "categoria": "Deportivos"
@@ -7314,7 +7310,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "5",
-   "4.5",
    "6",
    "6.5",
    "5.5"
@@ -7427,7 +7422,6 @@ var ZAPATOS = [
    "11",
    "9.5",
    "7.5",
-   "8.5",
    "8"
   ],
   "categoria": "Deportivos",
@@ -9050,7 +9044,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "6.5",
-   "9.5",
    "8"
   ],
   "categoria": "Casuales"
@@ -9770,7 +9763,6 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
-   "8.5",
    "9"
   ],
   "categoria": "Deportivos"
@@ -11703,8 +11695,8 @@ var ZAPATOS = [
   "marca": "Birkenstock",
   "nombre": "Birkenstock Black Boston LEOI Sandals — black",
   "genero": "Mujer",
-  "precio": 147.94,
-  "precio_c": 5440,
+  "precio": 134.0,
+  "precio_c": 4928,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/7d5bfba7701843b0b5fafda5e44155f7.jpg",
    "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/be5c3a6d0544407ca5ce53c81d3daa66.jpg"
@@ -12019,6 +12011,7 @@ var ZAPATOS = [
    "Tallas verificadas en la tienda"
   ],
   "tallas": [
+   "41",
    "37",
    "38"
   ],
@@ -13778,8 +13771,7 @@ var ZAPATOS = [
    "13.5",
    "1",
    "1.5",
-   "2",
-   "2.5"
+   "2"
   ],
   "categoria": "Casuales"
  },
@@ -14156,8 +14148,8 @@ var ZAPATOS = [
   "marca": "New Balance",
   "nombre": "990v6 (Big Kid)",
   "genero": "Niños",
-  "precio": 127.92,
-  "precio_c": 4704,
+  "precio": 96.62,
+  "precio_c": 3553,
   "fotos": [
    "https://m.media-amazon.com/images/I/71G6AMfS00L._SX700_.jpg"
   ],
@@ -14174,8 +14166,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Deportivos"
  },
@@ -14240,8 +14231,8 @@ var ZAPATOS = [
   "marca": "adidas",
   "nombre": "Kaptir 4.0 (Little Kid/Big Kid)",
   "genero": "Niños",
-  "precio": 73.81,
-  "precio_c": 2714,
+  "precio": 62.26,
+  "precio_c": 2290,
   "fotos": [
    "https://m.media-amazon.com/images/I/71e+aLzrbcL._SX700_.jpg"
   ],
@@ -14254,7 +14245,6 @@ var ZAPATOS = [
   "tallas": [
    "10.5",
    "11",
-   "11.5",
    "12",
    "12.5",
    "13",
@@ -14621,8 +14611,7 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Deportivos"
  },
@@ -15178,7 +15167,6 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "9",
    "10",
    "12",
    "13"
@@ -15227,7 +15215,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "9",
-   "10.5",
    "11",
    "11.5",
    "12"
@@ -15458,8 +15445,7 @@ var ZAPATOS = [
   "tallas": [
    "5.5",
    "9",
-   "9.5",
-   "12"
+   "9.5"
   ],
   "categoria": "Casuales"
  },
@@ -15670,13 +15656,15 @@ var ZAPATOS = [
    "En descuento verificado en Zappos"
   ],
   "tallas": [
-   "6",
    "6.5",
    "7",
+   "7.5",
    "8",
    "8.5",
    "9",
+   "9.5",
    "10",
+   "10.5",
    "11",
    "11.5",
    "12",
@@ -15981,7 +15969,6 @@ var ZAPATOS = [
    "6",
    "7.5",
    "9",
-   "10.5",
    "11.5",
    "12"
   ],
@@ -16077,6 +16064,7 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
+   "13.5",
    "14.5",
    "15.5"
   ],
@@ -16224,10 +16212,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6.5",
-   "7.5",
    "8.5",
-   "9.5",
-   "10.5",
    "11.5",
    "13.5",
    "14.5",
@@ -16280,7 +16265,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "7",
    "9.5",
    "10.5",
    "11",
@@ -16533,8 +16517,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "5.5",
-   "6",
-   "6.5"
+   "6"
   ],
   "categoria": "Casuales"
  },
@@ -16697,7 +16680,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "5",
    "6",
    "6.5",
    "7"
@@ -17384,7 +17366,8 @@ var ZAPATOS = [
   "tallas": [
    "07.0",
    "07.5",
-   "08.0"
+   "08.0",
+   "09.5"
   ],
   "categoria": "Deportivos"
  },
@@ -17601,7 +17584,8 @@ var ZAPATOS = [
   "tallas": [
    "05.0",
    "06.0",
-   "07.0"
+   "07.0",
+   "08.0"
   ],
   "categoria": "Chanclas"
  },
@@ -17624,6 +17608,7 @@ var ZAPATOS = [
    "En descuento verificado en ShopWSS"
   ],
   "tallas": [
+   "06.5",
    "07.0",
    "07.5",
    "08.0",
@@ -18341,8 +18326,7 @@ var ZAPATOS = [
    "06.0",
    "07.0",
    "08.0",
-   "09.0",
-   "10.0"
+   "09.0"
   ],
   "categoria": "Chanclas"
  },
@@ -18384,8 +18368,8 @@ var ZAPATOS = [
   "marca": "Salomon",
   "nombre": "Salomon Speedcross 6 — Sahara Sun",
   "genero": "Hombre",
-  "precio": 159.61,
-  "precio_c": 5869,
+  "precio": 176.24,
+  "precio_c": 6481,
   "fotos": [
    "https://m.media-amazon.com/images/I/71v4GVLOPML._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71P+CW+AgKL._AC_SX1024_.jpg",
@@ -18400,7 +18384,15 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-17"
   ],
   "tallas": [
-   "7.5"
+   "7",
+   "7.5",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "11.5",
+   "12.5",
+   "14"
   ],
   "categoria": "Deportivos"
  },
@@ -18756,6 +18748,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-18"
   ],
   "tallas": [
+   "6",
    "6.5",
    "7",
    "7.5",
@@ -18763,8 +18756,7 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
-   "6"
+   "10"
   ],
   "categoria": "Deportivos"
  },
@@ -19005,8 +18997,8 @@ var ZAPATOS = [
   "marca": "Salomon",
   "nombre": "Salomon X Ultra 5 Mid GTX — Asphalt / Castlerock / Burnt Ochre",
   "genero": "Hombre",
-  "precio": 188.57,
-  "precio_c": 6934,
+  "precio": 213.78,
+  "precio_c": 7862,
   "fotos": [
    "https://m.media-amazon.com/images/I/71SyssSI3VL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71Hghe9XkkL._AC_SX1024_.jpg",
@@ -19021,7 +19013,15 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-20"
   ],
   "tallas": [
-   "10.5"
+   "7.5",
+   "8",
+   "9",
+   "10",
+   "10.5",
+   "11",
+   "12",
+   "12.5",
+   "13"
   ],
   "categoria": "Botas"
  },
@@ -19134,8 +19134,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Knu Skool (Big Kid) — Gum Check Misty Mauve",
   "genero": "Niños",
-  "precio": 39.49,
-  "precio_c": 1452,
+  "precio": 45.39,
+  "precio_c": 1669,
   "fotos": [
    "https://m.media-amazon.com/images/I/71BKqsDKeRL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/81ShTEZ65HL._AC_SX1024_.jpg",
@@ -19214,7 +19214,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "06.0",
-   "05.0",
    "05.5"
   ],
   "categoria": "Casuales",
@@ -20095,8 +20094,7 @@ var ZAPATOS = [
    "Ajuste seguro para entrenar o correr"
   ],
   "tallas": [
-   "7",
-   "12"
+   "7"
   ],
   "categoria": "Deportivos"
  },
@@ -20450,9 +20448,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "7.5",
-   "9",
-   "10.5"
+   "7.5"
   ],
   "categoria": "Deportivos"
  },
@@ -21871,7 +21867,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "8",
    "9",
    "9.5",
    "10",
@@ -23493,8 +23488,7 @@ var ZAPATOS = [
    "11",
    "11.5",
    "12",
-   "13",
-   "14"
+   "13"
   ],
   "categoria": "Formales"
  },
@@ -24534,7 +24528,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "12",
    "13"
   ],
   "categoria": "Formales"
@@ -24663,7 +24656,6 @@ var ZAPATOS = [
    "9",
    "9.5",
    "10",
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -25550,7 +25542,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10",
-   "10.5",
    "11",
    "12"
   ],
@@ -26662,7 +26653,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "08.0",
-   "09.5",
    "10.0",
    "12.0"
   ],
@@ -26717,7 +26707,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "13.0"
+   "10.5"
   ],
   "categoria": "Casuales"
  },
@@ -27362,8 +27352,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "06.5",
-   "11.5"
+   "06.5"
   ],
   "categoria": "Casuales"
  },
@@ -27539,8 +27528,7 @@ var ZAPATOS = [
    "Estilo urbano atemporal"
   ],
   "tallas": [
-   "7",
-   "13"
+   "7"
   ],
   "categoria": "Casuales"
  },
@@ -27670,7 +27658,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8.5",
-   "9",
    "11"
   ],
   "categoria": "Casuales"
@@ -28259,7 +28246,6 @@ var ZAPATOS = [
    "8.5",
    "9",
    "10",
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -28621,7 +28607,6 @@ var ZAPATOS = [
    "10",
    "10.5",
    "11",
-   "13",
    "14"
   ],
   "categoria": "Elegantes"
@@ -28922,8 +28907,7 @@ var ZAPATOS = [
    "7",
    "10.5",
    "11",
-   "11.5",
-   "12"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -29224,7 +29208,6 @@ var ZAPATOS = [
   "tallas": [
    "7",
    "8",
-   "9",
    "9.5",
    "10.5",
    "11",
@@ -29505,8 +29488,7 @@ var ZAPATOS = [
   "tallas": [
    "8.5",
    "11",
-   "11.5",
-   "12"
+   "11.5"
   ],
   "categoria": "Elegantes"
  },
@@ -29929,7 +29911,6 @@ var ZAPATOS = [
    "10.5",
    "11",
    "11.5",
-   "12",
    "13",
    "14"
   ],
@@ -30209,7 +30190,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -31755,8 +31735,8 @@ var ZAPATOS = [
   "marca": "Clarks",
   "nombre": "Clarks Wallaston Boot — Brown",
   "genero": "Hombre",
-  "precio": 109.88,
-  "precio_c": 4041,
+  "precio": 106.28,
+  "precio_c": 3908,
   "fotos": [
    "https://m.media-amazon.com/images/I/71MTocCzIaL._AC_SX500_.jpg"
   ],
@@ -32117,7 +32097,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
-   "9",
    "10",
    "10.5",
    "11",
@@ -32150,7 +32129,6 @@ var ZAPATOS = [
    "7",
    "8",
    "8.5",
-   "11.5",
    "14",
    "15"
   ],
@@ -32186,8 +32164,8 @@ var ZAPATOS = [
   "marca": "Florsheim",
   "nombre": "Florsheim Redford Plain Toe Side Zip Boots — Brown",
   "genero": "Hombre",
-  "precio": 138.7,
-  "precio_c": 5101,
+  "precio": 138.85,
+  "precio_c": 5106,
   "fotos": [
    "https://m.media-amazon.com/images/I/71vb28fWrkL._AC_SX500_.jpg"
   ],
@@ -32630,8 +32608,8 @@ var ZAPATOS = [
   "marca": "Durango",
   "nombre": "Durango WorkHorse Work Boot",
   "genero": "Hombre",
-  "precio": 151.3,
-  "precio_c": 5564,
+  "precio": 176.24,
+  "precio_c": 6481,
   "fotos": [
    "https://cdn.shopify.com/s/files/1/0753/7914/7034/files/DDB0561_1l.jpg"
   ],
@@ -32776,7 +32754,6 @@ var ZAPATOS = [
   "tallas": [
    "8.5",
    "9.5",
-   "12",
    "11",
    "10.5",
    "13",
@@ -32894,7 +32871,6 @@ var ZAPATOS = [
    "Interior acolchado y cómodo"
   ],
   "tallas": [
-   "7",
    "8",
    "8.5",
    "9",
@@ -33109,7 +33085,6 @@ var ZAPATOS = [
    "8.5",
    "9.5",
    "10",
-   "10.5",
    "11"
   ],
   "categoria": "Botas"
@@ -33847,8 +33822,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "7",
-   "8"
+   "7"
   ],
   "categoria": "Chanclas"
  },
@@ -34019,7 +33993,8 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "7"
+   "7",
+   "8"
   ],
   "categoria": "Chanclas"
  },
@@ -34855,8 +34830,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Lined Clogs — Gray",
   "genero": "Hombre",
-  "precio": 62.27,
-  "precio_c": 2290,
+  "precio": 58.25,
+  "precio_c": 2142,
   "fotos": [
    "https://m.media-amazon.com/images/I/617EZzSw5oL._AC_SX500_.jpg"
   ],
@@ -34869,12 +34844,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "6",
-   "7",
    "8",
-   "9",
-   "10",
-   "11"
+   "9"
   ],
   "categoria": "Chanclas"
  },
@@ -35757,7 +35728,7 @@ var ZAPATOS = [
    "Fáciles de poner y quitar"
   ],
   "tallas": [
-   "8"
+   "12"
   ],
   "categoria": "Chanclas"
  },
@@ -39306,6 +39277,8 @@ var ZAPATOS = [
    "Cierre con cordones para un ajuste seguro"
   ],
   "tallas": [
+   "5",
+   "6.5",
    "7",
    "7.5",
    "8",
@@ -40089,8 +40062,8 @@ var ZAPATOS = [
   "marca": "PUMA",
   "nombre": "Palermo G Spikeless Golf Shoes — White",
   "genero": "Mujer",
-  "precio": 106.53,
-  "precio_c": 3918,
+  "precio": 117.24,
+  "precio_c": 4311,
   "fotos": [
    "https://m.media-amazon.com/images/I/61e3aa7D-rL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/61cchXREHDL._AC_SX1024_.jpg",
@@ -40352,9 +40325,7 @@ var ZAPATOS = [
    "5",
    "5.5",
    "6",
-   "7.5",
-   "8",
-   "8.5"
+   "7.5"
   ],
   "categoria": "Deportivos"
  },
@@ -41517,8 +41488,7 @@ var ZAPATOS = [
   "tallas": [
    "6",
    "7",
-   "7.5",
-   "9"
+   "7.5"
   ],
   "categoria": "Casuales"
  },
@@ -41671,7 +41641,6 @@ var ZAPATOS = [
    "Cierre con cordones y calce regular"
   ],
   "tallas": [
-   "5",
    "8.5"
   ],
   "categoria": "Casuales"
@@ -42459,7 +42428,6 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
    "9",
    "9.5"
   ],
@@ -43599,6 +43567,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "7",
+   "7.5",
    "8",
    "8.5",
    "9",
@@ -46007,8 +45976,7 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
-   "10"
+   "9"
   ],
   "categoria": "Botines"
  },
@@ -46127,10 +46095,8 @@ var ZAPATOS = [
    "6.5",
    "7",
    "8",
-   "8.5",
    "9",
    "9.5",
-   "10",
    "10.5",
    "11"
   ],
@@ -46450,7 +46416,6 @@ var ZAPATOS = [
    "7",
    "7.5",
    "8",
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -46479,7 +46444,6 @@ var ZAPATOS = [
    "Suela duradera de uso prolongado"
   ],
   "tallas": [
-   "8.5",
    "9",
    "9.5",
    "10",
@@ -46782,8 +46746,7 @@ var ZAPATOS = [
    "8.5",
    "9.5",
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "categoria": "Elegantes"
  },
@@ -49275,7 +49238,6 @@ var ZAPATOS = [
    "5.5",
    "6.5",
    "7",
-   "7.5",
    "8.5",
    "9",
    "9.5",
@@ -49540,7 +49502,6 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
    "8.5",
    "9",
    "9.5",
@@ -49574,7 +49535,6 @@ var ZAPATOS = [
    "6",
    "6.5",
    "7",
-   "7.5",
    "8",
    "8.5",
    "9",
@@ -49647,7 +49607,6 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
    "11",
    "12"
   ],
@@ -52243,7 +52202,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5.5",
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -52318,7 +52276,6 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
    "12"
   ],
   "categoria": "Formales"
@@ -52509,8 +52466,7 @@ var ZAPATOS = [
    "8.5",
    "9",
    "9.5",
-   "10",
-   "12"
+   "10"
   ],
   "categoria": "Formales"
  },
@@ -55109,7 +55065,6 @@ var ZAPATOS = [
    "5.5",
    "6",
    "6.5",
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -57918,6 +57873,7 @@ var ZAPATOS = [
    "Cierre seguro de cordones o velcro según la talla"
   ],
   "tallas": [
+   "06.0",
    "04.5",
    "03.5"
   ],
@@ -60360,8 +60316,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Loafer 53 (Little Kid) — Black",
   "genero": "Niños",
-  "precio": 60.0,
-  "precio_c": 2206,
+  "precio": 52.9,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/71SfAg9aQtL._AC_SX1024_.jpg",
    "https://m.media-amazon.com/images/I/71vaGd-pbUL._AC_SX1024_.jpg"
@@ -60380,9 +60336,7 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "2",
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -61019,8 +60973,7 @@ var ZAPATOS = [
   "tallas": [
    "13",
    "1",
-   "2",
-   "3"
+   "2"
   ],
   "categoria": "Formales",
   "subcat": "niño"
@@ -63880,7 +63833,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "6"
+   "6",
+   "7"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -66115,7 +66069,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "8",
    "10"
   ],
   "categoria": "Chanclas",
@@ -68625,7 +68578,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "12",
-   "13",
    "1",
    "1.5",
    "2",
@@ -68747,8 +68699,8 @@ var ZAPATOS = [
   "marca": "Nike",
   "nombre": "Nike Star Runner 5 (Big Kid) — Glacier Blue/Total Orange/Energy/Black",
   "genero": "Niños",
-  "precio": 71.13,
-  "precio_c": 2616,
+  "precio": 76.5,
+  "precio_c": 2813,
   "fotos": [
    "https://m.media-amazon.com/images/I/71oaM0WL6+L._AC_SX1024_.jpg"
   ],
@@ -68760,14 +68712,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "3.5",
-   "4",
-   "4.5",
-   "5",
    "5.5",
-   "6",
-   "6.5",
-   "7"
+   "6.5"
   ],
   "categoria": "Deportivos",
   "subcat": "niña"
@@ -68791,7 +68737,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "11",
-   "12",
    "1"
   ],
   "categoria": "Deportivos",
@@ -71264,6 +71209,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "7",
    "8",
    "9",
    "10"
@@ -72961,7 +72907,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "8",
    "10"
   ],
   "categoria": "Elegantes",
@@ -73433,8 +73378,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "3.5",
-   "4",
-   "5.5"
+   "4"
   ],
   "categoria": "Elegantes",
   "subcat": "niña"
@@ -73894,8 +73838,8 @@ var ZAPATOS = [
   "marca": "Vans",
   "nombre": "Vans Loafer 53 (Little Kid) — Black/Black",
   "genero": "Niños",
-  "precio": 60.0,
-  "precio_c": 2206,
+  "precio": 52.9,
+  "precio_c": 1945,
   "fotos": [
    "https://m.media-amazon.com/images/I/71SfAg9aQtL._AC_SX1024_.jpg"
   ],
@@ -73913,9 +73857,7 @@ var ZAPATOS = [
    "12",
    "12.5",
    "13",
-   "2",
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -74452,8 +74394,7 @@ var ZAPATOS = [
   "tallas": [
    "5",
    "6",
-   "7",
-   "8"
+   "7"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -74677,7 +74618,8 @@ var ZAPATOS = [
    "10.5",
    "11",
    "12",
-   "13"
+   "13",
+   "1.5"
   ],
   "categoria": "Formales",
   "subcat": "niña"
@@ -77265,7 +77207,8 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "10.5"
+   "10.5",
+   "3"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -77337,6 +77280,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "8",
    "9",
    "10"
   ],
@@ -77731,7 +77675,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "10.5",
    "11",
    "11.5",
    "12",
@@ -78004,7 +77947,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "4.5",
    "5",
    "5.5",
    "6",
@@ -78059,8 +78001,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "1.5",
-   "2.5"
+   "1.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -78136,8 +78077,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "12",
-   "2.5",
-   "3"
+   "2.5"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -78564,8 +78504,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "13",
-   "1",
-   "3"
+   "1"
   ],
   "categoria": "Casuales",
   "subcat": "niña"
@@ -79141,7 +79080,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "4",
-   "8",
    "10"
   ],
   "categoria": "Chanclas",
@@ -80123,7 +80061,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "6",
-   "8",
    "9",
    "10"
   ],
@@ -80286,6 +80223,7 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
+   "13",
    "1",
    "2",
    "3"
@@ -80517,8 +80455,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Gingerbread Clogs (Little Kid/Big Kid) — Beige",
   "genero": "Niños",
-  "precio": 55.53,
-  "precio_c": 2042,
+  "precio": 63.57,
+  "precio_c": 2338,
   "fotos": [
    "https://m.media-amazon.com/images/I/71MxPjxPTsL._AC_SX1024_.jpg"
   ],
@@ -80892,6 +80830,7 @@ var ZAPATOS = [
   ],
   "tallas": [
    "10.5",
+   "13",
    "13.5",
    "1.5",
    "2",
@@ -80973,7 +80912,6 @@ var ZAPATOS = [
    "Precio y disponibilidad verificados el 2026-12-28"
   ],
   "tallas": [
-   "12",
    "2",
    "3"
   ],
@@ -81346,8 +81284,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "13",
-   "2",
-   "3"
+   "1",
+   "2"
   ],
   "categoria": "Chanclas",
   "subcat": "niña"
@@ -81544,8 +81482,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Disney Mickey Minnie Mouse&#8482; Clogs (Toddler) — Minnie",
   "genero": "Niños",
-  "precio": 63.57,
-  "precio_c": 2338,
+  "precio": 58.21,
+  "precio_c": 2141,
   "fotos": [
    "https://m.media-amazon.com/images/I/71XEaTcMNML._AC_SX1024_.jpg"
   ],
@@ -81567,8 +81505,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Disney Frozen 2 Clogs (Toddler) — Olaf #2",
   "genero": "Niños",
-  "precio": 63.57,
-  "precio_c": 2338,
+  "precio": 50.21,
+  "precio_c": 1846,
   "fotos": [
    "https://m.media-amazon.com/images/I/71EfySKtnGL._AC_SX1024_.jpg"
   ],
@@ -81596,8 +81534,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Classic Pokemon Clogs (Toddler) — Poke Ball",
   "genero": "Niños",
-  "precio": 63.57,
-  "precio_c": 2338,
+  "precio": 50.21,
+  "precio_c": 1846,
   "fotos": [
    "https://m.media-amazon.com/images/I/71At1wMhzyL._AC_SX1024_.jpg"
   ],
@@ -84615,7 +84553,8 @@ var ZAPATOS = [
   ],
   "tallas": [
    "06.5",
-   "11.5"
+   "11.5",
+   "13.0"
   ],
   "categoria": "Casuales"
  },
@@ -84692,7 +84631,6 @@ var ZAPATOS = [
    "Por encargo: confirmamos tu talla antes de cobrar"
   ],
   "tallas": [
-   "07.5",
    "09.5"
   ],
   "categoria": "Casuales"
@@ -85385,6 +85323,7 @@ var ZAPATOS = [
   "tallas": [
    "07.0",
    "06.5",
+   "07.5",
    "10.0"
   ],
   "categoria": "Casuales"
@@ -85455,7 +85394,6 @@ var ZAPATOS = [
    "Por encargo: confirmamos tu talla antes de cobrar"
   ],
   "tallas": [
-   "08.0",
    "10.0"
   ],
   "categoria": "Casuales"
@@ -86200,7 +86138,6 @@ var ZAPATOS = [
   ],
   "tallas": [
    "5",
-   "6",
    "7",
    "8.5",
    "9",
@@ -87634,8 +87571,7 @@ var ZAPATOS = [
    "12.5",
    "13.5",
    "1",
-   "1.5",
-   "3"
+   "1.5"
   ],
   "categoria": "Casuales",
   "subcat": "niño"
@@ -87804,7 +87740,9 @@ var ZAPATOS = [
   ],
   "tallas": [
    "13",
-   "1"
+   "1",
+   "2",
+   "4"
   ],
   "categoria": "Chanclas",
   "subcat": "niño"
@@ -87874,8 +87812,8 @@ var ZAPATOS = [
   "marca": "Crocs",
   "nombre": "Crocs Paw Patrol Off Court Clogs (Toddler) — Blue",
   "genero": "Niños",
-  "precio": 46.57,
-  "precio_c": 1713,
+  "precio": 46.51,
+  "precio_c": 1710,
   "fotos": [
    "https://m.media-amazon.com/images/I/81BAtuEKSNL.jpg",
    "https://m.media-amazon.com/images/I/713lla7ztdL.jpg",
@@ -88006,7 +87944,6 @@ var ZAPATOS = [
    "Suela plana para uso diario"
   ],
   "tallas": [
-   "7",
    "7.5",
    "8",
    "8.5",
@@ -88108,7 +88045,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "10",
    "11",
    "12"
   ],
@@ -88431,9 +88367,7 @@ var ZAPATOS = [
    "6.5",
    "7",
    "7.5",
-   "8",
-   "8.5",
-   "9"
+   "8"
   ],
   "categoria": "Casuales"
  },
@@ -90920,14 +90854,14 @@ var ZAPATOS = [
    "Por encargo: confirmamos tu talla antes de cobrar"
   ],
   "tallas": [
-   "10",
-   "11",
-   "12",
-   "13",
-   "1",
-   "2",
-   "3",
-   "4"
+   "10.0",
+   "11.0",
+   "12.0",
+   "13.0",
+   "01.0",
+   "02.0",
+   "03.0",
+   "04.0"
   ],
   "categoria": "Casuales"
  },
@@ -91209,7 +91143,6 @@ var ZAPATOS = [
    "7.5",
    "8",
    "8.5",
-   "9",
    "9.5",
    "10",
    "10.5",
@@ -91247,7 +91180,6 @@ var ZAPATOS = [
    "8.5",
    "10.5",
    "11",
-   "11.5",
    "12",
    "12.5",
    "13",
