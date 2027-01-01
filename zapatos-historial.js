@@ -71405,6 +71405,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Salomon INDEX.03 — White / Black / Cherry Tomato"
  },
  {
+  "codigo": "DOM-26138",
+  "nombre": "Salomon Winter Cross Spike — Black / Neon Flame / Safety Yellow"
+ },
+ {
   "codigo": "DOM-2614",
   "nombre": "Mocasín plano Wrenn — Blanco"
  },
@@ -94597,6 +94601,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Josmo Frozen Lighted Sandals (Toddler/Little Kid) — Lilac"
  },
  {
+  "codigo": "DOM-31864",
+  "nombre": "Vans Old Skool V — Dress Blue/True Navy"
+ },
+ {
   "codigo": "DOM-31865",
   "nombre": "Hi-Tec Ravus Mid Waterproof Hiking Boots — Grey"
  },
@@ -94731,6 +94739,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3195",
   "nombre": "Lee Dante — British Tan/Chocolate"
+ },
+ {
+  "codigo": "DOM-31950",
+  "nombre": "adidas S2G 26 Leather Spikeless Golf Shoes — White"
  },
  {
   "codigo": "DOM-3196",
@@ -94893,6 +94905,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Diadora Mi Basket Row Cut Performance Lace Up Sneakers — White"
  },
  {
+  "codigo": "DOM-32211",
+  "nombre": "Stacy Adams Abbott Slip Resistant Cap Toe Oxford — Black"
+ },
+ {
   "codigo": "DOM-3222",
   "nombre": "Diadora Mi Basket Row Cut Performance Lace Up Sneakers — Beige/White"
  },
@@ -94953,6 +94969,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Emerica Ksl III — Black/White/White"
  },
  {
+  "codigo": "DOM-32330",
+  "nombre": "Cole Haan American Classics Chelsea Boots — Taupe"
+ },
+ {
   "codigo": "DOM-3234",
   "nombre": "Vans Old Skool — Sidewall Crimson"
  },
@@ -95003,6 +95023,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3244",
   "nombre": "Vance Raiden — White"
+ },
+ {
+  "codigo": "DOM-32448",
+  "nombre": "Crocs LEGO x Crocs 4LW System Clog - White"
  },
  {
   "codigo": "DOM-3245",
@@ -95463,6 +95487,14 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3297",
   "nombre": "Salt Life The Skiff — Black"
+ },
+ {
+  "codigo": "DOM-32971",
+  "nombre": "VANELi Perky Slingback Pump"
+ },
+ {
+  "codigo": "DOM-32972",
+  "nombre": "VANELi Perky Slingback Pump"
  },
  {
   "codigo": "DOM-3298",
@@ -95951,6 +95983,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3360",
   "nombre": "Journee Collection Pennelope Wedge Sneakers In Vegan Leather - Tan"
+ },
+ {
+  "codigo": "DOM-33603",
+  "nombre": "Jordan 6 Rings Grade-School"
  },
  {
   "codigo": "DOM-3361",
