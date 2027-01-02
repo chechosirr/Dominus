@@ -94821,6 +94821,10 @@ var ZAP_HISTORIAL = [
   "nombre": "FILA Change The Game - Mens"
  },
  {
+  "codigo": "DOM-32103",
+  "nombre": "FILA Cress PB - Mens"
+ },
+ {
   "codigo": "DOM-3211",
   "nombre": "Diadora Brasil Elite 2 Lightweight MPH Firm Ground Soccer Cleats — White"
  },
@@ -95025,6 +95029,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Vance Raiden — White"
  },
  {
+  "codigo": "DOM-32444",
+  "nombre": "Crocs Spider-Man x Crocs Classic Clog - Red/Blue"
+ },
+ {
   "codigo": "DOM-32448",
   "nombre": "Crocs LEGO x Crocs 4LW System Clog - White"
  },
@@ -95035,6 +95043,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3246",
   "nombre": "Align Trayton — Black"
+ },
+ {
+  "codigo": "DOM-32463",
+  "nombre": "Adidas Adimule 'Cow Print' - Off White/Preloved Brown"
  },
  {
   "codigo": "DOM-3247",
@@ -96265,6 +96277,10 @@ var ZAP_HISTORIAL = [
   "nombre": "Nike Dunk Low SE Patent Leather Womens Lifestyle Shoes (White/Pink Rise/White/Metallic Silver)"
  },
  {
+  "codigo": "DOM-34117",
+  "nombre": "SKECHERS Sweetheart 308374L (Little Kid/Big Kid) — Lavender/Multi"
+ },
+ {
   "codigo": "DOM-3412",
   "nombre": "Nike Air Force 1 '07 SE — Black/Wheat/Desert Ochre/Multi-Color"
  },
@@ -96287,6 +96303,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3416",
   "nombre": "adidas Superstar II — White/White/Black"
+ },
+ {
+  "codigo": "DOM-34163",
+  "nombre": "Crocs Via Clogs (Little Kid) — Pink/Multi"
  },
  {
   "codigo": "DOM-3417",
@@ -96319,6 +96339,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3422",
   "nombre": "adidas Samba OG Semi Screaming Green Womens Lifestyle Shoes (Semi Screaming Green/Core Black/Gold Metallic)"
+ },
+ {
+  "codigo": "DOM-34223",
+  "nombre": "Mini Melissa Possession Shiny (Little Kid/Big Kid) — Pink"
  },
  {
   "codigo": "DOM-3423",
@@ -96463,6 +96487,10 @@ var ZAP_HISTORIAL = [
  {
   "codigo": "DOM-3453",
   "nombre": "Journee Collection Mocasín Kenly — Rosa (Ancho)"
+ },
+ {
+  "codigo": "DOM-34538",
+  "nombre": "Salomon X Ultra 360 Edge — Deep Lichen Green"
  },
  {
   "codigo": "DOM-3454",
